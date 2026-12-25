@@ -1,0 +1,6 @@
+# State 122: standard of 7.1.1, the temple city a few days north of the imperial seat. Its registrars keep older sounds.
+V = a e i o u
+# 1. The city never turned uo into ue: k'uev is still k'uov (man), dueg is duog (foot). Shared with the two old colonies.
+ue -> uo
+# 2. A last a that the capital weakened to e is still a: riete is rieta (scribe).
+({V}[^#]*)e# => \1a#

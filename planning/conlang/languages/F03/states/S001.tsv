@@ -1,0 +1,1321 @@
+# State 1: standard of 3.1.1
+id	word	class	meaning	origin	note
+0001	ni	small word	I	inherited from *ni	takes front endings
+0002	ki	small word	you (one)	inherited from *ki	one person; the prefix ki- on the verb is usually enough; takes front endings
+0003	sa	small word	he, she, it	inherited from *sa	
+0005	mo	small word	we (without you)	inherited from *mo	
+0006	hi	small word	you (many)	inherited: the old pronoun *xi	several people; as a prefix hi-, hu-, hy-; takes front endings
+0007	lha	small word	they	inherited from *ła	
+0008	sosku	small word	this	inherited from *sosku	
+0009	anta	small word	that	inherited from *anta	
+0010	hyry	small word	who	inherited from *xürü	
+0011	konu	small word	what	inherited from *koŋu	
+0012	kyskyf	small word	where	inherited from *küsküf	
+0013	toru	small word	when	inherited from *toru	
+0014	hama	small word	how	inherited from *xama	
+0015	kim	small word	why	inherited from *kim	takes front endings
+0016	pa-	prefix	not	inherited: the old prefix *pA-	before front roots pe-; never stands alone. The free word "no" is nalu
+0017	nalu	small word	no	inherited from *nału	
+0018	mih	small word	yes	inherited from *müxi	rare: most people answer by repeating the verb; takes front endings
+0019	lhylen	small word	and	inherited from *łüleŋ	
+0020	kadu	small word	or	inherited from *katu	
+0021	qarsa	small word	if	inherited from *qartsa	
+0022	len	small word	because	loan from 30.1 (leŋ¹⁵), old: Mulpik reported speech gives its reasons at the end with it	country people use sosku "this" instead
+0023	hobu	small word	all	inherited from *xopu	
+0024	folus	small word	some	inherited from *folus	
+0025	nalusi	small word	none	compound: nalu "no" + si "one"	nobody, nothing
+0026	sesi	small word	other	inherited from *setsi	
+0027	sohsu	small word	same	inherited from *tsoxsu	
+0028	yjyk	small word	only	inherited from *üjük	
+0029	kimen	small word	again	inherited from *kimeŋ	
+0030	ygyr	small word	very	drift: "true" became "very"	put after the quality: soh ygyr "very big"
+0031	igar	small word	perhaps	inherited from *hıkar	
+0032	yshe	small word	here	drift: once "on this side"	
+0033	fylhpe	small word	there	inherited from *füłpe	
+0034	qili	small word	now	inherited from *qili	takes front endings
+0035	nemi	small word	then	inherited from *nömi	
+0036	emy	small word	soon	inherited from *ömü	
+0037	poh	small word	long ago	drift: once "long"	also opens a tale
+0038	hobulhaj	small word	always	compound: hobu "all" + lhaj "day"	
+0039	nama	small word	never	inherited from *nama	
+0040	vutsa	small word	already	inherited from *wuča	
+0041	valu	small word	self	inherited from *wału	
+0042	si	number	one	inherited from *tsi	takes front endings
+0043	nuh	number	two	inherited from *nuxu	
+0044	sili	number	three	inherited from *sili	takes front endings
+0045	qav	number	four	inherited from *qaw	
+0046	fis	number	five	inherited from *fis	takes front endings
+0047	lhan	number	six	inherited from *łaŋ	
+0048+0696	pey	number	seven; seven (or the lucky number)	inherited from *pöxü	lucky in the green country, unlucky since the seven wells died; same sound as pey "earth"
+0049	hasa	number	eight	inherited from *xatsa	
+0050	mili	number	nine	inherited from *mili	takes front endings
+0051	taru	number	ten	inherited from *taqu	
+0052	vosu	number	twenty	inherited from *wotsu	
+0053	tsyhyr	number	hundred	loan from the Old Court tongue (tsüxür), learned	the "great hundred", 144, in accounts; the worn native form is syhr. There is no native word for ten tens
+0054	luhjets	number	thousand	loan from Retachiw (lū yets "ten hundreds"), recent	only scholars and foreign merchants count this way; the native large number is qolah syhr, 1,728
+0055	para	number	half	inherited from *paqa	
+0056	mene	number	first	inherited from *möŋe	
+0057	mubu	number	last	inherited from *mupu	
+0058	tomo	verb (stative)	many	loan from 14.1 (*tomo), old	
+0059	sitsi	number	few	inherited from *siči	takes front endings
+0060	lomut	verb (stative)	enough	drift: once "filled"	from lomu "fill"
+0061	sabas	verb	count	drift: once "tell in order"	to count over, as knots on a cord; so also "to list". Compare the learned tsapas
+0062	husu	number	measure	inherited from *xusu	
+0063	pysheq	number	heavy load (a unit)	loan from the Old Court tongue (püšeq "what is carried"), learned	one ox-load, the unit of the grain tax
+0064	tahfasak	number	a pace or arm's length (a unit)	compound: tah "foot" + fasak "going"	a pace of two steps
+0065+1216	soja	number	a day's journey (a unit); pilgrimage	drift: "a day's journey" became "a pilgrimage"	
+0066	pana	number	pair	inherited from *paŋa	
+0067	palak	number	part, share	derived: pala "split" + -k	also "division"
+0068	hadul	noun	person	inherited from *xatul	
+0069	tumak	noun	man	inherited from *tumaq	
+0070	elin	noun	woman	inherited from *ełin	
+0071	pesi	noun	child	inherited from *pötsi	
+0072	suvav	noun	boy	inherited from *tsuwaw	also a servant or errand-runner of any age, which is rude
+0073	sinen	noun	girl	drift: once "infant"	
+0074	mumur	noun	infant	derived: mumu "sleep" + -r, "sleeper"	until the sixth night, when it is named
+0075	ysyr	noun	old person	inherited from *ütsür	
+0076	ympe	noun	name	inherited from *ümpe	
+0077	simen	noun	a people, folk	inherited from *tsimeŋ	
+0078	hysi	noun	friend	inherited from *xüsi	
+0079	tolu	noun	enemy	inherited from *tolu	
+0080	ebyr	noun	stranger	inherited from *öpür	
+0081	kerym	noun	guest	inherited from *kerüm	
+0082	pamsulu	noun	neighbour	derived: pamsu "hedge" + -lu, "one of the hedge"	the old word fell together with konu "what"
+0083	qulav	noun	crowd	inherited from *qulaw	
+0084	emi	noun	mother	inherited from *ömi	
+0085	pabu	noun	father	inherited from *papu	
+0086	qosa	noun	elder sibling	inherited from *qosa	
+0087	ili	noun	younger sibling	inherited from *iłi	takes front endings
+0088	vamo	noun	son	inherited from *wamo	
+0089	taru	noun	daughter	inherited from *taru	always with its owner: ni-taru "my daughter"; so it is not mistaken for taru "ten"
+0090	lhah	noun	grandparent	inherited from *łaxo	
+0091	pemi	noun	grandchild	inherited from *pemi	
+0092	jede	noun	mother's sibling	inherited from *jöte	
+0093	selys	noun	father's sibling	inherited from *tsölüs	
+0094	tumak	noun	husband	derived: one word with "man"	with an owner: ni-tumak "my husband"
+0095	ysyn	noun	wife	inherited from *üsün	a spouse of either kind in law; in everyday talk the wife, since the husband is "her man"
+0096	pyry	noun	parent-in-law	drift: once "homestead", the house one marries into	
+0097	quva	noun	ancestor	inherited from *quwa	
+0098	tirun	noun	clan, lineage	inherited from *tıruŋ	
+0099	nira	noun	household	inherited from *nıqa	
+0100	nuda	noun	orphan	inherited from *nuta	
+0101	para-ysyn	noun	widow, widower	compound: para "half" + ysyn "wife"	
+0102	pet	noun	head	inherited from *pöt	
+0103	lhiv	noun	hair	inherited from *łiw	takes front endings
+0104	pynys	noun	face	inherited from *pünüs	
+0105	qis	noun	eye	inherited from *qıs	takes back endings
+0106	hulu	noun	ear	inherited from *xułu	
+0107	tsudan	noun	nose	inherited from *čutan	
+0108	ama	noun	mouth	inherited from *ama	
+0109	iski	noun	tooth	inherited from *iski	takes front endings
+0110	sivu	noun	tongue	inherited from *sıwu	
+0111	kunal	noun	neck	inherited from *kuŋal	
+0112	metsy	noun	throat	inherited from *möčü	
+0114	nyhn	noun	arm	inherited from *nüxüŋ	
+0115	semyk	noun	hand	inherited from *tsemük	
+0116	lhyshy	noun	finger	inherited from *łüšü	
+0117	nasar	noun	nail, claw	inherited from *natsar	
+0118	fah	noun	chest	inherited from *faxo	
+0119	pidi	noun	breast	inherited from *piti	takes front endings
+0121	kehsi	noun	belly	inherited from *kexsi	
+0122	ytsyr	noun	heart	inherited from *üčür	
+0123	pigi	noun	liver	inherited from *piki	the seat of feeling: hanilh ni-pigi "my liver is hot" means "I am moved"; takes front endings
+0124	qedu	noun	lung	loan from 14.1 (*ʼetu), old	a cook's and diver's word
+0125	kisty	noun	bone	inherited from *kistü	
+0126	sarsul	noun	skin, hide	inherited from *sartsul	
+0127	fik	noun	blood	inherited from *fıq	takes back endings
+0128	susam	noun	flesh	inherited from *susam	
+0129	uht	noun	fat	inherited from *ıhut	
+0130	tah	noun	leg	drift: "foot" now covers the leg	
+0131	lheh	noun	knee	loan from 14.1 (*hleha), old	
+0132	tah	noun	foot	inherited from *taxa	
+0133	ha	noun	voice	loan from 30.1 (xɤ¹⁵), old	the Mulpik know most about voices. The native word fell together with fira "rain"
+0134	asu	noun	breath	inherited from *hasu	
+0135	qisolu	noun	tear	compound: qis "eye" + olu "water"	
+0136	palpaj	noun	sweat	inherited from *palpaj	
+0137	lhiltu	verb	spit	drift: once "foam"	
+0138	sele-olu	noun	urine	compound: sele "yellow" + olu "water"	polite
+0139	tila	noun	dung	inherited from *tıla	
+0140	fulhta	noun	body	inherited from *fułta	
+0141	solhta	noun	tail	inherited from *tsołta	
+0142	koro	noun	horn	inherited from *koqo	
+0143	samuk	noun	wing	inherited from *tsamuq	
+0144	lhiv	noun	feather	derived: one word with "hair"	
+0145	kalpal	noun	egg	inherited from *kalpal	
+0146	kery	noun	scar	inherited from *keqü	
+0147	sel	verb	see	inherited from *tsel	
+0148	fosa	verb	look at	inherited from *fosa	
+0149	nyn	verb	hear	inherited from *nüŋ	
+0150	himi	verb	listen	inherited from *ximi	takes front endings
+0151	hanak	verb	smell	inherited from *xaŋaq	
+0152	yj	verb	touch	inherited from *jüj	
+0153	qih	verb	taste	inherited from *qihi	takes front endings
+0154	pura	verb	eat	inherited from *pura	
+0155	sura	verb	drink	inherited from *suqa	
+0156	tsula	verb	bite	inherited from *čula	
+0157	mevi	verb	chew	inherited from *möwi	
+0158	kunka	verb	swallow	inherited from *kuŋqa	
+0159	hamar	verb	suck	inherited from *xamar	
+0160	syhr	verb	breathe	drift: "blow, of the wind" became "breathe"	the breath itself is asu
+0161	qene	verb	cough	inherited from *qöŋe	
+0162	vek	verb	vomit	imitative	the old word fell together with tsusa "shrine"
+0163	il	verb	laugh	inherited from *hıl	takes back endings
+0164	hin	verb	weep	inherited from *xıŋ	takes back endings
+0165	lhalu	verb	sing	inherited from *łału	
+0166	mumu	verb	sleep	inherited from *mumu	
+0167	mumuk	verb	dream	inherited from *mumuq	
+0168	lhalka	verb	wake	drift: once "be new, be fresh"	
+0169	sage	verb	be born	loan from 14.1 (*sake), old	once the coast midwives' word
+0170	pagu	verb	bear a child	inherited from *paku	
+0171	nevy	verb	grow	drift: "be green" is also "grow"	
+0172	ara	verb	live	inherited from *haqa	
+0173	peshy	verb	die	inherited from *pöšü	
+0174	kemel	verb	kill	inherited from *kömöl	
+0175	tiryl	verb	be ill	inherited from *tirül	
+0176	qeske	verb	heal	inherited from *qeske	
+0177	pari	verb	ache	inherited from *parı	
+0178	pinsas	verb	bleed	drift: once "run high, of a great river"	
+0179	qe	verb (stative)	be tired	loan from 30.1 (ǂe⁵¹), old	from the porters of the western heights
+0180	lhusa	verb	hunger	inherited from *łutsa	
+0181	pyhl	verb	thirst	inherited from *püxül	
+0182	qilas	verb	fear	inherited from *qıłas	
+0183+0271	nali	verb	blush; be ashamed	drift: "blush" became "be ashamed"	
+0184	fasa	verb	go	inherited from *fasa	
+0185	nili	verb	come	inherited from *nili	takes front endings
+0186	toptak	verb	walk	drift: once "a pace"	
+0187	lhyl	verb	run	inherited from *łül	
+0188	qona	verb	climb	inherited from *qoŋa	
+0189	temy	verb	fall	inherited from *tömü	
+0190	muvu	verb	jump	inherited from *muwu	
+0191	yrkyk	verb	swim	inherited from *ürqüq	
+0192	hiru	verb	fly	drift: once "arrow"	
+0193	mirkek	verb	crawl	inherited from *mirqek	
+0194	hyryr	verb	dance	inherited from *xürür	
+0195	sudu	verb	stand	inherited from *sutu	
+0196	sysher	verb	sit	inherited from *süšer	to sit; also to dwell in a place, of families
+0197	ider	verb	lie	inherited from *iter	
+0198	hysyk	verb	hang	inherited from *xütsüq	
+0199+0456	kersy	verb	turn; around	drift: "around" became "turn"	the old verb fell together with nyrel "landing"
+0200	ylyn	verb	return	inherited from *üłün	
+0201	sirsas	verb	arrive	inherited from *sırsas	
+0202	tyhr	verb	leave	inherited from *tüxer	
+0203	lylpi	verb	enter	drift: once "draw in, pull in"	
+0204	fyh	verb	go out	inherited from *füxü	
+0205	syh	verb	follow	inherited from *sühü	
+0206	quskur	verb	lead	inherited from *quskur	
+0207	qimel	verb	flee	inherited from *qimel	
+0208	saru	verb	hide	inherited from *tsaqu	
+0209	fanur	verb	seek	inherited from *fanur	
+0210	modo	verb	find	inherited from *moto	
+0211	mep	verb	lose	loan from the Old Court tongue (möp), learned, from the courts	country people say pe-modo "not find"
+0212	val	verb	stay	derived: one word with "be"	
+0213	pyde	verb	meet	inherited from *püte	
+0214	sigal	verb	pass by	inherited from *tsıkal	
+0215	kesi	verb	cross over	inherited from *kesi	a river, a line, a border
+0216+0295	par	verb	hold; have	drift: "hold" became "have"	
+0217+0927	qom	verb	take; buy	drift: "take" became "buy" as well	
+0218	tulu	verb	give	inherited from *tułu	
+0219	tegy	verb	put	inherited from *tökü	to set down; so also to found a town
+0220	pyshe	verb	carry	inherited from *püše	
+0221	kodu	verb	throw	inherited from *kotu	
+0222	lhada	verb	pull	loan from 14.1 (*hlata), old, from the boatmen	
+0223	lhulu	verb	push	inherited from *łułu	
+0224	eryk	verb	tie	inherited from *öqüq	
+0225	hynse	verb	untie	inherited from *xüŋse	
+0226	pala	verb	cut	derived: one word with "split"	also "decide, give judgment". The old word fell together with siri "frost"
+0227	pala	verb	split	inherited from *pala	
+0228	qusan	verb	break	inherited from *qusaŋ	
+0229	tyksy	verb	hit	inherited from *tüksü, a root set in place of the *kiłü of the bank	
+0230+0233	nylylh	verb	rub; wipe	inherited from *nülüł	to rub; to wipe
+0231	myshev	verb	scratch	inherited from *müšew	
+0232	ilhti	verb	wash	inherited from *ıłtı	takes back endings
+0234	pumsa	verb	press, squeeze	inherited from *pumsa	
+0235	kasu	verb	fold	drift: once "a bend of the river"	
+0236	yltyn	verb	open	inherited from *ültün	
+0237	tsympen	verb	shut	inherited from *čümpeŋ	
+0238	saskal	verb	dig	inherited from *tsaskal	
+0239	fanu	verb	cover	inherited from *faŋu	
+0240	lomu	verb	fill	inherited from *lomu	
+0241	tesyt	verb	pour	inherited from *tötsüt	
+0242	mertsi	verb	mix	inherited from *mörči	
+0243	samu	verb	make	inherited from *tsamu	
+0244	muduk	verb	use	inherited from *mutuq	
+0245	elhki	verb	mend	inherited from *öłqi	
+0246	sam	verb	sew	inherited from *sam	
+0247	sylhtet	verb	weave	inherited from *tsüłtet	to weave; to compose a verse; to plan
+0248	ympik	verb	plait	inherited from *ümpiq	
+0249	semy	verb	beat with a hammer	inherited from *tsömü	
+0250+0256	syge	verb	burn (something); light (a fire)	inherited from *süke	to set alight; to burn something
+0251	fulu	verb	cook	inherited from *fulu	
+0252	lhi	verb	roast	inherited from *łi	takes front endings
+0253	muhsu	verb	boil	inherited from *muxsu	
+0254	fyryt	verb	grind	inherited from *fürüt	
+0255	fahl	verb	sharpen	inherited from *faxal	
+0257	ko	verb	put out (a fire)	inherited from *ko	
+0258	sosu	verb	know	inherited from *sosu	
+0259	lalpa	verb	think	inherited from *lalpa	
+0260	qulak	verb	understand	inherited from *qułaq	
+0261	karsi	verb	remember	drift: once "a bead": to finger one's beads	to call one's dead to mind on the cord; then to remember anything
+0262	sarkin	verb	forget	inherited from *tsarkın	
+0263	solta	verb	learn	inherited from *tsolta	
+0264	elyk	verb	teach	inherited from *ölük	
+0265	pyhl	verb	want	drift: "thirst" became "want"	with a bare verb after it, the everyday near future: ni-pyhl fasa "I am going to go"
+0266	ele	verb	love	inherited from *öle	
+0267	solpu	verb	hate	inherited from *solpu	
+0268	honu	verb	hope	inherited from *xoŋu	
+0269	paril	verb	trust	inherited from *paqıl	
+0270	keptyk	verb	be angry	inherited from *keptük	
+0272	sotsa	verb	be glad	inherited from *soča	
+0273	meni	verb	grieve	loan from the Old Court tongue (möŋi), learned	in country speech hin "weep" does for both
+0274	hamu	verb	say	inherited from *xamu	
+0275	tsolhkas	verb	speak	inherited from *čołqas	to speak in public; hamu is the everyday word
+0276	tuva	verb	ask	inherited from *tuwa	
+0277	ylyn	verb	answer	drift: "return" became "answer"	
+0278	habas	verb	call	inherited from *xapas	
+0279	nite	verb	shout	loan from the Old Court tongue (nite), learned: the heralds' word	
+0280	nymy-hamu	verb	whisper	compound: nymy "peace" + hamu "say"	
+0281	tsapas	verb	tell a story	loan from the Old Court tongue (tsapas), learned	to recite a descent or a tale; the worn native form is sabas "count"
+0282	mehhamu	verb	promise	compound: meh "great moon" + hamu "say"	to "say by the moon": a promise must name its distance
+0283	mivir	verb	lie, deceive	inherited from *miwir	takes front endings
+0284	vyre	verb	praise	inherited from *wüqe	
+0285	myt	verb	mock	inherited from *müt	
+0286	salhpak	verb	curse (swear at)	inherited from *sałpak	
+0287	ninka	verb	thank	inherited from *nıŋqa	
+0288	qip	verb	greet	drift: once "agree"	takes front endings
+0289	tsihamu	verb	agree	loan from the Old Court tongue (tsi-xamu "say one thing"), learned	
+0290	amapala	verb	quarrel	compound: ama "mouth" + pala "split"	
+0291	sunu	verb	play	inherited from *tsunu	
+0292+1082	mojok	verb, noun	joke; joke (noun)	inherited from *mojoq	
+0293	val	verb	be, exist	inherited from *wal	
+0294	lhersi	verb	become	inherited from *łörsi	
+0296	hasha	verb	be like	inherited from *xaša	
+0297	kilh	verb	be able	inherited from *kił	takes front endings
+0298	erykyt	verb	must	derived: eryk "tie" + -yt, "is tied"	erykyt fasa "must go"
+0299	pimam	verb	begin	inherited from *pımam	
+0300	syske	verb	end	inherited from *tsüske	
+0301	mortson	verb	happen	inherited from *morčoŋ	
+0302	hanu	verb	wait	inherited from *xaŋu	
+0303	kumu	verb	change	inherited from *kumu	
+0304	teser	verb	help	inherited from *tötser	
+0305	is	verb	hinder	inherited from *his	takes front endings
+0306	kilpyk	verb	share	inherited from *kilpük	
+0307	sashu	verb	belong	inherited from *tsašu	
+0308	ulak	noun	sun	inherited from *ułaq	
+0309	meh	noun	the great moon	inherited from *möxö	
+0310	ilyp	noun	the small moon	inherited from *ilüp	
+0311	filim	noun	star	inherited from *fiłim	takes front endings
+0312	qulan	noun	sky	inherited from *qułan	
+0313	humak	noun	cloud	inherited from *xumaq	
+0314	fira	noun	rain	inherited from *fıra	
+0315	het	noun	snow	inherited from *xöt	
+0316	kyf	noun	ice	inherited from *küf	
+0317	siri	noun	frost	inherited from *tsiri	takes front endings
+0318	ebe	noun	hail	inherited from *öpe	
+0319	kyseh	noun	fog, mist	inherited from *küsex	
+0320	ejyn	noun	dew	inherited from *öjün	
+0321	syhr	noun	wind	inherited from *sixür	
+0322	man	noun	storm	loan from 31.3 (*man), old	a storm off the northern grass; a sea storm is syhr qadu
+0323	lhadil	noun	thunder	inherited from *łatıl	
+0324	lhorko	noun	lightning	inherited from *łorqo	
+0325	narkal	noun	rainbow	inherited from *narqal	
+0326	pisak	noun	fire	inherited from *pısaq	
+0327	tasak	noun	flame	inherited from *tasak	
+0328	myhs	noun	smoke	inherited from *müxüs	
+0329	solu	noun	ash	inherited from *tsolu	
+0330+0667+0923	qen	noun	ember; kiln; forge	loan from 30.1: three words (qẽ¹⁴¹ "ember", ǂẽ⁵¹ "kiln", qẽ⁵¹ "forge") fell together when their tones were lost	a hot bed of coals; so a kiln, a forge
+0331	huva	noun	light	inherited from *xuwa	
+0332	qoru	verb (stative)	dark	derived: one word with "black"	
+0333	ulaktibak	noun	shadow	compound: ulak "sun" + tibak "back"	"the sun's back"
+0334	nivek	noun	heat	inherited from *niweq	
+0335	kosa	noun	cold	inherited from *kotsa	
+0336	sadu	noun	an eclipse	inherited from *satu	
+0337	nana	noun	the two moons full together	loan from 30.1 (nɤ²¹⁴, sung as a chord), old	the chord was heard as a word said twice
+0338	lhaj	noun	day	inherited from *łaj	
+0339	hosu	noun	night	inherited from *xosu	
+0340	lhasu	noun	dawn	inherited from *łasu	
+0341	sumalhaj	noun	noon	compound: suma "middle" + lhaj "day"	
+0342	pisel	noun	dusk	inherited from *pisel	
+0343	egy	noun	yesterday	inherited from *ökü	
+0344	kise	noun	today	inherited from *kitse	
+0345	eren	noun	tomorrow	inherited from *öreŋ	
+0346	qogo	noun	week of the market or the rite	loan from 14.1 (*ǃoǃo "spring tide"), old	six days, from one spring tide to the next; the market week
+0347	meh	noun	month (great moon)	derived: one word with the great moon	also a month's wages: "he owes me two moons"
+0348	kap	noun	round of the small moon	loan from 3.4 (kâp), recent, by the southern river	twelve days; scholars and priests say qolahlhaj
+0349	fyri	noun	year	inherited from *füri	
+0350	kyly	noun	season	inherited from *külü	
+0353	symer	noun	winter	inherited from *tsümer	
+0354	neshy	noun	spring	inherited from *nöšü	
+0355	pau	noun	summer	inherited from *paxu	
+0356	qulhta	noun	autumn	inherited from *qułta	
+0357	nyny	noun	age, era	inherited from *nüŋü	
+0358+0691	soh	verb (stative)	big; great (in names)	inherited from *tsoxa	
+0359	nyse	verb (stative)	small	inherited from *nüse	
+0360+0698	holav	verb (stative)	long; long (in names)	inherited from *xolaw	
+0361	saru	verb (stative)	short	inherited from *tsaru	
+0362	tuka	verb (stative)	tall	loan from the Old Court tongue (tuka), learned	of people and columns; hills are fola
+0363	palti	verb (stative)	wide	inherited from *paltı	
+0364	tsybe	verb (stative)	narrow	inherited from *čüpe	
+0365	qysym	verb (stative)	thick	inherited from *qüsüm	
+0366	kaska	verb (stative)	thin	inherited from *kaska	
+0367	lhiba	verb (stative)	deep	inherited from *łıpa	
+0368+0594	qaba	verb (stative)	shallow; shoal	inherited from *qapa	
+0369	tyby	verb (stative)	full	inherited from *tüpü	
+0370	sabi	verb (stative)	empty	inherited from *tsapı	
+0371	nybi	verb (stative)	heavy	inherited from *nüpi	
+0372	kyp	verb (stative)	light in weight	inherited from *küp	
+0373	yryh	verb (stative)	hard	inherited from *üqüx	
+0374	filyk	verb (stative)	soft	inherited from *fiłük	
+0375	lhirkat	verb (stative)	rough	inherited from *łırqat	
+0376	lanah	verb (stative)	smooth	loan from 31.3 (*lan̓ax̌), old	
+0377	polhkal	verb (stative)	sharp	inherited from *połqal	
+0378	papolhkal	verb (stative)	blunt	derived: pa- "not" + polhkal "sharp"	the old word fell together with lhoh "sheep"
+0379	idi	verb (stative)	wet	inherited from *iti	takes front endings
+0380	kilhti	verb (stative)	dry	inherited from *kiłti	takes front endings
+0381	hanilh	verb (stative)	hot	inherited from *xanıł	
+0382	femyr	verb (stative)	cold to the touch	inherited from *fömür	
+0383	pyshy	verb (stative)	warm	inherited from *püšü	
+0384	vudu	verb (stative)	cool	inherited from *wutu	
+0385+0694	pevi	verb (stative)	new; new (in names)	inherited from *pewi	
+0386	lhinur	verb (stative)	old (of things)	inherited from *łıŋur	old and worn, no longer good; what is old and respected is ohtu
+0387	qoh	verb (stative)	young	inherited from *qoxo	
+0388	yjy	verb (stative)	good	inherited from *üjü	
+0389	qadu	verb (stative)	bad	inherited from *qatu	
+0390	ygyr	verb (stative)	true	inherited from *ükür	
+0391	tsenyp	verb (stative)	false	inherited from *čönüp	
+0392	edyr	verb (stative)	strong	inherited from *ötür	
+0393	maru	verb (stative)	weak	inherited from *maru	
+0394	ilyp	verb (stative)	fast	drift: "the small moon" became "quick, fickle"	
+0395	pimas	verb (stative)	slow	inherited from *pımas	
+0396	ilek	verb (stative)	clean	derived: one word with "white"	
+0397	nunsu	verb (stative)	dirty	inherited from *nuŋsu	
+0398	sohr	verb (stative)	beautiful	inherited from *tsoxar	
+0399	side	verb (stative)	ugly	drift: once "salt-crusted ground"	
+0400	lhimsas	verb (stative)	straight	inherited from *łımsas	
+0401	pisyt	verb (stative)	crooked	inherited from *pitsüt	
+0402	lhylty	verb (stative)	round	inherited from *łültü	
+0403	tine	verb (stative)	flat	loan from 14.1 (*tine), old	
+0404	pempy	verb (stative)	ripe	inherited from *pömpü	
+0405	posuf	verb (stative)	rotten	inherited from *posuf	
+0406	tsimsi	verb (stative)	raw	inherited from *čimsi	takes front endings
+0407	ulhpa	verb (stative)	sweet	inherited from *ułpa	
+0408	le	verb (stative)	salty	loan from 30.1 (le³¹), old, with the mountain salt	the old family word sira is now mostly "bitter"
+0409	sira	verb (stative)	bitter	inherited from *tsıra	
+0410	hinan	verb (stative)	sour	drift: once "salty"	
+0411	pula	verb (stative)	loud	inherited from *pula	
+0412	jeli	verb (stative)	silent	inherited from *jeli	
+0413	negy	verb (stative)	wild	inherited from *nökü	
+0414	penegy	verb (stative)	tame	derived: pe- "not" + negy "wild"	
+0415	kasha	verb (stative)	rich	inherited from *kaša	
+0416	qese	verb (stative)	poor	inherited from *qöse	
+0417	qenyn	verb (stative)	brave	inherited from *qeŋün	
+0418	pultu	verb (stative)	wise	inherited from *pultu	
+0419	nanu	verb (stative)	foolish	inherited from *naŋu	once "simple, blessed"; still kind when said of the old
+0420	qema	verb (stative)	kind	loan from 14.1 (*ǃema), old	
+0421	sidin	verb (stative)	cruel	inherited from *tsitiŋ	takes front endings
+0422	nimek	verb (stative)	holy, set apart	inherited from *nimek	
+0423	fulhmu	verb (stative)	alone	inherited from *fułmu	
+0424+0526	olhpa	verb (stative), noun	hollow; hollow, basin	inherited from *ołpa	hollow; a closed basin
+0425	larsuk	verb (stative)	steep	inherited from *larsuk	
+0426	hyne	verb (stative)	shining	inherited from *xüŋe	
+0427	soru	verb (stative)	broken	inherited from *tsoru	
+0428	hybel	verb (stative)	left	derived: one word with "north"	one faces the sunrise to name the sides
+0429	vevy	verb (stative)	right	inherited from *wöwü	
+0430	ilek	verb (stative)	white	inherited from *iłek	
+0431	qoru	verb (stative)	black	inherited from *qoru	
+0432	milak	verb (stative)	red	inherited from *mıłaq	
+0433	nevy	verb (stative)	green	inherited from *nöwü	
+0434	sele	verb (stative)	yellow	inherited from *tsöle	
+0435	qulan-mise	verb (stative)	blue	compound: qulan "sky" + mise "colour"	light blue only. Dark blue is qilhma "violet"
+0436	qana	verb (stative)	brown	inherited from *qaŋa	
+0437	humak-mise	verb (stative)	grey	compound: humak "cloud" + mise "colour"	
+0438	qilhma	verb (stative)	violet	inherited from *qıłma	
+0439	filimit	verb (stative)	spotted	derived: filim "star" + -it, "starred"	
+0440	mylhkem	verb (stative)	striped	inherited from *müłqem	
+0441	nav	noun	up, above	inherited from *naw	
+0442	qol	small word	down, below	loan from 31.3 (*qol̓), old	of riders going downhill; on a river say pursa
+0443	kej	noun	inside	inherited from *köj	
+0444	qustut	noun	outside	inherited from *qustut	
+0445	naru	small word	front	drift: once "the sunrise side"	
+0446	kamu	noun	behind	inherited from *kamu	
+0447+0465	ishe	small word	near; this side	inherited from *iše	
+0448+0699	peni	small word	far; beyond	inherited from *pöŋi	far; beyond. Se-Peni is the unlicensed world
+0449	suma	noun	middle	inherited from *tsuma	
+0450	sener	noun	edge	inherited from *seŋer	
+0451	vah	small word	side	loan from 14.1 (*waho), old	the side of a boat, then of anything
+0452	tynem	small word	end, tip	drift: once "thorn"	
+0453	tah	small word	bottom, base	drift: "foot" became "bottom"	the old word fell together with pirki "tower"
+0454	men	noun	top, summit	inherited from *möŋ	
+0455	oba	noun	between	inherited from *opa	
+0457	sanu	noun	sunrise side (east)	inherited from *tsanu	
+0458	pere	noun	sunset side (west)	inherited from *pöre	
+0459	hybel	noun	north	inherited from *xüpel	
+0460	taran	noun	south	inherited from *taqaŋ	
+0461	quntu	noun	upstream	inherited from *quntu	
+0462	pursa	noun	downstream	inherited from *pursa	
+0463	hihk	noun	inland	inherited from *xıxak	takes back endings
+0464	tura	noun	seaward	inherited from *tuqa	
+0466	peni	small word	the far side	drift: "far" became "the other side"	
+0467	qylmet	noun	the frame the language itself uses (wind, slope, bank)	inherited from *qülmet	the line of a river by which places are set: everything is quntu (upstream) or pursa (downstream) of the speaker
+0468	olu	noun	water	inherited from *ołu	
+0469	qah	noun	river	inherited from *qaxa	
+0470	talus	noun	great river	drift: "sea" became "great river" in the inland country	the coast laughs at this
+0471	hirsi	noun	stream, brook	inherited from *xırtsı	takes back endings
+0472	ilen	noun	spring, source	inherited from *ileŋ	
+0473	tsikyn	noun	seasonal stream, dry bed	loan from the Old Court tongue (tsiküŋ), learned, from the water law	
+0474	qahpet	noun	headwaters	compound: qah "river" + pet "head"	
+0475	fonam	noun	tributary	inherited from *foŋam	
+0476	pydek	noun	confluence	inherited from *püteq	
+0477	hasku	noun	river fork	inherited from *xasku	
+0478	onkak	noun	river mouth	inherited from *hoŋqaq	
+0479	kuma	noun	delta	inherited from *kuma	the whole delta; its mud-land is nolka
+0480	muhsa	noun	estuary	inherited from *muxsa	
+0481	jav	noun	meander, bend	loan from 31.3 (*y̓aw̓), old	
+0482	kasunyr	noun	oxbow	compound: kasu "fold" + nyr "lake"	"fold-lake"
+0483	haro	noun	ford	inherited from *xaqo	
+0484	irurlhyl	noun	rapids	compound: irur "current" + lhyl "run"	
+0485	qalan	noun	waterfall	inherited from *qałaŋ	
+0486	petsyr	noun	gorge	inherited from *pečür	
+0487	halhku	noun	river island	inherited from *xałqu	
+0488	qihty	noun	sandbar	inherited from *qixtü	
+0489	funal	noun	bank (of a river)	inherited from *fuŋal	
+0490	koru	noun	floodplain	inherited from *koqu	
+0491	elpy	noun	flood	inherited from *ölpü	
+0492	tsamutqaha	noun	canal	loan from the Old Court tongue (tsamut-qaxa "made river"), learned, from the water law	boatmen say qah samut
+0493	usak	noun	ditch	inherited from *utsak	
+0494	qu	noun	dam, weir	inherited from *qu	
+0495	salpu	noun	pool	inherited from *salpu	
+0496	lhesy	noun	pond	inherited from *łesü	
+0497	nyr	noun	lake	inherited from *nür	
+0498	kalhka	noun	lake with no outlet	inherited from *kałqa	
+0499	qonu	noun	lagoon	inherited from *qonu	
+0500	pulak	noun	marsh	inherited from *pułaq	
+0501	poba	noun	reed swamp	inherited from *popa	
+0502	heske	noun	bog	inherited from *xöske	
+0503	nysyr	noun	well	inherited from *nüsür	
+0504	tulta	noun	hot spring	inherited from *tulta	
+0505	filun	noun	still water, slack	inherited from *fıłuŋ	
+0506	nulal	noun	whirlpool	inherited from *nulal	
+0507	pugak	noun	wide water crossing, ferry place	inherited from *pukaq	
+0508+1208	pey	noun	earth, ground; the world	inherited from *pöhü	the ground; also the whole world
+0509+1207	povok	noun	land, country; the continent, the known world	inherited from *powok	land, country; Sa-Povok, the whole known land
+0510	hura	noun	mountain	inherited from *xuqa	
+0511	quskut	noun	mountain range	inherited from *quskut	
+0512	huramen	noun	peak	compound: hura "mountain" + men "top"	
+0513+0120	tibak	noun	ridge; back	drift: "back" became "ridge" as well	
+0514	nura	noun	saddle, pass	inherited from *nuqa	the low dip; a named pass is a kunal "neck"
+0515+0113	myry	noun	spur; shoulder	drift: "shoulder" became "spur" as well	
+0516	sebi	noun	slope	inherited from *tsöpi	
+0517	huma	noun	foot of a mountain	inherited from *xuma	
+0518	ymyk	noun	hill	inherited from *ümük	
+0519	lumsu	noun	low round hill	inherited from *lumsu	
+0520	sigin	noun	lone hill	inherited from *tsikin	takes front endings
+0521	yhl	noun	plateau, tableland	inherited from *üxül	
+0522	turur	noun	cliff	inherited from *tuqur	
+0523	kusum	noun	ledge, terrace	inherited from *kutsum	
+0524	nedyl	noun	valley	inherited from *nötül	
+0525	helhpe	noun	side valley	inherited from *xöłpö	
+0527	subu	noun	cave	inherited from *tsupu	
+0528	mamulh	noun	overhang	inherited from *mamuł	
+0529	tinti	noun	sinkhole	inherited from *tinti	takes front endings
+0530	lhejyk	noun	ravine	inherited from *łöjüq	
+0531	kolto	noun	boulder	inherited from *kolto	
+0532	qirsa	noun	stone	inherited from *qırtsa	
+0533	ten	noun	gravel	loan from 30.1 (teŋ²¹⁴), old	
+0534	qirsafira	noun	scree	compound: qirsa "stone" + fira "rain"	
+0535	susu	noun	landslide	inherited from *tsutsu	
+0536	pynys	noun	sunny side	drift: "face" became "sunny side"	the shaded side is kelhte
+0537	kelhte	noun	shaded side	inherited from *kełte	
+0538	pire	noun	crater	inherited from *pire	
+0539	tamsa	noun	earthquake	inherited from *tamsa	
+0540	tanal	noun	plain	inherited from *taŋal	
+0541	ylmi	noun	meadow	inherited from *hülmi	
+0542+0685	pitsi	noun	pasture; common land	inherited from *piči	pasture; land used by all, since pasture is no one's; takes front endings
+0543	kol	noun	steppe	loan from 31.3 (*kol), old	the dry northern grass; the violet grass is ylmi
+0544+1165	hulpa	noun	heath; land spoiled by magic	inherited from *xulpa	bare ground; Sa-Hulpa, the land around the dead wells
+0545	milmi	noun	waste ground	inherited from *mılmı	takes back endings
+0546	qalu	noun	clearing	inherited from *qalu	
+0547	fana	noun	burnt ground	inherited from *fana	
+0548	lhurat	noun	forest	inherited from *łuqat	
+0549	maun	noun	grove	inherited from *mahuŋ	
+0550	qula	noun	dense wood, thicket	inherited from *qula	
+0551	komu	noun	edge of the forest	inherited from *komu	
+0552	nynel	noun	lone tree	inherited from *nüŋel	
+0553	nutsu	noun	mud	inherited from *nuču	
+0554	lhebe	noun	clay	inherited from *łöpe	
+0555	hilma	noun	sand	inherited from *xılma	
+0556	nolka	noun	silt	inherited from *nolqa	
+0557	halhpa	noun	black soil	inherited from *xałpa	
+0558	milakpey	noun	red soil	compound: milak "red" + pey "earth"	the old word fell together with qarso "crab"
+0559	sosal	noun	chalk, pale rock	inherited from *tsosal	
+0560	ohta	noun	salt pan	inherited from *oxta	
+0561	solu	noun	dust	drift: "ash" became "dust"	
+0562	lharan	noun	field	inherited from *łaqan	field; also a battlefield
+0563	lhenes	noun	fallow	inherited from *łenes	
+0564	tan	noun	terrace field	loan from 30.1 (tɤŋ³¹), old	
+0565	tsyhte	noun	orchard	loan from the Old Court tongue (tsüxte), learned: estate rolls	
+0566	nih	noun	garden	inherited from *nıxa	takes back endings
+0567	pamsu	noun	hedge, boundary strip	inherited from *pamsu	
+0568	talus	noun	sea	inherited from *tałus	
+0569	kova	noun	open sea	inherited from *kowa	
+0570	kemer	noun	coast, shore	inherited from *kömer	
+0571	hilma	noun	beach	drift: "sand" became "beach"	
+0572	tsudan	noun	cape	drift: "nose" became "cape"	
+0573	kystyv	noun	peninsula	drift: once "flank"	
+0574	novo	noun	bay	inherited from *nowo	
+0575	pirse	noun	gulf	inherited from *pirtse	
+0576	pula	noun	strait	inherited from *puła	
+0577	jese	noun	island	inherited from *jesö	
+0578	hylhmek	noun	islet	inherited from *xüłmeq	
+0579	ligi	noun	chain of islands	loan from 14.1 (*liki), old	
+0580	lhoro	noun	reef	inherited from *łoqo	
+0581	kaga	noun	sea cliff	loan from 14.1 (*kaka), old	
+0582	lhorosubu	noun	sea cave	compound: lhoro "reef" + subu "cave"	
+0583	pasak	noun	tidal flat	inherited from *patsaq	
+0584	forku	noun	salt marsh	inherited from *forqu	
+0585+0672	nyrel	noun	harbour; landing	inherited from *nüqel	
+0586	pisa	noun	anchorage	inherited from *pıtsa	
+0587	irur	noun	current	inherited from *ıqur	
+0588	lholu	noun	tide	inherited from *łołu	
+0589	hiliv	noun	the double spring tide	inherited from *xiliw	takes front endings
+0590	malu	noun	ebb	inherited from *mału	
+0591	pynev	noun	wave	drift: once "a fold"	
+0592	pesa	noun	surf	loan from 14.1 (*pesa), old	
+0593	olunely	noun	foam	compound: olu "water" + nely "wool"	"water-wool"
+0595	lhibak	noun	the drop to deep water	derived: lhiba "deep" + -k	
+0596	tartsu	noun	dune	inherited from *tarču	
+0599	sabiqah	noun	dry wash	compound: sabi "empty" + qah "river"	
+0600	sok	noun	oasis	loan from 31.3 (*soq "spring"), old	only on the northern caravan tracks
+0601	mivirnyr	noun	mirage	compound: mivir "lie" + nyr "lake"	
+0602	qorusyhr	noun	dust storm	compound: qoru "black" + syhr "wind"	
+0603	kisemnyr	noun	salt lake	compound: kisem "salt" + nyr "lake"	
+0605	iskisorko	noun	thornbush	compound: iski "tooth" + sorko "tree"	
+0606	lhoru	noun	caravan track	inherited from *łoru	
+0607	emit	noun	well shaft	inherited from *emit	
+0608	subuqah	noun	underground channel	compound: subu "cave" + qah "river"	
+0609	sabifira	noun	a rain that never reaches the ground	compound: sabi "empty" + fira "rain"	
+0611	pyrtse	noun	snowfield	inherited from *pürče	
+0612	firi	noun	snow on the ground	inherited from *fiqi	takes front endings
+0613	hetymyk	noun	snowdrift	compound: het "snow" + ymyk "hill"	
+0614	kyfpey	noun	frozen ground	compound: kyf "ice" + pey "earth"	
+0615	itsi	noun	sea ice	inherited from *ıčı	takes back endings
+0616	taga	noun	ice edge	loan from 14.1 (*taǃa), old	
+0618	kashuk	noun	tundra	inherited from *kašuq	
+0619	qoru-lhurat	noun	northern forest	compound: qoru "black" + lhurat "forest"	
+0620	han	noun	thaw	loan from 30.1 (xã¹⁵), old	
+0623	kysyl	noun	sledge road	inherited from *küsül	
+0624	hosumise	noun	lights in the night sky	compound: hosu "night" + mise "colour"	
+0634	lhirasorko	noun	bamboo or cane	compound: lhira "reed" + sorko "tree"	"reed-tree"
+0646	honalhaqan	noun	homestead	loan from the Old Court tongue (xoŋa-łaqan "house and field"), learned	the unit a tenant holds; the country says hona
+0647	sili-hona	noun	hamlet	compound: sili "three" + hona "house"	
+0648	sodan	noun	village	inherited from *sotaŋ	
+0649	tehlave	noun	market town	loan from 14.1 (tē "market" + lawe "house"), recent	a coast word that came upriver
+0650	tolka	noun	town	inherited from *tolqa	
+0651	tsohatolqa	noun	city	loan from the Old Court tongue (tsoxa-tolqa "great town"), learned	a town with its own court; everyone says tolka
+0652	ylyktolka	noun	capital, seat	compound: ylyk "crown" + tolka "town"	
+0653	morunlhu	noun	quarter of a town	derived: morun "gate" + -lhu, "those of one gate"	a walled quarter, closed at the dusk drum
+0654	yrym	noun	street	drift: once "a path"	
+0655	tolkatanal	noun	square	compound: tolka "town" + tanal "plain"	
+0656	panur	noun	road	inherited from *paŋur	
+0657	re	noun	path	loan from 30.1 (ṙe³¹), old	a mountain word, now general
+0658	hasku	noun	crossroads	drift: "fork of a river" is also "crossroads"	
+0659	lhesi	noun	bridge	inherited from *łetsi	
+0660	morun	noun	gate	inherited from *moruŋ	
+0661	sebyr	noun	wall	inherited from *tsepür	
+0662	pirki	noun	tower	inherited from *pirki	takes front endings
+0663	tirar	noun	fort	inherited from *tıqar	
+0664	somuk	noun	camp	derived: somu "rest" + -k	also a halt of the moving tent, marked with a cairn
+0665	kerymhona	noun	way station, inn	loan from the Old Court tongue (kerüm-xoŋa "guest-house"), learned	the post-houses of the crown; a private inn is a saba-hona
+0666	sumal	noun	mill	inherited from *tsumal	
+0668	milan	noun	mine	inherited from *mılaŋ	
+0669	qirsasaskal	noun	quarry	compound: qirsa "stone" + saskal "dig"	
+0670	punku	noun	salt works	inherited from *puŋqu	
+0671	seri-halpu	noun	granary	inherited from *tsöri-xalpu	
+0673	kiler	noun	border	inherited from *kiłer	
+0674	kilerqirsa	noun	border stone	compound: kiler "border" + qirsa "stone"	
+0675	pegym	noun	ruin	inherited from *pöküm	
+0676	fymy	noun	mound over a ruin	inherited from *fümü	
+0677	mumu-hona	noun	grave	compound: mumu "sleep" + hona "house"	
+0678	sarulh	noun	graveyard	inherited from *tsaruł	
+0679	tsusa	noun	shrine	inherited from *čutsa	
+0680	qijal	noun	temple	inherited from *qıjal	
+0681	polan	noun	watch hill	inherited from *polaŋ	
+0682	yhti	noun	abandoned village	inherited from *üxti	
+0683	nymen	noun	new settlement	inherited from *nümeŋ	
+0684	ehyl	noun	land held by a lord	loan from the Old Court tongue (öxül), learned	
+0686	-hona	suffix	place of	derived: hona "house" as an ending	the usual ending for a place where something is done
+0687	-li	suffix	people of	inherited: the old ending *-łI	-li, -lu, -ly after a vowel; -lhi, -lhu, -lhy after a consonant
+0688	-tsulqa	suffix	land of	loan from the Old Court tongue (tsulqa), learned	in charters; the worn native word is sulka
+0689	quntu	verb (stative)	upper	derived: one word with "upstream"	
+0690	pursa	verb (stative)	lower	derived: one word with "downstream"	
+0692	-tsaju	suffix	little (in names)	loan from 14.1 (ǀayu "small"), recent	on the west coast; elsewhere nyse
+0693	ohtu	verb (stative)	old (in names)	inherited from *oxtu	old and respected; ancient
+0695	nuh-	prefix	double	derived: nuh "two" in front of a name	
+0697	fola	noun	high (in names)	inherited from *fola	
+0700	oba	small word	between two	derived: one word with "between"	
+0701	ama	noun	mouth of	drift: "mouth" of the face and of a river	
+0702	pet	noun	head of	drift: "head" is also the upper end	worn to -bet in old names
+0703	huma	noun	foot of	derived: one word with "foot of a mountain"	
+0704	-typy	suffix	the one that has, abounding in	loan from the Old Court tongue (tüpü "full"), learned	the worn native word is tyby
+0705+0723	sorko	noun	tree; wood	drift: "tree" became "wood" as well	firewood too
+0706	pyle	noun	leaf	inherited from *püle	
+0707+0804	tilhka	noun	root; root crop	inherited from *tıłqa	a root; the turnip and its kin
+0708	sarsul	noun	bark	derived: one word with "skin"	
+0709	qahtuv	noun	branch	inherited from *qaxtuw	
+0710	fulhta	noun	trunk	derived: one word with "body"	the old word fell together with ymyk "hill"
+0711	mele	noun	flower	inherited from *mele	
+0712	sely	noun	fruit	inherited from *selü	
+0713	seme	noun	seed	inherited from *tsöme	
+0714	tilpe	noun	berry	inherited from *tilpe	
+0715	syly	noun	nut	inherited from *süłü	
+0716	iski	noun	thorn	drift: "tooth" became "thorn"	
+0717	edy	noun	grass	inherited from *ötü	
+0718	lhira	noun	reed	inherited from *łıqa	
+0719	symyl	noun	moss	inherited from *tsümül	
+0720	vulok	noun	mushroom	inherited from *wuloq	
+0721	vililh	noun	vine	inherited from *wilił	takes front endings
+0724	lubi	noun	resin	inherited from *lupı	
+0725	qolum	noun	sap	inherited from *qołum	
+0726	qere	noun	straw	inherited from *qöqe	
+0727	kesym	noun	the main timber tree here	inherited from *kösüm	
+0728	olhutsorqo	noun	the tree that marks water here	loan from the Old Court tongue (ołu-tsorqo "water-tree"), learned, from the well law	the black alder; whoever fells one pays a fine
+0730	salak	noun	the holy or feared tree here	drift: "willow" became the holy tree	the willow; one stands at most village wells, hung with the cords of ended lines
+0731	kalhku	noun	the commonest weed here	drift: once "a root crop"	couch-grass, which spreads by its roots
+0732	tsirsdap	noun	a healing plant here	loan from Retachiw (chirs "healing" + dāp "leaf"), learned	willow-herb, taken for fever
+0733	ivenmele	noun	a poison plant here	compound: iven "corpse" + mele "flower"	monkshood
+0734	qohtu	noun	a dye plant here	drift: once "heath plant"	the violet-leaved meadow plants, from which the violet dye is boiled
+0735+0813	qusu	noun	animal; meat	inherited from *qutsu	
+0736	sivi	noun	bird	inherited from *tsiwi	takes front endings
+0737	sigy	noun	fish	inherited from *tsikü	
+0738	hisu	noun	snake	inherited from *xısu	
+0739	kula	noun	louse	inherited from *kuła	
+0740	tsal	noun	fly (insect)	inherited from *čal	
+0741	pirkev	noun	mosquito	inherited from *pirqew	
+0742	pola	noun	ant	inherited from *pola	
+0743	tyme	noun	bee	inherited from *tüme	
+0744	lhalpa	noun	spider	loan from the Old Court tongue (łalpa), learned	the spider of tales; children say sylhteter "weaver"
+0745	nulpu	noun	worm	inherited from *nulpu	
+0746	nom	noun	butterfly or moth	inherited from *nom	
+0747	qobo	noun	frog	drift: once "marsh bird"	
+0750	seriqomar	noun	mouse, rat	compound: seri "grain" + qomar "one who takes"	"grain-taker"
+0751	hisi	noun	bat	inherited from *xitsi	takes front endings
+0752	tumas	noun	hare	inherited from *tumas	
+0753	sosa	noun	deer	inherited from *sotsa	
+0755	tyji	noun	wolf or wild dog	inherited from *tüji	
+0756	mulor	noun	bear	inherited from *mułor	
+0757	mylhkem	noun	the great cat here	drift: "the striped one"	taboo: hunters in the south will not say the tiger's true name, and no one now knows it
+0758	silek	noun	fox	inherited from *tsiłek	
+0759	jarsu	noun	monkey	inherited from *jartsu	
+0760	niptev	noun	seal	inherited from *niptew	
+0761	ylhmy	noun	whale	inherited from *üłmü	
+0762	qirpav	noun	eagle	inherited from *qırpaw	
+0763	qara	noun	crow	inherited: an old imitation of the Mulpik greeting call	
+0764	qumu	noun	owl	inherited from *qumu	
+0765	mulhma	noun	dove	inherited from *mułma	
+0766	olusivi	noun	waterbird	compound: olu "water" + sivi "bird"	
+0767	lhyly	noun	crane	inherited from *łülü	cranes and herons, all tall marsh birds
+0768	qarso	noun	crab	inherited from *qarso	
+0770	fiv	noun	eel	inherited from *fıw	takes back endings
+0771	nekymertsy	noun	the large grazer here	loan from the Old Court tongue (nökü-mörčü "wild ox"), learned	the wild ox of the northern forest
+0772	lhahqana	noun	the beast people fear here	compound: lhah "grandparent" + qana "brown"	taboo: the bear's name on the hunt, "the brown grandfather"; the plain name is mulor
+0774	kibi	noun	dog	inherited from *kipi	takes front endings
+0776	mertsy	noun	ox	inherited from *mörčü	
+0777	sara	noun	cow	inherited from *saqa	
+0779	lhoh	noun	sheep	inherited from *łoxo	
+0780	sebe	noun	goat	inherited from *tsöpe	
+0781	sonka	noun	pig	inherited from *tsoŋqa	
+0782	tygym	noun	fowl	inherited: from *tüküm, a root set in place of the bank's *fül	
+0783	mila	noun	horse	inherited from *mıla	
+0784	pakhak	noun	donkey	loan from 31.3 (paq "beast" + haq "small"), old	
+0785	tiv	noun	camel or other pack beast	loan from 31.3 (*tiw̓ "herded deer"), old	any pack beast of the north; the camel is tiv peni "the far pack beast"
+0786	mesy	noun	milk	inherited from *mesü	
+0787	nely	noun	wool	inherited from *nölü	
+0788	sasak	noun	herd	inherited from *sasak	
+0789	solh	noun	flock	loan from 31.3 (*sol̓), old	
+0790	kebil	noun	herder	inherited from *kepil	
+0792	syh	noun	yoke	inherited from *tsüxe	
+0793	lhoma	noun	cart	inherited from *łoma	
+0794	valh	noun	wheel	loan from 31.3 (*wal̓), old	
+0795	tele	noun	ride	inherited from *töłe	
+0796	noltu	noun	graze	inherited from *noltu	
+0798+0799	seri	noun	grain; the main crop here	inherited from *tsöri	grain; above all rye, the black-bread grain of the green country
+0800	pilu	noun	the second crop here	inherited from *pıłu	millet
+0801	pakule	noun	a foreign grain	loan from 14.1 (pakule), recent, through the southern speech	rice
+0802	mursa	noun	bean	inherited from *murtsa	
+0803	insur	noun	onion or garlic	inherited from *ıŋsur	
+0805	polof	noun	gourd	inherited from *połof	
+0806	sijiv	noun	fruit tree	inherited from *tsijiw	takes front endings
+0807+0808	saba	noun	oil; oil tree	inherited from *sapa	the oil-fruit; its oil; plain lamp oil
+0809	misi	noun	flour	inherited from *mıtsı	takes back endings
+0810	penyr	noun	bread or the staple dish	inherited from *pöŋür	sour black bread
+0811	sen	noun	porridge	loan from 30.1 (sẽ³⁵), old	
+0812	kam	noun	soup	loan from 31.3 (kam "cook"), old	
+0814	kisem	noun	salt	inherited from *kitsem	
+0815	ymil	noun	honey	inherited from *ümil	
+0816	qimal	noun	cheese or curd	inherited from *qımal	
+0817	seri-olu	noun	beer	compound: seri "grain" + olu "water"	
+0818	vililh	noun	wine or fruit drink	drift: "vine" became "wine"	
+0819	pisakolu	noun	strong drink	compound: pisak "fire" + olu "water"	
+0820	qilhmapyle	noun	tea or steeped leaf	compound: qilhma "violet" + pyle "leaf"	an infusion of violet leaves, nearly black
+0821	qat	noun	spice	loan from 31.3 (*qat "sharp"), old	
+0823	kafa	noun	sugar	loan from 14.1 (*kafa "sweet"), recent	cane sugar; honey sweetens the food of the poor
+0824	myhyspyle	noun	smoke leaf	loan from the Old Court tongue (müxüs-püle "smoke-leaf"), learned	a word made up by physicians; the smokers say myhspyle
+0825	penyr	noun	food	drift: "bread" became "food, a living"	
+0826	kyri	noun	meal	inherited from *küqi	
+0827	pajuk	noun	feast	inherited from *pajuq	
+0828	lhusa	noun	famine	derived: one word with "hunger"	
+0829	mebi	verb	sow	inherited from *mepi	
+0830	kiski	verb	reap	inherited from *kiski	takes front endings
+0831	qohsak	noun	plough (noun)	derived: qohsa "plough" + -k	
+0832	qohsa	verb	plough (verb)	inherited from *qoxsa	
+0833	paran	noun	hoe	inherited from *paran	
+0834	tijet	noun	sickle	inherited from *tijet	
+0835	tsunsa	verb	thresh	drift: once "wipe, rub off"	
+0836	aga	verb	winnow	inherited from *aka	
+0837	kiskik	noun	harvest	inherited from *kiskiq	takes front endings
+0838	irpelh	verb	dung the field	inherited from *irpeł	
+0839	qubav	verb	graft	inherited from *qupaw	
+0840	miri	verb	prune	inherited from *miri	takes front endings
+0841	olutulu	verb	water the fields	compound: olu "water" + tulu "give"	
+0842	mejy	verb	plant out	inherited from *möjü	
+0843	taska	verb	store	inherited from *taska	
+0844	tursa	noun	millstone	inherited from *turtsa	
+0845	katsu	noun	sack	loan from the Old Court tongue (katsu), learned	a sealed tax-sack; any other is a misak
+0846	lhamak	noun	furrow	inherited from *łamaq	
+0847	lharansudur	noun	scarecrow, field guard	compound: lharan "field" + sudur "stander"	
+0848	hona	noun	house	inherited from *xoŋa	the building; also the family line
+0849	lhuba	noun	door	inherited from *łupa	
+0850	hynelhuba	noun	window	compound: hyne "bright" + lhuba "door"	"bright-door"
+0851	ser	noun	roof	inherited from *tsör	
+0852	alh	noun	wall of a house	inherited from *hał	a wall one can lean on; a town wall is sebyr
+0854	esel	noun	hearth	inherited from *ötsel	
+0855	irem	noun	room	inherited from *iqem	
+0856	lhiva	noun	bed	inherited from *łıwa	
+0857	pel	noun	mat	inherited from *pöl	
+0858	syne	noun	lamp	inherited from *tsüŋe	
+0859	lhyn	noun	pot	inherited from *łün	
+0860	kuron	noun	bowl	inherited from *kuroŋ	
+0861	misak	noun	basket	inherited from *mısaq	
+0862	tulhka	noun	jar	inherited from *tułqa	
+0863	sulpa	noun	box, chest	inherited from *tsulpa	
+0864	qulpus	noun	knife	inherited from *qulpus	
+0865	qensik	noun	axe	inherited from *qeŋsik	
+0866	kalpa	noun	hammer	inherited from *kalpa	
+0867	sesy	noun	needle	drift: once "a peg"	
+0868	tsyrymlhine	noun	thread	compound: tsyrym "silk" + lhine "cord"	
+0869	pasur	noun	rope	inherited from *patsur	
+0870	firat	noun	net	inherited from *fıqat	
+0871	qahtuv	noun	stick	derived: one word with "branch"	
+0872	siski	noun	ladder	inherited from *siski	takes front endings
+0873	qyle	noun	broom	inherited from *qüłe	
+0874	mirtse	noun	spoon	inherited from *mirče	
+0875	lhubasemyk	noun	key	compound: lhuba "door" + semyk "hand"	
+0876	lhubaqajur	noun	lock	compound: lhuba "door" + qajur "watcher"	
+0877	qotsorhamuq	noun	bell	loan from the Old Court tongue (qotsor-xamuq "iron word"), learned	the great bell of a temple
+0878	pynysolhu	noun	mirror	loan from the Old Court tongue (pünüs-ołu "face-water"), learned	
+0879	nis	noun	candle	loan from 31.3 (*nis "fat"), old	a tallow candle
+0880	sydysarsul	noun	paper	compound: sydy "mulberry" + sarsul "skin"	made from mulberry bark
+0881	kyfqirsa	noun	glass	compound: kyf "ice" + qirsa "stone"	
+0882	sobal	noun	table	inherited from *sopal	
+0883	tsalur	noun	chair	loan from the Old Court tongue (tsalur "throne"), learned	a chair of office; the worn native form salur is the throne. Most people sit on mats
+0884	tyvys	noun	blanket	inherited from *tüwüs	
+0885	hivit	noun	cradle	loan from 31.3 (*hiw̓t), old	
+0886+1075	sunuk	noun	toy; game	derived: sunu "play" + -k	
+0887	elim	noun	cloth	drift: once "garment"	the two words for cloth and garment have changed places
+0888	lhasun	noun	garment	drift: once "cloth"	
+0889	sana	noun	shirt or upper wrap	drift: once "linen"	
+0890	lon	noun	lower garment	loan from 31.3 (*lon), old	riding trousers
+0891	ely	noun	coat, cloak	loan from the Old Court tongue (ölü), learned	the robe of rank
+0892	sumak	noun	belt	drift: suma "middle" + -k	
+0893	nirar	noun	shoe	inherited from *nıqar	
+0895	lhylty	noun	ring	drift: "round" became "ring"	
+0896	lhineqis	noun	bead	compound: lhine "cord" + qis "eye"	
+0897	hertsi	noun	veil	inherited from *xerči	
+0898	tsyrym	noun	silk	inherited from *čürüm	
+0899	sorkonely	noun	cotton	compound: sorko "tree" + nely "wool"	comes from the south as cloth
+0900	edy-elim	noun	linen	compound: edy "grass" + elim "cloth"	
+0901	sarsul	noun	leather	drift: "hide" became "leather"	
+0902	kesy	noun	fur	drift: "sable" became "fur"	the sable; its fur; fur in general
+0903	teshi	noun	dye	inherited from *töši	
+0904	fanu	verb	wear	drift: "cover" became "wear"	
+0905	lhasunsabi	verb (stative)	naked	compound: lhasun "garment" + sabi "empty"	
+0906	ylhmyk	noun	tattoo or body mark	inherited from *üłmüq	
+0907	vam	noun	comb	loan from 31.3 (*wam), old	first a horse-comb
+0908	qinav	noun	smith	inherited from *qınaw	
+0909	lhebesamur	noun	potter	compound: lhebe "clay" + samur "maker"	
+0910	nen	noun	weaver	loan from 30.1 (ɲeŋ²¹⁴), old	a weaver of rope and net bridges, then any weaver
+0911	sorkosamur	noun	carpenter	compound: sorko "tree" + samur "maker"	
+0912	qosor	noun	iron	inherited from *qotsor	
+0913	melek	noun	copper	inherited from *mölek	
+0914	lhishe	noun	gold	inherited from *łiše	
+0915	ilhmi	noun	silver	inherited from *iłmi	takes front endings
+0916	ilekmelek	noun	tin	compound: ilek "white" + melek "copper"	
+0917	nybiqosor	noun	lead (metal)	compound: nybi "heavy" + qosor "iron"	
+0918	etyrqotsor	noun	steel	loan from the Old Court tongue (ötür-qotsor "strong iron"), learned	
+0919	salu	noun	coal	drift: once "ember"	coal and charcoal
+0920	pursal	noun	tool	inherited from *purtsal	
+0921	iskiqulpus	noun	saw	compound: iski "tooth" + qulpus "knife"	
+0922	qosoriski	noun	nail	compound: qosor "iron" + iski "tooth"	
+0925	miva	noun	wheel for pots	loan from 14.1 (*miwa), old	
+0926	kumu	verb	trade	drift: "change" became "exchange, trade"	
+0928	vidi	verb	sell	loan from 14.1 (*witi), old	
+0929	mulmal	noun	price	inherited from *mulmal	
+0930	parilpidyk	noun	money, coin	compound: paril "pledge" + pidyk "letter"	the crown's note for charged wood; coins of foreign make are lhishe or ilhmi by their metal
+0931+1124	tulun	noun	debt; guilt	derived: tulu "give" + -n, "what is still to be given"	debt; guilt
+0932	mulmaltulu	verb	pay	compound: mulmal "price" + tulu "give"	
+0933	migyl	noun	market	inherited from *mikül	
+0934	selyr	noun	merchant	inherited from *sölür	
+0935	sojav	noun	goods	inherited from *sojaw	
+0937	lhise	noun	scales	loan from 14.1 (*ǁise "measure"), old	
+0938	sely	noun	profit	drift: "fruit" became "profit"	
+0940	tal	noun	caravan	loan from 31.3 (*tal, the word for a string of beasts), old	
+0941	paqilhalpu	noun	bank, money-house	loan from the Old Court tongue (paqıl-xalpu "pledge-store"), learned	
+0942	hol	noun	guild	loan from Retachiw (hol "kin"), recent	older crafts say qen "forge", whatever they make
+0943	serkyn	noun	contract	inherited from *serqün	
+0944	oju	noun	wage	inherited from *oju	paid by the great moon, so also called meh
+0945	qejo	verb	hire	loan from 14.1 (*ǃeyo), old	
+0946	suvak	noun	boat	inherited from *tsuwaq	
+0948	fer	noun	canoe or skin boat	inherited from *fer	
+0949	ilyv	noun	raft	inherited from *ilüw	
+0951	syhrelim	noun	sail	compound: syhr "wind" + elim "cloth"	
+0952	suvaksorko	noun	mast	compound: suvak "boat" + sorko "tree"	
+0953	tumusavo	noun	rudder	loan from 14.1 (tumu "head" + safo "paddle"), recent	
+0954	suvakqirsa	noun	anchor	compound: suvak "boat" + qirsa "stone"	
+0955	narpuk	noun	steersman	inherited from *narpuq	
+0956	taluslhu	noun	sailor	derived: talus "sea" + -lhu, "one of the sea"	
+0957	mu	noun	ferry	inherited from *mu	
+0958	sigyqomar	noun	fisherman	compound: sigy "fish" + qomar "one who takes"	
+0960	eje	noun	harpoon	inherited from *höjö	
+0962	nyry	noun	hull	inherited from *nüqü	
+0963	savo	verb	row	loan from 14.1 (*safo "paddle"), old	
+0964	lhonu	verb	float along	inherited from *łoŋu	to flow; to float along
+0965	tymsy	noun	sink	inherited from *tümsü	
+0966	lhepty	noun	wreck	inherited from *łöptü	
+0967	ersi	noun	pilot	inherited from *örtsi	
+0968+0969	tymel	noun	ruler; the ruler's title here	inherited from *tümel	the title, Tymel; edicts write Tümel
+0971	heje	noun	heir	inherited from *xöje	
+0972	saim	noun	lord	inherited from *saxım	lord, landholder; as a word of address, "sir", and among traders almost "you"
+0973	qolahmyshe	noun	council	compound: qolah "twelve" + myshe "elder"	of a town. The crown's daily council is Sobal, "the table"
+0974	simenpydek	noun	assembly	compound: simen "people" + pydek "meeting"	
+0975	myshe	noun	elder	inherited from *müše	
+0976	horar	noun	judge	drift: once "one who holds"	the magistrate of a district
+0977	ylykhobak	noun	official	compound: ylyk "crown" + hobak "servant"	"the crown's servant": once an insult, now a rank
+0978	mulki	noun	tax	inherited from *mulqı	
+0979	ylykponu	noun	tribute	compound: ylyk "crown" + ponu "offering"	
+0980	tsiber	noun	law	inherited from *čiper	
+0981	yse	noun	custom	inherited from *ütse	
+0982	tsiberhona	noun	court of law	compound: tsiber "law" + hona "house"	
+0983	pisi	noun	witness	loan from the Old Court tongue (pisi), learned	
+0984	paril-hamuk	noun	oath	compound: paril "pledge" + hamuk "word"	
+0985	tsiberqusan	noun	crime	compound: tsiber "law" + qusan "break"	
+0986	hosuqomuk	noun	theft	compound: hosu "night" + qomuk "a taking"	
+0987	hadulkemel	noun	murder	compound: hadul "person" + kemel "kill"	
+0988	tsyhm	noun	punishment	inherited from *čüxem	
+0990	soqohona	noun	prison	loan from the Old Court tongue (soqo-xoŋa "keeping-house"), learned	slang: pasabir "never empty"
+0991	puhtu	noun	free person	inherited from *puxtu	
+0992	hobak	noun	bound servant, slave	inherited from *xopaq	bondsman; the free poor resent the word
+0993	tolkali	noun	citizen, member	derived: tolka "town" + -li	
+0994	sulka	noun	realm	inherited from *tsulqa	
+0995	horarpovok	noun	province	compound: horar "holder" + povok "land"	
+0996	pevitsulqa	noun	colony	loan from the Old Court tongue (pewi-tsulqa "new land"), learned	
+0997	ilypfasar	noun	envoy	compound: ilyp "small moon" + fasar "one who goes"	"small-moon-goer", since the small moon is the messenger
+0998	paril	noun	treaty	drift: "trust" became "pledge, treaty"	Sa-Paril is the settlement of the wells
+0999	ylyk	noun	crown or badge of rule	inherited from *ülük	crown; the ruler, by metonymy
+1000	hilak	noun	seal (stamp)	inherited from *xılaq	
+1001	lhelyv	noun	flag, standard	loan from the Old Court tongue (łölüw), learned	
+1002	hadulsabas	noun	census	compound: hadul "person" + sabas "count"	
+1003	hejeqom	verb	inherit	compound: heje "heir" + qom "take"	
+1004	hora	noun	rule (verb)	inherited from *xoqa	
+1005	nyn	verb	obey	drift: "hear" became "obey"	
+1006	kat	noun	rebel	inherited from *kat	
+1007	tuvapidyk	noun	petition	compound: tuva "ask" + pidyk "letter"	
+1008	hilakhamuk	noun	decree	compound: hilak "seal" + hamuk "word"	
+1009+1027	fir	noun	war; raid	inherited from *fır	war and raid alike; takes back endings
+1011	mulav	noun	army	inherited from *mulaw	
+1012	qalpi	noun	soldier	loan from the Old Court tongue (qalpı), learned	a man on the army roll; pohtul is the word of songs
+1013	pohtul	noun	warrior	inherited from *poxtul	
+1014	soro	noun	guard	inherited from *soqo	
+1015	kip	noun	captain	loan from 31.3 (*kip "head"), old	
+1016	qis	noun	scout	drift: "eye" became "scout"	
+1017	lhim	noun	spear	inherited from *łim	takes front endings
+1018	las	noun	sword	loan from 31.3 (*las "knife"), old	the riders' curved sword
+1020	syhrlhim	noun	arrow	compound: syhr "wind" + lhim "spear"	
+1021	hitsik	noun	shield	loan from 31.3 (*x̌icq), old	
+1022	qasun	noun	armour	loan from Retachiw (qasun "iron"), recent	
+1023	lhorkolhim	noun	gun	compound: lhorko "lightning" + lhim "spear"	foreign, and few
+1024	pisakmisi	noun	gunpowder	compound: pisak "fire" + misi "flour"	
+1025	lhorkotulhka	noun	cannon	compound: lhorko "lightning" + tulhka "jar"	
+1026	humav	noun	siege	loan from the Old Court tongue (xumaw), learned	
+1028	hobuqomuk	noun	victory	compound: hobu "all" + qomuk "a taking"	
+1029	temyk	noun	defeat	derived: temy "fall" + -k	
+1030	nymy	noun	peace	inherited from *nümü	
+1031	mehnymy	noun	truce	compound: meh "great moon" + nymy "peace"	
+1032	qomut	noun	captive	derived: qom "take" + -ut, "taken"	
+1033	tumu	noun	ransom	drift: once "captive"	
+1034	nirtsa	noun	plunder	inherited from *nırča	
+1035	palat	noun	wound	derived: pala "split" + -t, "what is split"	
+1036	tih	noun	spy	loan from 31.3 (*tix̌ "silent"), old	
+1037	pymy	noun	write	inherited from *pümü	
+1038	segy	verb	read	inherited from *tsekü	to read, always aloud; to inspect
+1039	pidyk	noun	letter of a script	inherited from *pitük	a sign; a letter to someone
+1040	sanal	noun	book	inherited from *saŋal	
+1041	pymyr	noun	scribe	inherited from *pümür	
+1042	solta-hona	noun	school	compound: solta "learn" + hona "house"	
+1043	vine	noun	student	inherited from *wine	
+1044	hinet	noun	teacher	inherited from *xiŋet	
+1045	sosukhona	noun	academy	compound: sosuk "knowledge" + hona "house"	the academy of the capital
+1046	tsekyr	noun	scholar	loan from the Old Court tongue (tsekür "reader"), learned	the worn native form segyr is a government inspector
+1047	pehylhompa	noun	map	loan from the Old Court tongue (pöhü-łompa "earth-picture"), learned	
+1048	sabaspidyk	noun	number (written)	compound: sabas "count" + pidyk "letter"	
+1049	lhajsabasar	noun	clock	compound: lhaj "day" + sabasar "counter"	a water-clock or wheel clock
+1050	neni	noun	medicine	loan from the Old Court tongue (nöni), learned	
+1051	mipar	noun	healer	loan from the Old Court tongue (mıpar), learned	a licensed healer; village healers are qesker
+1052	siqir	noun	surgeon	loan from the Old Court tongue (sıqı-r "cutter"), learned	
+1053	tirylyk	noun	disease	derived: tiryl "be ill" + -yk	
+1054	fabu	noun	plague	drift: once any disease	
+1055	lulpa	noun	fever	inherited from *lulpa	
+1056	pet-syhr	noun	madness	compound: pet "head" + syhr "wind"	
+1057	tarun	noun	history	derived: one word with "story"	the readers' ministry says tarun ygyr "true story"
+1058	jejy	noun	poem	inherited from *jöjü	
+1059	lhaluk	noun	song	derived: lhalu "sing" + -k	as a school's name, the banned way of song
+1060	eryktarun	noun	riddle	compound: eryk "tie" + tarun "story"	
+1061	qoptas	noun	proverb	loan from the Old Court tongue (qoptas), learned	
+1062	hamuk	noun	language	inherited from *xamuq	word; speech; a language. The tongue itself is sivu
+1064	sivu	noun	interpreter	drift: "tongue" became "interpreter"	
+1065	pulasarsul	noun	drum	compound: pula "loud" + sarsul "skin"	
+1066	lhira	noun	flute	drift: "reed" became "flute"	
+1067	ren	noun	string instrument	loan from 30.1 (reŋ³¹ "rope"), old	a lute of four strings
+1068	kostut	noun	dance (noun)	inherited from *kostut	
+1069	qan	noun	mask	loan from 31.3 (*qan̓), old	
+1070	pynystsunu	noun	play, theatre	loan from the Old Court tongue (pünüs-tsunu "face-play"), learned	
+1071	misepymy	verb	paint	compound: mise "colour" + pymy "write"	
+1072	pibi	noun	carve	inherited from *pipi	takes front endings
+1073	lhompa	noun	picture	inherited from *łompa	
+1074	lhilhti	noun	statue	inherited from *łiłti	takes front endings
+1076	hav	noun	dice	loan from 31.3 (*x̌aw̓ "bone"), old	knucklebones
+1077	fulhtafir	noun	wrestling	compound: fulhta "body" + fir "war"	
+1078	salhkik	noun	race	inherited from *tsałqıq	
+1079	pajuklhaj	noun	festival	compound: pajuk "feast" + lhaj "day"	
+1080	tuluk	noun	gift	inherited from *tułuq	
+1081	tarun	noun	story	inherited from *taruŋ	
+1083	sunukhadul	noun	toy or puppet	compound: sunuk "toy" + hadul "person"	
+1084	mise	noun	colour	inherited from *mitse	
+1086	pisakmertsy	noun	steam engine	compound: pisak "fire" + mertsy "ox"	"fire-ox"; foreign, known by report
+1087	hirhat	noun	steamship	loan from Retachiw (hir "hot" + hat "boat"), recent	
+1089	imeltsits	noun	newspaper	loan from Retachiw (imël "day" + jits "writing"), recent	
+1090	sanksota	noun	factory	loan from Retachiw (sangk "work" + sota "house"), recent	the mill people's own word is sumal
+1091	pumsapityk	noun	printed page	loan from the Old Court tongue (pumsa-pitük "press-letter"), learned	
+1092	vimtsits	noun	photograph or light-picture	loan from Retachiw (wim "light" + jits "writing"), recent	
+1093	durutsits	noun	passport or travel paper	loan from Retachiw (duru "road" + jits "writing"), recent	
+1094	segyr	noun	inspector, clerk	derived: segy "read" + -r	a reader: a government inspector
+1095	ylhpi	noun	birth	inherited from *üłpi	
+1096	sery	noun	naming	inherited from *tsörü	
+1097	lhemi	noun	coming of age	inherited from *łemi	
+1098	kylhki	noun	betrothal	inherited from *küłqi	
+1099	qok	noun	marriage	inherited from *qoq	
+1100	mibe	noun	bride-wealth or dowry	inherited from *mipe	
+1101	hynse	verb	divorce	drift: "untie" became "divorce"	the two cords are untied
+1102	polhmam	noun	old age	inherited from *połmam	
+1103	honafasak	noun	death	compound: hona "house" + fasak "going"	"going home". The plain verb peshy is not used of one's own house
+1104	iven	noun	corpse	inherited from *iwen	
+1105	peytuluk	noun	burial or other way with the dead	compound: pey "earth" + tuluk "gift"	
+1106	lhini	noun	funeral	inherited from *łiŋi	takes front endings
+1107	mada	noun	mourning	inherited from *mata	
+1109	pise	noun	birthday or year-count	loan from 14.1 (*pise), old	
+1110	synyr	noun	honour	inherited from *tsüŋür	
+1111	nalik	noun	shame	derived: nali "blush" + -k	
+1112	pyshen	noun	duty	derived: pyshe "carry" + -n, "what is to be carried"	
+1113	nive	noun	mercy	inherited from *niwe	
+1114	tyne	noun	justice	inherited from *tüŋe	
+1115	qaska	noun	freedom	inherited from *qaska	
+1116	ytsyr	noun	courage	drift: "heart" became "courage"	
+1117	hanuk	noun	patience	inherited from *xaŋuq	
+1118	tsutsa	noun	greed	inherited from *čuča	
+1119	petfola	noun	pride	compound: pet "head" + fola "high"	
+1120	nuskav	noun	envy	inherited from *nuskaw	
+1121	pultuk	noun	wisdom	derived: pultu "wise" + -k	
+1122	qono	noun	luck	inherited from *qoŋo	
+1123	suska	noun	fate	inherited from *tsuska	
+1125	huni	noun	debt of thanks	loan from 14.1 (*huni), old	a debt of thanks, never paid in notes
+1126	ohu	noun	insult	loan from the Old Court tongue (oxu), learned, from the law of honour	
+1127	jan	noun	revenge	loan from 30.1 (yã³¹), old	
+1128	rits	noun	truth	loan from Retachiw (rits "knowledge"), recent	a scholar's truth; everyone else says ygyr
+1129	sanku	noun	peace of mind	inherited from *saŋqu	
+1130	pylyk	noun	abundance	inherited from *pülük	
+1131	sohrik	noun	beauty	derived: sohr "beautiful" + -ik	what everyone calls beautiful. The finer idea is pasamut
+1132	qupu	noun	order	loan from the Old Court tongue (qupu), learned	
+1133	qelti	noun	danger	drift: once "a dry stream bed", where floods come down without warning	
+1134	sarut	noun	secret	derived: saru "hide" + -t, "hidden"	
+1135	nysesamu	noun	the virtue this people prizes most	compound: nyse "small" + samu "make"	"to do with little": mana is rationed, so thrift is admired in everything
+1136	qisav	noun	power, god	inherited from *qıtsaw	
+1137+1276	qeni	noun	small local spirit; the local power of the place	inherited from *qöŋi	the small power of a house, a spring or a ford
+1138	tami	noun	demon, hostile power	inherited from *tamı	
+1139	yske	noun	remnant, ghost	inherited from *üske	
+1140	polhpaf	noun	soul or self	loan from the Old Court tongue (połpaf), learned	in plain speech ympe, the name, is the self that lasts
+1141	asu	noun	breath-soul, if separate	drift: "breath" is also the breath-soul	
+1142	lhine-hadul	noun	the remembered dead	compound: lhine "cord" + hadul "person"	"one on the cord"
+1143	fomalh	noun	the forgotten dead	loan from the Old Court tongue (fomał), learned	
+1144	tuluk	noun	mana, as common people name it	drift: "gift" became the everyday name of mana	used by everyone but the academies
+1145	tuluknysyr	noun	mana well	compound: tuluk "gift" + nysyr "well"	a well of mana; in plain talk just nysyr
+1146	edyrpey	noun	dense, strong ground	compound: edyr "strong" + pey "earth"	also said of a trustworthy person
+1147+1156	salhma	noun	thin, bad ground; sensitive person	drift: "thin ground" became "nervous, easily touched"	
+1148	yske	noun	the uneasy feeling of a strong place	drift: "remnant" became the feeling it leaves	
+1149	fel	noun	haunted	inherited from *föl	
+1150	qulanpidyk	noun	sign, omen	compound: qulan "sky" + pidyk "letter"	
+1151	kiltaf	noun	magic	drift: once "omen"	magic of any kind; the lawful kind is hamuk pymyt
+1152	yle	noun	magician	inherited from *üle	a country word, and neutral; the law knows only hilakhadul and hilaksabi
+1153	sisar	noun	witch or harmful magician	inherited from *sıtsar	
+1154	seler	noun	diviner	derived: sel "see" + -er	
+1155	saju	noun	medium for the dead	inherited from *saju	
+1157	virtsa	noun	familiar beast	inherited from *wırča	
+1158	tulukut	noun	enchanted thing	derived: tuluk "gift, mana" + -ut	
+1159	sebyrpymyk	noun	ward	compound: sebyr "wall" + pymyk "a writing"	
+1160	qal	noun	curse	inherited from *qal	
+1161	pyrem	noun	blessing	inherited from *pürem	
+1162	penisel	noun	prophecy	compound: peni "far" + sel "see"	"far-seeing"; the old word fell together with sesi "other"
+1163	vapta	noun	sleeping god	inherited from *wapta	
+1164	tau	noun	a power that has two faces	inherited from *tahu	
+1166	pitsik	noun	a gate or passing between far places	loan from 31.3 (*picq), old	heard only in tales
+1167	yskesegy	verb	read the unseen	compound: yske "remnant" + segy "read"	
+1168	sabisamu	verb	press a shape on things, conjure	compound: sabi "empty" + samu "make"	
+1169	hahtuv	verb	keep from fading, sustain	inherited from *xaxtuw	
+1170	elhpy	verb	wear away, blight	inherited from *öłpü	
+1171	pasi	verb	bind two things	inherited from *pası	
+1172	nyni	verb	send across distance	inherited from *nüŋi	
+1173	sono	verb	feed a power	inherited from *tsoŋo	to feed an animal, a guest or a power
+1174	somiq	verb	starve a power	loan from the Old Court tongue (somıq), learned	
+1175	kodu	verb	banish	drift: "throw" became "banish"	
+1176	habas	verb	summon	drift: "call" became "summon"	
+1177	ivenlhalka	verb	raise the dead	compound: iven "corpse" + lhalka "wake"	the old verb fell together with segy "read"
+1178	pudak	verb	true-killing (leaving nothing to linger)	inherited from *putaq	
+1179	ynsyr	verb	overreach and be spent	loan from the Old Court tongue (üŋsür), learned	
+1180	melpy	verb	lift a curse	loan from the Old Court tongue (mölpü), learned	
+1181	kisem	verb	preserve food by craft	drift: "salt" became "preserve", then also by craft	
+1182	dohpumi	noun	the substrate	loan from Retachiw (dōpumi "inside of the land"), learned	
+1183	hirhap	noun	mana (learned word)	loan from Retachiw (hirhap, the unit of mana), learned	not used outside the academies
+1184	tsirsok	noun	pattern	loan from Retachiw (chirsokh, the unit of pattern), learned	
+1185	vihs	noun	dissolution	loan from Retachiw (wīs "loosening"), learned	
+1186	tsips	noun	persistence	loan from Retachiw (tsips "holding"), learned	
+1187	nodar	noun	coupling	loan from Retachiw (nodar "bound"), learned	
+1188	tsikureta	noun	thaumaturge	loan from Retachiw (chikhu "magic" + reta "scholar"), learned	a mage of the academies
+1189	tuluksorko	noun	mana store, battery wood	compound: tuluk "gift" + sorko "tree"	
+1190	tsotpelnu	noun	artificer	loan from Retachiw (tsot "thing" + pelnu "maker"), learned	
+1191	huritsot	noun	mana engine	loan from Retachiw (huri "moving" + tsot "thing"), recent	
+1192	tsara	noun	flow of mana through the land	loan from 14.1 (*tsara "current"), recent, from the pilots	
+1193	retatsits	noun	academy degree	loan from Retachiw (reta "scholar" + jits "writing"), recent	
+1194	hamukelpy	noun	the Gnosiclysm	compound: hamuk "word" + elpy "flood"	"the flood of words"
+1195	hatul	noun	human	loan from the Old Court tongue (xatul), learned	a human as the law counts them; the worn native form hadul is any person, of whatever people
+1196	sumasimen	noun	this people's name for itself	compound: suma "middle" + simen "people"	"the middle folk", those of the common speech. The state's people are Nuhmiseli
+1197	Hamuk Suma	name	its name for its own speech	compound: hamuk "speech" + suma "middle"	
+1198	epyrtsimen	noun	each neighbouring people (own row each)	loan from the Old Court tongue (öpür-tsimeŋ "stranger-people"), learned	for single peoples see the extra words
+1199	epyrtsulqa	noun	each neighbouring state (own row each)	loan from the Old Court tongue (öpür-tsulqa "stranger-land"), learned	
+1200	hopos	noun	the hidden peoples among us	loan from 31.3 (*hopos "ghost"), old	the small hidden people of the northern forest, whom many think a tale
+1201	nuhfik	noun	a child of two peoples	compound: nuh "two" + fik "blood"	not an insult
+1202	epyr	noun	foreigner	loan from the Old Court tongue (öpür), learned	a foreigner in law; the worn native form ebyr is any stranger
+1203	lhesi	noun	trader's go-between	drift: "bridge" became "go-between"	
+1204	hilhti	noun	the elder makers or lost civilisation	drift: once "long ago"	the people of before, who made the old things; takes front endings
+1205	kin	noun	ruins of the lost civilisation	loan from 3.4 (kɨ̀n "stone"), recent, from southern diggers	
+1206	Talhustsoha	name	the nearest great ocean	loan from the Old Court tongue (tałus-tsoxa "great sea"), learned	
+1209	Hamuk Sosur	name	the academy language (Retachiw)	compound: hamuk "speech" + sosur "knowers"	
+1210	tsono	verb	worship, serve	loan from the Old Court tongue (tsoŋo "feed"), learned	temple word; the worn native form sono is to feed anyone
+1211	hapas	verb	pray or address	loan from the Old Court tongue (xapas "call"), learned	the worn native form is habas "call"
+1212	ponu	noun	offering	inherited from *ponu	
+1213	pamu	noun	sacrifice	loan from 14.1 (*pamu "eat"), recent	food given to the sea; on land people say ponu
+1214	paqil	noun	vow	loan from the Old Court tongue (paqıl), learned	a vow to a power; the worn native form paril is trust between people
+1215	lhutsa	verb	go without food for a rite	loan from the Old Court tongue (łutsa), learned	the worn native form lhusa is hunger that nobody chose
+1217	pumaj	noun	holy day	drift: once any festival	
+1218	ytse	noun	rite	loan from the Old Court tongue (ütse), learned	the worn native form yse is custom
+1219	hev	noun	hymn or chant	drift: once any song	
+1220	myhys	noun	incense	loan from the Old Court tongue (müxüs), learned	the worn native form myhs is smoke
+1221	sopal	noun	altar or place of offering	loan from the Old Court tongue (sopal), learned	the worn native form sobal is a table
+1222	qitsavlhilhti	noun	image of a power	loan from the Old Court tongue (qıtsaw-łiłti "god-statue"), learned	
+1223	sonor	noun	priest or keeper of rites	derived: sono "feed" + -r, "feeder"	
+1224	hamuktulur	noun	teacher or preacher	compound: hamuk "word" + tulur "giver"	
+1225	olusudur	noun	monk, renouncer	compound: olu "water" + sudur "stander"	"one who stands in water", first said of the lake nuns
+1226	lhineli	noun	follower of the faith	derived: lhine "cord" + -li	
+1227	lhinesabi	noun	stranger to the faith	compound: lhine "cord" + sabi "empty"	"without a cord"; harsher than ebyr. One with no legal ancestors is nuda
+1228	qubavit	noun	convert	derived: qubav "graft" + -it, "grafted"	
+1229	hynser	noun	heretic	loan from the Old Court tongue (xüŋse-r "untier"), learned	
+1230	ilek	noun	purity	derived: one word with "white, clean"	
+1231	nunsu	noun	impurity	derived: one word with "dirty"	
+1232	tulhun	noun	sin, fault before the powers	loan from the Old Court tongue (tułu-ŋ "what is to be given"), learned	what is owed to the powers; the worn native form tulun is debt between people
+1233	tulunsyske	noun	atonement	compound: tulun "debt" + syske "end"	
+1234	hamuqnimek	noun	holy text	loan from the Old Court tongue (xamuq nimek "holy word"), learned	
+1235	nolpa	noun	saint or honoured dead	drift: once anyone remembered after death	
+1236	sinu	noun	miracle	drift: once "an answer"	
+1237	pimamik	noun	the first beginning	derived: pimam "begin" + -ik	
+1238	mubulhaj	noun	the end of things	compound: mubu "last" + lhaj "day"	
+1239+1262	holavhona	noun	fate after death; the state after death	compound: holav "long" + hona "house"	the Long House, where the dead live as long as their names are said
+1240	pilek	noun	holy hill	drift: once "a peak"	
+1241	olu hyne	phrase	holy water or spring	compound: olu "water" + hyne "bright"	
+1242	lhinepar	verb	swear by a power	compound: lhine "cord" + par "hold"	one swears with the cord in the hand
+1243	elpir	noun	taboo	drift: once "a truce"	
+1244	kunaltuluk	noun	amulet	compound: kunal "neck" + tuluk "gift"	
+1245	qitsavytse	noun	religion, way	loan from the Old Court tongue (qıtsaw-ütse "god-custom"), learned	people say panur "road" or lhine "cord" and mean their own
+1246	Se-Lhine	name	its self-name	derived: se- + lhine "cord"	"the Cord"; Retachiw Chenāri Lakhu
+1247	Eryker	name	what outsiders call it	derived: eryk "tie" + -er, "tier"	what followers of the Tent call them
+1248	Sa-Lhah	name	the god, power or first principle	derived: sa- + lhah "grandparent"	the Grandmother; Retachiw Orufira
+1249	Emi-lhe	name	second and third figures	derived: emi "mother" + -lhe	the four Mothers; Retachiw Chenā
+1250	Sa-Palat	name	the founder or first act	derived: sa- + palat "what is split, a wound"	the Cutting, when four peoples divided the Grandmother; Retachiw Orufirari Okh
+1251	Sa-Sabas	name	the central rite	derived: sa- + sabas "count over"	the telling of the descent, knot by knot; Retachiw Khirs
+1252	menemirtse	noun	the daily act	compound: mene "first" + mirtse "spoon"	the first spoonful, given to the Mothers' bowl; Retachiw Kan Halitsot
+1253	ympe-hosu	noun	the weekly or monthly rite	compound: ympe "name" + hosu "night"	the Night of Names, at the new great moon; Retachiw Khilakari Muk
+1254	Lhine Pydet	name	the great feast	compound: lhine "cord" + pydet "joined"	New Year; Retachiw Ruzhitsukh
+1255	lhinesoror	noun	the officiant	compound: lhine "cord" + soror "keeper"	the grandmothers who keep the village cords; Retachiw Ruzhitsapnwë
+1256	lhinepydek	noun	the assembly	compound: lhine "cord" + pydek "meeting"	
+1257	lhine-hona	noun	the building	compound: lhine "cord" + hona "house"	the cord-house of a village; Retachiw ruzhisota
+1258	emikuron	noun	the object kept at home	compound: emi "mother" + kuron "bowl"	the Mothers' bowl and its niche; Retachiw chenatër
+1259	I-Hamuk-lha Sa-Lhah	name	the text or teaching	compound: i- + hamuk "word" + -lha + Sa-Lhah	the Grandmother's Sayings; Retachiw Orufirari Khirsëtsika
+1260	karsik	noun	the chief virtue	derived: karsi "remember" + -k	Retachiw uza
+1261	lhinepala	noun	the chief fault	compound: lhine "cord" + pala "split"	cutting: to disown or kill one's kin; Retachiw Okh
+1263	lhinesabi	noun	the word for an outsider	derived: one word with "stranger to the faith"	
+1264	Tyby ki-lhine?	phrase	the greeting of the faithful	compound: tyby "full" + ki- "your" + lhine "cord"	"Is your cord full?" Answer: tyby "it is"
+1265	Ni-par ni-lhine	phrase	the oath formula	compound: ni- "I" + par "hold" + ni- "my" + lhine "cord"	"I hold my cord"
+1266	Ymyk Mumur	name	the name of its great holy place	compound: ymyk "hill" + mumur "sleeper"	the grave hill of the Mound church
+1267	lhinepalar	noun	a term used wrongly by outsiders	compound: lhine "cord" + palar "splitter"	"cord-cutters", said wrongly of the hynser, who untie cords and never cut them
+1268	lhineqomut	noun	10-20 more terms from its article	compound: lhine "cord" + qomut "taken"	a cord held in pledge for a debt; Retachiw tsefar ruzhi. More terms of the faith are among the extra words
+1269	Sa-Hona Fasar	name	its self-name (second faith)	compound: sa- + hona "house" + fasar "going"	"the house that goes"; Retachiw Hurizëta
+1270	Sa-Fasar	name	its god or principle	derived: sa- + fasar "she who goes"	the Mother as walker
+1271	Sa-Qomar	name	its officiant	derived: sa- + qomar "one who takes up"	the bearer; Retachiw Tsapnu
+1272	somuk	noun	its place	drift: "a camp" became "a halt of the Tent"	Retachiw tsōtër
+1273	Se-Kesit	name	its feast	derived: se- + kesi "cross" + -t	the Crossing of the violet line; Retachiw Lekhibiks
+1274	edypurar	noun	its mocking name among others	compound: edy "grass" + purar "eater"	"grass-eaters", said by townspeople
+1275	eselsonok	noun	the local household rite	compound: esel "hearth" + sonok "a feeding"	a crumb to the hearth before the meal
+1277	semelhaluk	noun	the local rite for crops, herds or catch	compound: seme "seed" + lhaluk "song"	sung over the seed corn before sowing
+x1	hamur	noun	herald, edict-reader	derived: hamu "say" + -r	meaning = herald, edict-reader
+x10	sydy	noun	mulberry	inherited from *tsütü	meaning = mulberry
+x100	lhasupidyk	noun	the morning sign	compound: lhasu "dawn" + pidyk "letter"	meaning = the morning sign; Retachiw ukjitstsi
+x101	lhanlhompa	noun	the sixth picture	compound: lhan "six" + lhompa "picture"	meaning = the sixth picture; a safe homecoming; Retachiw Jetar Tsun Kan
+x102	sanal sabi	phrase	the Blank, the empty page	compound: sanal "book" + sabi "empty"	meaning = the Blank, the empty page; Retachiw Nemar Jits
+x103	Irur Kosa	name	the Cold Current	compound: irur "current" + kosa "cold"	meaning = the Cold Current; Retachiw Yakortsi
+x104	talussyne	noun	shore-lamp	compound: talus "sea" + syne "lamp"	meaning = shore-lamp; Retachiw kunahur
+x105	pyshylhuba	noun	the warm door, open to any cold person	compound: pyshy "warm" + lhuba "door"	meaning = the warm door, open to any cold person; Retachiw Hir Hufa
+x106	pyshypana	noun	a human and a sea-people house paired for warmth	compound: pyshy "warm" + pana "pair"	meaning = a human and a sea-people house paired for warmth; Retachiw hirhol
+x107	madar	noun	mourner, one of the Bereaved	derived: mada "mourning" + -r	meaning = mourner, one of the Bereaved; Retachiw Wurnwë
+x108	Kemer Sabi	name	the dead coast	compound: kemer "coast" + sabi "empty"	meaning = the dead coast; Retachiw Dū Dō
+x109	Se-Pydek	name	the Reunion	derived: se- + pydek "meeting"	meaning = the Reunion; Retachiw Holsël
+x11	qonsa	noun	wild boar	inherited from *qoŋsa	meaning = wild boar; also the founding house, Qonsa
+x110	sorot	noun	one of the kept dead, who answer	derived: soro "keep" + -t	meaning = one of the kept dead, who answer; Retachiw tsapar
+x111	ilekeryk	noun	the white knot of those who have said the words	compound: ilek "white" + eryk "tie"	meaning = the white knot of those who have said the words; Retachiw pas nodar
+x112	kistysuvak	noun	bone ship	compound: kisty "bone" + suvak "boat"	meaning = bone ship; Retachiw berhat
+x113	ivenqomar	noun	fetcher of the dying	compound: iven "corpse" + qomar "one who takes"	meaning = fetcher of the dying; used by those who dislike them; Retachiw Dopnu
+x114	Sa-Mubu	name	the Ending	derived: sa- + mubu "last"	meaning = the Ending; Retachiw Wīslakhu
+x115	tahlhine	noun	the cord worn at the ankle	compound: tah "foot" + lhine "cord"	meaning = the cord worn at the ankle; Retachiw derruzhi
+x116	parik	noun	a hold, whatever binds one	derived: par "hold" + -ik	meaning = a hold, whatever binds one; Retachiw tsap
+x117	peshyk ilek	phrase	the clean death	compound: peshyk "dying" + ilek "clean"	meaning = the clean death; Retachiw Pas Hirs
+x118	syske-hona	noun	Ending-house	compound: syske "end" + hona "house"	meaning = Ending-house; Retachiw wīssota
+x119	Tirar Sudur	name	the Siege	compound: tirar "fort" + sudur "standing"	meaning = the Siege; Retachiw Koltsap
+x12	pedel	noun	swan	inherited from *pötöl	meaning = swan
+x120	Sa-Ama	name	the Mouth under the sea	derived: sa- + ama "mouth"	meaning = the Mouth under the sea; Retachiw Kham
+x121	fanuk	noun	a lid	derived: fanu "cover" + -k	meaning = a lid; the lid over the Mouth; Retachiw kaptal
+x122	kyri-hona	noun	mess-house	compound: kyri "meal" + hona "house"	meaning = mess-house; Retachiw ipssota
+x123	lhibaksabas	noun	sounding of the sea's depth	compound: lhibak "the deep" + sabas "count"	meaning = sounding of the sea's depth; Retachiw nātsukh
+x124	ympeqirsa	noun	name-stone, sunk each year	compound: ympe "name" + qirsa "stone"	meaning = name-stone, sunk each year; Retachiw khilatal
+x125	Qirsa-hamuk	name	the Voices in the Stone	compound: qirsa "stone" + hamuk "word"	meaning = the Voices in the Stone; Retachiw Tsirkmēl
+x126	tirunturur	noun	a family's cliff	compound: tirun "clan" + turur "cliff"	meaning = a family's cliff; Retachiw holtsirk
+x127	hosu-hamuk	noun	the night word, the last thing said before sleep	compound: hosu "night" + hamuk "word"	meaning = the night word, the last thing said before sleep; Retachiw mukkhorar
+x128	hapysher	noun	one who may carry a dead person's voice	compound: ha "voice" + pysher "carrier"	meaning = one who may carry a dead person's voice; Retachiw mēlpārnu
+x129	metsy-yj	noun	the throat-touch that marks another's words	compound: metsy "throat" + yj "touch"	meaning = the throat-touch that marks another's words; Retachiw kēltsap
+x13	pili	noun	silkworm	inherited from *piłi	meaning = silkworm; takes front endings
+x130	Si Nysyr	name	the Common Well	compound: si "one" + nysyr "well"	meaning = the Common Well; Retachiw Kantsit
+x131	nysyrpasur	noun	the well-rope	compound: nysyr "well" + pasur "rope"	meaning = the well-rope; Retachiw tsīl
+x132	valunysyr	noun	a private well, held to be shameful	compound: valu "self" + nysyr "well"	meaning = a private well, held to be shameful; Retachiw hemtsit
+x133	olulhibak	noun	the water under all wells	compound: olu "water" + lhibak "the deep"	meaning = the water under all wells; Retachiw Dōpumihap
+x134	Halpu-Emi	name	the Granary-Mother	compound: halpu "granary" + emi "mother"	meaning = the Granary-Mother; Retachiw Jenchena
+x135	Lhine-Emi	name	the Cord-Mother	compound: lhine "cord" + emi "mother"	meaning = the Cord-Mother; Retachiw Ruzhichena
+x136	Lhyly-Emi	name	the Crane-Mother	compound: lhyly "crane, heron" + emi "mother"	meaning = the Crane-Mother; Retachiw Khempikchena
+x137	Ymyk-Emi	name	the Mound-Mother	compound: ymyk "hill" + emi "mother"	meaning = the Mound-Mother; Retachiw Sēmchena
+x138	penyrqijal	noun	a temple of the bread rite	compound: penyr "bread" + qijal "temple"	meaning = a temple of the bread rite
+x14	upta	noun	salmon	inherited from *upta	meaning = salmon
+x15	halpu	noun	storehouse, granary	inherited from *xalpu	meaning = storehouse, granary
+x16	qosil	noun	threshing floor	inherited from *qotsıl	meaning = threshing floor
+x17	hosa	noun	sheaf	inherited from *xotsa	meaning = sheaf
+x18	salur	noun	throne, high seat	inherited from *tsalur	meaning = throne, high seat; doublet of the learned tsalur "chair of office"
+x19	ymyt	number	eleven	inherited from *ümüt	meaning = eleven
+x2	qomal	noun	upland, high country	inherited from *qomal	meaning = upland, high country
+x20	qolah	number	twelve	inherited from *qolax	meaning = twelve
+x21	syhr	number	a dozen dozens, 144	inherited from *tsüxür	meaning = a dozen dozens, 144; doublet of the learned tsyhyr; same sound as syhr "wind"
+x22	su	small word	we two	inherited from *tsu	meaning = we two; now only of a married couple
+x23	sile	verb	shine	inherited from *tsiłe	meaning = shine
+x24	hadu	verb	build	inherited from *xatu	meaning = build
+x25	tile	verb	bless	inherited from *tiłe	meaning = bless
+x26	qaju	verb	guard, watch over	inherited from *qaju	meaning = guard, watch over
+x27	sosuk	noun	knowledge, learning	derived: sosu "know" + -k	meaning = knowledge, learning
+x28	ov	noun	tent	loan from 31.3 (*ʔow̓), old	meaning = tent; the felt tent of herders, soldiers and fairs. The holy one is never called this: it is Sa-Hona Fasar
+x29	tevi	noun	wet garden, paddy, mulberry garden	loan from 14.1 (*tewi), through the southern speech	meaning = wet garden, paddy, mulberry garden
+x3	lhine	noun	cord, string	inherited from *łiŋe	meaning = cord, string; a chain of lakes; as a school's name, the banned way of knots
+x30	pulaklhyly	noun	heron	compound: pulak "marsh" + lhyly "crane"	meaning = heron; where the kind matters; otherwise lhyly
+x31	ylym	noun	curd	inherited from *üłüm	meaning = curd
+x32	ortsa	noun	master of a workshop	drift: once "lord"	meaning = master of a workshop
+x33	pisaksamu	verb	show off, waste	compound: pisak "fire" + samu "make"	meaning = show off, waste; "make fire": to do showily what could be done with little
+x34	symyltibak	noun	turtle	compound: symyl "moss" + tibak "back"	meaning = turtle; "moss-back"
+x35	kysyl-lhoma	noun	sledge	compound: kysyl "sledge road" + lhoma "cart"	meaning = sledge
+x36	pasamut	verb (stative)	unfinished, left open	derived: pa- "not" + samu "make" + -t	meaning = unfinished, left open; beautiful for being so; the country's word for its idea of beauty, Sa-Pasamut: the bowl whose rim is left rough, the verse that stops one word early
+x37	tulut	noun	yearly share of mana	derived: tulu "give" + -t, "what is given"	meaning = yearly share of mana
+x38	hilakhadul	noun	licensed mage	compound: hilak "seal" + hadul "person"	meaning = licensed mage
+x39	hilaksabi	noun	unlicensed mage	compound: hilak "seal" + sabi "empty"	meaning = unlicensed mage
+x4	sinav	noun	brine, salt water	loan from 14.1 (*sinawa), the oldest layer	meaning = brine, salt water
+x40	panurhorar	noun	circuit captain of the violet country	compound: panur "road" + horar "holder"	meaning = circuit captain of the violet country
+x41	tolka-horar	noun	prefect of the capital	compound: tolka "town" + horar "holder"	meaning = prefect of the capital
+x42	nysyrsaim	noun	well-lord	compound: nysyr "well" + saim "lord"	meaning = well-lord
+x43	nysyrsurar	noun	greedy or corrupt person	compound: nysyr "well" + surar "drinker"	meaning = greedy or corrupt person; "well-drinker", first said of those who drew on a spring until it died
+x44	fyrili	noun	year-mate, one who passed in the same year	derived: fyri "year" + -li	meaning = year-mate, one who passed in the same year
+x45	Se-Segyn	name	the state examination	derived: se- + segy "read" + -n, "what is to be read"	meaning = the state examination
+x46	Se-Segyt	name	the list of those who passed	derived: se- + segy "read" + -t, "what has been read"	meaning = the list of those who passed
+x47	pesegyt	noun	failed candidate	derived: pe- "not" + segyt "read"	meaning = failed candidate
+x48	hamuk pymyt	phrase	lawful magic, the written word	compound: hamuk "word" + pymyt "written"	meaning = lawful magic, the written word
+x49	tovalin	verb (stative)	everlasting	derived: to- "beyond the year" + val "be" + -in	meaning = everlasting
+x5	somu	verb	rest, lie fallow	inherited from *tsomu	meaning = rest, lie fallow
+x50	pasabir	verb (stative)	never empty	derived: pa- "not" + sabi "empty" + -r	meaning = never empty
+x51	saba-hona	noun	inn that takes the unlicensed	compound: saba "oil" + hona "house"	meaning = inn that takes the unlicensed; "oil-house": it shows a plain oil lamp
+x52	pyshy-hona	noun	public bath	compound: pyshy "warm" + hona "house"	meaning = public bath; "warm house"
+x53	pyle-hona	noun	tea-house	compound: pyle "leaf" + hona "house"	meaning = tea-house
+x54	nira-hona	noun	common house of a quarter	compound: nira "household" + hona "house"	meaning = common house of a quarter
+x55	niralhine	noun	cord of a household	compound: nira "household" + lhine "cord"	meaning = cord of a household
+x56	fola-hona	noun	palace	compound: fola "high" + hona "house"	meaning = palace
+x57	hasa-hona	noun	the ministries	compound: hasa "eight" + hona "house"	meaning = the ministries; "eight houses"
+x58	sobal-hona	noun	seat of the daily council	compound: sobal "table" + hona "house"	meaning = seat of the daily council
+x59	ulaktsiber	noun	the sun-law	compound: ulak "sun" + tsiber "law"	meaning = the sun-law; no building may take a neighbour's light
+x6	qolhtu	noun	oak	inherited from *qołtu	meaning = oak
+x60	senertsiber	noun	the law of cut corners	compound: sener "edge" + tsiber "law"	meaning = the law of cut corners
+x61	tulukhalpu	noun	tower where charged wood is kept	compound: tuluk "gift" + halpu "store"	meaning = tower where charged wood is kept
+x62	pidykhalpu	noun	archive	compound: pidyk "letter" + halpu "store"	meaning = archive
+x63	sebyrpymyr	noun	ward-writer	compound: sebyr "wall" + pymyr "scribe"	meaning = ward-writer
+x64	morunsoror	noun	gate-keeper	compound: morun "gate" + soror "keeper"	meaning = gate-keeper
+x65	oluqomar	noun	water-lifter	compound: olu "water" + qomar "one who takes"	meaning = water-lifter
+x66	pisakqajur	noun	fireman	compound: pisak "fire" + qajur "watcher"	meaning = fireman
+x67	pisakqinav	noun	fire-smith	compound: pisak "fire" + qinav "smith"	meaning = fire-smith
+x68	pidyksamur	noun	printer	compound: pidyk "letter" + samur "maker"	meaning = printer
+x69	ulakseler	noun	astronomer, sun-seer	compound: ulak "sun" + seler "one who sees"	meaning = astronomer, sun-seer
+x7	ylpi	noun	birch	inherited from *ülpi	meaning = birch
+x70	lhasusegyk	noun	dawn reading of edicts	compound: lhasu "dawn" + segyk "a reading"	meaning = dawn reading of edicts
+x71	salpulhaluk	noun	singing in the light-shaft	compound: salpu "pool" + lhaluk "song"	meaning = singing in the light-shaft
+x72	hosutarun	noun	all-night play	compound: hosu "night" + tarun "story"	meaning = all-night play
+x73	folafasak	noun	roof-running	compound: fola "high" + fasak "going"	meaning = roof-running
+x74	hosumele	noun	night flower	compound: hosu "night" + mele "flower"	meaning = night flower; also the week when the violet country flowers after dark
+x75	nolkatuluk	noun	silt-gift, a river festival	compound: nolka "silt" + tuluk "gift"	meaning = silt-gift, a river festival
+x76	lhalur	noun	singer	derived: lhalu "sing" + -r	meaning = singer; also the road-singers of the Tent
+x77	Sa-Palak	name	the Division, when the yearly shares are called out	derived: sa- + palak "share, division"	meaning = the Division, when the yearly shares are called out; on that day every household divides a loaf, and whoever cuts takes the last slice
+x78	Semyk-lhe	name	the midwives	derived: semyk "hand" + -lhe, "the Hands"	meaning = the midwives
+x79	Paril-lhi	name	the thirty-one families	derived: paril "pledge" + -lhi	meaning = the thirty-one families
+x8	hirpi	noun	barley	inherited from *xırpı	meaning = barley; takes back endings
+x80	Hora Nevy	name	the green administration	compound: hora "rule" + nevy "green"	meaning = the green administration
+x81	Hora Qilhma	name	the violet administration	compound: hora "rule" + qilhma "violet"	meaning = the violet administration
+x82	Temulu	name	the sea people	loan from 14.1 (temu "person") with the ending -lu, recent	meaning = the sea people; Retachiw Nahkhē
+x83	qarasimen	noun	the gliding people	compound: qara "crow" + simen "people"	meaning = the gliding people; "crow people": friendly on the coast, less so in the heights; Retachiw Mulpik
+x84	Hulpali	name	the people of the waste	derived: hulpa "waste" + -li	meaning = the people of the waste
+x85	panursanal	noun	the Road-Book of the Tent	compound: panur "road" + sanal "book"	meaning = the Road-Book of the Tent; Retachiw Kolwatsi
+x86	ovtsusa	noun	little felt shrine hung from a beam	compound: ov "tent" + tsusa "shrine"	meaning = little felt shrine hung from a beam; Retachiw hurizëtatsi
+x87	honakumuk	noun	the moving of house, twice a year	compound: hona "house" + kumuk "a changing"	meaning = the moving of house, twice a year; Retachiw Sotatsut
+x88	hosusasak	noun	the Night-Herd, the stars	compound: hosu "night" + sasak "herd"	meaning = the Night-Herd, the stars; Retachiw Mukri Gazhiwan
+x89	hosufasak	noun	the Night-Walk of midwinter	compound: hosu "night" + fasak "going"	meaning = the Night-Walk of midwinter; Retachiw Mukbiks
+x9	tselme	noun	wheat	inherited from *čelme	meaning = wheat
+x90	Sa-Fasan	name	the Lifting, when the year's road is sung	derived: sa- + fasa "go" + -n, "the going to come"	meaning = the Lifting, when the year's road is sung; Retachiw Kolhak
+x91	qilhma-edy	noun	violet hay put out for the Night-Herd	compound: qilhma "violet" + edy "grass"	meaning = violet hay put out for the Night-Herd
+x92	U-Sosur Sa-Lhah	name	the Grandmother's learners	compound: u- + sosur "knower" + Sa-Lhah	meaning = the Grandmother's learners; Retachiw Orufirari Milā
+x93	kejqom	verb	take in a stranger as kin	compound: kej "inside" + qom "take"	meaning = take in a stranger as kin; the learners' chief duty; Retachiw dovar
+x94	sesikuron	noun	the extra bowl	compound: sesi "other" + kuron "bowl"	meaning = the extra bowl; Retachiw Nuzuri Ips
+x95	ebyrympe	noun	the stranger's name, learned each day	compound: ebyr "stranger" + ympe "name"	meaning = the stranger's name, learned each day; Retachiw Dōri Khila
+x96	Sa-Fasak	name	the Conduct	derived: sa- + fasak "way of going"	meaning = the Conduct; Retachiw Sangk
+x97	tuvak	noun	a case argued in a circle	derived: tuva "ask" + -k	meaning = a case argued in a circle; Retachiw nikstsi
+x98	Se-Selit	name	the Shown	derived: se- + sel "see" + -it, "what is seen"	meaning = the Shown; Retachiw Rettsirarë
+x99	sysherhona	noun	bench-house, their temple and school	compound: sysher "sit" + hona "house"	meaning = bench-house, their temple and school; Retachiw sipssota

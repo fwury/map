@@ -1,0 +1,1216 @@
+id	meaning	domain	tier	deal	family root	branch form	lender form
+0001	I	pronouns and small words	core	inherit	xukal	hukal	
+0002	you (one)	pronouns and small words	core	inherit	fiṣ	fish	
+0003	he, she, it	pronouns and small words	core	inherit	halur	alur	
+0004	we (with you)	pronouns and small words	core	inherit	tëzid	tëzid	
+0005	we (without you)	pronouns and small words	core	inherit	tarup	tarup	
+0006	you (many)	pronouns and small words	core	inherit	ṣolan	sholan	
+0007	they	pronouns and small words	core	inherit	heror	eror	
+0008	this	pronouns and small words	core	inherit	vëban	vëban	
+0009	that	pronouns and small words	core	inherit	tad	tad	
+0010	who	pronouns and small words	core	coin	lobir	lobir	
+0011	what	pronouns and small words	core	inherit	gurab	gurab	
+0012	where	pronouns and small words	core	inherit	ṣeliv	sheliv	
+0013	when	pronouns and small words	core	inherit	oren	oren	
+0014	how	pronouns and small words	core	coin	rul	rul	
+0015	why	pronouns and small words	core	drift	tëdos	tëdos	
+0016	not	pronouns and small words	core	inherit	rum	rum	
+0017	no	pronouns and small words	core	coin	losu	losu	
+0018	yes	pronouns and small words	core	inherit	gereb	gereb	
+0019	and	pronouns and small words	core	inherit	dilam	dilam	
+0020	or	pronouns and small words	core	inherit	lezi	lezi	
+0021	if	pronouns and small words	core	inherit	roxën	rohën	
+0022	because	pronouns and small words	core	inherit	hamëb	amëb	
+0023	all	pronouns and small words	core	inherit	ṣuder	shuder	
+0024	some	pronouns and small words	core	inherit	bëdiẓ	bëdizh	
+0025	none	pronouns and small words	core	coin	hilan	ilan	
+0026	other	pronouns and small words	core	coin	oveẓ	ovezh	
+0027	same	pronouns and small words	core	inherit	ṣavun	shavun	
+0028	only	pronouns and small words	core	inherit	dëgon	dëgon	
+0029	again	pronouns and small words	core	inherit	ṣorig	shorig	
+0030	very	pronouns and small words	core	inherit	taguv	taguv	
+0031	perhaps	pronouns and small words	core	inherit	neniv	neniv	
+0032	here	pronouns and small words	core	coin			
+0033	there	pronouns and small words	core	inherit	non	non	
+0034	now	pronouns and small words	core	inherit	xuk	huk	
+0035	then	pronouns and small words	core	inherit	ker	ker	
+0036	soon	pronouns and small words	core	inherit	ṣet	shet	
+0037	long ago	pronouns and small words	core	inherit	teṣ	tesh	
+0038	always	pronouns and small words	core	inherit	xur	hur	
+0039	never	pronouns and small words	core	inherit	ohoẓ	oozh	
+0040	already	pronouns and small words	core	inherit	kemuẓ	kemuzh	
+0041	self	pronouns and small words	core	drift	lalu	lalu	
+0042	one	numbers and measure	core	inherit	vel	vel	
+0043	two	numbers and measure	core	inherit	xan	han	
+0044	three	numbers and measure	core	inherit	ṣid	shid	
+0045	four	numbers and measure	core	drift	sin	sin	
+0046	five	numbers and measure	core	inherit	gel	gel	
+0047	six	numbers and measure	core	coin	zon	zon	
+0048	seven	numbers and measure	core	inherit	gez	gez	
+0049	eight	numbers and measure	core	inherit	kozër	kozër	
+0050	nine	numbers and measure	core	coin	aluṣ	alush	
+0051	ten	numbers and measure	core	inherit	naru	naru	
+0052	twenty	numbers and measure	core	inherit	fozar	fozar	
+0053	hundred	numbers and measure	core	loan 20.1			20.1 (coin a form in its sounds)
+0054	thousand	numbers and measure	core	coin			
+0055	half	numbers and measure	core	inherit	zob	zob	
+0056	first	numbers and measure	core	inherit	gur	gur	
+0057	last	numbers and measure	core	inherit	vem	vem	
+0058	many	numbers and measure	core	inherit	ṣinev	shinev	
+0059	few	numbers and measure	core	inherit	zamud	zamud	
+0060	enough	numbers and measure	core	coin	kaguẓ	kaguzh	
+0061	count	numbers and measure	core	inherit	kav-	kav-	
+0062	measure	numbers and measure	core	coin	ten	ten	
+0063	heavy load (a unit)	numbers and measure	core	loan 17.1			17.1 (coin a form in its sounds)
+0064	a pace or arm's length (a unit)	numbers and measure	core	inherit	xeliv	heliv	
+0065	a day's journey (a unit)	numbers and measure	core	inherit	dum	dum	
+0066	pair	numbers and measure	core	inherit	kalëb	kalëb	
+0067	part, share	numbers and measure	core	inherit	tizal	tizal	
+0068	person	people	core	inherit	dirun	dirun	
+0069	man	people	core	inherit	xorel	horel	
+0070	woman	people	core	inherit	zevi	zevi	
+0071	child	people	core	inherit	savol	savol	
+0072	boy	people	core	inherit	ṣëbon	shëbon	
+0073	girl	people	core	inherit	ken	ken	
+0074	infant	people	core	inherit	ted	ted	
+0075	old person	people	core	inherit	gul	gul	
+0076	name	people	core	inherit	nabuk	nabuk	
+0077	a people, folk	people	core	inherit	ghëxon	ghëhon	
+0078	friend	people	core	inherit	vigal	vigal	
+0079	enemy	people	core	inherit	gezul	gezul	
+0080	stranger	people	core	drift	vam	vam	
+0081	guest	people	core	drift	ruhan	ruan	
+0082	neighbour	people	core	inherit	fezev	fezev	
+0083	crowd	people	core	inherit	del	del	
+0084	mother	kin	core	inherit	ëmel	ëmel	
+0085	father	kin	core	inherit	dazun	dazun	
+0086	elder sibling	kin	core	inherit	teken	teken	
+0087	younger sibling	kin	core	inherit	ṣib	shib	
+0088	son	kin	core	inherit	for	for	
+0089	daughter	kin	core	inherit	xëẓ	hëzh	
+0090	grandparent	kin	core	inherit	vosar	vosar	
+0091	grandchild	kin	core	inherit	boẓ	bozh	
+0092	mother's sibling	kin	core	inherit	gum	gum	
+0093	father's sibling	kin	core	inherit	bodëv	bodëv	
+0094	husband	kin	core	inherit	gorin	gorin	
+0095	wife	kin	core	inherit	fazol	fazol	
+0096	parent-in-law	kin	core	inherit	zanuv	zanuv	
+0097	ancestor	kin	core	drift	kes	kes	
+0098	clan, lineage	kin	core	inherit	zun	zun	
+0099	household	kin	core	inherit	ëxep	ëhep	
+0100	orphan	kin	core	drift	tev	tev	
+0101	widow, widower	kin	core	inherit	rëgot	rëgot	
+0102	head	body	core	inherit	kabol	kabol	
+0103	hair	body	core	inherit	rasën	rasën	
+0104	face	body	core	inherit	giẓet	gizhet	
+0105	eye	body	core	inherit	dir	dir	
+0106	ear	body	core	drift	ozhem	ozhem	
+0107	nose	body	core	inherit	fëk	fëk	
+0108	mouth	body	core	inherit	geler	geler	
+0109	tooth	body	core	inherit	rulë	rulë	
+0110	tongue	body	core	loan 17.1	lamuk	lamuk	17.1 laka (< *laka)
+0111	neck	body	core	inherit	kerul	kerul	
+0112	throat	body	core	inherit	galug	galug	
+0113	shoulder	body	core	inherit	xel	hel	
+0114	arm	body	core	drift	xor	hor	
+0115	hand	body	core	inherit	tob	tob	
+0116	finger	body	core	inherit	dep	dep	
+0117	nail, claw	body	core	inherit	haru	aru	
+0118	chest	body	core	inherit	xazul	hazul	
+0119	breast	body	core	inherit	ṣavuṣ	shavush	
+0120	back	body	core	drift	xogu	hogu	
+0121	belly	body	core	inherit	oxoz	ohoz	
+0122	heart	body	core	inherit	hum	um	
+0123	liver	body	core	inherit	favor	favor	
+0124	lung	body	core	inherit	digar	digar	
+0125	bone	body	core	inherit	keret	keret	
+0126	skin, hide	body	core	inherit	tavël	tavël	
+0127	blood	body	core	inherit	zurë	zurë	
+0128	flesh	body	core	inherit	faẓif	fazhif	
+0129	fat	body	core	coin	sek	sek	
+0130	leg	body	core	drift	tarët	tarët	
+0131	knee	body	core	inherit	zazob	zazob	
+0132	foot	body	core	inherit	gadu	gadu	
+0133	voice	body	core	inherit	tëgor	tëgor	
+0134	breath	body	core	inherit	fazh	fazh	
+0135	tear	body	core	inherit	tëvak	tëvak	
+0136	sweat	body	core	drift	xarën	harën	
+0137	spit	body	core	inherit	zanuz	zanuz	
+0138	urine	body	core	inherit	orof	orof	
+0139	dung	body	core	inherit	gabid	gabid	
+0140	body	body	core	inherit	kavuf	kavuf	
+0141	tail	body	core	inherit	fubar	fubar	
+0142	horn	body	core	inherit	vëraf	vëraf	
+0143	wing	body	core	loan 17.1	luv	luv	17.1 ŋudi (< *ŋudi)
+0144	feather	body	core	inherit	tevor	tevor	
+0145	egg	body	core	inherit	dëkog	dëkog	
+0146	scar	body	core	inherit	lamub	lamub	
+0147	see	body actions and states	core	inherit	dir-	dir-	
+0148	look at	body actions and states	core	inherit	on-	on-	
+0149	hear	body actions and states	core	inherit	ozh-	ozh-	
+0150	listen	body actions and states	core	inherit	vab-	vab-	
+0151	smell	body actions and states	core	inherit	këm-	këm-	
+0152	touch	body actions and states	core	inherit	ërom-	ërom-	
+0153	taste	body actions and states	core	inherit	vov-	vov-	
+0154	eat	body actions and states	core	inherit	hav-	av-	
+0155	drink	body actions and states	core	inherit	nëp-	nëp-	
+0156	bite	body actions and states	core	inherit	bël-	bël-	
+0157	chew	body actions and states	core	inherit	tal-	tal-	
+0158	swallow	body actions and states	core	inherit	or-	or-	
+0159	suck	body actions and states	core	inherit	ṣaf-	shaf-	
+0160	breathe	body actions and states	core	inherit	ihel-	iel-	
+0161	cough	body actions and states	core	inherit	ṣër-	shër-	
+0162	vomit	body actions and states	core	drift	iden-	iden-	
+0163	laugh	body actions and states	core	inherit	hëg-	ëg-	
+0164	weep	body actions and states	core	inherit	him-	im-	
+0165	sing	body actions and states	core	inherit	ëlod-	ëlod-	
+0166	sleep	body actions and states	core	inherit	zum-	zum-	
+0167	dream	body actions and states	core	inherit	gël-	gël-	
+0168	wake	body actions and states	core	inherit	loẓ-	lozh-	
+0169	be born	body actions and states	core	inherit	van-	van-	
+0170	bear a child	body actions and states	core	inherit	ṣok-	shok-	
+0171	grow	body actions and states	core	inherit	iẓeg-	izheg-	
+0172	live	body actions and states	core	inherit	ilev-	ilev-	
+0173	die	body actions and states	core	inherit	ghot-	ghot-	
+0174	kill	body actions and states	core	inherit	tëg-	tëg-	
+0175	be ill	body actions and states	core	drift	igeg-	igeg-	
+0176	heal	body actions and states	core	inherit	dop-	dop-	
+0177	ache	body actions and states	core	drift	vor-	vor-	
+0178	bleed	body actions and states	core	inherit	fel-	fel-	
+0179	be tired	body actions and states	core	inherit	larul-	larul-	
+0180	hunger	body actions and states	core	inherit	hok-	ok-	
+0181	thirst	body actions and states	core	inherit	ërol-	ërol-	
+0182	fear	body actions and states	core	loan 17.1	ilep-	ilep-	17.1 śuk- (< *śuk-)
+0183	blush	body actions and states	core	inherit	kub-	kub-	
+0184	go	movement and position	core	inherit	ṣar-	shar-	
+0185	come	movement and position	core	inherit	zav-	zav-	
+0186	walk	movement and position	core	inherit	rimat-	rimat-	
+0187	run	movement and position	core	inherit	zil-	zil-	
+0188	climb	movement and position	core	drift	ṣëv-	shëv-	
+0189	fall	movement and position	core	coin	bar-	bar-	
+0190	jump	movement and position	core	inherit	tog-	tog-	
+0191	swim	movement and position	core	drift	od-	od-	
+0192	fly	movement and position	core	inherit	toẓ-	tozh-	
+0193	crawl	movement and position	core	inherit	vuv-	vuv-	
+0194	dance	movement and position	core	inherit	tor-	tor-	
+0195	stand	movement and position	core	inherit	ësor-	ësor-	
+0196	sit	movement and position	core	inherit	duz-	duz-	
+0197	lie	movement and position	core	drift	vap-	vap-	
+0198	hang	movement and position	core	inherit	kam-	kam-	
+0199	turn	movement and position	core	coin	fom-	fom-	
+0200	return	movement and position	core	inherit	xat-	hat-	
+0201	arrive	movement and position	core	inherit	xib-	hib-	
+0202	leave	movement and position	core	inherit	han-	an-	
+0203	enter	movement and position	core	coin	laẓ-	lazh-	
+0204	go out	movement and position	core	inherit	fub-	fub-	
+0205	follow	movement and position	core	inherit	xër-	hër-	
+0206	lead	movement and position	core	inherit	viv-	viv-	
+0207	flee	movement and position	core	inherit	dev-	dev-	
+0208	hide	movement and position	core	inherit	had-	ad-	
+0209	seek	movement and position	core	inherit	gaṣ-	gash-	
+0210	find	movement and position	core	inherit	gal-	gal-	
+0211	lose	movement and position	core	inherit	baluẓ-	baluzh-	
+0212	stay	movement and position	core	inherit	daẓ-	dazh-	
+0213	meet	movement and position	core	inherit	kan-	kan-	
+0214	pass by	movement and position	core	coin	ber-	ber-	
+0215	cross over	movement and position	core	inherit	kahur-	kaur-	
+0216	hold	handling and work	core	inherit	ṣik-	shik-	
+0217	take	handling and work	core	inherit	galuẓ-	galuzh-	
+0218	give	handling and work	core	inherit	tis-	tis-	
+0219	put	handling and work	core	inherit	taz-	taz-	
+0220	carry	handling and work	core	inherit	sok-	sok-	
+0221	throw	handling and work	core	inherit	lol-	lol-	
+0222	pull	handling and work	core	inherit	xëk-	hëk-	
+0223	push	handling and work	core	coin	ṣur-	shur-	
+0224	tie	handling and work	core	inherit	ṣel-	shel-	
+0225	untie	handling and work	core	coin	lop-	lop-	
+0226	cut	handling and work	core	inherit	dak-	dak-	
+0227	split	handling and work	core	inherit	xën-	hën-	
+0228	break	handling and work	core	coin	vël-	vël-	
+0229	hit	handling and work	core	inherit	ëhom-	ëom-	
+0230	rub	handling and work	core	inherit	kib-	kib-	
+0231	scratch	handling and work	core	inherit	hiraẓ-	irazh-	
+0232	wash	handling and work	core	inherit	gom-	gom-	
+0233	wipe	handling and work	core	inherit	ṣivam-	shivam-	
+0234	press, squeeze	handling and work	core	inherit	zazuz-	zazuz-	
+0235	fold	handling and work	core	inherit	kat-	kat-	
+0236	open	handling and work	core	coin	zhom-	zhom-	
+0237	shut	handling and work	core	inherit	hik-	ik-	
+0238	dig	handling and work	core	inherit	lib-	lib-	
+0239	cover	handling and work	core	inherit	vur-	vur-	
+0240	fill	handling and work	core	inherit	xot-	hot-	
+0241	pour	handling and work	core	inherit	këd-	këd-	
+0242	mix	handling and work	core	inherit	run-	run-	
+0243	make	handling and work	core	coin	nazul-	nazul-	
+0244	use	handling and work	core	inherit	gek-	gek-	
+0245	mend	handling and work	core	inherit	kom-	kom-	
+0246	sew	handling and work	core	coin	rilas-	rilas-	
+0247	weave	handling and work	core	inherit	hët-	ët-	
+0248	plait	handling and work	core	inherit	këp-	këp-	
+0249	beat with a hammer	handling and work	core	inherit	lak-	lak-	
+0250	burn (something)	handling and work	core	inherit	ban-	ban-	
+0251	cook	handling and work	core	coin	om-	om-	
+0252	roast	handling and work	core	inherit	harut-	arut-	
+0253	boil	handling and work	core	inherit	bub-	bub-	
+0254	grind	handling and work	core	inherit	fit-	fit-	
+0255	sharpen	handling and work	core	inherit	izep-	izep-	
+0256	light (a fire)	handling and work	core	inherit	var-	var-	
+0257	put out (a fire)	handling and work	core	loan 17.1	duẓ-	duzh-	17.1 tet- (< *ted-)
+0258	know	mind and speech	core	inherit	gën-	gën-	
+0259	think	mind and speech	core	inherit	tar-	tar-	
+0260	understand	mind and speech	core	coin	ghol-	ghol-	
+0261	remember	mind and speech	core	coin	fim-	fim-	
+0262	forget	mind and speech	core	inherit	fer-	fer-	
+0263	learn	mind and speech	core	inherit	xov-	hov-	
+0264	teach	mind and speech	core	inherit	gev-	gev-	
+0265	want	mind and speech	core	inherit	tiv-	tiv-	
+0266	love	mind and speech	core	inherit	kil-	kil-	
+0267	hate	mind and speech	core	inherit	bam-	bam-	
+0268	hope	mind and speech	core	inherit	kos-	kos-	
+0269	trust	mind and speech	core	inherit	sip-	sip-	
+0270	be angry	mind and speech	core	inherit	fef-	fef-	
+0271	be ashamed	mind and speech	core	inherit	vaz-	vaz-	
+0272	be glad	mind and speech	core	inherit	lif-	lif-	
+0273	grieve	mind and speech	core	inherit	tir-	tir-	
+0274	say	mind and speech	core	inherit	lëg-	lëg-	
+0275	speak	mind and speech	core	inherit	geẓ-	gezh-	
+0276	ask	mind and speech	core	coin	ënoẓ-	ënozh-	
+0277	answer	mind and speech	core	inherit	vigak-	vigak-	
+0278	call	mind and speech	core	inherit	sën-	sën-	
+0279	shout	mind and speech	core	drift	ked-	ked-	
+0280	whisper	mind and speech	core	inherit	gip-	gip-	
+0281	tell a story	mind and speech	core	inherit	gan-	gan-	
+0282	promise	mind and speech	core	drift	ziv-	ziv-	
+0283	lie, deceive	mind and speech	core	inherit	ol-	ol-	
+0284	praise	mind and speech	core	drift	ril-	ril-	
+0285	mock	mind and speech	core	inherit	tem-	tem-	
+0286	curse (swear at)	mind and speech	core	inherit	xul-	hul-	
+0287	thank	mind and speech	core	inherit	namum-	namum-	
+0288	greet	mind and speech	core	inherit	tav-	tav-	
+0289	agree	mind and speech	core	inherit	des-	des-	
+0290	quarrel	mind and speech	core	inherit	vëb-	vëb-	
+0291	play	mind and speech	core	inherit	keb-	keb-	
+0292	joke	mind and speech	core	coin	vin-	vin-	
+0293	be, exist	being and becoming	core	inherit	hes-	es-	
+0294	become	being and becoming	core	inherit	toṣ-	tosh-	
+0295	have	being and becoming	core	inherit	tot-	tot-	
+0296	be like	being and becoming	core	inherit	zëm-	zëm-	
+0297	be able	being and becoming	core	inherit	irel-	irel-	
+0298	must	being and becoming	core	inherit	lël-	lël-	
+0299	begin	being and becoming	core	inherit	inef-	inef-	
+0300	end	being and becoming	core	inherit	gud-	gud-	
+0301	happen	being and becoming	core	inherit	izel-	izel-	
+0302	wait	being and becoming	core	inherit	iret-	iret-	
+0303	change	being and becoming	core	inherit	xak-	hak-	
+0304	help	being and becoming	core	inherit	zap-	zap-	
+0305	hinder	being and becoming	core	inherit	fol-	fol-	
+0306	share	being and becoming	core	inherit	hil-	il-	
+0307	belong	being and becoming	core	inherit	kuk-	kuk-	
+0308	sun	sky, weather, fire	core	inherit	voxar	vohar	
+0309	the great moon	sky, weather, fire	core	inherit	xalun	halun	
+0310	the small moon	sky, weather, fire	core	inherit	ghëhod	ghëod	
+0311	star	sky, weather, fire	core	inherit	gëmik	gëmik	
+0312	sky	sky, weather, fire	core	inherit	tezir	tezir	
+0313	cloud	sky, weather, fire	core	inherit	dumel	dumel	
+0314	rain	sky, weather, fire	core	inherit	ruv	ruv	
+0315	snow	sky, weather, fire	core	inherit	ëzen	ëzen	
+0316	ice	sky, weather, fire	core	inherit	haẓën	azhën	
+0317	frost	sky, weather, fire	core	inherit	xol	hol	
+0318	hail	sky, weather, fire	core	loan 17.1	tolit	tolit	17.1 digi (< *dige)
+0319	fog, mist	sky, weather, fire	core	inherit	lëẓir	lëzhir	
+0320	dew	sky, weather, fire	core	inherit	tul	tul	
+0321	wind	sky, weather, fire	core	inherit	huf	uf	
+0322	storm	sky, weather, fire	core	loan Family 43 (signers, named by the look of the sign)	zerer	zerer	
+0323	thunder	sky, weather, fire	core	inherit	nërar	nërar	
+0324	lightning	sky, weather, fire	core	inherit	lav	lav	
+0325	rainbow	sky, weather, fire	core	inherit	fam	fam	
+0326	fire	sky, weather, fire	core	inherit	ṣuẓ	shuzh	
+0327	flame	sky, weather, fire	core	inherit	hus	us	
+0328	smoke	sky, weather, fire	core	inherit	hamuv	amuv	
+0329	ash	sky, weather, fire	core	inherit	foden	foden	
+0330	ember	sky, weather, fire	core	inherit	guv	guv	
+0331	light	sky, weather, fire	core	inherit	fil	fil	
+0332	dark	sky, weather, fire	core	coin	fëlor	fëlor	
+0333	shadow	sky, weather, fire	core	inherit	ṣal	shal	
+0334	heat	sky, weather, fire	core	drift	ziven	ziven	
+0335	cold	sky, weather, fire	core	inherit	fazus	fazus	
+0336	an eclipse	sky, weather, fire	core	inherit	tef	tef	
+0337	the two moons full together	sky, weather, fire	core	coin	ṣum	shum	
+0338	day	time	core	inherit	ṣaruk	sharuk	
+0339	night	time	core	inherit	ragëv	ragëv	
+0340	dawn	time	core	coin	xuhëf	huëf	
+0341	noon	time	core	inherit	gelor	gelor	
+0342	dusk	time	core	loan 8.1	nat	nat	8.1 al (< *ʔə³li¹)
+0343	yesterday	time	core	inherit	bom	bom	
+0344	today	time	core	inherit	ges	ges	
+0345	tomorrow	time	core	inherit	vanud	vanud	
+0346	week of the market or the rite	time	core	coin			
+0347	month (great moon)	time	core	inherit	gulë	gulë	
+0348	round of the small moon	time	core	inherit	xëgan	hëgan	
+0349	year	time	core	inherit	velun	velun	
+0350	season	time	core	inherit	tibul	tibul	
+0351	dry season	time	core	coin	baxon	bahon	
+0352	wet season	time	core	inherit	xabon	habon	
+0353	winter	time	core	inherit	dakës	dakës	
+0354	spring	time	core	inherit	toẓu	tozhu	
+0355	summer	time	core	coin	xoliẓ	holizh	
+0356	autumn	time	core	loan 17.1	nalut	nalut	17.1 rasu (< *rasu)
+0357	age, era	time	core	inherit	vodëv	vodëv	
+0358	big	qualities	core	inherit	xënol	hënol	
+0359	small	qualities	core	inherit	hek	ek	
+0360	long	qualities	core	inherit	onov	onov	
+0361	short	qualities	core	inherit	talob	talob	
+0362	tall	qualities	core	inherit	denol	denol	
+0363	wide	qualities	core	drift	lilek	lilek	
+0364	narrow	qualities	core	inherit	ragoṣ	ragosh	
+0365	thick	qualities	core	inherit	tëzom	tëzom	
+0366	thin	qualities	core	inherit	dalul	dalul	
+0367	deep	qualities	core	inherit	turat	turat	
+0368	shallow	qualities	core	inherit	vedep	vedep	
+0369	full	qualities	core	inherit	fen	fen	
+0370	empty	qualities	core	inherit	xom	hom	
+0371	heavy	qualities	core	inherit	falun	falun	
+0372	light in weight	qualities	core	loan Family 43 (signers, named by the look of the sign)	hul	ul	
+0373	hard	qualities	core	inherit	ghin	ghin	
+0374	soft	qualities	core	inherit	hozëv	ozëv	
+0375	rough	qualities	core	drift	rogu	rogu	
+0376	smooth	qualities	core	inherit	nëzil	nëzil	
+0377	sharp	qualities	core	coin	veẓ	vezh	
+0378	blunt	qualities	core	inherit	ṣilur	shilur	
+0379	wet	qualities	core	inherit	xab	hab	
+0380	dry	qualities	core	inherit	ṣëlig	shëlig	
+0381	hot	qualities	core	inherit	oẓon	ozhon	
+0382	cold to the touch	qualities	core	inherit	dehen	deen	
+0383	warm	qualities	core	inherit	fon	fon	
+0384	cool	qualities	core	inherit	lof	lof	
+0385	new	qualities	core	inherit	zalël	zalël	
+0386	old (of things)	qualities	core	inherit	raluf	raluf	
+0387	young	qualities	core	inherit	ghoraẓ	ghorazh	
+0388	good	qualities	core	inherit	lur	lur	
+0389	bad	qualities	core	inherit	kudev	kudev	
+0390	true	qualities	core	inherit	sef	sef	
+0391	false	qualities	core	inherit	xer	her	
+0392	strong	qualities	core	inherit	xen	hen	
+0393	weak	qualities	core	inherit	tel	tel	
+0394	fast	qualities	core	inherit	vohën	voën	
+0395	slow	qualities	core	inherit	dëzon	dëzon	
+0396	clean	qualities	core	coin	davuk	davuk	
+0397	dirty	qualities	core	inherit	ned	ned	
+0398	beautiful	qualities	core	inherit	dik	dik	
+0399	ugly	qualities	core	inherit	zir	zir	
+0400	straight	qualities	core	inherit	rin	rin	
+0401	crooked	qualities	core	inherit	top	top	
+0402	round	qualities	core	inherit	fogat	fogat	
+0403	flat	qualities	core	inherit	zamok	zamok	
+0404	ripe	qualities	core	inherit	ghaf	ghaf	
+0405	rotten	qualities	core	inherit	kuẓen	kuzhen	
+0406	raw	qualities	core	inherit	bizak	bizak	
+0407	sweet	qualities	core	inherit	fuhet	fuet	
+0408	salty	qualities	core	coin	obos	obos	
+0409	bitter	qualities	core	inherit	bok	bok	
+0410	sour	qualities	core	inherit	denim	denim	
+0411	loud	qualities	core	inherit	den	den	
+0412	silent	qualities	core	inherit	huvë	uvë	
+0413	wild	qualities	core	inherit	gheb	gheb	
+0414	tame	qualities	core	inherit	huv	uv	
+0415	rich	qualities	core	drift	ger	ger	
+0416	poor	qualities	core	inherit	kem	kem	
+0417	brave	qualities	core	drift	rolan	rolan	
+0418	wise	qualities	core	inherit	zen	zen	
+0419	foolish	qualities	core	inherit	ganub	ganub	
+0420	kind	qualities	core	inherit	deler	deler	
+0421	cruel	qualities	core	inherit	subaf	subaf	
+0422	holy, set apart	qualities	core	inherit	kined	kined	
+0423	alone	qualities	core	inherit	kel	kel	
+0424	hollow	qualities	core	coin	xabol	habol	
+0425	steep	qualities	core	inherit	vuf	vuf	
+0426	shining	qualities	core	inherit	fov	fov	
+0427	broken	qualities	core	inherit	nor	nor	
+0428	left	qualities	core	inherit	dokaṣ	dokash	
+0429	right	qualities	core	inherit	ṣuman	shuman	
+0430	white	colours	core	inherit	tub	tub	
+0431	black	colours	core	inherit	gokëz	gokëz	
+0432	red	colours	core	inherit	tol	tol	
+0433	green	colours	core	coin	xut	hut	
+0434	yellow	colours	core	coin	zozaz	zozaz	
+0435	blue	colours	core	inherit	lazul	lazul	
+0436	brown	colours	core	inherit	xelez	helez	
+0437	grey	colours	core	inherit	hilub	ilub	
+0438	violet	colours	core	inherit	gorat	gorat	
+0439	spotted	colours	core	inherit	ghem	ghem	
+0440	striped	colours	core	inherit	vuxat	vuhat	
+0441	up, above	directions and places	core	inherit	dor	dor	
+0442	down, below	directions and places	core	inherit	tëdaẓ	tëdazh	
+0443	inside	directions and places	core	drift	velor	velor	
+0444	outside	directions and places	core	inherit	ghes	ghes	
+0445	front	directions and places	core	coin	kuneṣ	kunesh	
+0446	behind	directions and places	core	inherit	ëlel	ëlel	
+0447	near	directions and places	core	inherit	kun	kun	
+0448	far	directions and places	core	inherit	ṣeg	sheg	
+0449	middle	directions and places	core	coin	nav	nav	
+0450	edge	directions and places	core	coin	ranok	ranok	
+0451	side	directions and places	core	inherit	rer	rer	
+0452	end, tip	directions and places	core	inherit	hut	ut	
+0453	bottom, base	directions and places	core	inherit	hëzop	ëzop	
+0454	top, summit	directions and places	core	inherit	kakun	kakun	
+0455	between	directions and places	core	inherit	xësam	hësam	
+0456	around	directions and places	core	inherit	revof	revof	
+0457	sunrise side (east)	directions and places	core	inherit	tun	tun	
+0458	sunset side (west)	directions and places	core	inherit	xorak	horak	
+0459	north	directions and places	core	drift	gelem	gelem	
+0460	south	directions and places	core	inherit	ruzam	ruzam	
+0461	upstream	directions and places	core	inherit	xaṣ	hash	
+0462	downstream	directions and places	core	inherit	xakëb	hakëb	
+0463	inland	directions and places	core	inherit	kubat	kubat	
+0464	seaward	directions and places	core	inherit	ṣëxad	shëhad	
+0465	this side	directions and places	core	inherit	tëbik	tëbik	
+0466	the far side	directions and places	core	drift	arul	arul	
+0467	the frame the language itself uses (wind, slope, bank)	directions and places	core	inherit	tarol	tarol	
+0468	water	water on the land	land	inherit	xev	hev	
+0469	river	water on the land	land	inherit	gëlon	gëlon	
+0470	great river	water on the land	land	inherit	tabur	tabur	
+0471	stream, brook	water on the land	land	drift	zul	zul	
+0472	spring, source	water on the land	land	inherit	xug	hug	
+0473	seasonal stream, dry bed	water on the land	land	inherit	holu	olu	
+0474	headwaters	water on the land	land	inherit	vumë	vumë	
+0475	tributary	water on the land	land	inherit	ṣobiv	shobiv	
+0476	confluence	water on the land	land	inherit	ṣëgob	shëgob	
+0477	river fork	water on the land	land	inherit	gabut	gabut	
+0478	river mouth	water on the land	land	inherit	hilar	ilar	
+0479	delta	water on the land	land	drift	garuẓ	garuzh	
+0480	estuary	water on the land	land	coin	nof	nof	
+0481	meander, bend	water on the land	land	inherit	voṣ	vosh	
+0482	oxbow	water on the land	land	drift	keli	keli	
+0483	ford	water on the land	land	inherit	olen	olen	
+0484	rapids	water on the land	land	coin	ghir	ghir	
+0485	waterfall	water on the land	land	inherit	ver	ver	
+0486	gorge	water on the land	land	inherit	ghok	ghok	
+0487	river island	water on the land	land	inherit	zazul	zazul	
+0488	sandbar	water on the land	land	inherit	fuẓ	fuzh	
+0489	bank (of a river)	water on the land	land	inherit	dur	dur	
+0490	floodplain	water on the land	land	inherit	von	von	
+0491	flood	water on the land	land	inherit	tazu	tazu	
+0492	canal	water on the land	land	loan 8.1			8.1 (coin a form in its sounds)
+0493	ditch	water on the land	land	inherit	xal	hal	
+0494	dam, weir	water on the land	land	coin	verel	verel	
+0495	pool	water on the land	land	inherit	rësob	rësob	
+0496	pond	water on the land	land	coin	rarol	rarol	
+0497	lake	water on the land	land	inherit	zup	zup	
+0498	lake with no outlet	water on the land	land	inherit	fukas	fukas	
+0499	lagoon	water on the land	land	inherit	zazët	zazët	
+0500	marsh	water on the land	land	drift	ṣavuẓ	shavuzh	
+0501	reed swamp	water on the land	land	inherit	ṣamup	shamup	
+0502	bog	water on the land	land	coin	hulë	ulë	
+0503	well	water on the land	land	inherit	bilaf	bilaf	
+0504	hot spring	water on the land	land	inherit	sol	sol	
+0505	still water, slack	water on the land	land	coin	orot	orot	
+0506	whirlpool	water on the land	land	inherit	bus	bus	
+0507	wide water crossing, ferry place	water on the land	land	inherit	kulë	kulë	
+0508	earth, ground	high ground	land	inherit	hubes	ubes	
+0509	land, country	high ground	land	inherit	oken	oken	
+0510	mountain	high ground	land	inherit	ëkem	ëkem	
+0511	mountain range	high ground	land	inherit	daxom	dahom	
+0512	peak	high ground	land	inherit	rëv	rëv	
+0513	ridge	high ground	land	inherit	këẓog	këzhog	
+0514	saddle, pass	high ground	land	inherit	tëlil	tëlil	
+0515	spur	high ground	land	inherit	fohu	fou	
+0516	slope	high ground	land	inherit	kebit	kebit	
+0517	foot of a mountain	high ground	land	inherit	husar	usar	
+0518	hill	high ground	land	inherit	faṣ	fash	
+0519	low round hill	high ground	land	inherit	vof	vof	
+0520	lone hill	high ground	land	inherit	tahif	taif	
+0521	plateau, tableland	high ground	land	inherit	gëẓ	gëzh	
+0522	cliff	high ground	land	coin	vuxë	vuhë	
+0523	ledge, terrace	high ground	land	inherit	ror	ror	
+0524	valley	high ground	land	inherit	taruẓ	taruzh	
+0525	side valley	high ground	land	inherit	forit	forit	
+0526	hollow, basin	high ground	land	inherit	fëdiẓ	fëdizh	
+0527	cave	high ground	land	inherit	kesim	kesim	
+0528	overhang	high ground	land	inherit	tud	tud	
+0529	sinkhole	high ground	land	inherit	ṣëhim	shëim	
+0530	ravine	high ground	land	coin	ghadur	ghadur	
+0531	boulder	high ground	land	inherit	fuv	fuv	
+0532	stone	high ground	land	inherit	kot	kot	
+0533	gravel	high ground	land	coin	loral	loral	
+0534	scree	high ground	land	coin	raxëb	rahëb	
+0535	landslide	high ground	land	inherit	ṣamut	shamut	
+0536	sunny side	high ground	land	inherit	zezul	zezul	
+0537	shaded side	high ground	land	inherit	foril	foril	
+0538	crater	high ground	land	inherit	tazok	tazok	
+0539	earthquake	high ground	land	inherit	rëẓak	rëzhak	
+0540	plain	open ground	land	inherit	zazuv	zazuv	
+0541	meadow	open ground	land	inherit	nevi	nevi	
+0542	pasture	open ground	land	inherit	vëlak	vëlak	
+0543	steppe	open ground	land	inherit	laluṣ	lalush	
+0544	heath	open ground	land	inherit	ghezer	ghezer	
+0545	waste ground	open ground	land	drift	tek	tek	
+0546	clearing	open ground	land	inherit	kërod	kërod	
+0547	burnt ground	open ground	land	inherit	ful	ful	
+0548	forest	open ground	land	inherit	ṣevel	shevel	
+0549	grove	open ground	land	inherit	gap	gap	
+0550	dense wood, thicket	open ground	land	inherit	koren	koren	
+0551	edge of the forest	open ground	land	inherit	felef	felef	
+0552	lone tree	open ground	land	loan 13.1	ṣuham	shuam	13.1 tsolokh (< *tsøløk)
+0553	mud	open ground	land	inherit	abuẓ	abuzh	
+0554	clay	open ground	land	inherit	ṣegi	shegi	
+0555	sand	open ground	land	inherit	zaz	zaz	
+0556	silt	open ground	land	inherit	fëbom	fëbom	
+0557	black soil	open ground	land	inherit	nëg	nëg	
+0558	red soil	open ground	land	inherit	tëbof	tëbof	
+0559	chalk, pale rock	open ground	land	inherit	lul	lul	
+0560	salt pan	open ground	land	inherit	seri	seri	
+0561	dust	open ground	land	inherit	fuṣ	fush	
+0562	field	open ground	land	coin	tilef	tilef	
+0563	fallow	open ground	land	inherit	ruk	ruk	
+0564	terrace field	open ground	land	inherit	hemop	emop	
+0565	orchard	open ground	land	coin	xëkig	hëkig	
+0566	garden	open ground	land	inherit	rif	rif	
+0567	hedge, boundary strip	open ground	land	inherit	sul	sul	
+0568	sea	coast and sea	land	inherit	fëlom	fëlom	
+0569	open sea	coast and sea	land	inherit	davur	davur	
+0570	coast, shore	coast and sea	land	coin	dub	dub	
+0571	beach	coast and sea	land	coin	holet	olet	
+0572	cape	coast and sea	land	inherit	todiẓ	todizh	
+0573	peninsula	coast and sea	land	loan 8.1	xehen	heen	8.1 néɣe (< *ŋe²ge¹)
+0574	bay	coast and sea	land	inherit	zeren	zeren	
+0575	gulf	coast and sea	land	inherit	num	num	
+0576	strait	coast and sea	land	coin	zes	zes	
+0577	island	coast and sea	land	inherit	lulë	lulë	
+0578	islet	coast and sea	land	coin	zorir	zorir	
+0579	chain of islands	coast and sea	land	coin	xexi	hehi	
+0580	reef	coast and sea	land	drift	kozir	kozir	
+0581	sea cliff	coast and sea	land	coin	zel	zel	
+0582	sea cave	coast and sea	land	inherit	ahuv	auv	
+0583	tidal flat	coast and sea	land	drift	zol	zol	
+0584	salt marsh	coast and sea	land	coin	tur	tur	
+0585	harbour	coast and sea	land	coin			
+0586	anchorage	coast and sea	land	inherit	garuz	garuz	
+0587	current	coast and sea	land	inherit	zuv	zuv	
+0588	tide	coast and sea	land	inherit	dozal	dozal	
+0589	the double spring tide	coast and sea	land	drift	azun	azun	
+0590	ebb	coast and sea	land	inherit	xaruk	haruk	
+0591	wave	coast and sea	land	coin	haẓ	azh	
+0592	surf	coast and sea	land	inherit	ṣab	shab	
+0593	foam	coast and sea	land	inherit	dig	dig	
+0594	shoal	coast and sea	land	coin	burë	burë	
+0595	the drop to deep water	coast and sea	land	inherit	ṣuv	shuv	
+0596	dune	dry lands	land	loan 8.1	lisan	lisan	8.1 vewé (< *ve¹we³)
+0597	dune sea	dry lands	land	loan 17.1	gurat	gurat	17.1 hãsi (< *hãsi)
+0598	stony desert	dry lands	land	drift	hol	ol	
+0599	dry wash	dry lands	land	coin	dolu	dolu	
+0600	oasis	dry lands	land	coin			
+0601	mirage	dry lands	land	inherit	hëron	ëron	
+0602	dust storm	dry lands	land	drift	rot	rot	
+0603	salt lake	dry lands	land	drift	duxat	duhat	
+0604	date or desert palm	dry lands	land	inherit	viẓeg	vizheg	
+0605	thornbush	dry lands	land	inherit	ṣarëẓ	sharëzh	
+0606	caravan track	dry lands	land	inherit	zub	zub	
+0607	well shaft	dry lands	land	inherit	vadu	vadu	
+0608	underground channel	dry lands	land	loan 8.1			8.1 (coin a form in its sounds)
+0609	a rain that never reaches the ground	dry lands	land	inherit	dut	dut	
+0646	homestead	settled land	land	inherit	dezi	dezi	
+0647	hamlet	settled land	land	inherit	vëzal	vëzal	
+0648	village	settled land	land	inherit	danël	danël	
+0649	market town	settled land	land	coin			
+0650	town	settled land	land	drift	kodir	kodir	
+0651	city	settled land	land	loan 8.1			8.1 (coin a form in its sounds)
+0652	capital, seat	settled land	land	coin			
+0653	quarter of a town	settled land	land	inherit	gor	gor	
+0654	street	settled land	land	inherit	doman	doman	
+0655	square	settled land	land	inherit	xas	has	
+0656	road	settled land	land	inherit	dëgor	dëgor	
+0657	path	settled land	land	coin	hëxif	ëhif	
+0658	crossroads	settled land	land	inherit	berov	berov	
+0659	bridge	settled land	land	coin	oheẓ	oezh	
+0660	gate	settled land	land	inherit	xeẓ	hezh	
+0661	wall	settled land	land	inherit	dagiv	dagiv	
+0662	tower	settled land	land	inherit	zem	zem	
+0663	fort	settled land	land	inherit	ëmer	ëmer	
+0664	camp	settled land	land	coin	tan	tan	
+0665	way station, inn	settled land	land	coin			
+0666	mill	settled land	land	inherit	gëdor	gëdor	
+0667	kiln	settled land	land	inherit	det	det	
+0668	mine	settled land	land	coin	tovëẓ	tovëzh	
+0669	quarry	settled land	land	inherit	ṣabuẓ	shabuzh	
+0670	salt works	settled land	land	coin	gagu	gagu	
+0671	granary	settled land	land	inherit	ovod	ovod	
+0672	landing	settled land	land	inherit	tizav	tizav	
+0673	border	settled land	land	inherit	her	er	
+0674	border stone	settled land	land	coin	kudë	kudë	
+0675	ruin	settled land	land	inherit	oben	oben	
+0676	mound over a ruin	settled land	land	coin	kakut	kakut	
+0677	grave	settled land	land	inherit	buṣ	bush	
+0678	graveyard	settled land	land	coin	zëzam	zëzam	
+0679	shrine	settled land	land	coin	habëf	abëf	
+0680	temple	settled land	land	coin			
+0681	watch hill	settled land	land	inherit	hëlas	ëlas	
+0682	abandoned village	settled land	land	inherit	vëvip	vëvip	
+0683	new settlement	settled land	land	drift	karu	karu	
+0684	land held by a lord	settled land	land	coin	zënif	zënif	
+0685	common land	settled land	land	inherit	golaf	golaf	
+0686	place of	words that finish a place name	land	drift			
+0687	people of	words that finish a place name	land	coin			
+0688	land of	words that finish a place name	land	drift			
+0689	upper	words that finish a place name	land	drift			
+0690	lower	words that finish a place name	land	coin			
+0691	great (in names)	words that finish a place name	land	coin			
+0692	little (in names)	words that finish a place name	land	coin			
+0693	old (in names)	words that finish a place name	land	drift			
+0694	new (in names)	words that finish a place name	land	drift			
+0695	double	words that finish a place name	land	coin			
+0696	seven (or the lucky number)	words that finish a place name	land	coin			
+0697	high (in names)	words that finish a place name	land	drift			
+0698	long (in names)	words that finish a place name	land	loan 20.1			20.1 (coin a form in its sounds)
+0699	beyond	words that finish a place name	land	drift			
+0700	between two	words that finish a place name	land	drift			
+0701	mouth of	words that finish a place name	land	coin			
+0702	head of	words that finish a place name	land	coin			
+0703	foot of	words that finish a place name	land	drift			
+0704	the one that has, abounding in	words that finish a place name	land	drift			
+0705	tree	plants	everyday	inherit	olon	olon	
+0706	leaf	plants	everyday	inherit	nes	nes	
+0707	root	plants	everyday	inherit	xezi	hezi	
+0708	bark	plants	everyday	inherit	galub	galub	
+0709	branch	plants	everyday	inherit	ṣebol	shebol	
+0711	flower	plants	everyday	inherit	bim	bim	
+0712	fruit	plants	everyday	inherit	veg	veg	
+0713	seed	plants	everyday	inherit	tavub	tavub	
+0714	berry	plants	everyday	inherit	fiẓ	fizh	
+0715	nut	plants	everyday	inherit	hog	og	
+0716	thorn	plants	everyday	coin	dumam	dumam	
+0717	grass	plants	everyday	inherit	buv	buv	
+0718	reed	plants	everyday	inherit	ralud	ralud	
+0719	moss	plants	everyday	coin	vik	vik	
+0720	mushroom	plants	everyday	inherit	guz	guz	
+0721	vine	plants	everyday	inherit	bap	bap	
+0722	herb	plants	everyday	inherit	hamuz	amuz	
+0723	wood	plants	everyday	inherit	dov	dov	
+0724	resin	plants	everyday	loan 8.1	xëdon	hëdon	8.1 kaɣá (< *ka¹ga³)
+0725	sap	plants	everyday	inherit	bozar	bozar	
+0726	straw	plants	everyday	inherit	zalu	zalu	
+0727	the main timber tree here	plants	everyday	drift			
+0728	the tree that marks water here	plants	everyday	coin			
+0729	the tree of the high ground here	plants	everyday	coin			
+0730	the holy or feared tree here	plants	everyday	coin			
+0731	the commonest weed here	plants	everyday	drift			
+0732	a healing plant here	plants	everyday	drift			
+0733	a poison plant here	plants	everyday	coin			
+0734	a dye plant here	plants	everyday	coin			
+0735	animal	wild animals	everyday	inherit	këkoṣ	këkosh	
+0736	bird	wild animals	everyday	inherit	ṣov	shov	
+0737	fish	wild animals	everyday	inherit	xar	har	
+0738	snake	wild animals	everyday	inherit	goxiz	gohiz	
+0739	louse	wild animals	everyday	inherit	sulan	sulan	
+0740	fly (insect)	wild animals	everyday	loan 17.1	buẓ	buzh	17.1 hirah (< *hirah)
+0741	mosquito	wild animals	everyday	coin	xuṣ	hush	
+0742	ant	wild animals	everyday	loan 20.1	ṣol	shol	20.1 momu (< *momu)
+0743	bee	wild animals	everyday	inherit	fud	fud	
+0744	spider	wild animals	everyday	inherit	ṣabor	shabor	
+0745	worm	wild animals	everyday	inherit	nomëṣ	nomësh	
+0746	butterfly or moth	wild animals	everyday	inherit	nazuk	nazuk	
+0747	frog	wild animals	everyday	inherit	ovov	ovov	
+0750	mouse, rat	wild animals	everyday	inherit	volat	volat	
+0751	bat	wild animals	everyday	coin	ṣob	shob	
+0752	hare	wild animals	everyday	inherit	xëxov	hëhov	
+0753	deer	wild animals	everyday	loan 13.1	gazos	gazos	13.1 tsoson (< *tsøsøn)
+0754	wild pig	wild animals	everyday	inherit	zëvir	zëvir	
+0755	wolf or wild dog	wild animals	everyday	inherit	dizuv	dizuv	
+0756	bear	wild animals	everyday	coin	gin	gin	
+0757	the great cat here	wild animals	everyday	coin			
+0758	fox	wild animals	everyday	inherit	koẓëv	kozhëv	
+0759	monkey	wild animals	everyday	inherit	dazuv	dazuv	
+0760	seal	wild animals	everyday	inherit	fid	fid	
+0761	whale	wild animals	everyday	coin	duṣ	dush	
+0762	eagle	wild animals	everyday	coin	gëlof	gëlof	
+0763	crow	wild animals	everyday	inherit	kezi	kezi	
+0764	owl	wild animals	everyday	inherit	koxëb	kohëb	
+0765	dove	wild animals	everyday	drift	rop	rop	
+0766	waterbird	wild animals	everyday	inherit	las	las	
+0767	crane	wild animals	everyday	inherit	dëviv	dëviv	
+0768	crab	wild animals	everyday	inherit	fut	fut	
+0769	shellfish	wild animals	everyday	inherit	doru	doru	
+0770	eel	wild animals	everyday	inherit	vëzos	vëzos	
+0771	the large grazer here	wild animals	everyday	drift			
+0772	the beast people fear here	wild animals	everyday	coin			
+0773	the bird that marks a season here	wild animals	everyday	loan Family 43 (signers, named by the look of the sign)			
+0774	dog	farm animals	everyday	inherit	hurën	urën	
+0775	cattle	farm animals	everyday	drift	duxaf	duhaf	
+0776	ox	farm animals	everyday	drift	vehif	veif	
+0777	cow	farm animals	everyday	inherit	gëzam	gëzam	
+0778	calf	farm animals	everyday	drift	ghus	ghus	
+0779	sheep	farm animals	everyday	inherit	xoṣ	hosh	
+0780	goat	farm animals	everyday	inherit	debot	debot	
+0781	pig	farm animals	everyday	inherit	gozag	gozag	
+0782	fowl	farm animals	everyday	coin	hubev	ubev	
+0783	horse	farm animals	everyday	coin			
+0784	donkey	farm animals	everyday	coin			
+0785	camel or other pack beast	farm animals	everyday	coin			
+0786	milk	farm animals	everyday	inherit	ruzh	ruzh	
+0788	herd	farm animals	everyday	inherit	tumar	tumar	
+0789	flock	farm animals	everyday	coin	fur	fur	
+0790	herder	farm animals	everyday	inherit	zolin	zolin	
+0791	bridle	farm animals	everyday	coin			
+0792	yoke	farm animals	everyday	inherit	ṣalim	shalim	
+0794	wheel	farm animals	everyday	inherit	dëron	dëron	
+0795	ride	farm animals	everyday	coin	gholak	gholak	
+0796	graze	farm animals	everyday	coin	oser	oser	
+0797	slaughter	farm animals	everyday	inherit	son	son	
+0798	grain	crops and food	everyday	inherit	har	ar	
+0799	the main crop here	crops and food	everyday	drift			
+0802	bean	crops and food	everyday	inherit	xun	hun	
+0804	root crop	crops and food	everyday	inherit	gëxod	gëhod	
+0805	gourd	crops and food	everyday	inherit	nëmaz	nëmaz	
+0806	fruit tree	crops and food	everyday	inherit	hinan	inan	
+0807	oil	crops and food	everyday	coin	vaf	vaf	
+0808	oil tree	crops and food	everyday	inherit	leẓem	lezhem	
+0809	flour	crops and food	everyday	inherit	tup	tup	
+0810	bread or the staple dish	crops and food	everyday	inherit	xëbot	hëbot	
+0811	porridge	crops and food	everyday	coin	ṣarub	sharub	
+0812	soup	crops and food	everyday	inherit	lazun	lazun	
+0813	meat	crops and food	everyday	coin	gasëg	gasëg	
+0814	salt	crops and food	everyday	inherit	ṣoẓ	shozh	
+0815	honey	crops and food	everyday	inherit	varun	varun	
+0816	cheese or curd	crops and food	everyday	coin	zësab	zësab	
+0817	beer	crops and food	everyday	inherit	talis	talis	
+0818	wine or fruit drink	crops and food	everyday	loan 8.1			8.1 (coin a form in its sounds)
+0820	tea or steeped leaf	crops and food	everyday	loan 8.1			8.1 (coin a form in its sounds)
+0821	spice	crops and food	everyday	coin			
+0822	pepper	crops and food	everyday	loan 8.1			8.1 (coin a form in its sounds)
+0823	sugar	crops and food	everyday	loan 8.1			8.1 (coin a form in its sounds)
+0824	smoke leaf	crops and food	everyday	coin			
+0826	meal	crops and food	everyday	inherit	gurë	gurë	
+0827	feast	crops and food	everyday	inherit	faf	faf	
+0828	famine	crops and food	everyday	drift	garon	garon	
+0829	sow	farm work	everyday	inherit	kilam-	kilam-	
+0830	reap	farm work	everyday	inherit	ëgor-	ëgor-	
+0831	plough (noun)	farm work	everyday	inherit	hor-	or-	
+0832	plough (verb)	farm work	everyday	inherit	ṣan-	shan-	
+0833	hoe	farm work	everyday	inherit	fin-	fin-	
+0834	sickle	farm work	everyday	inherit	ṣor-	shor-	
+0835	thresh	farm work	everyday	inherit	iheẓ-	iezh-	
+0836	winnow	farm work	everyday	inherit	fok-	fok-	
+0837	harvest	farm work	everyday	inherit	ṣul-	shul-	
+0838	dung the field	farm work	everyday	inherit	res-	res-	
+0839	graft	farm work	everyday	inherit	bev-	bev-	
+0840	prune	farm work	everyday	inherit	tabug-	tabug-	
+0841	water the fields	farm work	everyday	inherit	tës-	tës-	
+0842	plant out	farm work	everyday	inherit	ter-	ter-	
+0843	store	farm work	everyday	inherit	sor-	sor-	
+0844	millstone	farm work	everyday	inherit	kizam-	kizam-	
+0845	sack	farm work	everyday	inherit	irek-	irek-	
+0846	furrow	farm work	everyday	inherit	lëv-	lëv-	
+0847	scarecrow, field guard	farm work	everyday	inherit	kir-	kir-	
+0848	house	house and things	everyday	inherit	ravët	ravët	
+0849	door	house and things	everyday	coin	hirat	irat	
+0850	window	house and things	everyday	coin			
+0851	roof	house and things	everyday	inherit	oron	oron	
+0852	wall of a house	house and things	everyday	coin	soxil	sohil	
+0853	floor	house and things	everyday	inherit	gimun	gimun	
+0854	hearth	house and things	everyday	inherit	tozu	tozu	
+0855	room	house and things	everyday	inherit	xuraẓ	hurazh	
+0856	bed	house and things	everyday	inherit	ṣud	shud	
+0857	mat	house and things	everyday	coin	dul	dul	
+0858	lamp	house and things	everyday	inherit	ghul	ghul	
+0859	pot	house and things	everyday	inherit	ghel	ghel	
+0860	bowl	house and things	everyday	inherit	zam	zam	
+0861	basket	house and things	everyday	coin	zires	zires	
+0862	jar	house and things	everyday	loan 17.1	famuf	famuf	17.1 xari (< *xari)
+0863	box, chest	house and things	everyday	inherit	debug	debug	
+0864	knife	house and things	everyday	inherit	zavon	zavon	
+0865	axe	house and things	everyday	inherit	torin	torin	
+0866	hammer	house and things	everyday	inherit	vëk	vëk	
+0868	thread	house and things	everyday	coin	ghahor	ghaor	
+0869	rope	house and things	everyday	inherit	vuṣ	vush	
+0870	net	house and things	everyday	coin	tërol	tërol	
+0871	stick	house and things	everyday	inherit	xëbab	hëbab	
+0872	ladder	house and things	everyday	inherit	gonas	gonas	
+0873	broom	house and things	everyday	drift	gov	gov	
+0876	lock	house and things	everyday	coin			
+0877	bell	house and things	everyday	coin			
+0879	candle	house and things	everyday	coin			
+0880	paper	house and things	everyday	coin			
+0881	glass	house and things	everyday	loan 17.1			17.1 (coin a form in its sounds)
+0882	table	house and things	everyday	coin			
+0883	chair	house and things	everyday	coin			
+0884	blanket	house and things	everyday	drift	ṣog	shog	
+0885	cradle	house and things	everyday	coin	kas	kas	
+0886	toy	house and things	everyday	coin	fuxëb	fuhëb	
+0887	cloth	clothing	everyday	coin	tarom	tarom	
+0888	garment	clothing	everyday	coin	kez	kez	
+0889	shirt or upper wrap	clothing	everyday	drift	osov	osov	
+0890	lower garment	clothing	everyday	drift	xobek	hobek	
+0891	coat, cloak	clothing	everyday	inherit	amub	amub	
+0892	belt	clothing	everyday	coin	dirab	dirab	
+0893	shoe	clothing	everyday	coin	gës	gës	
+0895	ring	clothing	everyday	inherit	razuk	razuk	
+0896	bead	clothing	everyday	loan 17.1	get	get	17.1 laduk (< *laduk)
+0897	veil	clothing	everyday	drift	gazol	gazol	
+0898	silk	clothing	everyday	loan 8.1			8.1 (coin a form in its sounds)
+0899	cotton	clothing	everyday	coin			
+0901	leather	clothing	everyday	coin	heles	eles	
+0902	fur	clothing	everyday	coin	lëlar	lëlar	
+0903	dye	clothing	everyday	inherit	forak	forak	
+0905	naked	clothing	everyday	inherit	ghal	ghal	
+0907	comb	clothing	everyday	inherit	bem	bem	
+0908	smith	craft, metal, trade	everyday	inherit	xosu	hosu	
+0909	potter	craft, metal, trade	everyday	drift	hiẓ	izh	
+0910	weaver	craft, metal, trade	everyday	inherit	nod	nod	
+0911	carpenter	craft, metal, trade	everyday	drift	linep	linep	
+0912	iron	craft, metal, trade	everyday	coin	nëxom	nëhom	
+0913	copper	craft, metal, trade	everyday	coin	roran	roran	
+0914	gold	craft, metal, trade	everyday	coin	rakuv	rakuv	
+0915	silver	craft, metal, trade	everyday	drift	azul	azul	
+0916	tin	craft, metal, trade	everyday	coin			
+0917	lead (metal)	craft, metal, trade	everyday	coin			
+0918	steel	craft, metal, trade	everyday	coin			
+0919	coal	craft, metal, trade	everyday	coin	holil	olil	
+0920	tool	craft, metal, trade	everyday	inherit	hëmos	ëmos	
+0921	saw	craft, metal, trade	everyday	coin	hëzir	ëzir	
+0922	nail	craft, metal, trade	everyday	coin	tazom	tazom	
+0923	forge	craft, metal, trade	everyday	loan 17.1	gigel	gigel	17.1 niaŋ (< *ni'aŋ)
+0924	bellows	craft, metal, trade	everyday	coin	ghorëm	ghorëm	
+0925	wheel for pots	craft, metal, trade	everyday	inherit	dun	dun	
+0926	trade	craft, metal, trade	everyday	loan 8.1	gamuẓ	gamuzh	8.1 niŋ (< *ŋi³ŋi³)
+0927	buy	craft, metal, trade	everyday	inherit	seb-	seb-	
+0928	sell	craft, metal, trade	everyday	drift	oges	oges	
+0929	price	craft, metal, trade	everyday	coin	xagol	hagol	
+0930	money, coin	craft, metal, trade	everyday	loan 20.1			20.1 (coin a form in its sounds)
+0931	debt	craft, metal, trade	everyday	inherit	dëgop	dëgop	
+0932	pay	craft, metal, trade	everyday	coin	fëvid	fëvid	
+0933	market	craft, metal, trade	everyday	coin	hezi	ezi	
+0934	merchant	craft, metal, trade	everyday	coin			
+0935	goods	craft, metal, trade	everyday	loan 17.1	rof	rof	17.1 raya (< *raya)
+0936	weigh	craft, metal, trade	everyday	coin	kegi	kegi	
+0938	profit	craft, metal, trade	everyday	drift	rëbov	rëbov	
+0939	cheat	craft, metal, trade	everyday	inherit	zohag	zoag	
+0940	caravan	craft, metal, trade	everyday	coin			
+0942	guild	craft, metal, trade	everyday	loan 17.1			17.1 (coin a form in its sounds)
+0943	contract	craft, metal, trade	everyday	drift	varuk	varuk	
+0944	wage	craft, metal, trade	everyday	inherit	dëroẓ	dërozh	
+0945	hire	craft, metal, trade	everyday	drift	feg	feg	
+0946	boat	boats	everyday	inherit	bet	bet	
+0947	ship	boats	everyday	coin			
+0949	raft	boats	everyday	inherit	xim	him	
+0950	paddle	boats	everyday	coin	ṣalip	shalip	
+0951	sail	boats	everyday	inherit	kevur	kevur	
+0952	mast	boats	everyday	loan 38.1	vul	vul	38.1 gosi (< *gosi)
+0953	rudder	boats	everyday	loan 17.1			17.1 (coin a form in its sounds)
+0954	anchor	boats	everyday	loan 8.1			8.1 (coin a form in its sounds)
+0955	steersman	boats	everyday	inherit	xagur	hagur	
+0956	sailor	boats	everyday	inherit	dabëṣ	dabësh	
+0957	ferry	boats	everyday	loan 38.1	vim	vim	38.1 mē (< *mehe)
+0958	fisherman	boats	everyday	inherit	fahuv	fauv	
+0959	fish hook	boats	everyday	drift	biret	biret	
+0961	tar	boats	everyday	inherit	bemoz	bemoz	
+0962	hull	boats	everyday	inherit	dibus	dibus	
+0963	row	boats	everyday	coin	habu	abu	
+0964	float along	boats	everyday	inherit	xarut	harut	
+0965	sink	boats	everyday	drift	ref	ref	
+0966	wreck	boats	everyday	drift	xuẓen	huzhen	
+0967	pilot	boats	everyday	inherit	këbik	këbik	
+0968	ruler	rule and rank	society	inherit	ovep	ovep	
+0969	the ruler's title here	rule and rank	society	coin			
+0970	queen or ruler's spouse	rule and rank	society	inherit	bul	bul	
+0971	heir	rule and rank	society	coin	dukab	dukab	
+0972	lord	rule and rank	society	drift	lëbov	lëbov	
+0973	council	rule and rank	society	inherit	xezel	hezel	
+0974	assembly	rule and rank	society	inherit	kohan	koan	
+0975	elder	rule and rank	society	coin	suv	suv	
+0976	judge	rule and rank	society	drift	razun	razun	
+0977	official	rule and rank	society	loan 20.1			20.1 (coin a form in its sounds)
+0978	tax	rule and rank	society	loan 8.1			8.1 (coin a form in its sounds)
+0980	law	rule and rank	society	coin	rohëẓ	roëzh	
+0981	custom	rule and rank	society	drift	bërad	bërad	
+0982	court of law	rule and rank	society	coin	xum	hum	
+0983	witness	rule and rank	society	coin	xiẓ	hizh	
+0984	oath	rule and rank	society	coin	bin	bin	
+0985	crime	rule and rank	society	coin	begib	begib	
+0986	theft	rule and rank	society	loan Family 43 (signers, named by the look of the sign)	tum	tum	
+0987	murder	rule and rank	society	inherit	sador	sador	
+0988	punishment	rule and rank	society	loan 17.1	voraṣ	vorash	17.1 ŝeyã (< *ŝeyã)
+0989	fine	rule and rank	society	coin	olop	olop	
+0990	prison	rule and rank	society	coin			
+0991	free person	rule and rank	society	coin	limuẓ	limuzh	
+0992	bound servant, slave	rule and rank	society	drift	ruzaf	ruzaf	
+0993	citizen, member	rule and rank	society	coin	ghelon	ghelon	
+0994	realm	rule and rank	society	loan 17.1	vabut	vabut	17.1 hniŝi (< *hniŝe)
+0995	province	rule and rank	society	coin			
+0996	colony	rule and rank	society	coin			
+0997	envoy	rule and rank	society	drift	norer	norer	
+0998	treaty	rule and rank	society	inherit	zasul	zasul	
+0999	crown or badge of rule	rule and rank	society	coin	baẓik	bazhik	
+1000	seal (stamp)	rule and rank	society	coin			
+1001	flag, standard	rule and rank	society	loan 8.1	ṣënor	shënor	8.1 bása (< *gbə¹sə¹)
+1002	census	rule and rank	society	coin			
+1003	inherit	rule and rank	society	drift	tarok	tarok	
+1004	rule (verb)	rule and rank	society	loan 8.1	tuzad	tuzad	8.1 em (< *ʔe³mi¹)
+1005	obey	rule and rank	society	inherit	rezi	rezi	
+1006	rebel	rule and rank	society	inherit	ghoẓ	ghozh	
+1007	petition	rule and rank	society	coin	kobaṣ	kobash	
+1008	decree	rule and rank	society	loan 20.1			20.1 (coin a form in its sounds)
+1009	war	war	society	inherit	velel	velel	
+1010	battle	war	society	coin	bahut	baut	
+1011	army	war	society	coin			
+1012	soldier	war	society	coin	fap	fap	
+1013	warrior	war	society	loan Family 43 (signers, named by the look of the sign)	gol	gol	
+1014	guard	war	society	inherit	fërob	fërob	
+1015	captain	war	society	loan 17.1			17.1 (coin a form in its sounds)
+1016	scout	war	society	drift	naxël	nahël	
+1017	spear	war	society	inherit	horav	orav	
+1018	sword	war	society	loan Family 43 (signers, named by the look of the sign)			
+1020	arrow	war	society	loan 17.1	ṣun	shun	17.1 sĩŋga (< *sĩŋga)
+1021	shield	war	society	inherit	ṣilet	shilet	
+1022	armour	war	society	coin			
+1023	gun	war	society	loan 20.1			20.1 (coin a form in its sounds)
+1024	gunpowder	war	society	coin			
+1025	cannon	war	society	coin			
+1026	siege	war	society	drift	degiv	degiv	
+1027	raid	war	society	inherit	ṣaẓ-	shazh-	
+1028	victory	war	society	loan 17.1	tëxil	tëhil	17.1 sani (< *sani)
+1029	defeat	war	society	drift	lëgoẓ	lëgozh	
+1030	peace	war	society	loan 17.1	ṣoleb	sholeb	17.1 hnega (< *hnega)
+1032	captive	war	society	inherit	gërap	gërap	
+1033	ransom	war	society	drift	bor	bor	
+1034	plunder	war	society	inherit	favok	favok	
+1035	wound	war	society	inherit	xulë	hulë	
+1036	spy	war	society	coin	karit	karit	
+1037	write	learning and letters	society	coin			
+1038	read	learning and letters	society	coin			
+1039	letter of a script	learning and letters	society	coin			
+1040	book	learning and letters	society	coin			
+1041	scribe	learning and letters	society	coin	ner	ner	
+1042	school	learning and letters	society	loan Retachiw			
+1044	teacher	learning and letters	society	drift	xamum	hamum	
+1045	academy	learning and letters	society	coin			
+1046	scholar	learning and letters	society	loan 8.1			8.1 (coin a form in its sounds)
+1047	map	learning and letters	society	coin			
+1048	number (written)	learning and letters	society	coin			
+1049	clock	learning and letters	society	coin			
+1050	medicine	learning and letters	society	coin	kirum	kirum	
+1052	surgeon	learning and letters	society	coin			
+1053	disease	learning and letters	society	loan Retachiw	sen	sen	
+1054	plague	learning and letters	society	inherit	nëxam	nëham	
+1055	fever	learning and letters	society	coin	bër	bër	
+1056	madness	learning and letters	society	coin	zaduv	zaduv	
+1057	history	learning and letters	society	drift	nuzë	nuzë	
+1058	poem	learning and letters	society	drift	zagil	zagil	
+1059	song	learning and letters	society	inherit	kodil	kodil	
+1060	riddle	learning and letters	society	coin	galëm	galëm	
+1061	proverb	learning and letters	society	inherit	osor	osor	
+1063	translate	learning and letters	society	inherit	robin	robin	
+1064	interpreter	learning and letters	society	coin	vob	vob	
+1065	drum	arts and pleasure	society	inherit	odek	odek	
+1067	string instrument	arts and pleasure	society	coin			
+1070	play, theatre	arts and pleasure	society	coin			
+1071	paint	arts and pleasure	society	inherit	rur	rur	
+1072	carve	arts and pleasure	society	drift	kuf	kuf	
+1073	picture	arts and pleasure	society	loan 17.1	fik	fik	17.1 ŋega (< *ŋega)
+1074	statue	arts and pleasure	society	inherit	rolam	rolam	
+1075	game	arts and pleasure	society	coin	kogab	kogab	
+1076	dice	arts and pleasure	society	coin			
+1077	wrestling	arts and pleasure	society	drift	daẓub	dazhub	
+1078	race	arts and pleasure	society	inherit	fas	fas	
+1079	festival	arts and pleasure	society	inherit	goẓ	gozh	
+1080	gift	arts and pleasure	society	inherit	ṣirav	shirav	
+1081	story	arts and pleasure	society	drift	oxom	ohom	
+1083	toy or puppet	arts and pleasure	society	inherit	vamuẓ	vamuzh	
+1084	colour	arts and pleasure	society	inherit	hof	of	
+1085	railway	new things of the age	society	coin			
+1086	steam engine	new things of the age	society	loan Retachiw			
+1087	steamship	new things of the age	society	coin			
+1088	telegraph	new things of the age	society	coin			
+1089	newspaper	new things of the age	society	loan Retachiw			
+1090	factory	new things of the age	society	coin			
+1091	printed page	new things of the age	society	coin			
+1093	passport or travel paper	new things of the age	society	coin			
+1094	inspector, clerk	new things of the age	society	coin			
+1095	birth	life's turnings	society	inherit	rolu	rolu	
+1096	naming	life's turnings	society	drift	kumen	kumen	
+1097	coming of age	life's turnings	society	drift	ton	ton	
+1098	betrothal	life's turnings	society	coin	zëlin	zëlin	
+1099	marriage	life's turnings	society	inherit	ṣëbol	shëbol	
+1100	bride-wealth or dowry	life's turnings	society	inherit	horu	oru	
+1101	divorce	life's turnings	society	inherit	ghëkib	ghëkib	
+1102	old age	life's turnings	society	inherit	xek	hek	
+1103	death	life's turnings	society	inherit	lebur	lebur	
+1105	burial or other way with the dead	life's turnings	society	inherit	vemof	vemof	
+1106	funeral	life's turnings	society	inherit	subëk	subëk	
+1109	birthday or year-count	life's turnings	society	drift	lar	lar	
+1110	honour	virtue and fault	society	coin	garuv	garuv	
+1111	shame	virtue and fault	society	inherit	xegel	hegel	
+1112	duty	virtue and fault	society	inherit	gaxul	gahul	
+1113	mercy	virtue and fault	society	inherit	vuẓ	vuzh	
+1114	justice	virtue and fault	society	inherit	okob	okob	
+1115	freedom	virtue and fault	society	loan 8.1	dëdov	dëdov	8.1 sáwa (< *sə³wa¹)
+1116	courage	virtue and fault	society	inherit	femor	femor	
+1117	patience	virtue and fault	society	inherit	kuraẓ	kurazh	
+1119	pride	virtue and fault	society	loan 8.1	virel	virel	8.1 uŋ (< *ʔu¹ŋu¹)
+1121	wisdom	virtue and fault	society	drift	zal	zal	
+1122	luck	virtue and fault	society	inherit	vëris	vëris	
+1123	fate	virtue and fault	society	coin	tolim	tolim	
+1124	guilt	virtue and fault	society	inherit	bil	bil	
+1125	debt of thanks	virtue and fault	society	inherit	bavu	bavu	
+1126	insult	virtue and fault	society	coin	vobiv	vobiv	
+1127	revenge	virtue and fault	society	inherit	anuẓ	anuzh	
+1128	truth	virtue and fault	society	inherit	dixar	dihar	
+1129	peace of mind	virtue and fault	society	coin	ron	ron	
+1130	abundance	virtue and fault	society	coin	sinus	sinus	
+1131	beauty	virtue and fault	society	inherit	lureb	lureb	
+1132	order	virtue and fault	society	inherit	zib	zib	
+1133	danger	virtue and fault	society	drift	dëbol	dëbol	
+1134	secret	virtue and fault	society	coin	hed	ed	
+1135	the virtue this people prizes most	virtue and fault	society	coin	ruf	ruf	
+1136	power, god	the unseen	world	inherit	azhur	azhur	
+1137	small local spirit	the unseen	world	drift	fedet	fedet	
+1138	demon, hostile power	the unseen	world	inherit	nexed	nehed	
+1139	remnant, ghost	the unseen	world	inherit	govu	govu	
+1140	soul or self	the unseen	world	drift	bosëg	bosëg	
+1141	breath-soul, if separate	the unseen	world	inherit	kazob	kazob	
+1142	the remembered dead	the unseen	world	inherit	këkos	këkos	
+1143	the forgotten dead	the unseen	world	inherit	viẓ	vizh	
+1144	mana, as common people name it	the unseen	world	loan 17.1	agus	agus	17.1 luta (< *luta)
+1145	mana well	the unseen	world	inherit	daṣ	dash	
+1146	dense, strong ground	the unseen	world	drift	tëhon	tëon	
+1147	thin, bad ground	the unseen	world	drift	ghenoẓ	ghenozh	
+1148	the uneasy feeling of a strong place	the unseen	world	inherit	kavuẓ	kavuzh	
+1149	haunted	the unseen	world	coin	gub	gub	
+1150	sign, omen	the unseen	world	inherit	axur	ahur	
+1151	magic	the unseen	world	coin	raẓ	razh	
+1152	magician	the unseen	world	inherit	kerem	kerem	
+1153	witch or harmful magician	the unseen	world	coin	tëẓat	tëzhat	
+1154	diviner	the unseen	world	inherit	këmor	këmor	
+1155	medium for the dead	the unseen	world	loan 8.1	hon	on	8.1 lidé (< *lu¹ɗe²)
+1156	sensitive person	the unseen	world	inherit	hurës	urës	
+1157	familiar beast	the unseen	world	inherit	bazum	bazum	
+1158	enchanted thing	the unseen	world	inherit	gësol	gësol	
+1159	ward	the unseen	world	inherit	roref	roref	
+1160	curse	the unseen	world	inherit	bozab	bozab	
+1161	blessing	the unseen	world	coin	amuv	amuv	
+1162	prophecy	the unseen	world	inherit	faluz	faluz	
+1163	sleeping god	the unseen	world	inherit	bob	bob	
+1164	a power that has two faces	the unseen	world	inherit	kol	kol	
+1165	land spoiled by magic	the unseen	world	inherit	roxas	rohas	
+1166	a gate or passing between far places	the unseen	world	coin	bolu	bolu	
+1167	read the unseen	workings of magic	world	coin	hem-	em-	
+1168	press a shape on things, conjure	workings of magic	world	loan 17.1	dan-	dan-	17.1 'es- (< *'es-)
+1169	keep from fading, sustain	workings of magic	world	inherit	kisat-	kisat-	
+1170	wear away, blight	workings of magic	world	coin	dën-	dën-	
+1171	bind two things	workings of magic	world	inherit	ëẓom-	ëzhom-	
+1172	send across distance	workings of magic	world	inherit	sëb-	sëb-	
+1173	feed a power	workings of magic	world	coin	fan-	fan-	
+1174	starve a power	workings of magic	world	coin	vat-	vat-	
+1175	banish	workings of magic	world	inherit	ṣin-	shin-	
+1176	summon	workings of magic	world	inherit	fës-	fës-	
+1177	raise the dead	workings of magic	world	inherit	bimab-	bimab-	
+1178	true-killing (leaving nothing to linger)	workings of magic	world	drift	isep-	isep-	
+1179	overreach and be spent	workings of magic	world	loan 8.1	habun-	abun-	8.1 deré (< *ɗe¹de²)
+1180	lift a curse	workings of magic	world	coin	imem-	imem-	
+1181	preserve food by craft	workings of magic	world	inherit	tër-	tër-	
+1182	the substrate	learned words of thaumaturgy	world	coin			
+1183	mana (learned word)	learned words of thaumaturgy	world	coin			
+1184	pattern	learned words of thaumaturgy	world	coin			
+1185	dissolution	learned words of thaumaturgy	world	loan Retachiw			
+1186	persistence	learned words of thaumaturgy	world	loan 8.1			8.1 (coin a form in its sounds)
+1187	coupling	learned words of thaumaturgy	world	coin			
+1188	thaumaturge	learned words of thaumaturgy	world	coin			
+1189	mana store, battery wood	learned words of thaumaturgy	world	coin			
+1190	artificer	learned words of thaumaturgy	world	coin			
+1191	mana engine	learned words of thaumaturgy	world	coin			
+1192	flow of mana through the land	learned words of thaumaturgy	world	coin			
+1193	academy degree	learned words of thaumaturgy	world	coin			
+1194	the Gnosiclysm	learned words of thaumaturgy	world	coin			
+1195	human	peoples of the world	world	coin			
+1196	this people's name for itself	peoples of the world	world	drift			
+1197	its name for its own speech	peoples of the world	world	loan 8.1			8.1 (coin a form in its sounds)
+1198	each neighbouring people (own row each)	peoples of the world	world	coin			
+1199	each neighbouring state (own row each)	peoples of the world	world	loan 8.1			8.1 (coin a form in its sounds)
+1200	the hidden peoples among us	peoples of the world	world	loan 8.1			8.1 (coin a form in its sounds)
+1201	a child of two peoples	peoples of the world	world	drift			
+1202	foreigner	peoples of the world	world	coin			
+1203	trader's go-between	peoples of the world	world	coin			
+1204	the elder makers or lost civilisation	peoples of the world	world	coin			
+1205	ruins of the lost civilisation	peoples of the world	world	drift			
+1206	the nearest great ocean	peoples of the world	world	drift			
+1207	the continent, the known world	peoples of the world	world	drift			
+1208	the world	peoples of the world	world	coin			
+1209	the academy language (Retachiw)	peoples of the world	world	coin			
+1210	worship, serve	worship, for every religion	faith	loan 17.1			17.1 (coin a form in its sounds)
+1211	pray or address	worship, for every religion	faith	loan 17.1			17.1 (coin a form in its sounds)
+1212	offering	worship, for every religion	faith	coin			
+1213	sacrifice	worship, for every religion	faith	coin			
+1214	vow	worship, for every religion	faith	coin			
+1215	go without food for a rite	worship, for every religion	faith	coin			
+1216	pilgrimage	worship, for every religion	faith	loan 20.1			20.1 (coin a form in its sounds)
+1217	holy day	worship, for every religion	faith	coin			
+1218	rite	worship, for every religion	faith	drift			
+1219	hymn or chant	worship, for every religion	faith	drift			
+1220	incense	worship, for every religion	faith	coin			
+1221	altar or place of offering	worship, for every religion	faith	drift			
+1222	image of a power	worship, for every religion	faith	drift			
+1223	priest or keeper of rites	worship, for every religion	faith	coin			
+1224	teacher or preacher	worship, for every religion	faith	coin			
+1225	monk, renouncer	worship, for every religion	faith	loan 17.1			17.1 (coin a form in its sounds)
+1226	follower of the faith	worship, for every religion	faith	coin			
+1227	stranger to the faith	worship, for every religion	faith	coin			
+1228	convert	worship, for every religion	faith	loan 17.1			17.1 (coin a form in its sounds)
+1229	heretic	worship, for every religion	faith	coin			
+1230	purity	worship, for every religion	faith	loan 17.1			17.1 (coin a form in its sounds)
+1231	impurity	worship, for every religion	faith	coin			
+1232	sin, fault before the powers	worship, for every religion	faith	loan 8.1			8.1 (coin a form in its sounds)
+1233	atonement	worship, for every religion	faith	coin			
+1234	holy text	worship, for every religion	faith	coin			
+1235	saint or honoured dead	worship, for every religion	faith	coin			
+1236	miracle	worship, for every religion	faith	coin			
+1237	the first beginning	worship, for every religion	faith	drift			
+1238	the end of things	worship, for every religion	faith	coin			
+1239	fate after death	worship, for every religion	faith	coin			
+1240	holy hill	worship, for every religion	faith	coin			
+1241	holy water or spring	worship, for every religion	faith	drift			
+1242	swear by a power	worship, for every religion	faith	coin			
+1243	taboo	worship, for every religion	faith	coin			
+1244	amulet	worship, for every religion	faith	drift			
+1245	religion, way	worship, for every religion	faith	coin			
+1246	its self-name	state religion, from its own file	faith	from file			
+1247	what outsiders call it	state religion, from its own file	faith	from file			
+1248	the god, power or first principle	state religion, from its own file	faith	from file			
+1249	second and third figures	state religion, from its own file	faith	from file			
+1250	the founder or first act	state religion, from its own file	faith	from file			
+1251	the central rite	state religion, from its own file	faith	from file			
+1252	the daily act	state religion, from its own file	faith	from file			
+1253	the weekly or monthly rite	state religion, from its own file	faith	from file			
+1254	the great feast	state religion, from its own file	faith	from file			
+1255	the officiant	state religion, from its own file	faith	from file			
+1256	the assembly	state religion, from its own file	faith	from file			
+1257	the building	state religion, from its own file	faith	from file			
+1258	the object kept at home	state religion, from its own file	faith	from file			
+1259	the text or teaching	state religion, from its own file	faith	from file			
+1260	the chief virtue	state religion, from its own file	faith	from file			
+1261	the chief fault	state religion, from its own file	faith	from file			
+1262	the state after death	state religion, from its own file	faith	from file			
+1263	the word for an outsider	state religion, from its own file	faith	from file			
+1264	the greeting of the faithful	state religion, from its own file	faith	from file			
+1265	the oath formula	state religion, from its own file	faith	from file			
+1266	the name of its great holy place	state religion, from its own file	faith	from file			
+1267	a term used wrongly by outsiders	state religion, from its own file	faith	from file			
+1268	10-20 more terms from its article	state religion, from its own file	faith	from file			
+1269	its self-name (second faith)	second faith and local rites	faith	from file			
+1270	its god or principle	second faith and local rites	faith	from file			
+1271	its officiant	second faith and local rites	faith	from file			
+1272	its place	second faith and local rites	faith	from file			
+1273	its feast	second faith and local rites	faith	from file			
+1274	its mocking name among others	second faith and local rites	faith	from file			
+1275	the local household rite	second faith and local rites	faith	from file			
+1276	the local power of the place	second faith and local rites	faith	from file			
+1277	the local rite for crops, herds or catch	second faith and local rites	faith	from file			
+1278	the sense humans lack	each people's own senses and body	species	from file			
+1279	words of that sense (5-10)	each people's own senses and body	species	from file			
+1280	the body part humans lack	each people's own senses and body	species	from file			
+1281	care of that part	each people's own senses and body	species	from file			
+1282	its sickness	each people's own senses and body	species	from file			
+1283	insult that uses it	each people's own senses and body	species	from file			
+1284	how the species names humans	each people's own senses and body	species	from file			
+1285	home form (deck, burrow, lagoon, nest)	each people's own senses and body	species	from file			
+1286	the young at each stage	each people's own senses and body	species	from file			
+1287	the group (herd, clutch, line)	each people's own senses and body	species	from file			
+1288	what humans call a colour or smell, split finer	each people's own senses and body	species	from file			
+1289	what has no word here because the body does not do it	each people's own senses and body	species	from file			

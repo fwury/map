@@ -1,0 +1,1075 @@
+id	meaning	proto	source
+0001	I	ni	attested: I
+0002	you (one)	toxu	bank
+0003	he, she, it	sa	attested: he, she; that one
+0004	we (with you)	irsür	bank
+0005	we (without you)	mo	attested: we
+0006	you (many)	ki	attested: you
+0007	they	ła	attested: they
+0008	this	sosku	bank
+0009	that	anta	bank
+0010	who	xürü	bank
+0011	what	koŋu	bank
+0012	where	küsküf	bank
+0013	when	toru	bank
+0014	how	xama	bank
+0015	why	kim	bank
+0016	not	ümi	bank
+0017	no	nału	bank
+0018	yes	müxi	bank
+0019	and	łüleŋ	bank
+0020	or	katu	bank
+0021	if	qartsa	bank
+0022	because	nopo	bank
+0023	all	xopu	attested: all, whole
+0024	some	folus	bank
+0025	none	qixi	bank
+0026	other	setsi	bank
+0027	same	tsoxsu	bank
+0028	only	üjük	bank
+0029	again	kimeŋ	bank
+0030	very	xıkaw	bank
+0031	perhaps	hıkar	bank
+0033	there	füłpe	bank
+0034	now	qili	bank
+0035	then	nömi	bank
+0036	soon	ömü	bank
+0037	long ago	xiłti	bank
+0038	always	xolpol	bank
+0039	never	nama	bank
+0040	already	wuča	bank
+0041	self	wału	bank
+0042	one	tsi	attested: one
+0043	two	nuxu	attested: two
+0044	three	sili	attested: three
+0045	four	qaw	attested: four
+0046	five	fis	attested: five
+0047	six	łaŋ	attested: six
+0048	seven	örül	bank
+0049	eight	xatsa	attested: eight
+0050	nine	mili	attested: nine
+0051	ten	taqu	attested: ten
+0052	twenty	wotsu	bank
+0055	half	paqa	attested: half
+0056	first	möŋe	attested: first
+0057	last	mupu	attested: last
+0058	many	xoj	bank
+0059	few	siči	bank
+0060	enough	pünem	bank
+0061	count	čik	bank
+0062	measure	xusu	bank
+0064	a pace or arm's length (a unit)	toptaq	bank
+0065	a day's journey (a unit)	soja	bank
+0066	pair	paŋa	bank
+0067	part, share	qilqi	bank
+0068	person	xatul	attested: person
+0069	man	tumaq	attested: man
+0070	woman	ełin	attested: woman
+0071	child	pötsi	attested: child
+0072	boy	tsuwaw	bank
+0073	girl	füłe	bank
+0074	infant	tsinen	bank
+0075	old person	ütsür	bank
+0076	name	ümpe	attested: name
+0077	a people, folk	tsimeŋ	attested: a people, folk, nation
+0078	friend	xüsi	attested: friend
+0079	enemy	tolu	bank
+0080	stranger	öpür	attested: stranger, outsider, foreigner
+0081	guest	kerüm	attested: guest
+0082	neighbour	konu	bank
+0083	crowd	qulaw	bank
+0084	mother	ömi	attested: mother
+0085	father	papu	attested: father
+0086	elder sibling	qosa	attested: elder sibling
+0087	younger sibling	iłi	attested: younger sibling
+0088	son	wamo	bank
+0089	daughter	taru	bank
+0090	grandparent	łaxo	attested: grandparent, elder of the line
+0091	grandchild	pemi	attested: grandchild
+0092	mother's sibling	jöte	bank
+0093	father's sibling	tsölüs	bank
+0094	husband	üsün	attested: spouse
+0095	wife	ara	bank
+0096	parent-in-law	pıqal	bank
+0097	ancestor	quwa	attested: ancestor, the dead of the house
+0098	clan, lineage	tıruŋ	attested: clan, lineage
+0099	household	nıqa	attested: household, the people of one house
+0100	orphan	nuta	attested: orphan, one without a house
+0101	widow, widower	pıha	bank
+0102	head	pöt	attested: head
+0103	hair	łiw	attested: hair
+0104	face	pünüs	attested: face
+0105	eye	qıs	attested: eye
+0106	ear	xułu	attested: ear
+0107	nose	čutan	bank
+0108	mouth	ama	attested: mouth
+0109	tooth	iski	bank
+0110	tongue	sıwu	bank
+0111	neck	kuŋal	attested: neck; (land) a pass
+0112	throat	möčü	bank
+0113	shoulder	mürü	attested: shoulder; (land) a spur
+0114	arm	nüxüŋ	bank
+0115	hand	tsemük	attested: hand
+0116	finger	łüšü	bank
+0117	nail, claw	natsar	bank
+0118	chest	faxo	bank
+0119	breast	piti	bank
+0120	back	tıpaq	attested: back; (land) a ridge
+0121	belly	kexsi	bank
+0122	heart	üčür	attested: heart
+0123	liver	piki	bank
+0124	lung	xüqe	bank
+0125	bone	kistü	attested: bone
+0126	skin, hide	sartsul	bank
+0127	blood	fıq	attested: blood
+0128	flesh	susam	bank
+0129	fat	ıhut	bank
+0130	leg	hatı	bank
+0131	knee	hösküm	bank
+0132	foot	taxa	attested: foot
+0133	voice	fıqa	bank
+0134	breath	hasu	attested: breath
+0135	tear	qata	bank
+0136	sweat	palpaj	bank
+0137	spit	tsaqun	bank
+0138	urine	niŋqin	bank
+0139	dung	tıla	bank
+0140	body	fułta	bank
+0141	tail	tsołta	bank
+0142	horn	koqo	bank
+0143	wing	tsamuq	bank
+0144	feather	mixe	bank
+0145	egg	kalpal	bank
+0146	scar	keqü	bank
+0147	see	tsel	attested: see
+0148	look at	fosa	bank
+0149	hear	nüŋ	attested: hear
+0150	listen	ximi	bank
+0151	smell	xaŋaq	bank
+0152	touch	jüj	bank
+0153	taste	qihi	bank
+0154	eat	pura	attested: eat
+0155	drink	suqa	attested: drink
+0156	bite	čula	bank
+0157	chew	möwi	bank
+0158	swallow	kuŋqa	bank
+0159	suck	xamar	bank
+0160	breathe	pır	bank
+0161	cough	qöŋe	bank
+0162	vomit	čusa	bank
+0163	laugh	hıl	bank
+0164	weep	xıŋ	bank
+0165	sing	łału	attested: sing
+0166	sleep	mumu	attested: sleep
+0167	dream	mumuq	attested: dream
+0168	wake	müqe	bank
+0169	be born	pöxi	bank
+0170	bear a child	paku	bank
+0171	grow	čümü	bank
+0172	live	haqa	attested: live
+0173	die	pöšü	attested: die
+0174	kill	kömöl	bank
+0175	be ill	tirül	bank
+0176	heal	qeske	bank
+0177	ache	parı	bank
+0178	bleed	mepüŋ	bank
+0179	be tired	pıłaf	bank
+0180	hunger	łutsa	attested: hunger, famine
+0181	thirst	püxül	bank
+0182	fear	qıłas	bank
+0183	blush	nałı	bank
+0184	go	fasa	attested: go
+0185	come	nili	attested: come
+0186	walk	pałał	bank
+0187	run	łül	bank
+0188	climb	qoŋa	bank
+0189	fall	tömü	attested: fall
+0190	jump	muwu	bank
+0191	swim	ürqüq	bank
+0192	fly	öri	bank
+0193	crawl	mirqek	bank
+0194	dance	xürür	bank
+0195	stand	sutu	attested: stand
+0196	sit	süšer	bank
+0197	lie	iter	bank
+0198	hang	xütsüq	bank
+0199	turn	nürel	bank
+0200	return	üłün	bank
+0201	arrive	sırsas	bank
+0202	leave	tüxer	bank
+0203	enter	xuła	bank
+0204	go out	füxü	bank
+0205	follow	sühü	bank
+0206	lead	quskur	bank
+0207	flee	qimel	bank
+0208	hide	tsaqu	bank
+0209	seek	fanur	bank
+0210	find	moto	bank
+0211	lose	möp	bank
+0212	stay	üpüm	bank
+0213	meet	püte	attested: meet, join
+0214	pass by	tsıkal	bank
+0215	cross over	tsumu	bank
+0216	hold	par	bank
+0217	take	qom	attested: take
+0218	give	tułu	attested: give
+0219	put	xarka	bank
+0220	carry	püše	bank
+0221	throw	kotu	bank
+0222	pull	lülpi	bank
+0223	push	łułu	bank
+0224	tie	öqüq	bank
+0225	untie	xüŋse	bank
+0226	cut	sıqı	bank
+0227	split	pala	attested: split, divide
+0228	break	qusaŋ	bank
+0229	hit	kiłü	bank
+0230	rub	nülüł	bank
+0231	scratch	müšew	bank
+0232	wash	ıłtı	attested: wash
+0233	wipe	čuŋsa	bank
+0234	press, squeeze	pumsa	attested: press (for wine and oil)
+0235	fold	püŋew	bank
+0236	open	ültün	bank
+0237	shut	čümpeŋ	bank
+0238	dig	tsaskal	bank
+0239	cover	faŋu	bank
+0240	fill	lomu	attested: fill
+0241	pour	tötsüt	bank
+0242	mix	mörči	bank
+0243	make	tsamu	attested: make
+0244	use	mutuq	bank
+0245	mend	öłqi	bank
+0246	sew	sam	bank
+0247	weave	tsüłtet	bank
+0248	plait	ümpiq	bank
+0249	beat with a hammer	tsömü	bank
+0250	burn (something)	üpüŋ	bank
+0251	cook	fulu	bank
+0252	roast	łi	bank
+0253	boil	muxsu	bank
+0254	grind	fürüt	attested: grind
+0255	sharpen	faxal	bank
+0256	light (a fire)	süke	bank
+0257	put out (a fire)	ko	bank
+0258	know	sosu	attested: know
+0259	think	lalpa	bank
+0260	understand	qułaq	bank
+0261	remember	miłper	bank
+0262	forget	tsarkın	bank
+0263	learn	tsolta	bank
+0264	teach	ölük	bank
+0265	want	kiken	bank
+0266	love	öle	attested: love, cherish
+0267	hate	solpu	bank
+0268	hope	xoŋu	bank
+0269	trust	paqıl	attested: trust, pledge
+0270	be angry	keptük	bank
+0271	be ashamed	tsa	bank
+0272	be glad	soča	bank
+0273	grieve	möŋi	bank
+0274	say	xamu	attested: say
+0275	speak	čołqas	bank
+0276	ask	tuwa	bank
+0277	answer	tsıŋu	bank
+0278	call	xapas	bank
+0279	shout	nite	bank
+0280	whisper	łistül	bank
+0281	tell a story	tsapas	bank
+0282	promise	köpe	bank
+0283	lie, deceive	miwir	bank
+0284	praise	wüqe	bank
+0285	mock	müt	bank
+0286	curse (swear at)	sałpak	bank
+0287	thank	nıŋqa	bank
+0288	greet	qołmaq	bank
+0289	agree	qip	bank
+0290	quarrel	tsüqe	bank
+0291	play	tsunu	bank
+0292	joke	mojoq	bank
+0293	be, exist	wal	attested: be
+0294	become	łörsi	bank
+0295	have	kaqa	bank
+0296	be like	xaša	bank
+0297	be able	kił	bank
+0298	must	tsaču	bank
+0299	begin	pımam	bank
+0300	end	tsüske	bank
+0301	happen	morčoŋ	bank
+0302	wait	xaŋu	attested: wait, be patient
+0303	change	kumu	bank
+0304	help	tötser	bank
+0305	hinder	his	bank
+0306	share	kilpük	bank
+0307	belong	tsašu	bank
+0308	sun	ułaq	attested: sun
+0309	the great moon	möxö	attested: the great moon; a month
+0310	the small moon	ilüp	attested: the small moon
+0311	star	fiłim	attested: star
+0312	sky	qułan	attested: sky
+0313	cloud	xumaq	attested: cloud
+0314	rain	fıra	attested: rain
+0315	snow	xöt	attested: snow
+0316	ice	küf	attested: ice
+0317	frost	tsiri	attested: frost
+0318	hail	öpe	bank
+0319	fog, mist	küsex	bank
+0320	dew	öjün	bank
+0321	wind	sixür	attested: wind
+0322	storm	tölpe	bank
+0323	thunder	łatıl	bank
+0324	lightning	łorqo	bank
+0325	rainbow	narqal	bank
+0326	fire	pısaq	attested: fire
+0327	flame	tasak	bank
+0328	smoke	müxüs	bank
+0329	ash	tsolu	bank
+0330	ember	sału	bank
+0331	light	xuwa	bank
+0332	dark	mana	bank
+0333	shadow	polo	bank
+0334	heat	niweq	bank
+0335	cold	kotsa	attested: cold
+0336	an eclipse	satu	bank
+0337	the two moons full together	tsalmu	bank
+0338	day	łaj	attested: day
+0339	night	xosu	attested: night
+0340	dawn	łasu	attested: dawn, morning
+0341	noon	ürtsün	bank
+0342	dusk	pisel	attested: dusk, evening
+0343	yesterday	ökü	bank
+0344	today	kitse	attested: today, now
+0345	tomorrow	öreŋ	bank
+0347	month (great moon)	füre	bank
+0348	round of the small moon	kapul	bank
+0349	year	füri	attested: year
+0350	season	külü	bank
+0351	dry season	qüqe	bank
+0352	wet season	mułta	bank
+0353	winter	tsümer	attested: winter
+0354	spring	nöšü	attested: spring (season)
+0355	summer	paxu	attested: summer
+0356	autumn	qułta	attested: autumn
+0357	age, era	nüŋü	bank
+0358	big	tsoxa	attested: great, big
+0359	small	nüse	attested: small
+0360	long	poha	bank
+0361	short	tsaru	bank
+0362	tall	tuka	bank
+0363	wide	paltı	attested: wide, broad
+0364	narrow	čüpe	attested: narrow
+0365	thick	qüsüm	bank
+0366	thin	kaska	bank
+0367	deep	łıpa	attested: deep, low
+0368	shallow	tıłpa	bank
+0369	full	tüpü	attested: full
+0370	empty	tsapı	attested: empty
+0371	heavy	nüpi	bank
+0372	light in weight	küp	bank
+0373	hard	üqüx	bank
+0374	soft	fiłük	bank
+0375	rough	łırqat	bank
+0376	smooth	qırqu	bank
+0377	sharp	połqal	bank
+0378	blunt	łoxa	bank
+0379	wet	iti	bank
+0380	dry	kiłti	bank
+0381	hot	xanıł	bank
+0382	cold to the touch	fömür	bank
+0383	warm	püšü	attested: warm
+0384	cool	wutu	bank
+0385	new	łalqa	bank
+0386	old (of things)	łıŋur	bank
+0387	young	qoxo	bank
+0388	good	üjü	attested: good
+0389	bad	qatu	attested: bad
+0390	true	ükür	attested: true
+0391	false	čönüp	bank
+0392	strong	ötür	attested: strong, firm
+0393	weak	maru	bank
+0394	fast	tsala	bank
+0395	slow	pımas	bank
+0396	clean	üłtüs	bank
+0397	dirty	nuŋsu	bank
+0398	beautiful	tsoxar	bank
+0399	ugly	söŋö	bank
+0400	straight	łımsas	bank
+0401	crooked	pitsüt	bank
+0402	round	łültü	bank
+0403	flat	xa	bank
+0404	ripe	pömpü	bank
+0405	rotten	posuf	bank
+0406	raw	čimsi	bank
+0407	sweet	ułpa	attested: sweet
+0408	salty	xıŋaŋ	bank
+0409	bitter	tsıra	attested: bitter, salt-tasting
+0410	sour	nıŋ	bank
+0411	loud	pula	bank
+0412	silent	jeli	bank
+0413	wild	nökü	bank
+0414	tame	sarku	bank
+0415	rich	kaša	bank
+0416	poor	qöse	bank
+0417	brave	qeŋün	bank
+0418	wise	pultu	bank
+0419	foolish	naŋu	bank
+0420	kind	tüpe	bank
+0421	cruel	tsitiŋ	bank
+0422	holy, set apart	nimek	attested: holy, set apart
+0423	alone	fułmu	bank
+0424	hollow	ołpa	attested: hollow, basin, closed valley
+0425	steep	larsuk	bank
+0426	shining	xüŋe	attested: bright, shining
+0427	broken	tsoru	bank
+0428	left	tsıqı	bank
+0429	right	wöwü	bank
+0430	white	iłek	attested: white; clean, pure
+0431	black	qoru	attested: black, dark
+0432	red	mıłaq	attested: red
+0433	green	nöwü	attested: green, growing
+0434	yellow	tsöle	attested: yellow, grain-gold
+0435	blue	xusta	bank
+0436	brown	qaŋa	bank
+0437	grey	čiqek	bank
+0438	violet	qıłma	attested: violet
+0439	spotted	ılı	bank
+0440	striped	müłqem	bank
+0441	up, above	naw	bank
+0442	down, below	xesi	bank
+0443	inside	köj	bank
+0444	outside	qustut	bank
+0445	front	xoŋqa	bank
+0446	behind	kamu	bank
+0447	near	iše	attested: near, this side
+0448	far	pöŋi	attested: far, beyond
+0449	middle	tsuma	attested: middle, centre
+0450	edge	seŋer	attested: edge, rim; threshold
+0451	side	küstüw	bank
+0452	end, tip	xatuw	bank
+0453	bottom, base	pirqi	bank
+0454	top, summit	möŋ	bank
+0455	between	opa	bank
+0456	around	körtsü	bank
+0457	sunrise side (east)	naru	bank
+0458	sunset side (west)	xölpi	bank
+0459	north	xüpel	attested: north
+0460	south	taqaŋ	attested: south
+0461	upstream	quntu	attested: upstream; above
+0462	downstream	pursa	attested: downstream; below
+0463	inland	xıxak	bank
+0464	seaward	tuqa	bank
+0465	this side	üše	bank
+0466	the far side	pıtı	bank
+0467	the frame the language itself uses (wind, slope, bank)	qülmet	bank
+0468	water	ołu	attested: water
+0469	river	qaxa	attested: river
+0470	great river	pıŋsas	bank
+0471	stream, brook	xırtsı	attested: stream, brook
+0472	spring, source	ileŋ	attested: spring, source
+0473	seasonal stream, dry bed	tsiküŋ	bank
+0474	headwaters	ołma	bank
+0475	tributary	foŋam	bank
+0476	confluence	püteq	attested: meeting, confluence (from püte meet)
+0477	river fork	xasku	bank
+0478	river mouth	hoŋqaq	bank
+0479	delta	kuma	bank
+0480	estuary	muxsa	bank
+0481	meander, bend	qetsüw	bank
+0482	oxbow	kasu	bank
+0483	ford	xaqo	attested: ford
+0484	rapids	üčüŋ	bank
+0485	waterfall	qałaŋ	attested: waterfall, cataract
+0486	gorge	pečür	attested: rift, cleft, gorge
+0487	river island	xałqu	bank
+0488	sandbar	qixtü	bank
+0489	bank (of a river)	fuŋal	bank
+0490	floodplain	koqu	bank
+0491	flood	ölpü	attested: flood
+0493	ditch	utsak	bank
+0494	dam, weir	qu	bank
+0495	pool	salpu	attested: pool, still water
+0496	pond	łesü	bank
+0497	lake	nür	attested: lake
+0498	lake with no outlet	kałqa	bank
+0499	lagoon	qonu	bank
+0500	marsh	pułaq	attested: marsh, fen
+0501	reed swamp	popa	bank
+0502	bog	xöske	bank
+0503	well	nüsür	attested: well (dug well, well-spring)
+0504	hot spring	tulta	bank
+0505	still water, slack	fıłuŋ	bank
+0506	whirlpool	nulal	bank
+0507	wide water crossing, ferry place	pukaq	bank
+0508	earth, ground	pöhü	attested: earth
+0509	land, country	powok	bank
+0510	mountain	xuqa	attested: mountain
+0511	mountain range	quskut	bank
+0512	peak	pilek	bank
+0513	ridge	łar	bank
+0514	saddle, pass	nuqa	bank
+0515	spur	tsutu	bank
+0516	slope	tsöpi	bank
+0517	foot of a mountain	xuma	bank
+0518	hill	ümük	attested: hill
+0519	low round hill	lumsu	bank
+0520	lone hill	tsikin	bank
+0521	plateau, tableland	üxül	bank
+0522	cliff	tuqur	attested: cliff, crag
+0523	ledge, terrace	kutsum	bank
+0524	valley	nötül	attested: valley
+0525	side valley	xöłpö	bank
+0526	hollow, basin	iłük	bank
+0527	cave	tsupu	attested: cave
+0528	overhang	mamuł	bank
+0529	sinkhole	tinti	bank
+0530	ravine	łöjüq	bank
+0531	boulder	kolto	bank
+0532	stone	qırtsa	attested: stone
+0533	gravel	taŋu	bank
+0534	scree	qisü	bank
+0535	landslide	tsutsu	bank
+0536	sunny side	panu	bank
+0537	shaded side	kełte	bank
+0538	crater	pire	bank
+0539	earthquake	tamsa	bank
+0540	plain	taŋal	attested: plain, open flat land
+0541	meadow	hülmi	attested: meadow, hay-land
+0542	pasture	piči	bank
+0543	steppe	tar	bank
+0544	heath	xulpa	attested: waste, heath, bare ground
+0545	waste ground	mılmı	bank
+0546	clearing	qalu	bank
+0547	burnt ground	fana	bank
+0548	forest	łuqat	attested: forest
+0549	grove	mahuŋ	bank
+0550	dense wood, thicket	qula	bank
+0551	edge of the forest	komu	bank
+0552	lone tree	nüŋel	bank
+0553	mud	nuču	bank
+0554	clay	łöpe	attested: clay
+0555	sand	xılma	attested: sand, sandbank
+0556	silt	nolqa	attested: silt, river mud; delta land
+0557	black soil	xałpa	bank
+0558	red soil	qartso	bank
+0559	chalk, pale rock	tsosal	bank
+0560	salt pan	oxta	bank
+0561	dust	fa	bank
+0562	field	łaqan	attested: field
+0563	fallow	łenes	bank
+0564	terrace field	xulal	bank
+0565	orchard	tsüxte	bank
+0566	garden	nıxa	bank
+0567	hedge, boundary strip	pamsu	bank
+0568	sea	tałus	attested: sea
+0569	open sea	kowa	bank
+0570	coast, shore	kömer	attested: coast, edge of the land
+0571	beach	łimep	bank
+0572	cape	času	bank
+0573	peninsula	nontu	bank
+0574	bay	nowo	attested: bay, gulf, lagoon
+0575	gulf	pirtse	bank
+0576	strait	puła	bank
+0577	island	jesö	attested: island
+0578	islet	xüłmeq	bank
+0579	chain of islands	malqo	bank
+0580	reef	łoqo	attested: reef, sea rock
+0581	sea cliff	tsurpa	bank
+0582	sea cave	tapan	bank
+0583	tidal flat	patsaq	bank
+0584	salt marsh	forqu	bank
+0586	anchorage	pıtsa	bank
+0587	current	ıqur	attested: current, the pull of a river
+0588	tide	łołu	attested: tide
+0589	the double spring tide	xiliw	bank
+0590	ebb	mału	bank
+0591	wave	sükes	bank
+0592	surf	kilti	bank
+0593	foam	łıltu	bank
+0594	shoal	qapa	bank
+0595	the drop to deep water	si	bank
+0596	dune	tarču	bank
+0597	dune sea	ıtsı	bank
+0598	stony desert	qüki	bank
+0599	dry wash	qelti	bank
+0601	mirage	xortsa	bank
+0602	dust storm	čixüq	bank
+0603	salt lake	tsite	bank
+0604	date or desert palm	ımuq	bank
+0605	thornbush	łutsaq	bank
+0606	caravan track	łoru	bank
+0607	well shaft	emit	bank
+0609	a rain that never reaches the ground	qösöŋ	bank
+0610	glacier	qinü	bank
+0611	snowfield	pürče	bank
+0612	snow on the ground	fiqi	bank
+0613	snowdrift	wuwu	bank
+0614	frozen ground	qatsa	bank
+0615	sea ice	ıčı	bank
+0616	ice edge	faska	bank
+0617	crevasse	qoqan	bank
+0618	tundra	kašuq	bank
+0619	northern forest	püq	bank
+0620	thaw	łartsa	bank
+0621	polar night	koša	bank
+0622	midnight sun	sasu	bank
+0623	sledge road	küsül	bank
+0624	lights in the night sky	tulu	bank
+0625	rainforest	üsü	bank
+0626	canopy	kalmaŋ	bank
+0627	forest floor	parquw	bank
+0628	liana	neptek	bank
+0629	buttress root	qaqu	bank
+0630	flooded forest	ujam	bank
+0631	mangrove	qırčal	bank
+0632	cloud forest	foto	bank
+0633	giant tree	iskeq	bank
+0634	bamboo or cane	tsörči	bank
+0635	tree fern	sapur	bank
+0636	leaf rain, drip	xostu	bank
+0637	volcano	mıpam	bank
+0638	lava	sıłta	bank
+0639	hardened lava	tseq	bank
+0640	steam vent	čımaŋ	bank
+0641	pumice	xapu	bank
+0642	ash fall	wirqi	bank
+0643	crater lake	fik	bank
+0645	obsidian	püł	bank
+0646	homestead	pürü	bank
+0647	hamlet	puŋat	bank
+0648	village	sotaŋ	attested: village
+0650	town	tolqa	attested: town, walled place
+0653	quarter of a town	tołu	bank
+0654	street	na	bank
+0655	square	parku	bank
+0656	road	paŋur	attested: road
+0657	path	üqüm	bank
+0658	crossroads	forqo	bank
+0659	bridge	łetsi	attested: bridge
+0660	gate	moruŋ	attested: gate
+0661	wall	tsepür	attested: wall, rampart
+0662	tower	pirki	attested: tower
+0663	fort	tıqar	attested: fort, stronghold
+0664	camp	üłqür	bank
+0666	mill	tsumal	attested: mill
+0667	kiln	mapal	bank
+0668	mine	mılaŋ	bank
+0669	quarry	xala	bank
+0670	salt works	puŋqu	bank
+0671	granary	tsöri-xalpu	attested: granary (compound: grain-store)
+0672	landing	nüqel	attested: landing, harbour, port
+0673	border	kiłer	attested: border, boundary
+0674	border stone	hoqo	bank
+0675	ruin	pöküm	attested: ruin, fallen walls
+0676	mound over a ruin	fümü	bank
+0677	grave	łölme	bank
+0678	graveyard	tsaruł	bank
+0679	shrine	čutsa	attested: shrine (wayside, at a crossing)
+0680	temple	qıjal	attested: temple, god-house
+0681	watch hill	polaŋ	bank
+0682	abandoned village	üxti	bank
+0683	new settlement	nümeŋ	bank
+0684	land held by a lord	öxül	bank
+0685	common land	ułam	bank
+0693	old (in names)	oxtu	attested: old, ancient
+0694	new (in names)	pewi	attested: new
+0696	seven (or the lucky number)	pöxü	attested: seven
+0697	high (in names)	fola	attested: high
+0698	long (in names)	xolaw	attested: long
+0705	tree	tsorqo	attested: tree
+0706	leaf	püle	attested: leaf
+0707	root	tıłqa	attested: root
+0708	bark	ürpiq	bank
+0709	branch	qaxtuw	bank
+0710	trunk	ümüq	bank
+0711	flower	mele	attested: flower
+0712	fruit	selü	bank
+0713	seed	tsöme	attested: seed
+0714	berry	tilpe	bank
+0715	nut	süłü	bank
+0716	thorn	tünem	bank
+0717	grass	ötü	attested: grass
+0718	reed	łıqa	attested: reed
+0719	moss	tsümül	attested: moss
+0720	mushroom	wuloq	bank
+0721	vine	wilił	attested: vine
+0722	herb	taša	bank
+0723	wood	małaj	bank
+0724	resin	lupı	bank
+0725	sap	qołum	bank
+0726	straw	qöqe	bank
+0727	the main timber tree here	kösüm	attested: pine, needle-tree
+0735	animal	qutsu	bank
+0736	bird	tsiwi	attested: bird
+0737	fish	tsikü	attested: fish
+0738	snake	xısu	attested: snake
+0739	louse	kuła	bank
+0740	fly (insect)	čal	bank
+0741	mosquito	pirqew	bank
+0742	ant	pola	bank
+0743	bee	tüme	attested: bee
+0744	spider	łalpa	bank
+0745	worm	nulpu	bank
+0746	butterfly or moth	nom	bank
+0747	frog	siłten	bank
+0748	lizard	fałmu	bank
+0749	turtle	qomo	bank
+0750	mouse, rat	tsarı	bank
+0751	bat	xitsi	bank
+0752	hare	tumas	bank
+0753	deer	sotsa	attested: deer
+0754	wild pig	ösüj	bank
+0755	wolf or wild dog	xeltiq	bank
+0756	bear	mułor	attested: bear
+0758	fox	tsiłek	attested: fox
+0759	monkey	jartsu	bank
+0760	seal	niptew	bank
+0761	whale	üłmü	bank
+0762	eagle	qırpaw	attested: eagle
+0763	crow	qaqa	attested: crow (Mulpik call-word)
+0764	owl	qumu	attested: owl
+0765	dove	mułma	bank
+0766	waterbird	qopo	bank
+0767	crane	łülü	attested: crane (bird)
+0768	crab	qarso	bank
+0769	shellfish	koxu	bank
+0770	eel	fıw	bank
+0774	dog	kipi	attested: dog
+0775	cattle	qoqa	bank
+0776	ox	mörčü	attested: ox
+0777	cow	saqa	attested: cow
+0778	calf	tsumam	bank
+0779	sheep	łoxo	attested: sheep
+0780	goat	tsöpe	attested: goat
+0781	pig	tsoŋqa	attested: pig
+0782	fowl	fül	bank
+0783	horse	mıla	attested: horse
+0786	milk	mesü	attested: milk
+0787	wool	nölü	attested: wool, fleece
+0788	herd	sasak	bank
+0789	flock	tsujak	bank
+0790	herder	kepil	attested: herder
+0792	yoke	tsüxe	bank
+0793	cart	łoma	bank
+0794	wheel	xınta	bank
+0795	ride	töłe	bank
+0796	graze	noltu	bank
+0797	slaughter	tsosu	bank
+0798	grain	tsöri	attested: grain
+0802	bean	murtsa	attested: bean
+0803	onion or garlic	ıŋsur	bank
+0804	root crop	kałqu	bank
+0805	gourd	połof	bank
+0806	fruit tree	tsijiw	bank
+0807	oil	mołqa	bank
+0808	oil tree	sapa	attested: oil-fruit, its oil
+0809	flour	mıtsı	attested: flour
+0810	bread or the staple dish	üłqi	bank
+0811	porridge	süstüŋ	bank
+0812	soup	łörü	bank
+0813	meat	hotu	bank
+0814	salt	kitsem	attested: salt
+0815	honey	ümil	attested: honey
+0816	cheese or curd	üłüm	bank
+0817	beer	ürtsit	bank
+0825	food	süjel	bank
+0826	meal	küqi	bank
+0827	feast	pajuq	attested: feast
+0828	famine	poŋqu	bank
+0829	sow	mepi	attested: sow
+0830	reap	kiski	attested: reap
+0831	plough (noun)	elim	bank
+0832	plough (verb)	qoxsa	attested: plough
+0833	hoe	paran	bank
+0834	sickle	tijet	bank
+0835	thresh	qıŋsa	bank
+0836	winnow	aka	bank
+0837	harvest	kiskiq	attested: harvest
+0838	dung the field	irpeł	bank
+0839	graft	qupaw	bank
+0840	prune	miri	bank
+0841	water the fields	kiłeq	bank
+0842	plant out	möjü	bank
+0843	store	taska	bank
+0844	millstone	turtsa	bank
+0845	sack	katsu	bank
+0846	furrow	łamaq	attested: furrow
+0847	scarecrow, field guard	ölel	bank
+0848	house	xoŋa	attested: house, homestead
+0849	door	łupa	attested: door
+0851	roof	tsör	bank
+0852	wall of a house	hał	bank
+0853	floor	posıf	bank
+0854	hearth	ötsel	attested: hearth
+0855	room	iqem	bank
+0856	bed	łıwa	bank
+0857	mat	pöl	bank
+0858	lamp	tsüŋe	bank
+0859	pot	łün	bank
+0860	bowl	kuroŋ	attested: bowl
+0861	basket	mısaq	bank
+0862	jar	tułqa	attested: jar
+0863	box, chest	tsulpa	bank
+0864	knife	qulpus	bank
+0865	axe	qeŋsik	bank
+0866	hammer	kalpa	bank
+0867	needle	joqo	bank
+0868	thread	ürkü	bank
+0869	rope	patsur	bank
+0870	net	fıqat	bank
+0871	stick	towa	bank
+0872	ladder	siski	bank
+0873	broom	qüłe	bank
+0874	spoon	mirče	bank
+0882	table	sopal	attested: table, eating-board
+0884	blanket	tüwüs	bank
+0885	cradle	qisej	bank
+0886	toy	tuxı	bank
+0887	cloth	łatsun	bank
+0888	garment	ełim	bank
+0889	shirt or upper wrap	fojo	bank
+0890	lower garment	söm	bank
+0891	coat, cloak	ölü	bank
+0892	belt	noła	bank
+0893	shoe	nıqar	bank
+0894	hat	puptu	bank
+0895	ring	wałpu	bank
+0896	bead	kartsı	bank
+0897	veil	xerči	bank
+0898	silk	čürüm	attested: silk
+0900	linen	tsaŋa	bank
+0901	leather	nümpe	bank
+0902	fur	foča	bank
+0903	dye	töši	attested: dye
+0904	wear	xurtsop	bank
+0905	naked	łuŋa	bank
+0906	tattoo or body mark	üłmüq	bank
+0907	comb	öłef	bank
+0908	smith	qınaw	attested: smith
+0909	potter	lełek	bank
+0910	weaver	tarul	bank
+0911	carpenter	qoto	bank
+0912	iron	qotsor	attested: iron
+0913	copper	mölek	attested: copper
+0914	gold	łiše	attested: gold
+0915	silver	iłmi	attested: silver
+0919	coal	wuču	bank
+0920	tool	purtsal	bank
+0921	saw	tüpüt	bank
+0922	nail	tsötsü	bank
+0923	forge	ütsül	bank
+0924	bellows	nostat	bank
+0925	wheel for pots	püqe	bank
+0926	trade	łoxta	bank
+0927	buy	üqü	bank
+0928	sell	wöl	bank
+0929	price	mulmal	bank
+0931	debt	łüxsi	bank
+0932	pay	mamu	bank
+0933	market	mikül	attested: market
+0934	merchant	sölür	attested: trader, merchant
+0935	goods	sojaw	bank
+0936	weigh	toja	bank
+0938	profit	łipem	bank
+0939	cheat	łałtuq	bank
+0943	contract	serqün	bank
+0944	wage	oju	bank
+0945	hire	muwa	bank
+0946	boat	tsuwaq	attested: boat
+0948	canoe or skin boat	fer	bank
+0949	raft	ilüw	bank
+0950	paddle	kepü	bank
+0951	sail	piqe	bank
+0952	mast	pıŋqaw	bank
+0955	steersman	narpuq	bank
+0956	sailor	nisten	bank
+0957	ferry	mu	bank
+0958	fisherman	süše	bank
+0959	fish hook	łała	bank
+0960	harpoon	höjö	bank
+0961	tar	pülpüx	bank
+0962	hull	nüqü	bank
+0963	row	tsurqat	bank
+0964	float along	łak	bank
+0965	sink	tümsü	bank
+0966	wreck	łöptü	bank
+0967	pilot	örtsi	bank
+0968	ruler	saxım	attested: chief
+0970	queen or ruler's spouse	nıł	bank
+0971	heir	xöje	attested: heir
+0972	lord	orča	bank
+0973	council	keqüs	bank
+0974	assembly	tüłeq	bank
+0975	elder	müše	attested: elder (of a village)
+0976	judge	sünü	bank
+0978	tax	mulqı	attested: tax, tithe
+0979	tribute	nüxüf	bank
+0980	law	čiper	attested: law
+0981	custom	ütse	bank
+0982	court of law	hotso	bank
+0983	witness	pisi	bank
+0984	oath	nerqün	bank
+0985	crime	xukok	bank
+0986	theft	kukar	bank
+0987	murder	kıla	bank
+0988	punishment	čüxem	bank
+0989	fine	ürüp	bank
+0991	free person	puxtu	bank
+0992	bound servant, slave	futsu	bank
+0993	citizen, member	nıła	bank
+0994	realm	tsulqa	attested: realm, country
+0997	envoy	pitsi	bank
+0998	treaty	xursa	bank
+0999	crown or badge of rule	momam	bank
+1000	seal (stamp)	xılaq	attested: seal, mark of authority
+1001	flag, standard	łölüw	bank
+1003	inherit	molo	bank
+1004	rule (verb)	xoqa	attested: rule, hold
+1005	obey	tsapta	bank
+1006	rebel	kat	bank
+1007	petition	pexüŋ	bank
+1009	war	fır	bank
+1010	battle	asa	bank
+1011	army	mulaw	attested: army, host
+1012	soldier	qalpı	bank
+1013	warrior	poxtul	attested: warrior, soldier
+1014	guard	soqo	attested: keep, guard
+1016	scout	qołtar	bank
+1017	spear	łim	bank
+1019	bow	süłti	bank
+1020	arrow	xıqu	bank
+1021	shield	ükül	bank
+1026	siege	humaw	bank
+1027	raid	tsoma	bank
+1028	victory	wapuk	bank
+1029	defeat	tsusa	bank
+1030	peace	nümü	attested: peace, quiet
+1031	truce	elpir	bank
+1032	captive	tumu	bank
+1033	ransom	pawıl	bank
+1034	plunder	nırča	bank
+1035	wound	opu	bank
+1036	spy	qełüf	bank
+1037	write	pümü	attested: write, copy (by hand)
+1040	book	saŋal	attested: scroll, book
+1041	scribe	pümür	attested: scribe, copyist
+1043	student	wine	bank
+1044	teacher	xiŋet	bank
+1050	medicine	nöni	bank
+1051	healer	mıpar	bank
+1053	disease	fapu	bank
+1054	plague	siłem	bank
+1055	fever	lulpa	bank
+1056	madness	loma	bank
+1057	history	örü	bank
+1058	poem	jöjü	bank
+1059	song	xöw	bank
+1060	riddle	puja	bank
+1061	proverb	qoptas	bank
+1062	language	xulqa	bank
+1063	translate	nüxe	bank
+1064	interpreter	üpüt	bank
+1065	drum	sal	bank
+1066	flute	łirep	bank
+1068	dance (noun)	kostut	bank
+1069	mask	morčuf	bank
+1071	paint	söpi	bank
+1072	carve	pipi	bank
+1073	picture	łompa	bank
+1074	statue	łiłti	bank
+1075	game	fupak	bank
+1077	wrestling	josa	bank
+1078	race	tsałqıq	bank
+1079	festival	pumaj	bank
+1080	gift	tułuq	attested: gift
+1081	story	taruŋ	attested: story, tale
+1082	joke (noun)	parča	bank
+1083	toy or puppet	pana	bank
+1084	colour	mitse	attested: colour, hue
+1095	birth	üłpi	bank
+1096	naming	tsörü	bank
+1097	coming of age	łemi	bank
+1098	betrothal	küłqi	bank
+1099	marriage	qoq	bank
+1100	bride-wealth or dowry	mipe	bank
+1101	divorce	qiłmi	bank
+1102	old age	połmam	bank
+1103	death	xaxa	bank
+1104	corpse	iwen	bank
+1105	burial or other way with the dead	holu	bank
+1106	funeral	łiŋi	bank
+1107	mourning	mata	bank
+1108	will, inheritance	sıpar	bank
+1109	birthday or year-count	łuŋsu	bank
+1110	honour	tsüŋür	attested: honour, good name
+1111	shame	ütün	bank
+1112	duty	qanu	bank
+1113	mercy	niwe	attested: mercy
+1114	justice	tüŋe	attested: justice, right
+1115	freedom	qaska	bank
+1116	courage	puta	bank
+1117	patience	xaŋuq	attested: patience
+1118	greed	čuča	bank
+1119	pride	kıma	bank
+1120	envy	nuskaw	bank
+1121	wisdom	ulmaq	bank
+1122	luck	qoŋo	attested: threshold-power's gift: a good crossing; luck
+1123	fate	tsuska	bank
+1124	guilt	qutsa	bank
+1125	debt of thanks	paqu	bank
+1126	insult	oxu	bank
+1127	revenge	miqi	bank
+1128	truth	tsasku	bank
+1129	peace of mind	saŋqu	bank
+1130	abundance	pülük	attested: plenty, abundance
+1131	beauty	tsoja	bank
+1132	order	qupu	bank
+1133	danger	qiti	bank
+1134	secret	ıłpı	bank
+1135	the virtue this people prizes most	öxe	bank
+1136	power, god	qıtsaw	attested: god, power
+1137	small local spirit	köpü	bank
+1138	demon, hostile power	tamı	bank
+1139	remnant, ghost	üske	bank
+1140	soul or self	połpaf	bank
+1141	breath-soul, if separate	ičer	bank
+1142	the remembered dead	nolpa	bank
+1143	the forgotten dead	fomał	bank
+1144	mana, as common people name it	łömsün	bank
+1145	mana well	öte	bank
+1146	dense, strong ground	palu	bank
+1147	thin, bad ground	sałma	bank
+1148	the uneasy feeling of a strong place	čom	bank
+1149	haunted	föl	bank
+1150	sign, omen	kıltaf	bank
+1151	magic	howo	bank
+1152	magician	üle	bank
+1153	witch or harmful magician	sıtsar	bank
+1154	diviner	qortsa	bank
+1155	medium for the dead	saju	bank
+1156	sensitive person	tsüx	bank
+1157	familiar beast	wırča	bank
+1158	enchanted thing	lamu	bank
+1159	ward	ostu	bank
+1160	curse	qal	bank
+1161	blessing	pürem	attested: blessing, favour
+1162	prophecy	tsesi	bank
+1163	sleeping god	wapta	bank
+1164	a power that has two faces	tahu	bank
+1165	land spoiled by magic	łaqur	bank
+1166	a gate or passing between far places	föxük	bank
+1167	read the unseen	qaq	bank
+1168	press a shape on things, conjure	neŋi	bank
+1169	keep from fading, sustain	xaxtuw	bank
+1170	wear away, blight	öłpü	bank
+1171	bind two things	pası	bank
+1172	send across distance	nüŋi	bank
+1173	feed a power	pełqül	bank
+1174	starve a power	somıq	bank
+1175	banish	pöqe	bank
+1176	summon	tuŋa	bank
+1177	raise the dead	tsökü	bank
+1178	true-killing (leaving nothing to linger)	putaq	bank
+1179	overreach and be spent	üŋsür	bank
+1180	lift a curse	mölpü	bank
+1181	preserve food by craft	tıxta	bank
+1212	offering	ponu	attested: offering

@@ -1,0 +1,20 @@
+{
+"3.1.1":{"profile":"ordinary","fixed":true,"skip":0.1,"land":["sea","river","cold","dry"],
+ "lenders":{"*":{"14.1":3,"31.3":2,"30.1":2,"Old Court":4,"Retachiw":1,"3.4":1},
+  "coast and sea|boats|harbour":{"14.1":12},"farm animals|dry lands|war":{"31.3":7},"high ground|cold lands":{"30.1":5},
+  "learning and letters|rule and rank|worship, for every religion|virtue and fault":{"Old Court":10},"learned words of thaumaturgy|new things of the age":{"Retachiw":8}}},
+"7.1.1":{"profile":"heavy","skip":0.1,"land":["sea","river","cold"],
+ "lenders":{"*":{"Retachiw":7,"1.6":4,"11.1":2,"22.2":2,"34.1":1},
+  "learning and letters|rule and rank|virtue and fault|worship, for every religion|numbers and measure|learned words of thaumaturgy|workings of magic":{"Retachiw":14,"22.2":3},
+  "crops and food|farm animals|plants|high ground|open ground":{"1.6":8,"11.1":3},"war|craft, metal, trade":{"11.1":7,"1.6":4},
+  "boats|coast and sea|clothing":{"34.1":6,"2.1":2,"24.1":2}}},
+"1.1.1":{"profile":"two-storey","skip":0.1,"land":["sea","river","rainforest","cold","volcanic"],
+ "lenders":{"*":{"Old Imperial":6,"34.1":3,"11.1":1,"22.1":1,"7.1":1,"older people of the land (Pumiin)":2},
+  "learning and letters|rule and rank|worship, for every religion|virtue and fault|war":{"Old Imperial":14},
+  "boats|coast and sea|craft, metal, trade":{"34.1":9},"wet forest|plants|wild animals":{"older people of the land (Pumiin)":8,"34.1":3},
+  "learned words of thaumaturgy|new things of the age":{"Retachiw":8,"7.1":3}}},
+"16.1.1":{"profile":"coiner","skip":0.1,"species":true,"land":["river","dry","sea"],
+ "lenders":{"*":{"17.1":4,"8.1":4,"Family 43 (signers, named by the look of the sign)":1,"13.1":1,"20.1":1},
+  "crops and food|farm work|settled land":{"8.1":8},"wild animals|body actions and states":{"17.1":7},"boats|coast and sea":{"8.1":4,"38.1":3},
+  "learned words of thaumaturgy|new things of the age|learning and letters":{"8.1":3,"Retachiw":3}}}
+}

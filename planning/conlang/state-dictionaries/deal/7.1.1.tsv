@@ -1,0 +1,1187 @@
+id	meaning	domain	tier	deal	family root	branch form	lender form
+0001	I	pronouns and small words	core	inherit	t'roch	t'ruoch	
+0002	you (one)	pronouns and small words	core	inherit	rib	riv	
+0003	he, she, it	pronouns and small words	core	drift	xtuq'	xtuq'	
+0004	we (with you)	pronouns and small words	core	inherit	lal	lal	
+0005	we (without you)	pronouns and small words	core	inherit	buj	buj	
+0006	you (many)	pronouns and small words	core	inherit	q'uq	q'ukh	
+0007	they	pronouns and small words	core	inherit	brib	briv	
+0008	this	pronouns and small words	core	inherit	tz'amuq	tz'amukh	
+0009	that	pronouns and small words	core	inherit	uk'	uk'	
+0010	who	pronouns and small words	core	inherit	q'etal	q'ietal	
+0011	what	pronouns and small words	core	loan Retachiw	qiw	khiw	
+0012	where	pronouns and small words	core	loan 11.1	gwub	buv	11.1 ts'ak' (< *ts'ak')
+0013	when	pronouns and small words	core	inherit	ab	av	
+0014	how	pronouns and small words	core	inherit	t'rob	t'ruov	
+0015	why	pronouns and small words	core	loan 1.6	wuch'	wuch'	1.6 apʼa (< *apa)
+0016	not	pronouns and small words	core	inherit	xeq	xiekh	
+0017	no	pronouns and small words	core	loan Retachiw	dem	diem	
+0018	yes	pronouns and small words	core	inherit	limu	limu	
+0019	and	pronouns and small words	core	inherit	rot	ruot	
+0020	or	pronouns and small words	core	loan Retachiw	kweq	piekh	
+0021	if	pronouns and small words	core	inherit	xira	xira	
+0022	because	pronouns and small words	core	inherit	t'em	t'iem	
+0023	all	pronouns and small words	core	inherit	t'on	t'uon	
+0024	some	pronouns and small words	core	inherit	uch	uch	
+0025	none	pronouns and small words	core	inherit	kon	kuon	
+0026	other	pronouns and small words	core	inherit	t'uq	t'ukh	
+0027	same	pronouns and small words	core	coin	t'ab	t'av	
+0028	only	pronouns and small words	core	drift	kul	kul	
+0029	again	pronouns and small words	core	inherit	t'ek'	t'iek'	
+0030	very	pronouns and small words	core	coin	jaq'	jaq'	
+0031	perhaps	pronouns and small words	core	loan 11.1	jim	jim	11.1 sits' (< *sits')
+0032	here	pronouns and small words	core	loan 1.6			1.6 (coin a form in its sounds)
+0033	there	pronouns and small words	core	inherit	breb	briev	
+0034	now	pronouns and small words	core	inherit	k'om	k'uom	
+0035	then	pronouns and small words	core	loan Retachiw	ger	yier	
+0036	soon	pronouns and small words	core	drift	p'och'	p'uoch'	
+0037	long ago	pronouns and small words	core	inherit	xal	xal	
+0038	always	pronouns and small words	core	loan 34.1	qib	khiv	34.1 ʔífa (< *kífa)
+0039	never	pronouns and small words	core	inherit	prulk	prulk	
+0040	already	pronouns and small words	core	loan Retachiw	ch'uq	ch'ukh	
+0041	self	pronouns and small words	core	drift	k'ich	ch'ich	
+0042	one	numbers and measure	core	inherit	qux	khux	
+0043	two	numbers and measure	core	inherit	uch'	uch'	
+0044	three	numbers and measure	core	inherit	qot'	khuot'	
+0045	four	numbers and measure	core	inherit	xib	xiv	
+0046	five	numbers and measure	core	inherit	tzil	tzil	
+0047	six	numbers and measure	core	inherit	k'it	ch'it	
+0048	seven	numbers and measure	core	coin	k'roch'	k'ruoch'	
+0049	eight	numbers and measure	core	loan Retachiw	p'om	p'uom	
+0050	nine	numbers and measure	core	loan 22.2	k'ran	k'ran	22.2 lêlw (< *lêlwa)
+0051	ten	numbers and measure	core	inherit	tax	tax	
+0052	twenty	numbers and measure	core	loan Retachiw	k'wal	p'al	
+0053	hundred	numbers and measure	core	loan Retachiw			
+0054	thousand	numbers and measure	core	loan 22.2			22.2 (coin a form in its sounds)
+0055	half	numbers and measure	core	inherit	tz'och'	tz'uoch'	
+0056	first	numbers and measure	core	loan Retachiw	geq	yiekh	
+0057	last	numbers and measure	core	inherit	tz'ut'	tz'ut'	
+0058	many	numbers and measure	core	loan 1.6	at'	at'	1.6 klerd (< *kʰlerd)
+0059	few	numbers and measure	core	inherit	jach	jach	
+0060	enough	numbers and measure	core	inherit	ok'	ok'	
+0061	count	numbers and measure	core	inherit	tzuq-	tzukh	
+0062	measure	numbers and measure	core	loan Retachiw	bluw	bluw	
+0063	heavy load (a unit)	numbers and measure	core	loan Retachiw			
+0064	a pace or arm's length (a unit)	numbers and measure	core	drift	t'utz	t'utz	
+0065	a day's journey (a unit)	numbers and measure	core	loan Retachiw	qaq	khakh	
+0066	pair	numbers and measure	core	inherit	k'wuk	p'uk	
+0067	part, share	numbers and measure	core	coin	was	was	
+0068	person	people	core	inherit	chab	chav	
+0069	man	people	core	inherit	k'ob	k'uov	
+0070	woman	people	core	inherit	imal	imal	
+0071	child	people	core	inherit	p'it	p'it	
+0072	boy	people	core	loan 22.2	prex	priex	22.2 gêlmelm (< *gêlmelm)
+0073	girl	people	core	inherit	rax	rax	
+0074	infant	people	core	inherit	tzem	tziem	
+0075	old person	people	core	inherit	k'ot	k'uot	
+0076	name	people	core	inherit	uw	uw	
+0077	a people, folk	people	core	loan Retachiw	tzach	tzach	
+0078	friend	people	core	loan 22.2	bip'	bip'	22.2 lyen (< *lyen)
+0079	enemy	people	core	loan 1.6	brom	bruom	1.6 yoš (< *yoš)
+0080	stranger	people	core	inherit	gex	yiex	
+0081	guest	people	core	loan Retachiw	leb	liev	
+0082	neighbour	people	core	inherit	xelam	xielam	
+0083	crowd	people	core	loan 1.6	ner	nier	1.6 xōpʼo (< *xāpo)
+0084	mother	kin	core	inherit	k'ram	k'ram	
+0085	father	kin	core	inherit	al	al	
+0086	elder sibling	kin	core	inherit	imar	imar	
+0087	younger sibling	kin	core	inherit	lep'	liep'	
+0088	son	kin	core	drift	Ch'ik'	ch'ik'	
+0089	daughter	kin	core	inherit	kwob	puov	
+0090	grandparent	kin	core	inherit	bil	bil	
+0091	grandchild	kin	core	inherit	iqam	ikham	
+0092	mother's sibling	kin	core	inherit	prul	prul	
+0093	father's sibling	kin	core	loan Retachiw	k'at	k'at	
+0094	husband	kin	core	loan 11.1	prim	prim	11.1 łaʔs (< *łaʔs)
+0095	wife	kin	core	inherit	kwen	pien	
+0096	parent-in-law	kin	core	inherit	el	el	
+0097	ancestor	kin	core	inherit	sk'ulkaq	sk'ulkakh	
+0098	clan, lineage	kin	core	loan Retachiw	tot	tuot	
+0099	household	kin	core	loan Retachiw	gran	gran	
+0100	orphan	kin	core	loan Retachiw	druk'	druk'	
+0101	widow, widower	kin	core	inherit	gok	guok	
+0102	head	body	core	inherit	k'up	k'up	
+0103	hair	body	core	inherit	xil	xil	
+0104	face	body	core	loan 1.6	Ch'eb	ch'iev	1.6 drupʼ (< *drup)
+0105	eye	body	core	inherit	ux	ux	
+0106	ear	body	core	inherit	t'il	t'il	
+0107	nose	body	core	inherit	tz'utz	tz'utz	
+0108	mouth	body	core	inherit	em	em	
+0109	tooth	body	core	inherit	drek'	driek'	
+0110	tongue	body	core	inherit	lap'	lap'	
+0111	neck	body	core	inherit	isap	isap	
+0112	throat	body	core	drift	xun	xun	
+0113	shoulder	body	core	loan 1.6	blan	blan	1.6 sosa (< *sosa)
+0114	arm	body	core	loan 1.6	spup	spup	1.6 kīlb (< *kʰīlb)
+0115	hand	body	core	inherit	brak'	brak'	
+0116	finger	body	core	inherit	pretz	prietz	
+0117	nail, claw	body	core	inherit	lol	luol	
+0118	chest	body	core	inherit	dur	dur	
+0119	breast	body	core	inherit	natuq	natukh	
+0120	back	body	core	loan 1.6	spow	spuow	1.6 klēn (< *kʰlēn)
+0121	belly	body	core	inherit	biqa	bikha	
+0122	heart	body	core	drift	nuk'	nuk'	
+0123	liver	body	core	inherit	chem	chiem	
+0124	lung	body	core	drift	tren	trien	
+0125	bone	body	core	inherit	kroch	kruoch	
+0126	skin, hide	body	core	inherit	ch'um	ch'um	
+0127	blood	body	core	inherit	ch'ur	ch'ur	
+0128	flesh	body	core	loan Retachiw	ak'	ak'	
+0129	fat	body	core	inherit	ch'ich'	ch'ich'	
+0130	leg	body	core	inherit	kwux	pux	
+0131	knee	body	core	inherit	imat	imat	
+0132	foot	body	core	inherit	dok'	duok'	
+0133	voice	body	core	inherit	blib	bliv	
+0134	breath	body	core	inherit	daq	dakh	
+0135	tear	body	core	loan 11.1	itach	itach	11.1 x̱ax̱t (< *x̱aqt)
+0136	sweat	body	core	loan 11.1	spiq'	spiq'	11.1 tłiłt (< *tłiłt)
+0137	spit	body	core	inherit	kuj	kuj	
+0138	urine	body	core	inherit	tz'ew	tz'iew	
+0139	dung	body	core	loan Retachiw	jol	juol	
+0140	body	body	core	drift	k'otz	k'uotz	
+0141	tail	body	core	inherit	q'op	q'uop	
+0142	horn	body	core	drift	xuq'	xuq'	
+0143	wing	body	core	inherit	kren	krien	
+0144	feather	body	core	inherit	Q'ich	q'ich	
+0145	egg	body	core	inherit	tzaruch	tzaruch	
+0146	scar	body	core	coin	xuk	xuk	
+0147	see	body actions and states	core	inherit	ilk-	ilk	
+0148	look at	body actions and states	core	inherit	let-	liet	
+0149	hear	body actions and states	core	inherit	chun-	chun	
+0150	listen	body actions and states	core	inherit	bruw-	bruw	
+0151	smell	body actions and states	core	inherit	xar-	xar	
+0152	touch	body actions and states	core	loan 11.1	ix-	ix	11.1 ts'ist (< *ts'ist-)
+0153	taste	body actions and states	core	inherit	k'waw-	p'aw	
+0154	eat	body actions and states	core	inherit	p'ak-	p'ak	
+0155	drink	body actions and states	core	inherit	ruq-	rukh	
+0156	bite	body actions and states	core	inherit	ket-	chiet	
+0157	chew	body actions and states	core	loan Retachiw	jak'-	jak'	
+0158	swallow	body actions and states	core	coin	tzeb-	tziev	
+0159	suck	body actions and states	core	inherit	ir-	ir	
+0160	breathe	body actions and states	core	inherit	rux-	rux	
+0161	cough	body actions and states	core	loan 11.1	t'rek'-	t'riek'	11.1 ʔust' (< *ʔust'-)
+0162	vomit	body actions and states	core	inherit	spoch'-	spuoch'	
+0163	laugh	body actions and states	core	loan Retachiw	sen-	sien	
+0164	weep	body actions and states	core	inherit	Q'ep'-	q'iep'	
+0165	sing	body actions and states	core	inherit	lem-	liem	
+0166	sleep	body actions and states	core	inherit	um-	um	
+0167	dream	body actions and states	core	inherit	dum-	dum	
+0168	wake	body actions and states	core	inherit	t'am-	t'am	
+0169	be born	body actions and states	core	inherit	dim-	dim	
+0170	bear a child	body actions and states	core	inherit	brop-	bruop	
+0171	grow	body actions and states	core	inherit	ox-	ox	
+0172	live	body actions and states	core	inherit	jal-	jal	
+0173	die	body actions and states	core	inherit	k'wen-	p'ien	
+0174	kill	body actions and states	core	inherit	p'ir-	p'ir	
+0175	be ill	body actions and states	core	loan Retachiw	grer-	grier	
+0176	heal	body actions and states	core	loan Retachiw	xtech-	xtiech	
+0177	ache	body actions and states	core	loan 1.6	it-	it	1.6 tʼarčʼ (< *tarč-)
+0178	bleed	body actions and states	core	inherit	p'up'-	p'up'	
+0179	be tired	body actions and states	core	loan 1.6	truq-	trukh	1.6 tlalpʼ (< *tʰlalp-)
+0180	hunger	body actions and states	core	loan Retachiw	tzum-	tzum	
+0181	thirst	body actions and states	core	loan Retachiw	dam-	dam	
+0182	fear	body actions and states	core	inherit	chuq-	chukh	
+0183	blush	body actions and states	core	loan 11.1	deb-	diev	11.1 q'ip (< *q'ip-)
+0184	go	movement and position	core	inherit	k'el-	ch'iel	
+0185	come	movement and position	core	inherit	t'ub-	t'uv	
+0186	walk	movement and position	core	inherit	bluk'-	bluk'	
+0187	run	movement and position	core	loan 34.1	brelk-	brielk	34.1 ʔíʔo (< *kíko)
+0188	climb	movement and position	core	inherit	gek'-	yiek'	
+0189	fall	movement and position	core	loan Retachiw	ch'ox-	ch'uox	
+0190	jump	movement and position	core	loan 22.2	bup-	bup	22.2 dirm- (< *dirm-)
+0191	swim	movement and position	core	loan Retachiw	xow-	xuow	
+0192	fly	movement and position	core	loan Retachiw	q'ap'-	q'ap'	
+0193	crawl	movement and position	core	inherit	om-	om	
+0194	dance	movement and position	core	loan Retachiw	k'ok'-	k'uok'	
+0195	stand	movement and position	core	loan Retachiw	t'ob-	t'uov	
+0196	sit	movement and position	core	inherit	ch'op-	ch'uop	
+0197	lie	movement and position	core	inherit	sper-	spier	
+0198	hang	movement and position	core	inherit	ut-	ut	
+0199	turn	movement and position	core	loan 34.1	gatz-	gatz	34.1 nomo (< *nomo)
+0200	return	movement and position	core	inherit	t'er-	t'ier	
+0201	arrive	movement and position	core	inherit	prel-	priel	
+0202	leave	movement and position	core	inherit	spap-	spap	
+0203	enter	movement and position	core	loan 1.6	prutz-	prutz	1.6 ťʼōv (< *ťōw-)
+0204	go out	movement and position	core	loan 22.2	dal-	dal	22.2 hirn- (< *Hirn-)
+0205	follow	movement and position	core	drift	t'en-	t'ien	
+0206	lead	movement and position	core	loan Retachiw	k'oq-	k'uokh	
+0207	flee	movement and position	core	loan Retachiw	gwech'-	biech'	
+0208	hide	movement and position	core	loan 34.1	spab-	spav	34.1 ʔófo (< *kófo)
+0209	seek	movement and position	core	loan Retachiw	ot-	ot	
+0210	find	movement and position	core	drift	krob-	kruov	
+0211	lose	movement and position	core	coin	uq-	ukh	
+0212	stay	movement and position	core	inherit	on-	on	
+0213	meet	movement and position	core	inherit	gut-	gut	
+0214	pass by	movement and position	core	loan 1.6	wop-	wuop	1.6 tsʼōrt (< *tsōrtʰ-)
+0215	cross over	movement and position	core	loan 1.6	cher-	chier	1.6 toň (< *tʰoň-)
+0216	hold	handling and work	core	coin	un-	un	
+0217	take	handling and work	core	inherit	gol-	guol	
+0218	give	handling and work	core	inherit	dap'-	dap'	
+0219	put	handling and work	core	inherit	now-	nuow	
+0220	carry	handling and work	core	inherit	gul-	gul	
+0221	throw	handling and work	core	inherit	t'aq-	t'akh	
+0222	pull	handling and work	core	loan Retachiw	xom-	xuom	
+0223	push	handling and work	core	inherit	dux-	dux	
+0224	tie	handling and work	core	inherit	chum-	chum	
+0225	untie	handling and work	core	coin	tzit-	tzit	
+0226	cut	handling and work	core	drift	prop-	pruop	
+0227	split	handling and work	core	inherit	drat-	drat	
+0228	break	handling and work	core	drift	lom-	luom	
+0229	hit	handling and work	core	inherit	qoj-	khuoj	
+0230	rub	handling and work	core	loan Retachiw	gum-	gum	
+0231	scratch	handling and work	core	loan 1.6	ch'oq-	ch'uokh	1.6 kerčʼ (< *kʰerč-)
+0232	wash	handling and work	core	inherit	iw-	iw	
+0233	wipe	handling and work	core	inherit	ik-	ik	
+0234	press, squeeze	handling and work	core	inherit	q'ip-	q'ip	
+0235	fold	handling and work	core	inherit	sk'ub-	sk'uv	
+0236	open	handling and work	core	inherit	beb-	biev	
+0237	shut	handling and work	core	inherit	krej-	kriej	
+0238	dig	handling and work	core	inherit	naq'-	naq'	
+0239	cover	handling and work	core	inherit	gob-	guov	
+0240	fill	handling and work	core	loan Retachiw	dep'-	diep'	
+0241	pour	handling and work	core	inherit	tzel-	tziel	
+0242	mix	handling and work	core	loan Retachiw	tz'ik-	tz'ik	
+0243	make	handling and work	core	inherit	ch'ib-	ch'iv	
+0244	use	handling and work	core	inherit	tz'olk-	tz'uolk	
+0245	mend	handling and work	core	inherit	il-	il	
+0246	sew	handling and work	core	inherit	t'uch-	t'uch	
+0247	weave	handling and work	core	inherit	Q'oq-	q'uokh	
+0248	plait	handling and work	core	coin	sk'el-	sch'iel	
+0249	beat with a hammer	handling and work	core	coin	blaw-	blaw	
+0250	burn (something)	handling and work	core	inherit	tz'or-	tz'uor	
+0251	cook	handling and work	core	loan Retachiw	chen-	chien	
+0252	roast	handling and work	core	inherit	ch'uk-	ch'uk	
+0253	boil	handling and work	core	loan 1.6	jup'-	jup'	1.6 ralg (< *ralg-)
+0254	grind	handling and work	core	inherit	bluq-	blukh	
+0255	sharpen	handling and work	core	loan 1.6	tz'ap-	tz'ap	1.6 talkʼ (< *tʰalk-)
+0256	light (a fire)	handling and work	core	drift	breq-	briekh	
+0257	put out (a fire)	handling and work	core	inherit	kin-	chin	
+0258	know	mind and speech	core	inherit	trem-	triem	
+0259	think	mind and speech	core	inherit	t'om-	t'uom	
+0260	understand	mind and speech	core	drift	tz'ow-	tz'uow	
+0261	remember	mind and speech	core	loan Retachiw	job-	juov	
+0262	forget	mind and speech	core	inherit	xen-	xien	
+0263	learn	mind and speech	core	inherit	prub-	pruv	
+0264	teach	mind and speech	core	inherit	xuch'-	xuch'	
+0265	want	mind and speech	core	loan 1.6	kwum-	pum	1.6 rulkʼ (< *rulk-)
+0266	love	mind and speech	core	inherit	k'rit-	k'rit	
+0267	hate	mind and speech	core	loan Retachiw	Ch'el-	ch'iel	
+0268	hope	mind and speech	core	inherit	ditz-	ditz	
+0269	trust	mind and speech	core	inherit	jus-	jus	
+0270	be angry	mind and speech	core	inherit	xulk-	xulk	
+0271	be ashamed	mind and speech	core	inherit	p'em-	p'iem	
+0272	be glad	mind and speech	core	coin	tech'-	tiech'	
+0273	grieve	mind and speech	core	coin	jum-	jum	
+0274	say	mind and speech	core	inherit	xan-	xan	
+0275	speak	mind and speech	core	inherit	Ch'ep-	ch'iep	
+0276	ask	mind and speech	core	loan Retachiw	waw-	waw	
+0277	answer	mind and speech	core	loan 22.2	kwul-	pul	22.2 hyin- (< *Hyin-)
+0278	call	mind and speech	core	inherit	jin-	jin	
+0279	shout	mind and speech	core	loan 11.1	chach'-	chach'	11.1 tł'aʔs (< *tł'aʔs-)
+0280	whisper	mind and speech	core	drift	k'is-	ch'is	
+0281	tell a story	mind and speech	core	coin	prew-	priew	
+0282	promise	mind and speech	core	inherit	dox-	duox	
+0283	lie, deceive	mind and speech	core	loan 1.6	tzoq'-	tzuoq'	1.6 rūtʼ (< *rūt-)
+0284	praise	mind and speech	core	loan 1.6	och'-	och'	1.6 mel (< *mel-)
+0285	mock	mind and speech	core	inherit	chap-	chap	
+0286	curse (swear at)	mind and speech	core	loan 22.2	tzox-	tzuox	22.2 gin- (< *gin-)
+0287	thank	mind and speech	core	loan 22.2	brutz-	brutz	22.2 lyirn- (< *Lyirn-)
+0288	greet	mind and speech	core	loan 22.2	kwiq-	pikh	22.2 xwiv- (< *hwiv-)
+0289	agree	mind and speech	core	inherit	k'ab-	k'av	
+0290	quarrel	mind and speech	core	loan 1.6	kral-	kral	1.6 tlub (< *tʰlub-)
+0291	play	mind and speech	core	inherit	qop-	khuop	
+0292	joke	mind and speech	core	inherit	t'in-	t'in	
+0293	be, exist	being and becoming	core	inherit	ow-	ow	
+0294	become	being and becoming	core	loan Retachiw	gweb-	biev	
+0295	have	being and becoming	core	inherit	krab-	krav	
+0296	be like	being and becoming	core	loan Retachiw	ch'al-	ch'al	
+0297	be able	being and becoming	core	inherit	kwap-	pap	
+0298	must	being and becoming	core	loan 22.2	t'uw-	t'uw	22.2 wit- (< *with-)
+0299	begin	being and becoming	core	loan 1.6	dow-	duow	1.6 irx (< *irx-)
+0300	end	being and becoming	core	inherit	xiq-	xikh	
+0301	happen	being and becoming	core	inherit	in-	in	
+0302	wait	being and becoming	core	loan 11.1	spun-	spun	11.1 ts'ast' (< *ts'ast'-)
+0303	change	being and becoming	core	inherit	dros-	druos	
+0304	help	being and becoming	core	inherit	k'rum-	k'rum	
+0305	hinder	being and becoming	core	inherit	q'iq-	q'ikh	
+0306	share	being and becoming	core	coin	dulk-	dulk	
+0307	belong	being and becoming	core	coin	sp'eq-	sp'iekh	
+0308	sun	sky, weather, fire	core	inherit	lar	lar	
+0309	the great moon	sky, weather, fire	core	inherit	Q'emal	q'iemal	
+0310	the small moon	sky, weather, fire	core	inherit	Ch'it	ch'it	
+0311	star	sky, weather, fire	core	inherit	t'imil	t'imil	
+0312	sky	sky, weather, fire	core	inherit	dub	duv	
+0313	cloud	sky, weather, fire	core	inherit	xiw	xiw	
+0314	rain	sky, weather, fire	core	inherit	ap'	ap'	
+0315	snow	sky, weather, fire	core	inherit	kwil	pil	
+0316	ice	sky, weather, fire	core	drift	tilkib	tilchiv	
+0317	frost	sky, weather, fire	core	coin	t'olk	t'uolk	
+0318	hail	sky, weather, fire	core	loan Retachiw	nun	nun	
+0319	fog, mist	sky, weather, fire	core	inherit	primu	primu	
+0320	dew	sky, weather, fire	core	inherit	xtat	xtat	
+0321	wind	sky, weather, fire	core	inherit	sp'ur	sp'ur	
+0322	storm	sky, weather, fire	core	loan 1.6	ach	ach	1.6 peltʼ (< *pʰelti)
+0323	thunder	sky, weather, fire	core	inherit	qom	khuom	
+0324	lightning	sky, weather, fire	core	loan 22.2	Q'ax	q'ax	22.2 lûrl (< *lûrla)
+0325	rainbow	sky, weather, fire	core	drift	Ch'aj	ch'aj	
+0326	fire	sky, weather, fire	core	drift	ap	ap	
+0327	flame	sky, weather, fire	core	inherit	xtin	xtin	
+0328	smoke	sky, weather, fire	core	coin	gwas	bas	
+0329	ash	sky, weather, fire	core	inherit	xtom	xtuom	
+0330	ember	sky, weather, fire	core	loan 1.6	brol	bruol	1.6 kʷʼora (< *kʷora)
+0331	light	sky, weather, fire	core	loan 1.6	p'olk	p'uolk	1.6 volg (< *wolg)
+0332	dark	sky, weather, fire	core	drift	ch'ot	ch'uot	
+0333	shadow	sky, weather, fire	core	loan Retachiw	q'eb	q'iev	
+0334	heat	sky, weather, fire	core	inherit	grow	gruow	
+0335	cold	sky, weather, fire	core	loan Retachiw	t'rij	t'rij	
+0336	an eclipse	sky, weather, fire	core	coin	der	dier	
+0337	the two moons full together	sky, weather, fire	core	inherit	Q'oq'	q'uoq'	
+0338	day	time	core	inherit	ech'	ech'	
+0339	night	time	core	inherit	ub	uv	
+0340	dawn	time	core	inherit	t'resa	t'riesa	
+0341	noon	time	core	loan Retachiw	gach	gach	
+0342	dusk	time	core	loan 22.2	sp'ul	sp'ul	22.2 tyûlw (< *thyûlwa)
+0343	yesterday	time	core	inherit	krilk	krilk	
+0344	today	time	core	inherit	qap	khap	
+0345	tomorrow	time	core	inherit	dik'	dik'	
+0346	week of the market or the rite	time	core	loan Retachiw			
+0347	month (great moon)	time	core	inherit	Ch'is	ch'is	
+0348	round of the small moon	time	core	loan Retachiw	jilka	jilka	
+0349	year	time	core	inherit	brun	brun	
+0350	season	time	core	coin	k'wir	p'ir	
+0351	dry season	time	core	loan Retachiw	bur	bur	
+0352	wet season	time	core	inherit	brap'	brap'	
+0353	winter	time	core	inherit	xut'	xut'	
+0354	spring	time	core	inherit	ch'il	ch'il	
+0355	summer	time	core	inherit	lab	lav	
+0356	autumn	time	core	inherit	spetap'	spietap'	
+0357	age, era	time	core	inherit	diqu	dikhu	
+0358	big	qualities	core	inherit	ch'ep'	ch'iep'	
+0359	small	qualities	core	drift	lek'	liek'	
+0360	long	qualities	core	inherit	t'ix	t'ix	
+0361	short	qualities	core	coin	gil	yil	
+0362	tall	qualities	core	inherit	geb	yiev	
+0363	wide	qualities	core	inherit	qel	khiel	
+0364	narrow	qualities	core	loan Retachiw	t'rim	t'rim	
+0365	thick	qualities	core	drift	sp'et	sp'iet	
+0366	thin	qualities	core	inherit	t'rab	t'rav	
+0367	deep	qualities	core	inherit	spux	spux	
+0368	shallow	qualities	core	inherit	tzik'	tzik'	
+0369	full	qualities	core	inherit	ruk	ruk	
+0370	empty	qualities	core	coin	q'ob	q'uov	
+0371	heavy	qualities	core	loan 1.6	chel	chiel	1.6 xap (< *xapʰ)
+0372	light in weight	qualities	core	inherit	jit'	jit'	
+0373	hard	qualities	core	inherit	ur	ur	
+0374	soft	qualities	core	inherit	speq	spiekh	
+0375	rough	qualities	core	inherit	k'it'	ch'it'	
+0376	smooth	qualities	core	inherit	qub	khuv	
+0377	sharp	qualities	core	loan Retachiw	sk'uj	sk'uj	
+0378	blunt	qualities	core	loan Retachiw	brul	brul	
+0379	wet	qualities	core	inherit	itam	itam	
+0380	dry	qualities	core	loan 22.2	lim	lim	22.2 lûvla (< *lûvla)
+0381	hot	qualities	core	inherit	t'rul	t'rul	
+0382	cold to the touch	qualities	core	inherit	k'ej	ch'iej	
+0383	warm	qualities	core	inherit	nila	nila	
+0384	cool	qualities	core	loan Retachiw	ket'	chiet'	
+0385	new	qualities	core	inherit	gwum	bum	
+0386	old (of things)	qualities	core	inherit	chit	chit	
+0387	young	qualities	core	inherit	ej	ej	
+0388	good	qualities	core	inherit	grop'	gruop'	
+0389	bad	qualities	core	inherit	bor	buor	
+0390	true	qualities	core	loan Retachiw	gwech	biech	
+0391	false	qualities	core	loan 1.6	tor	tuor	1.6 ťʼosu (< *ťosu)
+0392	strong	qualities	core	drift	tz'iw	tz'iw	
+0393	weak	qualities	core	coin	spin	spin	
+0394	fast	qualities	core	loan Retachiw	p'eb	p'iev	
+0395	slow	qualities	core	loan Retachiw	t'rilku	t'rilku	
+0396	clean	qualities	core	inherit	nilkil	nilchil	
+0397	dirty	qualities	core	loan Retachiw	jat'	jat'	
+0398	beautiful	qualities	core	loan Retachiw	wet	wiet	
+0399	ugly	qualities	core	loan 1.6	k'wek'	p'iek'	1.6 lila (< *lila)
+0400	straight	qualities	core	inherit	tz'ab	tz'av	
+0401	crooked	qualities	core	inherit	k'wimib	p'imiv	
+0402	round	qualities	core	inherit	t'req'	t'rieq'	
+0403	flat	qualities	core	inherit	Ch'etz	ch'ietz	
+0404	ripe	qualities	core	inherit	trux	trux	
+0405	rotten	qualities	core	coin	t'aj	t'aj	
+0406	raw	qualities	core	inherit	k'am	k'am	
+0407	sweet	qualities	core	coin	spuq'	spuq'	
+0408	salty	qualities	core	loan 1.6	k'rema	k'riema	1.6 qʼel (< *qel)
+0409	bitter	qualities	core	loan 1.6	t'ret	t'riet	1.6 xostʼa (< *xosta)
+0410	sour	qualities	core	loan Retachiw	wat	wat	
+0411	loud	qualities	core	inherit	ilalk	ilalk	
+0412	silent	qualities	core	loan 22.2	t'ruj	t'ruj	22.2 xwîret (< *hwîreth)
+0413	wild	qualities	core	inherit	drab	drav	
+0414	tame	qualities	core	loan Retachiw	p'ap	p'ap	
+0415	rich	qualities	core	inherit	rab	rav	
+0416	poor	qualities	core	inherit	p'ech'	p'iech'	
+0417	brave	qualities	core	inherit	gwob	buov	
+0418	wise	qualities	core	inherit	lit	lit	
+0419	foolish	qualities	core	coin	t'etz	t'ietz	
+0420	kind	qualities	core	loan Retachiw	dalk	dalk	
+0421	cruel	qualities	core	inherit	spob	spuov	
+0422	holy, set apart	qualities	core	loan 34.1	kix	chix	34.1 ʔíʔi (< *kíki)
+0423	alone	qualities	core	inherit	up'	up'	
+0424	hollow	qualities	core	inherit	k'wip	p'ip	
+0425	steep	qualities	core	inherit	gor	guor	
+0426	shining	qualities	core	inherit	ch'ip	ch'ip	
+0427	broken	qualities	core	loan 22.2	gup	gup	22.2 lêna (< *lêna)
+0428	left	qualities	core	inherit	tz'ik'	tz'ik'	
+0429	right	qualities	core	inherit	doq	duokh	
+0430	white	colours	core	inherit	disa	disa	
+0431	black	colours	core	inherit	imaq	imakh	
+0432	red	colours	core	inherit	lich	lich	
+0433	green	colours	core	loan 1.6	ax	ax	1.6 adra (< *adra)
+0434	yellow	colours	core	inherit	tz'uk'	tz'uk'	
+0435	blue	colours	core	loan 1.6	gub	guv	1.6 dal (< *dal)
+0436	brown	colours	core	inherit	pruk'	pruk'	
+0437	grey	colours	core	loan 34.1	ruk'	ruk'	34.1 pesá (< *pesá)
+0438	violet	colours	core	inherit	bir	bir	
+0439	spotted	colours	core	loan Retachiw	t'et	t'iet	
+0440	striped	colours	core	inherit	sp'oq	sp'uokh	
+0441	up, above	directions and places	core	loan Retachiw	p'ol	p'uol	
+0442	down, below	directions and places	core	inherit	Q'up'	q'up'	
+0443	inside	directions and places	core	coin	ilkap	ilkap	
+0444	outside	directions and places	core	loan Retachiw	k'riq	k'rikh	
+0445	front	directions and places	core	inherit	Q'op'	q'uop'	
+0446	behind	directions and places	core	loan 1.6	ut'	ut'	1.6 yūša (< *yūša)
+0447	near	directions and places	core	inherit	q'ir	q'ir	
+0448	far	directions and places	core	drift	prich	prich	
+0449	middle	directions and places	core	inherit	tz'iqil	tz'ikhil	
+0450	edge	directions and places	core	inherit	tem	tiem	
+0451	side	directions and places	core	coin	blelk	blielk	
+0452	end, tip	directions and places	core	inherit	p'in	p'in	
+0453	bottom, base	directions and places	core	inherit	p'eq	p'iekh	
+0454	top, summit	directions and places	core	loan Retachiw	xtich	xtich	
+0455	between	directions and places	core	inherit	tzuch'	tzuch'	
+0456	around	directions and places	core	loan Retachiw	dan	dan	
+0457	sunrise side (east)	directions and places	core	inherit	chet	chiet	
+0458	sunset side (west)	directions and places	core	inherit	qat	khat	
+0459	north	directions and places	core	loan 11.1	lur	lur	11.1 tłīt (< *tłiḥt)
+0460	south	directions and places	core	inherit	rilkir	rilchir	
+0461	upstream	directions and places	core	loan 1.6	dran	dran	1.6 kʼoqʼa (< *koqa)
+0462	downstream	directions and places	core	inherit	ch'up	ch'up	
+0463	inland	directions and places	core	inherit	Ch'ech'	ch'iech'	
+0464	seaward	directions and places	core	inherit	lej	liej	
+0465	this side	directions and places	core	drift	bliw	bliw	
+0466	the far side	directions and places	core	inherit	k'wur	p'ur	
+0467	the frame the language itself uses (wind, slope, bank)	directions and places	core	loan 1.6	xok	xuok	1.6 maš (< *maš)
+0468	water	water on the land	land	inherit	ul	ul	
+0469	river	water on the land	land	inherit	q'ub	q'uv	
+0470	great river	water on the land	land	loan Retachiw	diw	diw	
+0471	stream, brook	water on the land	land	inherit	t'ar	t'ar	
+0472	spring, source	water on the land	land	loan Retachiw	t'um	t'um	
+0473	seasonal stream, dry bed	water on the land	land	loan 22.2	tat	tat	22.2 ilan (< *ilan)
+0474	headwaters	water on the land	land	loan 22.2	k'ek	ch'iek	22.2 hyel (< *Hyel)
+0475	tributary	water on the land	land	loan Retachiw	chul	chul	
+0476	confluence	water on the land	land	inherit	kab	kav	
+0477	river fork	water on the land	land	inherit	wow	wuow	
+0478	river mouth	water on the land	land	inherit	k'ril	k'ril	
+0479	delta	water on the land	land	inherit	spol	spuol	
+0480	estuary	water on the land	land	inherit	sk'ak	sk'ak	
+0481	meander, bend	water on the land	land	loan 22.2	rir	rir	22.2 sêrlar (< *sêrlar)
+0482	oxbow	water on the land	land	drift	t'ut	t'ut	
+0483	ford	water on the land	land	loan Retachiw	omu	omu	
+0484	rapids	water on the land	land	loan 11.1	kir	chir	11.1 qwałq (< *qwałq)
+0485	waterfall	water on the land	land	inherit	Q'il	q'il	
+0486	gorge	water on the land	land	inherit	k'or	k'uor	
+0487	river island	water on the land	land	inherit	xtul	xtul	
+0488	sandbar	water on the land	land	inherit	t'rak	t'rak	
+0489	bank (of a river)	water on the land	land	inherit	chir	chir	
+0490	floodplain	water on the land	land	inherit	ch'om	ch'uom	
+0491	flood	water on the land	land	inherit	xtib	xtiv	
+0492	canal	water on the land	land	loan 22.2			22.2 (coin a form in its sounds)
+0493	ditch	water on the land	land	inherit	kriq	krikh	
+0494	dam, weir	water on the land	land	coin	nut	nut	
+0495	pool	water on the land	land	loan Retachiw	spusat'	spusat'	
+0496	pond	water on the land	land	inherit	bit	bit	
+0497	lake	water on the land	land	inherit	spal	spal	
+0498	lake with no outlet	water on the land	land	inherit	sp'il	sp'il	
+0499	lagoon	water on the land	land	inherit	t'imin	t'imin	
+0500	marsh	water on the land	land	loan Retachiw	trun	trun	
+0501	reed swamp	water on the land	land	inherit	ral	ral	
+0502	bog	water on the land	land	inherit	xtir	xtir	
+0503	well	water on the land	land	loan Retachiw	imam	imam	
+0504	hot spring	water on the land	land	inherit	brum	brum	
+0505	still water, slack	water on the land	land	inherit	aq	akh	
+0506	whirlpool	water on the land	land	drift	ch'ip'	ch'ip'	
+0507	wide water crossing, ferry place	water on the land	land	coin	jalk	jalk	
+0508	earth, ground	high ground	land	inherit	ach'	ach'	
+0509	land, country	high ground	land	inherit	t'uk	t'uk	
+0510	mountain	high ground	land	inherit	t'rem	t'riem	
+0511	mountain range	high ground	land	inherit	krun	krun	
+0512	peak	high ground	land	inherit	sk'aqut	sk'akhut	
+0513	ridge	high ground	land	inherit	iqax	ikhax	
+0514	saddle, pass	high ground	land	drift	chal	chal	
+0515	spur	high ground	land	inherit	q'un	q'un	
+0516	slope	high ground	land	inherit	qelalk	khielalk	
+0517	foot of a mountain	high ground	land	inherit	quw	khuw	
+0518	hill	high ground	land	inherit	bul	bul	
+0519	low round hill	high ground	land	coin	wab	wav	
+0520	lone hill	high ground	land	inherit	t'risa	t'risa	
+0521	plateau, tableland	high ground	land	loan 11.1	sp'iw	sp'iw	11.1 tł'ast' (< *tł'ast')
+0522	cliff	high ground	land	loan Retachiw	gom	guom	
+0523	ledge, terrace	high ground	land	inherit	sk'ab	sk'av	
+0524	valley	high ground	land	inherit	sib	siv	
+0525	side valley	high ground	land	loan Retachiw	blet	bliet	
+0526	hollow, basin	high ground	land	loan Retachiw	lul	lul	
+0527	cave	high ground	land	inherit	tzop'	tzuop'	
+0528	overhang	high ground	land	inherit	chox	chuox	
+0529	sinkhole	high ground	land	loan 11.1	lech	liech	11.1 ʔā (< *ʕa)
+0530	ravine	high ground	land	inherit	q'uk'	q'uk'	
+0531	boulder	high ground	land	inherit	geqal	yiekhal	
+0532	stone	high ground	land	inherit	kek'	chiek'	
+0533	gravel	high ground	land	inherit	dap	dap	
+0534	scree	high ground	land	inherit	luq'	luq'	
+0535	landslide	high ground	land	inherit	chin	chin	
+0536	sunny side	high ground	land	loan 1.6	git'	yit'	1.6 tsʼastʼa (< *tsasta)
+0537	shaded side	high ground	land	loan Retachiw	jiliq	jilikh	
+0538	crater	high ground	land	inherit	trum	trum	
+0539	earthquake	high ground	land	loan 1.6	war	war	1.6 dīlx (< *dīlx)
+0540	plain	open ground	land	loan 1.6	tz'ol	tz'uol	1.6 pōrn (< *pʰōrn)
+0541	meadow	open ground	land	inherit	t'or	t'uor	
+0542	pasture	open ground	land	coin	blen	blien	
+0543	steppe	open ground	land	loan 1.6	tz'ilit	tz'ilit	1.6 ťʼop (< *ťopʰ)
+0544	heath	open ground	land	inherit	gok'	guok'	
+0545	waste ground	open ground	land	loan 1.6	blax	blax	1.6 tʼula (< *tula)
+0546	clearing	open ground	land	loan 1.6	t'itz	t'itz	1.6 ňeš (< *ňeš)
+0547	burnt ground	open ground	land	inherit	xtep'	xtiep'	
+0548	forest	open ground	land	inherit	xoq	xuokh	
+0549	grove	open ground	land	drift	up	up	
+0550	dense wood, thicket	open ground	land	inherit	wax	wax	
+0551	edge of the forest	open ground	land	loan 1.6	speqa	spiekha	1.6 yortʼ (< *yort)
+0552	lone tree	open ground	land	drift	kretz	krietz	
+0553	mud	open ground	land	loan 1.6	giqu	yikhu	1.6 tōnkʼ (< *tʰōnk)
+0554	clay	open ground	land	inherit	teq	tiekh	
+0555	sand	open ground	land	loan 1.6	leq	liekh	1.6 yēro (< *yēro)
+0556	silt	open ground	land	loan 1.6	drak'	drak'	1.6 rem (< *rem)
+0557	black soil	open ground	land	inherit	eq'	eq'	
+0558	red soil	open ground	land	inherit	Ch'ek'	ch'iek'	
+0559	chalk, pale rock	open ground	land	drift	p'en	p'ien	
+0560	salt pan	open ground	land	inherit	t'rur	t'rur	
+0561	dust	open ground	land	coin	loq'	luoq'	
+0562	field	open ground	land	inherit	t'eb	t'iev	
+0563	fallow	open ground	land	inherit	sp'olk	sp'uolk	
+0564	terrace field	open ground	land	loan Retachiw	xut	xut	
+0565	orchard	open ground	land	inherit	isal	isal	
+0566	garden	open ground	land	inherit	uj	uj	
+0567	hedge, boundary strip	open ground	land	inherit	tix	tix	
+0568	sea	coast and sea	land	inherit	q'ilew	q'iliw	
+0569	open sea	coast and sea	land	loan 24.1	tz'il	tz'il	24.1 sbap (< *subap)
+0570	coast, shore	coast and sea	land	loan 34.1	rar	rar	34.1 ɗuse (< *ɗuse)
+0571	beach	coast and sea	land	inherit	brox	bruox	
+0572	cape	coast and sea	land	loan 24.1	trima	trima	24.1 msam (< *misam)
+0573	peninsula	coast and sea	land	loan 11.1	jub	juv	11.1 ts'ix̱t (< *s'iqt)
+0574	bay	coast and sea	land	loan Retachiw	gaq	gakh	
+0575	gulf	coast and sea	land	coin	grilkit	grilchit	
+0576	strait	coast and sea	land	loan 1.6	pralk	pralk	1.6 lītʼ (< *līt)
+0577	island	coast and sea	land	inherit	t'ex	t'iex	
+0578	islet	coast and sea	land	loan 1.6	ler	lier	1.6 klør (< *kʰlori)
+0579	chain of islands	coast and sea	land	loan Retachiw	tilkech'	tilchich'	
+0580	reef	coast and sea	land	loan 34.1	lak'	lak'	34.1 ɓosi (< *ɓosi)
+0581	sea cliff	coast and sea	land	drift	druch	druch	
+0582	sea cave	coast and sea	land	loan 24.1	spiq	spikh	24.1 zdal (< *zodal)
+0583	tidal flat	coast and sea	land	coin	p'elkab	p'ielkav	
+0584	salt marsh	coast and sea	land	inherit	k'wulk	p'ulk	
+0585	harbour	coast and sea	land	loan 34.1			34.1 (coin a form in its sounds)
+0586	anchorage	coast and sea	land	drift	lum	lum	
+0587	current	coast and sea	land	loan 34.1	iman	iman	34.1 níwe (< *níwe)
+0588	tide	coast and sea	land	loan 34.1	xaq'	xaq'	34.1 mewo (< *mewo)
+0589	the double spring tide	coast and sea	land	drift	praj	praj	
+0590	ebb	coast and sea	land	coin	ch'ut	ch'ut	
+0591	wave	coast and sea	land	loan 24.1	gwop	buop	24.1 bleb (< *baleb)
+0592	surf	coast and sea	land	loan 34.1	tz'ilk	tz'ilk	34.1 hose (< *hose)
+0593	foam	coast and sea	land	loan 34.1	blima	blima	34.1 hesó (< *hesó)
+0594	shoal	coast and sea	land	coin	kal	kal	
+0595	the drop to deep water	coast and sea	land	loan 34.1	t'eq'	t'ieq'	34.1 líre (< *líɗe)
+0610	glacier	cold lands	land	inherit	gwux	bux	
+0611	snowfield	cold lands	land	inherit	spuw	spuw	
+0612	snow on the ground	cold lands	land	inherit	kroj	kruoj	
+0613	snowdrift	cold lands	land	coin	chib	chiv	
+0614	frozen ground	cold lands	land	loan Retachiw	dor	duor	
+0615	sea ice	cold lands	land	inherit	krim	krim	
+0616	ice edge	cold lands	land	inherit	prer	prier	
+0617	crevasse	cold lands	land	inherit	xisu	xisu	
+0618	tundra	cold lands	land	loan 22.2	k'rilk	k'rilk	22.2 vela (< *vela)
+0619	northern forest	cold lands	land	loan 22.2	kich	chich	22.2 tet (< *theth)
+0620	thaw	cold lands	land	inherit	latz	latz	
+0621	polar night	cold lands	land	loan 22.2	rob	ruov	22.2 im (< *im)
+0622	midnight sun	cold lands	land	inherit	xera	xiera	
+0623	sledge road	cold lands	land	loan Retachiw	ulk	ulk	
+0624	lights in the night sky	cold lands	land	inherit	dilir	dilir	
+0646	homestead	settled land	land	coin	krilku	krilku	
+0647	hamlet	settled land	land	loan Retachiw	p'am	p'am	
+0648	village	settled land	land	inherit	et	et	
+0649	market town	settled land	land	loan 1.6			1.6 (coin a form in its sounds)
+0650	town	settled land	land	inherit	q'utz	q'utz	
+0651	city	settled land	land	loan Retachiw			
+0652	capital, seat	settled land	land	loan 34.1			34.1 (coin a form in its sounds)
+0653	quarter of a town	settled land	land	loan 22.2	t'as	t'as	22.2 wyern (< *wyern)
+0654	street	settled land	land	inherit	guq	gukh	
+0655	square	settled land	land	loan Retachiw	ch'uw	ch'uw	
+0656	road	settled land	land	coin	sk'ilek'	sch'ilik'	
+0657	path	settled land	land	loan 1.6	xin	xin	1.6 tsʼøqʼ (< *tsoqi)
+0658	crossroads	settled land	land	loan 34.1	sp'up	sp'up	34.1 ɓemú (< *ɓemú)
+0659	bridge	settled land	land	loan 1.6	drux	drux	1.6 kʼeš (< *keš)
+0660	gate	settled land	land	loan 22.2	wech'	wiech'	22.2 hern (< *herna)
+0661	wall	settled land	land	loan 22.2	kraqub	krakhuv	22.2 syolvan (< *syolvan)
+0662	tower	settled land	land	inherit	sp'ej	sp'iej	
+0663	fort	settled land	land	inherit	q'etz	q'ietz	
+0664	camp	settled land	land	loan Retachiw	til	til	
+0665	way station, inn	settled land	land	loan Retachiw			
+0666	mill	settled land	land	inherit	qalk	khalk	
+0667	kiln	settled land	land	drift	p'itu	p'itu	
+0668	mine	settled land	land	inherit	bral	bral	
+0669	quarry	settled land	land	loan 1.6	suw	suw	1.6 tlurčʼ (< *tʰlurč)
+0670	salt works	settled land	land	loan 1.6	ch'up'	ch'up'	1.6 kextʼa (< *kʰexta)
+0671	granary	settled land	land	inherit	ch'ub	ch'uv	
+0672	landing	settled land	land	loan 1.6	gax	gax	1.6 ťʼal (< *ťal)
+0673	border	settled land	land	loan Retachiw	kut'	kut'	
+0674	border stone	settled land	land	loan Retachiw	chut	chut	
+0675	ruin	settled land	land	loan 11.1	riw	riw	11.1 k'aq (< *k'aq)
+0676	mound over a ruin	settled land	land	loan 1.6	cheq'	chieq'	1.6 dalg (< *dalg)
+0677	grave	settled land	land	drift	kok	kuok	
+0678	graveyard	settled land	land	loan 22.2	tz'el	tz'iel	22.2 hûrn (< *Hûrna)
+0679	shrine	settled land	land	loan Retachiw	biq	bikh	
+0680	temple	settled land	land	loan 11.1			11.1 (coin a form in its sounds)
+0681	watch hill	settled land	land	loan 34.1	tz'ub	tz'uv	34.1 sili (< *sili)
+0682	abandoned village	settled land	land	loan Retachiw	sk'ij	sch'ij	
+0683	new settlement	settled land	land	loan Retachiw	ilkan	ilkan	
+0684	land held by a lord	settled land	land	loan 34.1	braw	braw	34.1 sepú (< *sepú)
+0685	common land	settled land	land	inherit	jich	jich	
+0686	place of	words that finish a place name	land	loan 22.2			22.2 (coin a form in its sounds)
+0687	people of	words that finish a place name	land	loan Retachiw			
+0688	land of	words that finish a place name	land	loan 1.6			1.6 (coin a form in its sounds)
+0689	upper	words that finish a place name	land	loan Retachiw			
+0690	lower	words that finish a place name	land	loan 1.6			1.6 (coin a form in its sounds)
+0691	great (in names)	words that finish a place name	land	loan Retachiw			
+0692	little (in names)	words that finish a place name	land	coin			
+0693	old (in names)	words that finish a place name	land	loan Retachiw			
+0694	new (in names)	words that finish a place name	land	loan Retachiw			
+0695	double	words that finish a place name	land	coin			
+0696	seven (or the lucky number)	words that finish a place name	land	loan Retachiw			
+0697	high (in names)	words that finish a place name	land	loan Retachiw			
+0698	long (in names)	words that finish a place name	land	drift			
+0699	beyond	words that finish a place name	land	loan 22.2			22.2 (coin a form in its sounds)
+0700	between two	words that finish a place name	land	drift			
+0701	mouth of	words that finish a place name	land	loan Retachiw			
+0702	head of	words that finish a place name	land	loan Retachiw			
+0703	foot of	words that finish a place name	land	loan 11.1			11.1 (coin a form in its sounds)
+0704	the one that has, abounding in	words that finish a place name	land	loan 1.6			1.6 (coin a form in its sounds)
+0705	tree	plants	everyday	inherit	dop	duop	
+0706	leaf	plants	everyday	inherit	ruch'	ruch'	
+0707	root	plants	everyday	inherit	jux	jux	
+0708	bark	plants	everyday	inherit	prup	prup	
+0709	branch	plants	everyday	inherit	q'ow	q'uow	
+0711	flower	plants	everyday	inherit	ep'	ep'	
+0712	fruit	plants	everyday	inherit	daq'	daq'	
+0713	seed	plants	everyday	inherit	gelap	yielap	
+0714	berry	plants	everyday	inherit	q'ol	q'uol	
+0715	nut	plants	everyday	inherit	k'ror	k'ruor	
+0716	thorn	plants	everyday	loan 11.1	buw	buw	11.1 x̱ī (< *x̱iʕ)
+0717	grass	plants	everyday	inherit	qoch'	khuoch'	
+0718	reed	plants	everyday	loan 1.6	kreq	kriekh	1.6 vultʼ (< *wult)
+0719	moss	plants	everyday	loan Retachiw	k'ach'	k'ach'	
+0722	herb	plants	everyday	inherit	din	din	
+0724	resin	plants	everyday	inherit	kwaq	pakh	
+0725	sap	plants	everyday	loan 11.1	saj	saj	11.1 k'axt (< *k'axt)
+0726	straw	plants	everyday	inherit	biw	biw	
+0728	the tree that marks water here	plants	everyday	loan Retachiw			
+0729	the tree of the high ground here	plants	everyday	loan 1.6			1.6 (coin a form in its sounds)
+0730	the holy or feared tree here	plants	everyday	loan 1.6			1.6 (coin a form in its sounds)
+0731	the commonest weed here	plants	everyday	drift			
+0732	a healing plant here	plants	everyday	coin			
+0733	a poison plant here	plants	everyday	loan Retachiw			
+0734	a dye plant here	plants	everyday	loan 1.6			1.6 (coin a form in its sounds)
+0735	animal	wild animals	everyday	coin	sk'ow	sk'uow	
+0736	bird	wild animals	everyday	inherit	ar	ar	
+0737	fish	wild animals	everyday	inherit	k'un	k'un	
+0738	snake	wild animals	everyday	inherit	tzax	tzax	
+0739	louse	wild animals	everyday	inherit	ch'im	ch'im	
+0741	mosquito	wild animals	everyday	loan 11.1	gruw	gruw	11.1 chixt' (< *kixt')
+0742	ant	wild animals	everyday	inherit	p'uch	p'uch	
+0743	bee	wild animals	everyday	inherit	tz'irer	tz'irir	
+0744	spider	wild animals	everyday	drift	quch'	khuch'	
+0745	worm	wild animals	everyday	loan Retachiw	rimib	rimiv	
+0746	butterfly or moth	wild animals	everyday	loan Retachiw	gwiw	biw	
+0747	frog	wild animals	everyday	loan Retachiw	gwer	bier	
+0749	turtle	wild animals	everyday	inherit	xab	xav	
+0750	mouse, rat	wild animals	everyday	loan Retachiw	jech	jiech	
+0751	bat	wild animals	everyday	coin	k'woch'	p'uoch'	
+0752	hare	wild animals	everyday	drift	k'rew	k'riew	
+0754	wild pig	wild animals	everyday	loan 34.1	sk'eb	sch'iev	34.1 wepá (< *wepá)
+0755	wolf or wild dog	wild animals	everyday	loan 22.2	gach'	gach'	22.2 furn (< *furn)
+0756	bear	wild animals	everyday	loan 1.6	kwup	pup	1.6 ňopʼa (< *ňopa)
+0757	the great cat here	wild animals	everyday	loan Retachiw			
+0759	monkey	wild animals	everyday	inherit	driqep'	drikhip'	
+0760	seal	wild animals	everyday	drift	taqul	takhul	
+0761	whale	wild animals	everyday	loan Retachiw	jut'	jut'	
+0762	eagle	wild animals	everyday	inherit	net	niet	
+0763	crow	wild animals	everyday	loan 1.6	as	as	1.6 ňur (< *ňur)
+0764	owl	wild animals	everyday	loan Retachiw	t'ilk	t'ilk	
+0765	dove	wild animals	everyday	coin	spib	spiv	
+0766	waterbird	wild animals	everyday	inherit	xes	xies	
+0767	crane	wild animals	everyday	loan 22.2	xul	xul	22.2 gîlw (< *gîlwe)
+0768	crab	wild animals	everyday	inherit	bolk	buolk	
+0769	shellfish	wild animals	everyday	inherit	eq	ekh	
+0771	the large grazer here	wild animals	everyday	loan 22.2			22.2 (coin a form in its sounds)
+0772	the beast people fear here	wild animals	everyday	coin			
+0773	the bird that marks a season here	wild animals	everyday	loan 1.6			1.6 (coin a form in its sounds)
+0774	dog	farm animals	everyday	inherit	t'ach	t'ach	
+0775	cattle	farm animals	everyday	loan 11.1	ilap'	ilap'	11.1 łułt (< *łułt)
+0776	ox	farm animals	everyday	inherit	gwen	bien	
+0777	cow	farm animals	everyday	loan 1.6	ech	ech	1.6 raša (< *raša)
+0778	calf	farm animals	everyday	loan 1.6	quch	khuch	1.6 gōtʼ (< *gōt)
+0779	sheep	farm animals	everyday	inherit	eb	ev	
+0780	goat	farm animals	everyday	inherit	kret	kriet	
+0781	pig	farm animals	everyday	loan 1.6	q'ulal	q'ulal	1.6 gorna (< *gorna)
+0782	fowl	farm animals	everyday	loan 1.6	sk'im	sch'im	1.6 hēlpʼ (< *hēlp)
+0783	horse	farm animals	everyday	loan 1.6			1.6 (coin a form in its sounds)
+0784	donkey	farm animals	everyday	loan 1.6			1.6 (coin a form in its sounds)
+0785	camel or other pack beast	farm animals	everyday	loan 1.6			1.6 (coin a form in its sounds)
+0786	milk	farm animals	everyday	loan 11.1	k'ruw	k'ruw	11.1 sk'ats' (< *sk'ats')
+0787	wool	farm animals	everyday	loan 1.6	tril	tril	1.6 mix (< *mix)
+0788	herd	farm animals	everyday	loan 1.6	xiqa	xikha	1.6 qʼonkʼ (< *qonk)
+0789	flock	farm animals	everyday	loan 1.6	q'it	q'it	1.6 tsʼedra (< *tsedra)
+0790	herder	farm animals	everyday	loan 1.6	kach'	kach'	1.6 ďuš (< *ďuš)
+0791	bridle	farm animals	everyday	loan Retachiw			
+0793	cart	farm animals	everyday	coin	dech	diech	
+0794	wheel	farm animals	everyday	loan 11.1	grera	griera	11.1 tł'ap (< *tł'ap)
+0795	ride	farm animals	everyday	loan 22.2	brob	bruov	22.2 gôli (< *gôli)
+0796	graze	farm animals	everyday	coin	t'roq'	t'ruoq'	
+0797	slaughter	farm animals	everyday	drift	Q'eq	q'iekh	
+0798	grain	crops and food	everyday	loan 11.1	det	diet	11.1 x̱uqs (< *x̱uqs)
+0799	the main crop here	crops and food	everyday	drift			
+0801	a foreign grain	crops and food	everyday	loan Retachiw			
+0802	bean	crops and food	everyday	coin	kwun	pun	
+0803	onion or garlic	crops and food	everyday	loan 1.6	xip'	xip'	1.6 axtʼa (< *axta)
+0804	root crop	crops and food	everyday	loan 1.6	Ch'an	ch'an	1.6 hexa (< *hexa)
+0805	gourd	crops and food	everyday	loan 1.6	ch'ux	ch'ux	1.6 kīltʼ (< *kʰīlt)
+0806	fruit tree	crops and food	everyday	loan 1.6	q'itir	q'itir	1.6 ňalpʼ (< *ňalp)
+0807	oil	crops and food	everyday	inherit	lew	liew	
+0808	oil tree	crops and food	everyday	inherit	k'ol	k'uol	
+0809	flour	crops and food	everyday	inherit	t'ux	t'ux	
+0810	bread or the staple dish	crops and food	everyday	inherit	Ch'iqu	ch'ikhu	
+0811	porridge	crops and food	everyday	loan 1.6	ob	ov	1.6 ťʼustʼa (< *ťusta)
+0813	meat	crops and food	everyday	loan 1.6	dop'	duop'	1.6 dema (< *dema)
+0814	salt	crops and food	everyday	inherit	prax	prax	
+0815	honey	crops and food	everyday	drift	drob	druov	
+0816	cheese or curd	crops and food	everyday	loan 1.6	gar	gar	1.6 dēlg (< *dēlg)
+0818	wine or fruit drink	crops and food	everyday	loan 1.6			1.6 (coin a form in its sounds)
+0819	strong drink	crops and food	everyday	loan 34.1			34.1 (coin a form in its sounds)
+0820	tea or steeped leaf	crops and food	everyday	coin			
+0821	spice	crops and food	everyday	loan 11.1			11.1 (coin a form in its sounds)
+0822	pepper	crops and food	everyday	loan 11.1			11.1 (coin a form in its sounds)
+0823	sugar	crops and food	everyday	loan 11.1			11.1 (coin a form in its sounds)
+0824	smoke leaf	crops and food	everyday	loan 1.6			1.6 (coin a form in its sounds)
+0825	food	crops and food	everyday	coin	bim	bim	
+0826	meal	crops and food	everyday	inherit	Ch'eta	ch'ieta	
+0827	feast	crops and food	everyday	loan Retachiw	luk'	luk'	
+0829	sow	farm work	everyday	inherit	spar-	spar	
+0830	reap	farm work	everyday	inherit	xtel-	xtiel	
+0831	plough (noun)	farm work	everyday	inherit	krer-	krier	
+0832	plough (verb)	farm work	everyday	inherit	t'rok-	t'ruok	
+0834	sickle	farm work	everyday	loan Retachiw	bos-	buos	
+0835	thresh	farm work	everyday	loan Retachiw	dek'-	diek'	
+0836	winnow	farm work	everyday	inherit	guch'-	guch'	
+0837	harvest	farm work	everyday	inherit	deq'-	dieq'	
+0838	dung the field	farm work	everyday	inherit	q'up-	q'up	
+0839	graft	farm work	everyday	inherit	kwex-	piex	
+0841	water the fields	farm work	everyday	inherit	qit-	khit	
+0842	plant out	farm work	everyday	inherit	xub-	xuv	
+0843	store	farm work	everyday	loan Retachiw	qot-	khuot	
+0844	millstone	farm work	everyday	inherit	sk'aw-	sk'aw	
+0845	sack	farm work	everyday	inherit	gew-	yiew	
+0846	furrow	farm work	everyday	inherit	tz'ich-	tz'ich	
+0847	scarecrow, field guard	farm work	everyday	inherit	drix-	drix	
+0848	house	house and things	everyday	inherit	oj	oj	
+0849	door	house and things	everyday	drift	des	dies	
+0850	window	house and things	everyday	loan Retachiw			
+0851	roof	house and things	everyday	loan 1.6	cham	cham	1.6 kunkʼ (< *kʰunk)
+0852	wall of a house	house and things	everyday	loan Retachiw	jeq'	jieq'	
+0853	floor	house and things	everyday	coin	ch'uch'	ch'uch'	
+0854	hearth	house and things	everyday	loan Retachiw	sp'ib	sp'iv	
+0855	room	house and things	everyday	loan Retachiw	q'am	q'am	
+0856	bed	house and things	everyday	loan 34.1	qin	khin	34.1 páso (< *páso)
+0857	mat	house and things	everyday	drift	ch'on	ch'uon	
+0858	lamp	house and things	everyday	loan 22.2	loch'	luoch'	22.2 imwiln (< *imwiln)
+0859	pot	house and things	everyday	inherit	k'wol	p'uol	
+0860	bowl	house and things	everyday	loan 11.1	jetz	jietz	11.1 ts'uʔs (< *ts'uʔs)
+0861	basket	house and things	everyday	coin	ilan	ilan	
+0862	jar	house and things	everyday	inherit	Q'ilka	q'ilka	
+0863	box, chest	house and things	everyday	loan 22.2	k'im	ch'im	22.2 nyûrl (< *nyûrla)
+0864	knife	house and things	everyday	inherit	chub	chuv	
+0865	axe	house and things	everyday	coin	k'wep'	p'iep'	
+0866	hammer	house and things	everyday	loan 11.1	Q'ak	q'ak	11.1 suws (< *suws)
+0867	needle	house and things	everyday	loan Retachiw	k'uw	k'uw	
+0868	thread	house and things	everyday	inherit	t'ich'	t'ich'	
+0869	rope	house and things	everyday	inherit	ken	chien	
+0870	net	house and things	everyday	loan 34.1	law	law	34.1 ʔáwe (< *káwe)
+0871	stick	house and things	everyday	loan Retachiw	k'uk	k'uk	
+0873	broom	house and things	everyday	loan 11.1	k'rut'	k'rut'	11.1 t'ak (< *t'ak)
+0874	spoon	house and things	everyday	loan Retachiw	gwiqitz	bikhitz	
+0875	key	house and things	everyday	loan 1.6			1.6 (coin a form in its sounds)
+0876	lock	house and things	everyday	loan 22.2			22.2 (coin a form in its sounds)
+0877	bell	house and things	everyday	loan 22.2			22.2 (coin a form in its sounds)
+0878	mirror	house and things	everyday	loan 11.1			11.1 (coin a form in its sounds)
+0879	candle	house and things	everyday	loan 1.6			1.6 (coin a form in its sounds)
+0880	paper	house and things	everyday	loan 1.6			1.6 (coin a form in its sounds)
+0881	glass	house and things	everyday	loan 1.6			1.6 (coin a form in its sounds)
+0882	table	house and things	everyday	loan 34.1			34.1 (coin a form in its sounds)
+0883	chair	house and things	everyday	loan Retachiw			
+0884	blanket	house and things	everyday	loan 22.2	t'rich'	t'rich'	22.2 fêro (< *fêro)
+0885	cradle	house and things	everyday	coin	wal	wal	
+0886	toy	house and things	everyday	loan 11.1	del	diel	11.1 ḥixt (< *ḥixt)
+0887	cloth	clothing	everyday	coin	truk'	truk'	
+0888	garment	clothing	everyday	loan 1.6	san	san	1.6 tʼal (< *tal)
+0889	shirt or upper wrap	clothing	everyday	drift	sk'ur	sk'ur	
+0890	lower garment	clothing	everyday	loan 34.1	t'iw	t'iw	34.1 náwo (< *náɓo)
+0891	coat, cloak	clothing	everyday	coin	trilk	trilk	
+0892	belt	clothing	everyday	loan 1.6	ch'ew	ch'iew	1.6 yērno (< *yērno)
+0893	shoe	clothing	everyday	loan 24.1	blek'	bliek'	24.1 brum (< *barum)
+0894	hat	clothing	everyday	coin	t'rok'	t'ruok'	
+0895	ring	clothing	everyday	loan 2.1	sp'ulat	sp'ulat	2.1 fɛ́na (< *fɛ́na)
+0896	bead	clothing	everyday	coin	kip	chip	
+0897	veil	clothing	everyday	loan Retachiw	tar	tar	
+0898	silk	clothing	everyday	loan 11.1			11.1 (coin a form in its sounds)
+0899	cotton	clothing	everyday	coin			
+0900	linen	clothing	everyday	drift	dok	duok	
+0903	dye	clothing	everyday	inherit	lin	lin	
+0905	naked	clothing	everyday	drift	xtax	xtax	
+0907	comb	clothing	everyday	coin	p'ar	p'ar	
+0908	smith	craft, metal, trade	everyday	loan Retachiw	k'olk	k'uolk	
+0909	potter	craft, metal, trade	everyday	loan 11.1	k'ret	k'riet	11.1 x̱ux (< *x̱ux)
+0910	weaver	craft, metal, trade	everyday	loan Retachiw	gwilu	bilu	
+0911	carpenter	craft, metal, trade	everyday	loan 11.1	trip	trip	11.1 sk'its' (< *sk'its')
+0912	iron	craft, metal, trade	everyday	inherit	qasun	khasun	
+0913	copper	craft, metal, trade	everyday	loan Retachiw	chim	chim	
+0914	gold	craft, metal, trade	everyday	drift	tux	tux	
+0915	silver	craft, metal, trade	everyday	loan Retachiw	nok'	nuok'	
+0916	tin	craft, metal, trade	everyday	coin			
+0917	lead (metal)	craft, metal, trade	everyday	loan Retachiw			
+0918	steel	craft, metal, trade	everyday	loan 1.6			1.6 (coin a form in its sounds)
+0919	coal	craft, metal, trade	everyday	loan 22.2	xela	xiela	22.2 dûr (< *dûr)
+0920	tool	craft, metal, trade	everyday	loan 11.1	lib	liv	11.1 k'wiks (< *k'wiks)
+0921	saw	craft, metal, trade	everyday	drift	xir	xir	
+0923	forge	craft, metal, trade	everyday	drift	t'iqel	t'ikhil	
+0924	bellows	craft, metal, trade	everyday	loan 1.6	k'uk'	k'uk'	1.6 ňilx (< *ňilx)
+0925	wheel for pots	craft, metal, trade	everyday	loan Retachiw	k'wux	p'ux	
+0926	trade	craft, metal, trade	everyday	loan 11.1	sk'in	sch'in	11.1 q'awt (< *q'awt)
+0927	buy	craft, metal, trade	everyday	loan 1.6	xol	xuol	1.6 detʼ (< *det)
+0928	sell	craft, metal, trade	everyday	drift	q'ab	q'av	
+0929	price	craft, metal, trade	everyday	coin	los	luos	
+0930	money, coin	craft, metal, trade	everyday	loan 11.1			11.1 (coin a form in its sounds)
+0931	debt	craft, metal, trade	everyday	inherit	q'ep	q'iep	
+0932	pay	craft, metal, trade	everyday	loan 1.6	jam	jam	1.6 nīv (< *nīw)
+0933	market	craft, metal, trade	everyday	inherit	waq	wakh	
+0934	merchant	craft, metal, trade	everyday	loan 11.1			11.1 (coin a form in its sounds)
+0935	goods	craft, metal, trade	everyday	drift	t'iru	t'iru	
+0936	weigh	craft, metal, trade	everyday	loan 1.6	dach	dach	1.6 ňelx (< *ňelx)
+0937	scales	craft, metal, trade	everyday	loan 11.1			11.1 (coin a form in its sounds)
+0938	profit	craft, metal, trade	everyday	loan 11.1	brur	brur	11.1 ts'aws (< *s'aws)
+0939	cheat	craft, metal, trade	everyday	loan 11.1	isach	isach	11.1 ḥix̱t (< *ḥiqt)
+0940	caravan	craft, metal, trade	everyday	loan 11.1			11.1 (coin a form in its sounds)
+0941	bank, money-house	craft, metal, trade	everyday	loan 11.1			11.1 (coin a form in its sounds)
+0942	guild	craft, metal, trade	everyday	loan 11.1			11.1 (coin a form in its sounds)
+0944	wage	craft, metal, trade	everyday	loan 1.6	resax	riesax	1.6 kana (< *kʰana)
+0945	hire	craft, metal, trade	everyday	loan 11.1	at	at	11.1 ʔūp (< *ʕup)
+0946	boat	boats	everyday	inherit	busan	busan	
+0947	ship	boats	everyday	loan 34.1			34.1 (coin a form in its sounds)
+0948	canoe or skin boat	boats	everyday	drift	q'ip'	q'ip'	
+0949	raft	boats	everyday	coin	k'wul	p'ul	
+0950	paddle	boats	everyday	loan 34.1	liq	likh	34.1 fesu (< *fesu)
+0951	sail	boats	everyday	inherit	tzoq	tzuokh	
+0952	mast	boats	everyday	loan 34.1	qop'	khuop'	34.1 lena (< *lena)
+0953	rudder	boats	everyday	loan 34.1			34.1 (coin a form in its sounds)
+0954	anchor	boats	everyday	loan 34.1			34.1 (coin a form in its sounds)
+0955	steersman	boats	everyday	inherit	dip	dip	
+0956	sailor	boats	everyday	loan 34.1	p'iw	p'iw	34.1 liʔú (< *likú)
+0957	ferry	boats	everyday	loan 2.1	t'uk'	t'uk'	2.1 tíla (< *tíla)
+0958	fisherman	boats	everyday	loan 34.1	spik'	spik'	34.1 leri (< *leɗi)
+0960	harpoon	boats	everyday	loan 34.1	jur	jur	34.1 ʔupá (< *kupá)
+0961	tar	boats	everyday	loan 2.1	sp'ik'	sp'ik'	2.1 ndogu (< *ndògu)
+0962	hull	boats	everyday	loan 11.1	nep'	niep'	11.1 x̱ist (< *x̱ist)
+0963	row	boats	everyday	coin	brew	briew	
+0964	float along	boats	everyday	loan 34.1	t'retz	t'rietz	34.1 sena (< *sena)
+0967	pilot	boats	everyday	loan 34.1	xich'	xich'	34.1 mále (< *mále)
+0968	ruler	rule and rank	society	inherit	griq	grikh	
+0969	the ruler's title here	rule and rank	society	loan 11.1			11.1 (coin a form in its sounds)
+0970	queen or ruler's spouse	rule and rank	society	coin	tz'uch	tz'uch	
+0971	heir	rule and rank	society	drift	kwap'	pap'	
+0972	lord	rule and rank	society	inherit	q'aw	q'aw	
+0975	elder	rule and rank	society	loan Retachiw	kwalun	palun	
+0976	judge	rule and rank	society	inherit	dil-	dil	
+0978	tax	rule and rank	society	inherit	tzuqal	tzukhal	
+0979	tribute	rule and rank	society	loan Retachiw	litu	litu	
+0981	custom	rule and rank	society	loan 11.1	gemab	yiemav	11.1 ḥurq (< *ḥurq)
+0982	court of law	rule and rank	society	loan Retachiw	qach'	khach'	
+0983	witness	rule and rank	society	inherit	ilkal	ilkal	
+0984	oath	rule and rank	society	drift	prilku	prilku	
+0985	crime	rule and rank	society	loan Retachiw	chep	chiep	
+0986	theft	rule and rank	society	loan Retachiw	won	wuon	
+0988	punishment	rule and rank	society	loan Retachiw	driw	driw	
+0989	fine	rule and rank	society	coin	tet	tiet	
+0991	free person	rule and rank	society	loan Retachiw	jew	jiew	
+0992	bound servant, slave	rule and rank	society	loan Retachiw	k'ur	k'ur	
+0993	citizen, member	rule and rank	society	coin	xeb	xiev	
+0994	realm	rule and rank	society	loan Retachiw	p'iqu	p'ikhu	
+0995	province	rule and rank	society	inherit	daw	daw	
+0996	colony	rule and rank	society	loan Retachiw			
+0997	envoy	rule and rank	society	loan Retachiw	ch'ulk	ch'ulk	
+0998	treaty	rule and rank	society	inherit	k'ux	k'ux	
+1000	seal (stamp)	rule and rank	society	loan Retachiw			
+1001	flag, standard	rule and rank	society	loan Retachiw	grul	grul	
+1002	census	rule and rank	society	coin			
+1003	inherit	rule and rank	society	loan Retachiw	xop	xuop	
+1004	rule (verb)	rule and rank	society	drift	diq	dikh	
+1006	rebel	rule and rank	society	drift	sk'utz	sk'utz	
+1007	petition	rule and rank	society	loan 22.2	tzaw	tzaw	22.2 ralw (< *ralwa)
+1008	decree	rule and rank	society	inherit	qor	khuor	
+1009	war	war	society	loan 1.6	p'emal	p'iemal	1.6 ňōtʼo (< *ňōto)
+1010	battle	war	society	inherit	trimel	trimil	
+1011	army	war	society	loan 1.6			1.6 (coin a form in its sounds)
+1012	soldier	war	society	loan 1.6	drom	druom	1.6 tʼūnkʼ (< *tūnk)
+1013	warrior	war	society	loan 11.1	q'os	q'uos	11.1 k'wiws (< *k'wiws)
+1014	guard	war	society	loan 11.1	trulaj	trulaj	11.1 kwat (< *kwat)
+1015	captain	war	society	loan 22.2			22.2 (coin a form in its sounds)
+1016	scout	war	society	loan 11.1	t'rom	t'ruom	11.1 k'wałq (< *k'wałq)
+1017	spear	war	society	loan 11.1	ilal	ilal	11.1 k'waqs (< *k'waqs)
+1018	sword	war	society	loan 11.1			11.1 (coin a form in its sounds)
+1019	bow	war	society	loan 11.1	sul	sul	11.1 q'ułq (< *q'ułq)
+1020	arrow	war	society	loan 1.6	kiw	chiw	1.6 sulx (< *sulx)
+1021	shield	war	society	inherit	qak	khak	
+1022	armour	war	society	coin			
+1023	gun	war	society	loan 11.1			11.1 (coin a form in its sounds)
+1024	gunpowder	war	society	coin			
+1026	siege	war	society	loan 1.6	wutz	wutz	1.6 gʷapʼa (< *gʷapa)
+1027	raid	war	society	loan 11.1	qum	khum	11.1 pirq (< *pirq)
+1028	victory	war	society	loan 11.1	krimik'	krimik'	11.1 puws (< *puws)
+1029	defeat	war	society	drift	t'ox	t'uox	
+1030	peace	war	society	loan 11.1	k'ulkach'	k'ulkach'	11.1 ts'īs (< *s'iʕs)
+1031	truce	war	society	loan Retachiw	k'us	k'us	
+1032	captive	war	society	loan 1.6	brax	brax	1.6 bupʼ (< *bup)
+1034	plunder	war	society	loan 11.1	oqu	okhu	11.1 ʔiqs (< *ʔiqs)
+1035	wound	war	society	coin	t'och'	t'uoch'	
+1036	spy	war	society	loan 11.1	q'ib	q'iv	11.1 wap (< *wap)
+1037	write	learning and letters	society	loan Retachiw	get-	yiet	
+1038	read	learning and letters	society	loan Retachiw			
+1039	letter of a script	learning and letters	society	loan 22.2			22.2 (coin a form in its sounds)
+1041	scribe	learning and letters	society	loan Retachiw	reta	rieta	
+1042	school	learning and letters	society	coin			
+1044	teacher	learning and letters	society	loan 1.6	jot	juot	1.6 tsʼup (< *tsupʰ)
+1045	academy	learning and letters	society	loan 22.2			22.2 (coin a form in its sounds)
+1048	number (written)	learning and letters	society	loan Retachiw			
+1049	clock	learning and letters	society	loan Retachiw			
+1050	medicine	learning and letters	society	loan 1.6	tan	tan	1.6 kʼart (< *kartʰ)
+1051	healer	learning and letters	society	loan 22.2	chur	chur	22.2 syûlv (< *syûlve)
+1052	surgeon	learning and letters	society	loan 1.6			1.6 (coin a form in its sounds)
+1055	fever	learning and letters	society	drift	gilk	yilk	
+1056	madness	learning and letters	society	drift	grip	grip	
+1057	history	learning and letters	society	coin	tz'ul	tz'ul	
+1058	poem	learning and letters	society	loan 22.2	chil	chil	22.2 data (< *dhatha)
+1059	song	learning and letters	society	loan 22.2	datz	datz	22.2 gêna (< *gêna)
+1060	riddle	learning and letters	society	loan Retachiw	graw	graw	
+1061	proverb	learning and letters	society	loan Retachiw	t'ow	t'uow	
+1062	language	learning and letters	society	loan Retachiw	cheb	chiev	
+1063	translate	learning and letters	society	inherit	p'arur	p'arur	
+1064	interpreter	learning and letters	society	loan 22.2	blub	bluv	22.2 imwalm (< *imwalm)
+1065	drum	arts and pleasure	society	loan Retachiw	k'req	k'riekh	
+1066	flute	arts and pleasure	society	inherit	bram	bram	
+1068	dance (noun)	arts and pleasure	society	inherit	kruk'	kruk'	
+1069	mask	arts and pleasure	society	inherit	sk'oq	sk'uokh	
+1070	play, theatre	arts and pleasure	society	loan Retachiw			
+1071	paint	arts and pleasure	society	loan Retachiw	p'or	p'uor	
+1072	carve	arts and pleasure	society	coin	k'ew	ch'iew	
+1073	picture	arts and pleasure	society	loan 1.6	p'an	p'an	1.6 tʼelkʼ (< *telk)
+1074	statue	arts and pleasure	society	inherit	ch'isej	ch'isij	
+1075	game	arts and pleasure	society	loan Retachiw	prup'	prup'	
+1076	dice	arts and pleasure	society	coin			
+1077	wrestling	arts and pleasure	society	drift	xtix	xtix	
+1078	race	arts and pleasure	society	coin	p'amup	p'amup	
+1079	festival	arts and pleasure	society	loan 22.2	bex	biex	22.2 vîr (< *vîr)
+1080	gift	arts and pleasure	society	loan 22.2	neb	niev	22.2 dêlw (< *dhêlwe)
+1081	story	arts and pleasure	society	inherit	wik'	wik'	
+1082	joke (noun)	arts and pleasure	society	coin	kob	kuov	
+1083	toy or puppet	arts and pleasure	society	loan Retachiw	wan	wan	
+1085	railway	new things of the age	society	loan Retachiw			
+1086	steam engine	new things of the age	society	loan Retachiw			
+1087	steamship	new things of the age	society	loan Retachiw			
+1088	telegraph	new things of the age	society	coin			
+1089	newspaper	new things of the age	society	loan 34.1			34.1 (coin a form in its sounds)
+1090	factory	new things of the age	society	coin			
+1091	printed page	new things of the age	society	loan 11.1			11.1 (coin a form in its sounds)
+1092	photograph or light-picture	new things of the age	society	loan 22.2			22.2 (coin a form in its sounds)
+1093	passport or travel paper	new things of the age	society	loan 1.6			1.6 (coin a form in its sounds)
+1094	inspector, clerk	new things of the age	society	loan 11.1			11.1 (coin a form in its sounds)
+1095	birth	life's turnings	society	coin	ek'	ek'	
+1096	naming	life's turnings	society	loan 22.2	gwat	bat	22.2 lîlel (< *lîlel)
+1097	coming of age	life's turnings	society	inherit	gwam	bam	
+1098	betrothal	life's turnings	society	inherit	q'it'	q'it'	
+1099	marriage	life's turnings	society	inherit	gat	gat	
+1100	bride-wealth or dowry	life's turnings	society	drift	t'ich	t'ich	
+1103	death	life's turnings	society	coin	sp'ar	sp'ar	
+1104	corpse	life's turnings	society	inherit	duch	duch	
+1106	funeral	life's turnings	society	inherit	ras	ras	
+1107	mourning	life's turnings	society	inherit	nuq'	nuq'	
+1109	birthday or year-count	life's turnings	society	inherit	k'ar	k'ar	
+1110	honour	virtue and fault	society	loan 22.2	tzisel	tzisil	22.2 dôlt (< *dôltha)
+1111	shame	virtue and fault	society	loan Retachiw	k'rer	k'rier	
+1114	justice	virtue and fault	society	drift	bilib	biliv	
+1115	freedom	virtue and fault	society	coin	qeb	khiev	
+1117	patience	virtue and fault	society	loan Retachiw	an	an	
+1118	greed	virtue and fault	society	inherit	blex	bliex	
+1120	envy	virtue and fault	society	loan Retachiw	prap'	prap'	
+1121	wisdom	virtue and fault	society	loan Retachiw	woch'	wuoch'	
+1122	luck	virtue and fault	society	drift	jop'	juop'	
+1123	fate	virtue and fault	society	inherit	trib	triv	
+1124	guilt	virtue and fault	society	loan 22.2	k'rab	k'rav	22.2 hîrelm (< *hîrelm)
+1125	debt of thanks	virtue and fault	society	loan Retachiw	ilab	ilav	
+1126	insult	virtue and fault	society	loan Retachiw	k'et	ch'iet	
+1127	revenge	virtue and fault	society	loan Retachiw	wix	wix	
+1129	peace of mind	virtue and fault	society	loan 22.2	k'retz	k'rietz	22.2 lîmwerv (< *lîmwerv)
+1131	beauty	virtue and fault	society	drift	ch'eq	ch'iekh	
+1132	order	virtue and fault	society	loan Retachiw	k'ral	k'ral	
+1133	danger	virtue and fault	society	loan Retachiw	p'ulkax	p'ulkax	
+1135	the virtue this people prizes most	virtue and fault	society	loan Retachiw	ch'iqix	ch'ikhix	
+1136	power, god	the unseen	world	inherit	t'eq	t'iekh	
+1137	small local spirit	the unseen	world	loan 1.6	qul	khul	1.6 tsʼorčʼ (< *tsorč)
+1138	demon, hostile power	the unseen	world	loan 11.1	sot	suot	11.1 x̱uxt (< *x̱uxt)
+1139	remnant, ghost	the unseen	world	inherit	wil	wil	
+1140	soul or self	the unseen	world	loan 11.1	krum	krum	11.1 kwup't (< *kwup't)
+1141	breath-soul, if separate	the unseen	world	drift	kwik'	pik'	
+1142	the remembered dead	the unseen	world	loan 22.2	osu	osu	22.2 vilv (< *vilva)
+1143	the forgotten dead	the unseen	world	loan 11.1	xtitz	xtitz	11.1 ch'iʔs (< *k'iʔs)
+1144	mana, as common people name it	the unseen	world	loan Retachiw	spimet	spimit	
+1145	mana well	the unseen	world	coin	spach	spach	
+1146	dense, strong ground	the unseen	world	loan Retachiw	krul	krul	
+1147	thin, bad ground	the unseen	world	loan Retachiw	lot	luot	
+1148	the uneasy feeling of a strong place	the unseen	world	loan Retachiw	q'en	q'ien	
+1149	haunted	the unseen	world	loan Retachiw	xap	xap	
+1150	sign, omen	the unseen	world	loan 1.6	tz'ir	tz'ir	1.6 ťʼoň (< *ťoň)
+1151	magic	the unseen	world	loan 34.1	brut	brut	34.1 mofu (< *mofu)
+1152	magician	the unseen	world	loan Retachiw	giq	yikh	
+1153	witch or harmful magician	the unseen	world	loan 34.1	dila	dila	34.1 womá (< *womá)
+1154	diviner	the unseen	world	loan 1.6	qoq'	khuoq'	1.6 sila (< *sila)
+1155	medium for the dead	the unseen	world	loan Retachiw	t'iqiw	t'ikhiw	
+1156	sensitive person	the unseen	world	inherit	prum	prum	
+1157	familiar beast	the unseen	world	loan Retachiw	er	er	
+1158	enchanted thing	the unseen	world	loan Retachiw	q'amup	q'amup	
+1159	ward	the unseen	world	loan Retachiw	wimu	wimu	
+1160	curse	the unseen	world	coin	gip	yip	
+1161	blessing	the unseen	world	inherit	k'em	ch'iem	
+1162	prophecy	the unseen	world	loan Retachiw	bom	buom	
+1163	sleeping god	the unseen	world	loan 22.2	t'ril	t'ril	22.2 vun (< *vun)
+1164	a power that has two faces	the unseen	world	inherit	t'rop'	t'ruop'	
+1165	land spoiled by magic	the unseen	world	inherit	blech'	bliech'	
+1166	a gate or passing between far places	the unseen	world	loan 11.1	Q'or	q'uor	11.1 qwust (< *qwust)
+1167	read the unseen	workings of magic	world	loan Retachiw	xitz-	xitz	
+1168	press a shape on things, conjure	workings of magic	world	loan Retachiw	kam-	kam	
+1169	keep from fading, sustain	workings of magic	world	inherit	spet-	spiet	
+1170	wear away, blight	workings of magic	world	drift	q'uw-	q'uw	
+1171	bind two things	workings of magic	world	loan Retachiw	laj-	laj	
+1172	send across distance	workings of magic	world	loan Retachiw	tzab-	tzav	
+1173	feed a power	workings of magic	world	drift	p'il-	p'il	
+1174	starve a power	workings of magic	world	loan Retachiw	xteb-	xtiev	
+1175	banish	workings of magic	world	drift	nel-	niel	
+1176	summon	workings of magic	world	loan Retachiw	dat-	dat	
+1177	raise the dead	workings of magic	world	loan Retachiw	p'ut'-	p'ut'	
+1178	true-killing (leaving nothing to linger)	workings of magic	world	inherit	juw-	juw	
+1179	overreach and be spent	workings of magic	world	loan 22.2	brar-	brar	22.2 filn- (< *filn-)
+1180	lift a curse	workings of magic	world	inherit	lak-	lak	
+1181	preserve food by craft	workings of magic	world	loan 22.2	Q'ek'-	q'iek'	22.2 vil- (< *vil-)
+1182	the substrate	learned words of thaumaturgy	world	loan Retachiw			
+1183	mana (learned word)	learned words of thaumaturgy	world	loan 22.2			22.2 (coin a form in its sounds)
+1184	pattern	learned words of thaumaturgy	world	loan 22.2			22.2 (coin a form in its sounds)
+1185	dissolution	learned words of thaumaturgy	world	loan Retachiw			
+1186	persistence	learned words of thaumaturgy	world	loan Retachiw			
+1187	coupling	learned words of thaumaturgy	world	loan 22.2			22.2 (coin a form in its sounds)
+1188	thaumaturge	learned words of thaumaturgy	world	loan Retachiw			
+1189	mana store, battery wood	learned words of thaumaturgy	world	loan Retachiw			
+1190	artificer	learned words of thaumaturgy	world	loan Retachiw			
+1191	mana engine	learned words of thaumaturgy	world	loan Retachiw			
+1192	flow of mana through the land	learned words of thaumaturgy	world	loan Retachiw			
+1193	academy degree	learned words of thaumaturgy	world	loan Retachiw			
+1194	the Gnosiclysm	learned words of thaumaturgy	world	loan Retachiw			
+1195	human	peoples of the world	world	loan 22.2			22.2 (coin a form in its sounds)
+1196	this people's name for itself	peoples of the world	world	loan 34.1			34.1 (coin a form in its sounds)
+1197	its name for its own speech	peoples of the world	world	drift			
+1198	each neighbouring people (own row each)	peoples of the world	world	loan 22.2			22.2 (coin a form in its sounds)
+1199	each neighbouring state (own row each)	peoples of the world	world	coin			
+1200	the hidden peoples among us	peoples of the world	world	loan 1.6			1.6 (coin a form in its sounds)
+1201	a child of two peoples	peoples of the world	world	loan Retachiw			
+1202	foreigner	peoples of the world	world	loan Retachiw			
+1203	trader's go-between	peoples of the world	world	coin			
+1204	the elder makers or lost civilisation	peoples of the world	world	loan 22.2			22.2 (coin a form in its sounds)
+1205	ruins of the lost civilisation	peoples of the world	world	drift			
+1206	the nearest great ocean	peoples of the world	world	loan 22.2			22.2 (coin a form in its sounds)
+1207	the continent, the known world	peoples of the world	world	loan Retachiw			
+1208	the world	peoples of the world	world	loan Retachiw			
+1209	the academy language (Retachiw)	peoples of the world	world	loan Retachiw			
+1210	worship, serve	worship, for every religion	faith	loan Retachiw			
+1211	pray or address	worship, for every religion	faith	loan Retachiw			
+1212	offering	worship, for every religion	faith	coin			
+1213	sacrifice	worship, for every religion	faith	loan 22.2			22.2 (coin a form in its sounds)
+1214	vow	worship, for every religion	faith	loan Retachiw			
+1215	go without food for a rite	worship, for every religion	faith	loan 11.1			11.1 (coin a form in its sounds)
+1216	pilgrimage	worship, for every religion	faith	loan 1.6			1.6 (coin a form in its sounds)
+1217	holy day	worship, for every religion	faith	loan Retachiw			
+1218	rite	worship, for every religion	faith	loan Retachiw			
+1219	hymn or chant	worship, for every religion	faith	loan Retachiw			
+1220	incense	worship, for every religion	faith	loan Retachiw			
+1221	altar or place of offering	worship, for every religion	faith	loan Retachiw			
+1222	image of a power	worship, for every religion	faith	loan Retachiw			
+1223	priest or keeper of rites	worship, for every religion	faith	loan Retachiw			
+1224	teacher or preacher	worship, for every religion	faith	loan Retachiw			
+1225	monk, renouncer	worship, for every religion	faith	loan Retachiw			
+1226	follower of the faith	worship, for every religion	faith	loan 1.6			1.6 (coin a form in its sounds)
+1227	stranger to the faith	worship, for every religion	faith	coin			
+1228	convert	worship, for every religion	faith	loan Retachiw			
+1229	heretic	worship, for every religion	faith	loan 22.2			22.2 (coin a form in its sounds)
+1230	purity	worship, for every religion	faith	loan Retachiw			
+1231	impurity	worship, for every religion	faith	loan Retachiw			
+1232	sin, fault before the powers	worship, for every religion	faith	loan Retachiw			
+1233	atonement	worship, for every religion	faith	loan Retachiw			
+1234	holy text	worship, for every religion	faith	loan 22.2			22.2 (coin a form in its sounds)
+1235	saint or honoured dead	worship, for every religion	faith	coin			
+1236	miracle	worship, for every religion	faith	loan 22.2			22.2 (coin a form in its sounds)
+1237	the first beginning	worship, for every religion	faith	loan Retachiw			
+1238	the end of things	worship, for every religion	faith	loan Retachiw			
+1239	fate after death	worship, for every religion	faith	loan Retachiw			
+1240	holy hill	worship, for every religion	faith	loan Retachiw			
+1241	holy water or spring	worship, for every religion	faith	loan 22.2			22.2 (coin a form in its sounds)
+1242	swear by a power	worship, for every religion	faith	coin			
+1243	taboo	worship, for every religion	faith	loan Retachiw			
+1244	amulet	worship, for every religion	faith	loan Retachiw			
+1245	religion, way	worship, for every religion	faith	loan Retachiw			
+1246	its self-name	state religion, from its own file	faith	from file			
+1247	what outsiders call it	state religion, from its own file	faith	from file			
+1248	the god, power or first principle	state religion, from its own file	faith	from file			
+1249	second and third figures	state religion, from its own file	faith	from file			
+1250	the founder or first act	state religion, from its own file	faith	from file			
+1251	the central rite	state religion, from its own file	faith	from file			
+1252	the daily act	state religion, from its own file	faith	from file			
+1253	the weekly or monthly rite	state religion, from its own file	faith	from file			
+1254	the great feast	state religion, from its own file	faith	from file			
+1255	the officiant	state religion, from its own file	faith	from file			
+1256	the assembly	state religion, from its own file	faith	from file			
+1257	the building	state religion, from its own file	faith	from file			
+1258	the object kept at home	state religion, from its own file	faith	from file			
+1259	the text or teaching	state religion, from its own file	faith	from file			
+1260	the chief virtue	state religion, from its own file	faith	from file			
+1261	the chief fault	state religion, from its own file	faith	from file			
+1262	the state after death	state religion, from its own file	faith	from file			
+1263	the word for an outsider	state religion, from its own file	faith	from file			
+1264	the greeting of the faithful	state religion, from its own file	faith	from file			
+1265	the oath formula	state religion, from its own file	faith	from file			
+1266	the name of its great holy place	state religion, from its own file	faith	from file			
+1267	a term used wrongly by outsiders	state religion, from its own file	faith	from file			
+1268	10-20 more terms from its article	state religion, from its own file	faith	from file			
+1269	its self-name (second faith)	second faith and local rites	faith	from file			
+1270	its god or principle	second faith and local rites	faith	from file			
+1271	its officiant	second faith and local rites	faith	from file			
+1272	its place	second faith and local rites	faith	from file			
+1273	its feast	second faith and local rites	faith	from file			
+1274	its mocking name among others	second faith and local rites	faith	from file			
+1275	the local household rite	second faith and local rites	faith	from file			
+1276	the local power of the place	second faith and local rites	faith	from file			
+1277	the local rite for crops, herds or catch	second faith and local rites	faith	from file			

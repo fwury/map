@@ -1,0 +1,1059 @@
+id	meaning	proto	source
+0001	I	irm	bank
+0002	you (one)	thêlan	bank
+0003	he, she, it	dhêrna	bank
+0004	we (with you)	ume	bank
+0005	we (without you)	ôle	bank
+0006	you (many)	sîrna	bank
+0007	they	yal	bank
+0008	this	âvern	bank
+0009	that	hwûna	bank
+0010	who	vule	bank
+0011	what	mîrvo	bank
+0012	where	hwon	bank
+0013	when	mêtha	bank
+0014	how	rîrm	bank
+0015	why	lôrli	bank
+0016	not	rûrnu	bank
+0017	no	hwerl	bank
+0018	yes	thêlva	bank
+0019	and	hwîrl	bank
+0020	or	thêvo	bank
+0021	if	lêmwo	bank
+0022	because	gûmu	bank
+0023	all	elma	bank
+0024	some	nêtheth	bank
+0025	none	vîlme	bank
+0026	other	hwêlmo	bank
+0027	same	Fôma	bank
+0028	only	êlwa	bank
+0029	again	sevi	bank
+0030	very	êlma	bank
+0031	perhaps	dîvo	bank
+0033	there	ithir	bank
+0034	now	vîlo	bank
+0035	then	hyûrla	bank
+0036	soon	falva	bank
+0037	long ago	ela	bank
+0038	always	eva	bank
+0039	never	sêva	bank
+0040	already	ôwa	bank
+0041	self	ôthe	bank
+0042	one	iwarm	bank
+0043	two	hêrar	bank
+0044	three	rîl	bank
+0045	four	Lûlm	bank
+0046	five	wîne	bank
+0047	six	Hîrm	bank
+0048	seven	nîdh	bank
+0049	eight	lûlma	bank
+0050	nine	lêlwa	bank
+0051	ten	feln	bank
+0052	twenty	rîwa	bank
+0055	half	vêln	bank
+0056	first	thûvla	bank
+0057	last	ime	bank
+0058	many	Lorm	bank
+0059	few	sun	bank
+0060	enough	nelma	bank
+0061	count	wurv	bank
+0062	measure	Lêmwe	bank
+0064	a pace or arm's length (a unit)	môrv	bank
+0065	a day's journey (a unit)	thôltha	bank
+0066	pair	lîmo	bank
+0067	part, share	rurl	bank
+0068	person	lâmwe	attested: person, one of our kind
+0069	man	dir	bank
+0070	woman	thîlwe	bank
+0071	child	hwêrno	bank
+0072	boy	gêlmelm	bank
+0073	girl	hwîlvo	bank
+0074	infant	dulm	bank
+0075	old person	thera	bank
+0076	name	nurl	bank
+0077	a people, folk	hêrvarm	bank
+0078	friend	lyen	bank
+0079	enemy	ôna	bank
+0080	stranger	êvu	bank
+0081	guest	sîthe	attested: guest
+0082	neighbour	hêvla	bank
+0083	crowd	hîr	bank
+0084	mother	syûna	bank
+0085	father	hwûma	bank
+0086	elder sibling	Fêvlo	bank
+0087	younger sibling	rêrl	bank
+0088	son	lîrvo	bank
+0089	daughter	Lûlwa	bank
+0090	grandparent	hwiva	bank
+0091	grandchild	wôrm	bank
+0092	mother's sibling	nîre	bank
+0093	father's sibling	thîrne	bank
+0094	husband	yêlve	bank
+0095	wife	dêthe	bank
+0096	parent-in-law	mêlo	bank
+0097	ancestor	thyer	bank
+0098	clan, lineage	lilma	bank
+0099	household	mêva	bank
+0100	orphan	âlelm	bank
+0101	widow, widower	thulm	bank
+0102	head	dôma	attested: head
+0103	hair	liva	attested: hair
+0104	face	vîrve	bank
+0105	eye	ilin	attested: eye
+0106	ear	lyuva	attested: ear
+0107	nose	rune	bank
+0108	mouth	mûn	attested: mouth
+0109	tooth	Lîve	bank
+0110	tongue	lethi	attested: tongue
+0111	neck	elva	bank
+0112	throat	rôla	bank
+0113	shoulder	êvla	bank
+0114	arm	ithe	bank
+0115	hand	halva	attested: hand
+0116	finger	yêla	bank
+0117	nail, claw	thôla	bank
+0118	chest	Fêthe	bank
+0119	breast	latha	bank
+0120	back	êlu	bank
+0121	belly	Lurm	bank
+0122	heart	hwîn	attested: heart
+0123	liver	hwôrl	bank
+0124	lung	serva	bank
+0125	bone	velm	attested: bone
+0126	skin, hide	yarm	bank
+0127	blood	êru	attested: blood
+0128	flesh	rerv	bank
+0129	fat	emwa	bank
+0130	leg	êrla	bank
+0131	knee	nol	bank
+0132	foot	rudh	attested: foot
+0133	voice	nêlwarm	bank
+0134	breath	yêva	attested: breath, life
+0135	tear	dhîth	bank
+0136	sweat	Lurn	bank
+0137	spit	wêrva	bank
+0138	urine	Hîlme	bank
+0139	dung	sôma	bank
+0140	body	hiltha	bank
+0141	tail	rôra	bank
+0142	horn	lîre	bank
+0143	wing	Luv	bank
+0144	feather	dûl	bank
+0145	egg	rêlwa	bank
+0146	scar	ôlve	bank
+0147	see	vith-	attested: see
+0148	look at	dhir-	bank
+0149	hear	nyirm-	attested: hear
+0150	listen	lyin-	bank
+0151	smell	thil-	bank
+0152	touch	win-	bank
+0153	taste	yirn-	bank
+0154	eat	yim-	attested: eat
+0155	drink	wilm-	attested: drink
+0156	bite	Lil-	bank
+0157	chew	dim-	bank
+0158	swallow	fim-	bank
+0159	suck	ridh-	bank
+0160	breathe	wyirv-	bank
+0161	cough	fyilm-	bank
+0162	vomit	nin-	bank
+0163	laugh	mirm-	bank
+0164	weep	lir-	bank
+0165	sing	miln-	attested: sing
+0166	sleep	fil-	attested: sleep
+0167	dream	dhirv-	bank
+0168	wake	lyil-	bank
+0169	be born	Hilm-	bank
+0170	bear a child	nirm-	bank
+0171	grow	hil-	bank
+0172	live	sirl-	attested: live
+0173	die	nyir-	attested: die, "pass beyond"
+0174	kill	thirm-	bank
+0175	be ill	viln-	bank
+0176	heal	yirv-	bank
+0177	ache	mirn-	bank
+0178	bleed	dirl-	bank
+0179	be tired	hirl-	bank
+0180	hunger	vilm-	bank
+0181	thirst	wir-	bank
+0182	fear	nith-	bank
+0183	blush	yil-	bank
+0184	go	thir-	attested: go
+0185	come	wil-	attested: come
+0186	walk	hwirv-	bank
+0187	run	sin-	bank
+0188	climb	nil-	bank
+0189	fall	vyim-	bank
+0190	jump	dirm-	bank
+0191	swim	rirn-	bank
+0192	fly	nilm-	bank
+0193	crawl	yiv-	bank
+0194	dance	lin-	bank
+0195	stand	yidh-	bank
+0196	sit	lirl-	bank
+0197	lie	film-	bank
+0198	hang	dhil-	bank
+0199	turn	hwirm-	bank
+0200	return	giln-	bank
+0201	arrive	dhirn-	bank
+0202	leave	thilm-	bank
+0203	enter	thim-	bank
+0204	go out	Hirn-	bank
+0205	follow	hyirn-	bank
+0206	lead	thith-	bank
+0207	flee	gyir-	bank
+0208	hide	ryidh-	bank
+0209	seek	gil-	bank
+0210	find	virl-	bank
+0211	lose	gilm-	bank
+0212	stay	riv-	bank
+0213	meet	wirm-	bank
+0214	pass by	rirm-	bank
+0215	cross over	Fin-	bank
+0216	hold	hwilm-	bank
+0217	take	lirv-	attested: take
+0218	give	ril-	attested: give
+0219	put	vir-	bank
+0220	carry	hirm-	bank
+0221	throw	Fir-	bank
+0222	pull	nyilm-	bank
+0223	push	irv-	bank
+0224	tie	thirn-	bank
+0225	untie	lith-	bank
+0226	cut	hiln-	bank
+0227	split	wirn-	bank
+0228	break	dilm-	bank
+0229	hit	il-	bank
+0230	rub	rirv-	bank
+0231	scratch	hwin-	bank
+0232	wash	in-	bank
+0233	wipe	Firn-	bank
+0234	press, squeeze	yir-	bank
+0235	fold	hirv-	bank
+0236	open	rin-	bank
+0237	shut	dil-	bank
+0238	dig	yirl-	bank
+0239	cover	lilm-	bank
+0240	fill	sil-	bank
+0241	pour	dhyidh-	bank
+0242	mix	wirl-	bank
+0243	make	thirv-	attested: make
+0244	use	Lyirl-	bank
+0245	mend	dhyirv-	bank
+0246	sew	fyith-	bank
+0247	weave	vin-	bank
+0248	plait	syin-	bank
+0249	beat with a hammer	hwyirm-	bank
+0250	burn (something)	wyirm-	bank
+0251	cook	Hin-	bank
+0252	roast	yilm-	bank
+0253	boil	hyirm-	bank
+0254	grind	sir-	bank
+0255	sharpen	thin-	bank
+0256	light (a fire)	hwiln-	bank
+0257	put out (a fire)	dhyir-	bank
+0258	know	virn-	attested: know
+0259	think	nim-	bank
+0260	understand	hwir-	bank
+0261	remember	yirm-	attested: remember
+0262	forget	min-	bank
+0263	learn	thyirm-	bank
+0264	teach	hir-	bank
+0265	want	thyir-	bank
+0266	love	dith-	bank
+0267	hate	rim-	bank
+0268	hope	dhirm-	bank
+0269	trust	idh-	bank
+0270	be angry	thidh-	bank
+0271	be ashamed	rilm-	bank
+0272	be glad	dhidh-	bank
+0273	grieve	vyir-	bank
+0274	say	yin-	bank
+0275	speak	hwil-	attested: speak
+0276	ask	lirn-	bank
+0277	answer	Hyin-	bank
+0278	call	syirm-	bank
+0279	shout	din-	bank
+0280	whisper	hidh-	bank
+0281	tell a story	div-	bank
+0282	promise	mil-	bank
+0283	lie, deceive	Lirm-	bank
+0284	praise	virm-	bank
+0285	mock	siv-	bank
+0286	curse (swear at)	gin-	bank
+0287	thank	Lyirn-	bank
+0288	greet	hwiv-	bank
+0289	agree	Hyilm-	bank
+0290	quarrel	thyil-	bank
+0291	play	viv-	bank
+0292	joke	dhyilm-	bank
+0293	be, exist	ir-	attested: be
+0294	become	ith-	bank
+0295	have	Fidh-	bank
+0296	be like	yiln-	bank
+0297	be able	yith-	bank
+0298	must	with-	bank
+0299	begin	Firm-	bank
+0300	end	nyin-	bank
+0301	happen	girm-	bank
+0302	wait	thirl-	bank
+0303	change	gir-	bank
+0304	help	lyirm-	bank
+0305	hinder	myidh-	bank
+0306	share	sirn-	bank
+0307	belong	thiln-	bank
+0308	sun	Hêlwe	attested: sun
+0309	the great moon	Lômi	attested: the great moon; a month
+0310	the small moon	Fîlo	attested: the small moon
+0311	star	umwe	bank
+0312	sky	wêlar	attested: sky
+0313	cloud	hwelma	attested: cloud
+0314	rain	ulwe	bank
+0315	snow	fîn	attested: snow
+0316	ice	thêl	attested: ice
+0317	frost	sêlva	attested: frost
+0318	hail	hwelm	bank
+0319	fog, mist	Fêvla	bank
+0320	dew	ilav	bank
+0321	wind	thûr	attested: wind
+0322	storm	gîl	bank
+0323	thunder	nur	bank
+0324	lightning	lûrla	bank
+0325	rainbow	Larva	bank
+0326	fire	ruthe	attested: fire
+0327	flame	volm	bank
+0328	smoke	nuln	bank
+0329	ash	Fyolvav	bank
+0330	ember	mûr	bank
+0331	light	wûrnu	bank
+0332	dark	sala	bank
+0333	shadow	nûrna	bank
+0334	heat	Hôtha	bank
+0335	cold	nôlm	bank
+0336	an eclipse	dîlwel	bank
+0337	the two moons full together	yan	bank
+0338	day	êva	attested: day
+0339	night	nyûme	attested: night
+0340	dawn	nelwa	bank
+0341	noon	fêval	bank
+0342	dusk	thyûlwa	bank
+0343	yesterday	uthe	bank
+0344	today	theva	bank
+0345	tomorrow	fûrv	bank
+0347	month (great moon)	mêmal	bank
+0348	round of the small moon	wyen	bank
+0349	year	ôlwe	attested: year
+0350	season	dhôri	bank
+0351	dry season	thôma	bank
+0352	wet season	nêma	bank
+0353	winter	dhûla	attested: winter
+0354	spring	nyêva	attested: spring
+0355	summer	yêle	attested: summer
+0356	autumn	sela	bank
+0357	age, era	ile	bank
+0358	big	Fûrm	bank
+0359	small	êra	bank
+0360	long	yêlwe	bank
+0361	short	rîwo	bank
+0362	tall	irnilm	bank
+0363	wide	hurv	bank
+0364	narrow	hwurn	bank
+0365	thick	lôna	bank
+0366	thin	sêralm	bank
+0367	deep	irvirm	bank
+0368	shallow	hôrvi	bank
+0369	full	wêra	bank
+0370	empty	iwilm	bank
+0371	heavy	nera	bank
+0372	light in weight	dûrm	bank
+0373	hard	nôrm	bank
+0374	soft	nîtha	bank
+0375	rough	fîlm	bank
+0376	smooth	dîrnerl	bank
+0377	sharp	thulme	bank
+0378	blunt	Lâme	bank
+0379	wet	vûlwa	bank
+0380	dry	lûvla	bank
+0381	hot	dhûrv	bank
+0382	cold to the touch	lîle	bank
+0383	warm	mîmo	bank
+0384	cool	dîrva	bank
+0385	new	nîwe	bank
+0386	old (of things)	vîrne	bank
+0387	young	dhûva	bank
+0388	good	ivim	bank
+0389	bad	miva	bank
+0390	true	thêm	bank
+0391	false	ôra	bank
+0392	strong	hwerla	bank
+0393	weak	run	bank
+0394	fast	datha	bank
+0395	slow	lênalm	bank
+0396	clean	dêlvo	bank
+0397	dirty	hwôva	bank
+0398	beautiful	hôrli	bank
+0399	ugly	Lol	bank
+0400	straight	giwa	bank
+0401	crooked	fen	bank
+0402	round	lêva	bank
+0403	flat	Hêlwel	bank
+0404	ripe	dûla	bank
+0405	rotten	Hîthe	bank
+0406	raw	thîrl	bank
+0407	sweet	thîlve	bank
+0408	salty	thûwa	bank
+0409	bitter	yath	bank
+0410	sour	irvar	bank
+0411	loud	vîrna	bank
+0412	silent	hwîreth	bank
+0413	wild	thule	bank
+0414	tame	dhêtha	bank
+0415	rich	dulve	bank
+0416	poor	hêva	bank
+0417	brave	fûrna	bank
+0418	wise	Lûma	bank
+0419	foolish	êna	bank
+0420	kind	luthe	bank
+0421	cruel	Harn	bank
+0422	holy, set apart	Lelwa	bank
+0423	alone	rûrn	bank
+0424	hollow	mer	bank
+0425	steep	Lûla	bank
+0426	shining	nôlwi	bank
+0427	broken	lêna	bank
+0428	left	relva	bank
+0429	right	virla	bank
+0430	white	Lîn	bank
+0431	black	vêla	bank
+0432	red	sôrna	bank
+0433	green	era	bank
+0434	yellow	sêlve	bank
+0435	blue	lam	bank
+0436	brown	ilthe	bank
+0437	grey	nyûmwe	bank
+0438	violet	yêve	bank
+0439	spotted	deli	bank
+0440	striped	hwîrve	bank
+0441	up, above	rêla	bank
+0442	down, below	ône	bank
+0443	inside	thîdh	bank
+0444	outside	yêwe	bank
+0445	front	Hâle	bank
+0446	behind	sêdh	bank
+0447	near	iwe	bank
+0448	far	rerva	bank
+0449	middle	dhâlme	bank
+0450	edge	dûva	bank
+0451	side	Lêma	bank
+0452	end, tip	thâlwe	bank
+0453	bottom, base	lêlvarv	bank
+0454	top, summit	êlvu	bank
+0455	between	thûwu	bank
+0456	around	didh	bank
+0457	sunrise side (east)	ôla	bank
+0458	sunset side (west)	vyûlme	bank
+0459	north	Hôrm	bank
+0460	south	nîl	bank
+0461	upstream	hwaltha	bank
+0462	downstream	lyonan	bank
+0463	inland	thôl	bank
+0464	seaward	dîlm	bank
+0465	this side	dhôma	bank
+0466	the far side	uwe	bank
+0467	the frame the language itself uses (wind, slope, bank)	nyûlthe	bank
+0468	water	ewa	attested: water
+0469	river	nyovar	attested: river
+0470	great river	wîlme	bank
+0471	stream, brook	hwêmeth	bank
+0472	spring, source	ilmilm	bank
+0473	seasonal stream, dry bed	ilan	bank
+0474	headwaters	Hyel	bank
+0475	tributary	lômwa	bank
+0476	confluence	nôvi	bank
+0477	river fork	ivir	bank
+0478	river mouth	vôl	bank
+0479	delta	Lîvla	bank
+0480	estuary	lûlthu	bank
+0481	meander, bend	sêrlar	bank
+0482	oxbow	lêrlalm	bank
+0483	ford	êwu	bank
+0484	rapids	nîmwo	bank
+0485	waterfall	vor	bank
+0486	gorge	ulve	bank
+0487	river island	fûva	bank
+0488	sandbar	uve	bank
+0489	bank (of a river)	ôma	bank
+0490	floodplain	hwêla	bank
+0491	flood	nun	bank
+0493	ditch	nyêla	bank
+0494	dam, weir	Hîne	bank
+0495	pool	ôre	bank
+0496	pond	nêltha	bank
+0497	lake	lûrna	attested: lake
+0498	lake with no outlet	fêlwelm	bank
+0499	lagoon	wêmo	bank
+0500	marsh	thûva	bank
+0501	reed swamp	hîrl	bank
+0502	bog	lêraln	bank
+0503	well	dhîrno	bank
+0504	hot spring	Fâlme	bank
+0505	still water, slack	nêlalm	bank
+0506	whirlpool	ôtha	bank
+0507	wide water crossing, ferry place	nêrn	bank
+0508	earth, ground	hwîtha	bank
+0509	land, country	hêlm	bank
+0510	mountain	rurn	bank
+0511	mountain range	mira	bank
+0512	peak	dodh	bank
+0513	ridge	êrva	bank
+0514	saddle, pass	nûlmu	bank
+0515	spur	iv	bank
+0516	slope	thôva	bank
+0517	foot of a mountain	furv	bank
+0518	hill	vêr	bank
+0519	low round hill	dhîln	bank
+0520	lone hill	nîr	bank
+0521	plateau, tableland	dôla	bank
+0522	cliff	ral	bank
+0523	ledge, terrace	rûna	bank
+0524	valley	dhûrla	bank
+0525	side valley	thorm	bank
+0526	hollow, basin	dhîthe	bank
+0527	cave	ule	bank
+0528	overhang	ilvam	bank
+0529	sinkhole	Hov	bank
+0530	ravine	sûlu	bank
+0531	boulder	sen	bank
+0532	stone	dhorm	attested: stone
+0533	gravel	mêrlen	bank
+0534	scree	hwûrna	bank
+0535	landslide	hwôlma	bank
+0536	sunny side	lêltho	bank
+0537	shaded side	gêrve	bank
+0538	crater	fyêlma	bank
+0539	earthquake	yêvle	bank
+0540	plain	sudh	bank
+0541	meadow	fîle	bank
+0542	pasture	nûrva	bank
+0543	steppe	lâlwe	bank
+0544	heath	gîle	bank
+0545	waste ground	thela	bank
+0546	clearing	dervi	bank
+0547	burnt ground	wyêra	bank
+0548	forest	ilmar	attested: forest
+0549	grove	nêl	bank
+0550	dense wood, thicket	gîrne	bank
+0551	edge of the forest	sâlthe	bank
+0552	lone tree	sîlmeth	bank
+0553	mud	fîlwe	bank
+0554	clay	dhurl	bank
+0555	sand	wôli	bank
+0556	silt	rom	bank
+0557	black soil	dhuve	bank
+0558	red soil	Fôrm	bank
+0559	chalk, pale rock	yêmwe	bank
+0560	salt pan	wîn	bank
+0561	dust	wyer	bank
+0562	field	hôn	bank
+0563	fallow	yêlma	bank
+0564	terrace field	wîrle	bank
+0565	orchard	dhîle	bank
+0566	garden	hwûm	bank
+0567	hedge, boundary strip	yêna	bank
+0568	sea	hwûl	bank
+0569	open sea	lîlo	bank
+0570	coast, shore	mêlwe	bank
+0571	beach	lêltha	bank
+0572	cape	rûla	bank
+0573	peninsula	lîrnen	bank
+0574	bay	dhodh	bank
+0575	gulf	êtha	bank
+0576	strait	wôwi	bank
+0577	island	hôlma	attested: island
+0578	islet	huv	bank
+0579	chain of islands	ryûrle	bank
+0580	reef	sîva	bank
+0581	sea cliff	râle	bank
+0582	sea cave	ivarm	bank
+0583	tidal flat	yêrve	bank
+0584	salt marsh	hôla	bank
+0586	anchorage	vîva	bank
+0587	current	wîva	bank
+0588	tide	irve	bank
+0589	the double spring tide	dhûmwu	bank
+0590	ebb	mêlva	bank
+0591	wave	wena	bank
+0592	surf	ryuna	bank
+0593	foam	lêrv	bank
+0594	shoal	wure	bank
+0595	the drop to deep water	dhêl	bank
+0596	dune	nîrva	bank
+0597	dune sea	Hêvlel	bank
+0598	stony desert	ner	bank
+0599	dry wash	erna	bank
+0601	mirage	sîrl	bank
+0602	dust storm	rîlwe	bank
+0603	salt lake	mîm	bank
+0604	date or desert palm	nîlve	bank
+0605	thornbush	herl	bank
+0606	caravan track	fêltha	bank
+0607	well shaft	âthen	bank
+0609	a rain that never reaches the ground	hwêthe	bank
+0610	glacier	thûlwa	bank
+0611	snowfield	lyêvla	bank
+0612	snow on the ground	vûlma	bank
+0613	snowdrift	dâthe	bank
+0614	frozen ground	hwêm	bank
+0615	sea ice	Fal	bank
+0616	ice edge	durl	bank
+0617	crevasse	sulme	bank
+0618	tundra	vela	bank
+0619	northern forest	theth	bank
+0620	thaw	thyulva	bank
+0621	polar night	im	bank
+0622	midnight sun	gêlm	bank
+0623	sledge road	vîlm	bank
+0624	lights in the night sky	hyuva	bank
+0625	rainforest	Fun	bank
+0626	canopy	dîltherm	bank
+0627	forest floor	yêne	bank
+0628	liana	sêlwel	bank
+0629	buttress root	themwa	bank
+0630	flooded forest	vîlmo	bank
+0631	mangrove	Fôna	bank
+0632	cloud forest	ler	bank
+0633	giant tree	ema	bank
+0634	bamboo or cane	mûlu	bank
+0635	tree fern	vurv	bank
+0636	leaf rain, drip	syutha	bank
+0637	volcano	dhîr	bank
+0638	lava	Lêvo	bank
+0639	hardened lava	dhyolthal	bank
+0640	steam vent	wâne	bank
+0641	pumice	thurl	bank
+0642	ash fall	yême	bank
+0643	crater lake	merla	bank
+0645	obsidian	hwôrm	bank
+0646	homestead	ilthalm	bank
+0647	hamlet	nudh	bank
+0648	village	Fena	bank
+0650	town	lara	bank
+0653	quarter of a town	wyern	bank
+0654	street	nûrvu	bank
+0655	square	elwa	bank
+0656	road	sûma	bank
+0657	path	âmerm	bank
+0658	crossroads	âlwem	bank
+0659	bridge	nîlvo	bank
+0660	gate	herna	bank
+0661	wall	syolvan	bank
+0662	tower	nôn	bank
+0663	fort	âren	bank
+0664	camp	ther	bank
+0666	mill	lyûra	bank
+0667	kiln	Lôla	bank
+0668	mine	fava	bank
+0669	quarry	thyulma	bank
+0670	salt works	lûrva	bank
+0671	granary	gervi	bank
+0672	landing	ililm	bank
+0673	border	thyolmalm	bank
+0674	border stone	nôla	bank
+0675	ruin	derla	bank
+0676	mound over a ruin	duwe	bank
+0677	grave	fîlver	bank
+0678	graveyard	Hûrna	bank
+0679	shrine	hwôlva	bank
+0681	watch hill	Felmi	bank
+0682	abandoned village	ithirm	bank
+0683	new settlement	rêrno	bank
+0684	land held by a lord	vul	bank
+0685	common land	rêle	bank
+0705	tree	ilm	attested: tree
+0706	leaf	hîma	bank
+0707	root	thêra	bank
+0708	bark	nûlthu	bank
+0709	branch	thâle	bank
+0710	trunk	Lema	bank
+0711	flower	thûlm	bank
+0712	fruit	Hôvi	bank
+0713	seed	dhîn	bank
+0714	berry	nyûla	attested: berry
+0715	nut	vîle	bank
+0716	thorn	ârverm	bank
+0717	grass	luve	bank
+0718	reed	wîla	attested: reed
+0719	moss	dhîverm	bank
+0720	mushroom	fôlma	attested: mushroom
+0721	vine	hwyêrva	bank
+0722	herb	thôrm	bank
+0723	wood	wôltha	bank
+0724	resin	thîlme	bank
+0725	sap	nîneln	bank
+0726	straw	neni	bank
+0727	the main timber tree here	thôn	attested: pine
+0735	animal	dhyurla	bank
+0736	bird	fêlwe	bank
+0737	fish	yalm	attested: fish
+0738	snake	ure	bank
+0739	louse	rîrne	bank
+0740	fly (insect)	nêva	bank
+0741	mosquito	vêmo	bank
+0742	ant	nêlma	bank
+0743	bee	myûna	bank
+0744	spider	ilmirl	bank
+0745	worm	han	bank
+0746	butterfly or moth	dhurne	bank
+0747	frog	hwîlve	bank
+0748	lizard	hwolm	bank
+0749	turtle	imidh	bank
+0750	mouse, rat	wûrna	bank
+0751	bat	rûl	bank
+0752	hare	hul	bank
+0753	deer	rîvel	attested: deer
+0754	wild pig	thewi	bank
+0755	wolf or wild dog	furn	bank
+0756	bear	ôrva	attested: bear
+0758	fox	virva	bank
+0759	monkey	nyuma	bank
+0760	seal	wyûvle	bank
+0761	whale	wêrlo	bank
+0762	eagle	lamwa	bank
+0763	crow	hwuthe	bank
+0764	owl	hûlu	attested: owl
+0765	dove	sel	bank
+0766	waterbird	yar	bank
+0767	crane	gîlwe	bank
+0768	crab	Fyûle	bank
+0769	shellfish	nûmwa	bank
+0770	eel	hwyûwa	bank
+0774	dog	gôwa	bank
+0775	cattle	hava	bank
+0776	ox	thûtha	bank
+0777	cow	nêlthe	bank
+0778	calf	hwûtha	bank
+0779	sheep	dherva	bank
+0780	goat	hêlmo	bank
+0781	pig	sûva	bank
+0782	fowl	lulme	bank
+0786	milk	hworv	bank
+0787	wool	dhyûltha	bank
+0788	herd	mîrn	bank
+0789	flock	hwîlm	bank
+0790	herder	lun	bank
+0792	yoke	dôlva	bank
+0793	cart	sul	bank
+0794	wheel	nurn	bank
+0795	ride	gôli	bank
+0796	graze	lêlva	bank
+0797	slaughter	thîlm	bank
+0798	grain	hîle	bank
+0802	bean	Lîlme	bank
+0803	onion or garlic	nûln	bank
+0804	root crop	wîl	bank
+0805	gourd	wîlwo	bank
+0806	fruit tree	Hodh	bank
+0807	oil	nêro	bank
+0808	oil tree	lava	bank
+0809	flour	myêva	bank
+0810	bread or the staple dish	ithin	bank
+0811	porridge	lemi	bank
+0812	soup	irnal	bank
+0813	meat	hyûlme	bank
+0814	salt	fyuma	bank
+0815	honey	hîvle	attested: honey
+0816	cheese or curd	Hyovlalm	bank
+0817	beer	fîl	bank
+0825	food	hwurl	bank
+0826	meal	fyûwa	bank
+0827	feast	thûlmu	bank
+0828	famine	selm	bank
+0829	sow	siln-	bank
+0830	reap	lim-	bank
+0831	plough (noun)	diln-	bank
+0832	plough (verb)	dhin-	bank
+0833	hoe	gyirl-	bank
+0834	sickle	mir-	bank
+0835	thresh	Hyiln-	bank
+0836	winnow	niv-	bank
+0837	harvest	hwyir-	bank
+0838	dung the field	rir-	bank
+0839	graft	nirl-	bank
+0840	prune	milm-	bank
+0841	water the fields	giv-	bank
+0842	plant out	hwyilm-	bank
+0843	store	silm-	bank
+0844	millstone	Him-	bank
+0845	sack	girn-	bank
+0846	furrow	nirv-	bank
+0847	scarecrow, field guard	Hiv-	bank
+0848	house	Fôlva	bank
+0849	door	dhîlo	bank
+0851	roof	vorv	bank
+0852	wall of a house	fêtha	bank
+0853	floor	âwelm	bank
+0854	hearth	ôva	bank
+0855	room	dûvla	bank
+0856	bed	nîlwe	bank
+0857	mat	thôvla	bank
+0858	lamp	imwiln	bank
+0859	pot	vûma	bank
+0860	bowl	nîvel	bank
+0861	basket	ôlva	bank
+0862	jar	hwav	bank
+0863	box, chest	nyûrla	bank
+0864	knife	thyuva	bank
+0865	axe	nêlve	bank
+0866	hammer	Hûva	bank
+0867	needle	wurl	bank
+0868	thread	hwîlwa	bank
+0869	rope	vûrna	bank
+0870	net	rêna	attested: net
+0871	stick	dhava	bank
+0872	ladder	dâlwe	bank
+0873	broom	rûva	bank
+0874	spoon	yêtha	bank
+0884	blanket	fêro	bank
+0885	cradle	ôme	bank
+0886	toy	dhîrne	bank
+0887	cloth	êmu	bank
+0888	garment	yêrna	bank
+0889	shirt or upper wrap	sêro	bank
+0890	lower garment	vol	bank
+0891	coat, cloak	wervi	bank
+0892	belt	hwînem	bank
+0893	shoe	sûlma	bank
+0894	hat	sîlvo	bank
+0895	ring	lêwel	bank
+0896	bead	dhârne	bank
+0897	veil	nîrn	bank
+0900	linen	lêtha	bank
+0901	leather	thîlmen	bank
+0902	fur	âmelm	bank
+0903	dye	vôlwa	bank
+0904	wear	rôlma	bank
+0905	naked	garla	bank
+0906	tattoo or body mark	sêrelm	bank
+0907	comb	sôm	bank
+0908	smith	vêrva	bank
+0909	potter	mêna	bank
+0910	weaver	hwurm	bank
+0911	carpenter	sûrm	bank
+0912	iron	dêlwa	bank
+0913	copper	thôr	bank
+0914	gold	gêra	bank
+0915	silver	vurn	bank
+0919	coal	dûr	bank
+0920	tool	irnir	bank
+0921	saw	gîlm	bank
+0922	nail	ilarm	bank
+0923	forge	vôrv	bank
+0924	bellows	hwêra	bank
+0925	wheel for pots	vurve	bank
+0926	trade	mêwa	bank
+0927	buy	ryuva	bank
+0928	sell	ivlav	bank
+0929	price	vûna	bank
+0931	debt	evla	bank
+0932	pay	rîre	bank
+0933	market	thyûma	bank
+0935	goods	Hîlve	bank
+0936	weigh	vyolvarm	bank
+0938	profit	dyulva	bank
+0939	cheat	relwa	bank
+0943	contract	dîlme	bank
+0944	wage	nyûra	bank
+0945	hire	sol	bank
+0946	boat	Lyêra	bank
+0948	canoe or skin boat	môrl	bank
+0949	raft	Lâlve	bank
+0950	paddle	imirl	bank
+0951	sail	hwyûrna	bank
+0952	mast	Hîme	bank
+0955	steersman	thel	bank
+0956	sailor	lîlve	bank
+0957	ferry	rêrm	bank
+0958	fisherman	hwîmel	bank
+0959	fish hook	dheva	bank
+0960	harpoon	rôrva	bank
+0961	tar	nôna	bank
+0962	hull	sîlwo	bank
+0963	row	fêvo	bank
+0964	float along	môlma	bank
+0965	sink	vôlva	bank
+0966	wreck	sûn	bank
+0967	pilot	rôrna	bank
+0968	ruler	sêver	bank
+0970	queen or ruler's spouse	thêma	bank
+0971	heir	nêla	bank
+0972	lord	rôva	bank
+0973	council	lyeth	bank
+0974	assembly	therna	bank
+0975	elder	rîlerm	bank
+0976	judge	sûvla	bank
+0979	tribute	dhyen	bank
+0980	law	Hure	bank
+0981	custom	thyûrva	bank
+0982	court of law	dalva	bank
+0983	witness	ivam	bank
+0984	oath	vûrl	bank
+0985	crime	syûlva	bank
+0986	theft	sur	bank
+0987	murder	mîrve	bank
+0988	punishment	fel	bank
+0989	fine	dhêrlerv	bank
+0991	free person	nêledh	bank
+0992	bound servant, slave	dhôva	bank
+0993	citizen, member	dôrna	bank
+0994	realm	ârver	bank
+0997	envoy	hwîrv	bank
+0998	treaty	myev	bank
+0999	crown or badge of rule	hîrn	bank
+1001	flag, standard	sêlme	bank
+1003	inherit	sôrv	bank
+1004	rule (verb)	Fûru	bank
+1005	obey	hwûlwa	bank
+1006	rebel	nîlma	bank
+1007	petition	ralwa	bank
+1009	war	hwîve	bank
+1010	battle	vêrle	bank
+1012	soldier	âlen	bank
+1013	warrior	hwure	bank
+1014	guard	hwalwa	bank
+1016	scout	yêmwa	bank
+1017	spear	hêrv	bank
+1019	bow	vêlo	attested: bow
+1020	arrow	thîl	attested: arrow
+1021	shield	irvaln	bank
+1026	siege	lyûlva	bank
+1027	raid	sîl	bank
+1028	victory	vyûle	bank
+1029	defeat	netha	bank
+1030	peace	ilmarl	bank
+1031	truce	hwôwa	bank
+1032	captive	thêlerm	bank
+1033	ransom	hwana	bank
+1034	plunder	hwîv	bank
+1035	wound	wulm	bank
+1036	spy	vyêva	bank
+1041	scribe	lêlval	bank
+1043	student	lîrm	bank
+1044	teacher	dûtha	bank
+1050	medicine	ena	bank
+1051	healer	syûlve	bank
+1053	disease	wîve	bank
+1054	plague	wêthe	bank
+1055	fever	une	bank
+1056	madness	vôla	bank
+1057	history	môva	bank
+1058	poem	dhatha	bank
+1059	song	gêna	bank
+1060	riddle	sêve	bank
+1061	proverb	thîther	bank
+1062	language	dimwa	bank
+1063	translate	mîvo	bank
+1064	interpreter	imwalm	bank
+1065	drum	rîlthe	bank
+1066	flute	hwyûve	bank
+1068	dance (noun)	rîle	bank
+1069	mask	fôtha	bank
+1071	paint	dhûl	bank
+1072	carve	lima	bank
+1073	picture	dhûlva	bank
+1074	statue	thun	bank
+1075	game	thêmarv	bank
+1077	wrestling	hwyolmarv	bank
+1078	race	gyerv	bank
+1079	festival	vîr	bank
+1080	gift	dhêlwe	bank
+1081	story	wyûrve	bank
+1082	joke (noun)	vûra	bank
+1083	toy or puppet	sênerm	bank
+1084	colour	Fyûre	bank
+1095	birth	yêra	bank
+1096	naming	lîlel	bank
+1097	coming of age	rârve	bank
+1098	betrothal	melwa	bank
+1099	marriage	lêlmarm	bank
+1100	bride-wealth or dowry	lîthe	bank
+1101	divorce	dhêthelm	bank
+1102	old age	nîthem	bank
+1103	death	ivilm	bank
+1104	corpse	dhôtha	bank
+1105	burial or other way with the dead	thîrv	bank
+1106	funeral	rîrv	bank
+1107	mourning	fyomwarl	bank
+1108	will, inheritance	môrla	bank
+1109	birthday or year-count	lerna	bank
+1110	honour	dôltha	bank
+1111	shame	dhên	bank
+1112	duty	rela	bank
+1113	mercy	dôrla	bank
+1114	justice	fôlwa	bank
+1115	freedom	ron	bank
+1116	courage	Fôwa	bank
+1117	patience	dhûvla	bank
+1118	greed	hun	bank
+1119	pride	ive	bank
+1120	envy	hêra	bank
+1121	wisdom	nêlvar	bank
+1122	luck	velthi	bank
+1123	fate	viltha	bank
+1124	guilt	hîrelm	bank
+1125	debt of thanks	lyurna	bank
+1126	insult	dîmwe	bank
+1127	revenge	ithal	bank
+1128	truth	êma	bank
+1129	peace of mind	lîmwerv	bank
+1130	abundance	mîl	bank
+1131	beauty	rêve	bank
+1132	order	lyomwalm	bank
+1133	danger	êla	bank
+1134	secret	hal	bank
+1135	the virtue this people prizes most	lîla	bank
+1136	power, god	wilwa	bank
+1137	small local spirit	nuthe	bank
+1138	demon, hostile power	hûv	bank
+1139	remnant, ghost	dhêrva	bank
+1140	soul or self	thôli	bank
+1141	breath-soul, if separate	âlmel	bank
+1142	the remembered dead	vilva	bank
+1143	the forgotten dead	êlwu	bank
+1144	mana, as common people name it	imal	bank
+1145	mana well	dhîvev	bank
+1146	dense, strong ground	ivav	bank
+1147	thin, bad ground	wûlu	bank
+1148	the uneasy feeling of a strong place	hur	bank
+1149	haunted	Lena	bank
+1150	sign, omen	thama	bank
+1151	magic	dul	bank
+1152	magician	lalwa	bank
+1153	witch or harmful magician	hwôrva	bank
+1154	diviner	Fyutha	bank
+1155	medium for the dead	thethi	bank
+1156	sensitive person	thên	bank
+1157	familiar beast	wôma	bank
+1158	enchanted thing	thêvla	bank
+1159	ward	yêlme	bank
+1160	curse	Halwa	bank
+1161	blessing	dêltha	bank
+1162	prophecy	wûrva	bank
+1163	sleeping god	vun	bank
+1164	a power that has two faces	Hôvla	bank
+1165	land spoiled by magic	durve	bank
+1166	a gate or passing between far places	lule	bank
+1167	read the unseen	thyidh-	bank
+1168	press a shape on things, conjure	hwim-	bank
+1169	keep from fading, sustain	vim-	bank
+1170	wear away, blight	fyil-	bank
+1171	bind two things	nir-	bank
+1172	send across distance	ryirm-	bank
+1173	feed a power	hwyim-	bank
+1174	starve a power	lyilm-	bank
+1175	banish	rith-	bank
+1176	summon	syir-	bank
+1177	raise the dead	nirn-	bank
+1178	true-killing (leaving nothing to linger)	hyirv-	bank
+1179	overreach and be spent	filn-	bank
+1180	lift a curse	thyith-	bank
+1181	preserve food by craft	vil-	bank

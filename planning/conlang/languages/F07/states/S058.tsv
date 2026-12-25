@@ -1,0 +1,1260 @@
+# State 58: standard of 7.1.1
+id	word	class	meaning	origin	note
+0001	ni	small word	I	inherited from *ni	
+0002	ak	small word	you (one)	inherited from *ak	familiar: one's own household, children, close friends; judges also use it downwards; the formal word is ohin
+0003	sul	small word	he, she, it	inherited from *sul	
+0004+0005	nit	small word	we (with you); we (without you)	inherited from *nit	one word for both kinds of "we"
+0006	achir	small word	you (many)	inherited from *akir	familiar; the formal plural is ohintz
+0007	sultzi	small word	they	inherited from *sultzi	
+0008	tz'amukh	small word	this	inherited from *tz'amuq	
+0009	ug	small word	that	inherited from *uk'	
+0010	q'ietel	small word	who	inherited from *q'etal	
+0011	sot	small word	what	loan from Retachiw (tsot), Late Imperial, worn by the sound laws	drift in the lender's word: once "thing" in clerks' questions ("the thing is?"), now plain "what"; still "thing, matter" after a number
+0012	sotq'a	small word	where	derived: tzot "what" + locative	literally "in what"
+0013	av	small word	when	inherited from *ab	
+0014	t'ruov	small word	how	inherited from *t'rob	
+0015	sotma	small word	why	derived: tzot "what" + dative	literally "for what"
+0016	sum	small word	not	inherited from *tzum	
+0017	te	small word	no	loan from Retachiw (tē), Late Imperial, worn by the sound laws	the court "no", now everyone's; country people answer tzum
+0018	lim	small word	yes	inherited from *limu	
+0019	ruot	small word	and	inherited from *rot	
+0020	dan	small word	or	loan from Retachiw (dan), Late Imperial, worn by the sound laws	once "the other", from two-sided deeds: "this dan that"
+0021	xira	small word	if	inherited from *xira	
+0022	t'iem	small word	because	inherited from *t'em	
+0023	t'uon	small word	all	inherited from *t'on	
+0024	uch	small word	some	inherited from *uch	
+0025	kuon	small word	none	inherited from *kon	
+0026	t'ukh	small word	other	inherited from *t'uq	
+0027	suolich	small word	same	derived: "of one"	
+0028+0423	ub	small word	only; alone	drift: once only "alone"	before a noun "only", after it "alone"
+0029	t'ieg	small word	again	inherited from *t'ek'	
+0030	chukhel	small word	very	drift: once "frightful"	goes before the quality: chukhel grueb "very good"
+0031	him	small word	perhaps	old word lost at home	differs from the common word siz
+0032	tz'amq'a	small word	here	derived: "this" + locative, worn	
+0033	briev	small word	there	inherited from *breb	
+0034	k'uom	small word	now	inherited from *k'om	
+0035	dirxid	small word	then	loan from Retachiw (dirshidë), Late Imperial, worn by the sound laws	once "at the coming (of that)", a clause of old rulings
+0036	ch'elikh	small word	soon	drift: once "will go"	also marks a near future: "ch'elikh sparum" he is about to sow
+0037	xal	small word	long ago	inherited from *xal	
+0038	lamid	small word	always	loan from Retachiw (lāmdë), Late Imperial, worn by the sound laws	once "in the age", from oaths
+0039	frulk	small word	never	inherited from *prulk	
+0040	soher	small word	already	loan from Retachiw (tsohar), Late Imperial, worn by the sound laws	once "ended, closed", from ledgers
+0041+0140	k'uotz	small word	self; body	drift: "body" now also "self"	with the case endings: k'uetzru "himself, herself"
+0042	suol	number	one	inherited from *tzol	
+0043	p'ar	number	two	inherited from *p'ar	
+0044	ch'ex	number	three	inherited from *k'ex	
+0045	nuov	number	four	inherited from *nob	
+0046	xuof	number	five	inherited from *xop	
+0047	t'ar	number	six	inherited from *t'aro	
+0048	q'ien	number	seven	inherited from *q'enu	
+0049	briet	number	eight	inherited from *bret	
+0050	skul	number	nine	inherited from *sk'ul	the number of the mouth name, which is given on the ninth night
+0051	fiet	number	ten	inherited from *kwet	
+0052	p'arfit	number	twenty	compound: two + ten, worn into one word	the later tens are still two words: ch'ex fiet "thirty"
+0053	tz'af	number	hundred	inherited from *tz'ap	
+0054	melven	number	thousand	loan from 22.2 (new form), old archive word	the advisers count years by it; hundreds of hundreds are left to clerks
+0055	tz'uoj	number	half	inherited from *tz'och'	
+0056	kan	number	first	loan from Retachiw (kan), Late Imperial, worn by the sound laws	"first in a list"; the native ordinal is a genitive: p'arich "second"
+0057	tz'ud	number	last	inherited from *tz'ut'	
+0058	klerd	number	many	loan from 1.6 (*klerd), old	
+0059	hach	number	few	inherited from *jach	
+0060	og	number	enough	inherited from *ok'	
+0061	sukh	number	count	inherited from *tzuq-	
+0062	hal	number	measure	loan from Retachiw (hali), Late Imperial, worn by the sound laws	a due portion; the measure of oil or grain a shrine gets. The learned twin is hali
+0063	firs	number	heavy load (a unit)	loan from Retachiw (pīrs), Late Imperial, worn by the sound laws	a man's load; the unit of the harbour porters
+0064	fux	number	a pace or arm's length (a unit)	drift: "leg" also as a measure, a pace	
+0065	biks	number	a day's journey (a unit)	loan from Retachiw (biks), Late Imperial, worn by the sound laws	once "a going"
+0066	p'uk	number	pair	inherited from *k'wuk	
+0067	dratel	number	part, share	derived: "a split-off thing"	
+0068	chav	noun	person	inherited from *chab	
+0069	k'uov	noun	man	inherited from *k'ob	
+0070	imel	noun	woman	inherited from *imal	
+0071	p'it	noun	child	inherited from *p'it	
+0072	gelmel	noun	boy	loan from 22.2 (*gêlmelm), recent	first a page at court; in the country a boy is p'it
+0073	rax	noun	girl	inherited from *rax	
+0074	siem	noun	infant	inherited from *tzem	
+0075	k'uot	noun	old person	inherited from *k'ot	
+0076	uw	noun	name	inherited from *uw	
+0077	heven	noun	a people, folk	loan from Retachiw (khēwan), Late Imperial, worn by the sound laws	a people of one speech and law
+0078	len	noun	friend	loan from 22.2 (*lyen), old	
+0079	yox	noun	enemy	loan from 1.6 (*yoš), old	
+0080	yex	noun	stranger	inherited from *gex	
+0081	nuz	noun	guest	loan from Retachiw (nuzu), Late Imperial, worn by the sound laws	an invited guest; one who only arrives is yex, "stranger", which also does for "guest" in the country
+0082	xelem	noun	neighbour	inherited from *xelam	
+0083	hob	noun	crowd	loan from 1.6 (*xōpʼo), old	
+0084	nan	noun	mother	inherited from *nan	
+0085	iv	noun	father	inherited from *ib	
+0086	imer	noun	elder sibling	inherited from *imar	
+0087	lieb	noun	younger sibling	inherited from *lep'	
+0088	chet	noun	son	inherited from *chet	
+0089	ruk	noun	daughter	inherited from *ruk	
+0090	bil	noun	grandparent	inherited from *bil	
+0091	ikhem	noun	grandchild	inherited from *iqam	
+0094	las	noun	husband	loan from 11.1 (*łaʔs), old	said to have come with contracts of marriage beside the Berkapkhē
+0095	fien	noun	wife	inherited from *kwen	
+0096	el	noun	parent-in-law	inherited from *el	
+0097	skulkekh	noun	ancestor	inherited from *sk'ulkaq	
+0098	huol	noun	clan, lineage	loan from Retachiw (khol, hol), the oldest imperial layer	taken before the empire's x became h; the blood clan of a village. The learned twin hol is a genus or an order
+0099	sota	noun	household	loan from Retachiw (sota), Late Imperial, worn by the sound laws	a great trading house, with its ships and clerks; the people under one roof are okh
+0100	nemer	noun	orphan	loan from Retachiw (nemar), Late Imperial, worn by the sound laws	once "left, abandoned"; also "empty" of a house or shrine
+0101	guok	noun	widow, widower	inherited from *gok	
+0102	k'uf	noun	head	inherited from *k'up	
+0103	xil	noun	hair	inherited from *xil	
+0104	ch'ev	noun	face	old word, still "face" and not yet "sea cliff"	differs from the common word drub
+0105	ux	noun	eye	inherited from *ux	
+0106	t'il	noun	ear	inherited from *t'il	
+0107	tz'utz	noun	nose	inherited from *tz'utz	
+0108	em	noun	mouth	inherited from *em	
+0109	drieg	noun	tooth	inherited from *drek'	
+0110	lab	noun	tongue	inherited from *lap'	
+0111	isef	noun	neck	inherited from *isap	
+0112	bram	noun	throat	drift: once "flute"	
+0113	sosa	noun	shoulder	loan from 1.6 (*sosa), old	
+0114	kilb	noun	arm	loan from 1.6 (*kīlb), old	
+0115	brag	noun	hand	inherited from *brak'	
+0116	frietz	noun	finger	inherited from *pretz	
+0117	luol	noun	nail, claw	inherited from *lol	
+0118	dur	noun	chest	inherited from *dur	
+0119	natukh	noun	breast	inherited from *natuq	
+0120	klen	noun	back	loan from 1.6 (*klēn), old	
+0121	bikha	noun	belly	inherited from *biqa	
+0122	nug	noun	heart	inherited from *nuk'	
+0123	chem	noun	liver	inherited from *chem	
+0124	k'ug	noun	lung	drift: once "bellows"	
+0125	kruoch	noun	bone	inherited from *kroch	
+0126	ch'um	noun	skin, hide	inherited from *ch'um	
+0127	ch'ur	noun	blood	inherited from *ch'ur	
+0128+0813	mor	noun	flesh; meat	loan from Retachiw (mōr), Late Imperial, worn by the sound laws	once "body"; one word for flesh and meat
+0129	ch'ij	noun	fat	inherited from *ch'ich'	
+0130	fux	noun	leg	inherited from *kwux	
+0131	imet	noun	knee	inherited from *imat	
+0132	duog	noun	foot	inherited from *dok'	
+0133	bliv	noun	voice	inherited from *blib	
+0134	dakh	noun	breath	inherited from *daq	
+0135	hakht	noun	tear	loan from 11.1 (*x̱ax̱t), old	
+0136	tilt	noun	sweat	loan from 11.1 (*tłiłt), old	
+0137	kukh	noun	spit	inherited from *kuj	
+0138	tz'iew	noun	urine	inherited from *tz'ew	
+0139	kof	noun	dung	loan from Retachiw (kōp), Late Imperial, worn by the sound laws	
+0141	q'uof	noun	tail	inherited from *q'op	
+0142	xugh	noun	horn	inherited from *xuq'	
+0143	krien	noun	wing	inherited from *kren	
+0144	q'ich	noun	feather	inherited from *Q'ich	
+0145	saruch	noun	egg	inherited from *tzaruch	
+0146+1039	serk	noun	scar; letter of a script	loan from Retachiw (serk), Late Imperial, worn by the sound laws	a scar; a letter of a script, since the first letters were cut marks
+0147	ilk	verb	see	inherited from *ilk-	
+0148	liet	verb	look at	inherited from *let-	
+0149	chun	verb	hear	inherited from *chun-	
+0150	bruw	verb	listen	inherited from *bruw-	
+0151	xar	verb	smell	inherited from *xar-	
+0152	tz'ist	verb	touch	loan from 11.1 (*ts'ist), old	
+0153	p'aw	verb	taste	inherited from *k'waw-	
+0154	p'ak	verb	eat	inherited from *p'ak	
+0155	rukh	verb	drink	inherited from *ruq-	
+0156	drugh	verb	bite	inherited from *druq'- (new root)	the bank's root would sound like "son"
+0157	ef	verb	chew	loan from Retachiw (ep), Late Imperial, worn by the sound laws	once "eat"; now only "chew"
+0158	k'ulk	verb	swallow	imitative	
+0159	ir	verb	suck	inherited from *ir-	
+0160	rux	verb	breathe	inherited from *rux-	
+0161	ust	verb (with -sin-)	cough	loan from 11.1 (*ʔust'), recent	imitative in the lender too
+0162	spuoj	verb	vomit	inherited from *spoch'-	
+0163	sien	verb	laugh	inherited from *sen	
+0164	q'ieb	verb	weep	inherited from *Q'ep'-	
+0165	liem	verb	sing	inherited from *lem-	
+0166	um	verb	sleep	inherited from *um-	
+0167	dum	verb	dream	inherited from *dum-	
+0168	t'am	verb	wake	inherited from *t'am-	
+0169	dim	verb	be born	inherited from *dim-	
+0170	bruof	verb	bear a child	inherited from *brop-	
+0171	ox	verb	grow	inherited from *ox-	
+0172	hal	verb	live	inherited from *jal-	
+0173	p'ien	verb	die	inherited from *k'wen-	
+0174	p'ir	verb	kill	inherited from *p'ir-	
+0175	hos	verb	be ill	loan from Retachiw (hōs), Late Imperial, worn by the sound laws	once "rot"; people avoid it of children and say "he is low", nukhum
+0176	cher	verb	heal	loan from Retachiw (cher), Late Imperial, worn by the sound laws	
+0177	t'arch'	verb	ache	loan from 1.6 (*tʼarčʼ), old	of a tooth or a joint; the pain of labour is spuer
+0178	p'ub	verb	bleed	inherited from *p'up'-	
+0179	tlalp'	verb	be tired	loan from 1.6 (*tlalpʼ), old	
+0180	sal	verb	hunger	loan from Retachiw (tsāl), Late Imperial, worn by the sound laws	once "famine"
+0181	dokh	verb	thirst	loan from Retachiw (dokh), Late Imperial, worn by the sound laws	once "dry"
+0182	chukh	verb	fear	inherited from *chuq-	
+0183	q'ip	verb (with -sin-)	blush	loan from 11.1 (*q'ip), recent	
+0184	ch'el	verb	go	inherited from *k'el-	
+0185	t'uv	verb	come	inherited from *t'ub-	
+0186	blug	verb	walk	inherited from *bluk'-	
+0187	k'iko	verb (with -sin-)	run	loan from 34.1 (*ʔíʔo), recent	first of crews: "run to the ropes"
+0188	yeg	verb	climb	inherited from *gek'-	
+0189	nukh	verb	fall	loan from Retachiw (nukh), Late Imperial, worn by the sound laws	also "fail" and "go out of business"; a court word that went down to the street
+0190	dirm	verb (with -sin-)	jump	loan from 22.2 (*dirm), recent	once a court dance step
+0191	nakh	verb	swim	loan from Retachiw (nah), Late Imperial, worn by the sound laws	
+0192	q'ab	verb	fly	inherited from *q'ap'-	
+0193	om	verb	crawl	inherited from *om-	
+0194	huof	verb	dance	inherited	one word for playing and dancing
+0195	dol	verb	stand	loan from Retachiw (dōl), Late Imperial, worn by the sound laws	to stand on one's feet; to be standing, of houses and rights, is ow-
+0196	ch'uof	verb	sit	inherited from *ch'op-	
+0197	spier	verb	lie	inherited from *sper-	
+0198	ut	verb	hang	inherited from *ut-	
+0199	vel	verb	turn	loan from Retachiw (wel), Late Imperial, worn by the sound laws	
+0200	t'ier	verb	return	inherited from *t'er-	
+0201	friel	verb	arrive	inherited from *prel-	
+0202	spaf	verb	leave	inherited from *spap-	
+0203	ch'ov	verb	enter	loan from 1.6 (*ťʼōv), old	
+0204	hirn	verb	go out	loan from 22.2 (*hirn), old	to leave a room with permission; court, now general
+0205	p'uot	verb	follow	drift: once "track" (from "footprint")	
+0206	beltzir	verb (with -sin-)	lead	loan from Retachiw (beltsir), learned, from books	once "make grow, guide a wall"; the old native word now means "rule"
+0207	nem	verb	flee	loan from Retachiw (nem), Late Imperial, worn by the sound laws	
+0208	k'ofo	verb (with -sin-)	hide	loan from 34.1 (*ʔófo), recent	sailors' word for stowing goods from the customs men
+0209	gaf	verb	seek	loan from Retachiw (gap), Late Imperial, worn by the sound laws	once "hunt"; hunters now say "seek the hare"
+0210	ot	verb	find	drift: once "seek"	
+0211	nukhsin	verb	lose	derived: "let fall"	
+0212	on	verb	stay	inherited from *on-	
+0213	gut	verb	meet	inherited from *gut-	
+0214	tz'ort	verb	pass by	loan from 1.6 (*tsʼōrt), old	
+0215	ton	verb	cross over	loan from 1.6 (*toň), old	
+0216+0295	krav	verb	hold; have	drift: "hold" and "have" fell together	
+0217	guol	verb	take	inherited from *gol-	
+0218	dab	verb	give	inherited from *dap'-	
+0219	nuow	verb	put	inherited from *now-	
+0220	gul	verb	carry	inherited from *gul-	
+0221	t'akh	verb	throw	inherited from *t'aq-	
+0222	dof	verb	pull	loan from Retachiw (dop), Late Imperial, worn by the sound laws	once "take"
+0223	dux	verb	push	inherited from *dux-	
+0224	chum	verb	tie	inherited from *chum-	
+0225	chumxul	verb	untie	compound: tie + from	
+0226	fruof	verb	cut	inherited from *prop	
+0227	drat	verb	split	inherited from *drat-	
+0228	ch'uokh	verb	break	drift: once "scratch, tear"	
+0229	huokh	verb	hit	inherited from *qoj-	
+0230	skhal	verb	rub	loan from Retachiw (skhal), Late Imperial, worn by the sound laws	once "grind"
+0231	kerch'	verb	scratch	loan from 1.6 (*kerčʼ), old	
+0232	iw	verb	wash	inherited from *iw-	
+0233	ik	verb	wipe	inherited from *ik-	
+0234	q'if	verb	press, squeeze	inherited from *q'ip-	
+0235	skuv	verb	fold	inherited from *sk'ub-	
+0236	biev	verb	open	inherited from *beb-	
+0237	kriekh	verb	shut	inherited from *krej-	
+0238	nagh	verb	dig	inherited from *naq'-	
+0239	guov	verb	cover	inherited from *gob-	
+0240	saf	verb	fill	loan from Retachiw (tsap), Late Imperial, worn by the sound laws	once "hold"
+0241	siel	verb	pour	inherited from *tzel-	
+0242	hem	verb	mix	loan from Retachiw (hēm), Late Imperial, worn by the sound laws	once "meet"
+0243	ch'iv	verb	make	inherited from *ch'ib-	
+0244	tz'uolk	verb	use	inherited from *tz'olk-	
+0245	il	verb	mend	inherited from *il-	
+0246	t'uch	verb	sew	inherited from *t'uch-	
+0247	q'uokh	verb	weave	inherited from *Q'oq-	
+0248	ch'exskuv	verb	plait	compound: three + fold	
+0249	t'ank	verb	beat with a hammer	imitative	the name of a smith's day as well
+0250	tz'uor	verb	burn (something)	inherited from *tz'or-	
+0251	gom	verb	cook	loan from Retachiw (gom), Late Imperial, worn by the sound laws	once "bake"
+0252	ch'uk	verb	roast	inherited from *ch'uk-	
+0253	ralg	verb	boil	loan from 1.6 (*ralg), old	
+0254	blukh	verb	grind	inherited from *bluq-	
+0255	talk'	verb	sharpen	loan from 1.6 (*talkʼ), old	
+0256	t'am	verb	light (a fire)	drift: once only "wake"	one wakes a fire; "to burn" a fire means to waste wood
+0257	chin	verb	put out (a fire)	inherited from *kin-	
+0258	triem	verb	know	inherited from *trem-	
+0259	t'uom	verb	think	inherited from *t'om-	
+0260	un	verb	understand	drift: once "grasp"	
+0261	lat	verb	remember	loan from Retachiw (lāt), Late Imperial, worn by the sound laws	
+0262	xen	verb	forget	inherited from *xen-	
+0263	fruv	verb	learn	inherited from *prub-	
+0264	xuj	verb	teach	inherited from *xuch'-	
+0265	rulk'	verb	want	loan from 1.6 (*rulkʼ), old	
+0266	k'rit	verb	love	inherited from *k'rit-	
+0267	kos	verb	hate	loan from Retachiw (kos), Late Imperial, worn by the sound laws	once "rage"
+0268	ditz	verb	hope	inherited from *ditz-	
+0269	hus	verb	trust	inherited from *jus-	
+0270	xulk	verb	be angry	inherited from *xulk-	
+0271	p'iem	verb	be ashamed	inherited from *p'em-	
+0272	nugbiv	verb	be glad	compound: heart + open	
+0273	nugtz'ur	verb	grieve	compound: heart + burn	
+0274	xan	verb	say	inherited from *xan-	
+0275	ch'ef	verb	speak	inherited from *Ch'ep-	
+0276	nik	verb	ask	loan from Retachiw (nik), Late Imperial, worn by the sound laws	
+0277	hyin	verb (with -sin-)	answer	loan from 22.2 (*hyin), recent	to answer before a judge; at home people say "say back"
+0278	hin	verb	call	inherited from *jin-	
+0279	t'as	verb	shout	loan from 11.1 (*tł'aʔs), old	
+0280	trukh	verb	whisper	drift: once "be weary, sigh"	
+0281	vigsin	verb	tell a story	derived: story + causative	only of tales told after dark; a report by day is xan-
+0282	duox	verb	promise	inherited from *dox-	
+0283	rud	verb	lie, deceive	loan from 1.6 (*rūtʼ), old	
+0284	mel	verb	praise	loan from 1.6 (*mel), old	
+0285	chaf	verb	mock	inherited from *chap-	
+0286	gin	verb	curse (swear at)	loan from 22.2 (*gin), old	
+0287	liren	verb	thank	loan from 22.2 (*lyirn), old	
+0288	khviv	verb (with -sin-)	greet	loan from 22.2 (*xwiv), recent	
+0289	k'av	verb	agree	inherited from *k'ab-	
+0290	tlub	verb	quarrel	loan from 1.6 (*tlub), old	
+0291	huof	verb	play	inherited from *qop-	
+0292	t'in	verb	joke	inherited from *t'in-	
+0293	ow	verb	be, exist	inherited from *ow-	
+0294	sut	verb	become	loan from Retachiw (tsut), Late Imperial, worn by the sound laws	
+0296	ran	verb	be like	loan from Retachiw (rān), Late Imperial, worn by the sound laws	once "face": to be like is "to face"
+0297	faf	verb	be able	inherited from *kwap-	
+0298	vit	verb	must	loan from 22.2 (*wit), old	
+0299	irkh	verb	begin	loan from 1.6 (*irx), old	
+0300	xikh	verb	end	inherited from *xiq-	
+0301	in	verb	happen	inherited from *in-	
+0302	tz'ast	verb	wait	loan from 11.1 (*ts'ast'), old	
+0303	druos	verb	change	inherited from *dros-	
+0304	k'rum	verb	help	inherited from *k'rum-	
+0305	q'ikh	verb	hinder	inherited from *q'iq-	
+0306	dratsin	verb	share	derived: split + causative	
+0307	okhq'ew	verb	belong	compound: "be in the house"	
+0308	lar	noun	sun	inherited from *lar	
+0309	q'iemel	noun	the great moon	inherited from *Q'emal	
+0310	ch'it	noun	the small moon	inherited from *Ch'it	
+0311	t'imil	noun	star	inherited from *t'imil	
+0312	duv	noun	sky	inherited from *dub	
+0313	xiw	noun	cloud	inherited from *xiw	
+0314	ab	noun	rain	inherited from *ap'	
+0315	fil	noun	snow	inherited from *kwil	
+0316	fil	noun	ice	inherited	snow and ice are one word here; ice on a pond is "hard snow", ur fil
+0317	p'uldekh	noun	frost	compound: white + breath	
+0318	tal	noun	hail	loan from Retachiw (tal), Late Imperial, worn by the sound laws	once "stone"
+0319	frim	noun	fog, mist	inherited from *primu	
+0320	stat	noun	dew	inherited from *xtat	
+0321	spur	noun	wind	inherited from *sp'ur	
+0322	felt'	noun	storm	loan from 1.6 (*peltʼ), old	
+0323	huom	noun	thunder	inherited from *qom	
+0324	lurl	noun	lightning	loan from 22.2 (*lûrl), recent	
+0325	trug	noun	rainbow	drift: once "cloth"	a god's cloth hung out to dry
+0326	af	noun	fire	an old word lost at home	differs from the common word spiv
+0327	stin	noun	flame	inherited from *xtin	
+0328	spivxiw	noun	smoke	compound: fire + cloud	
+0329	stuom	noun	ash	inherited from *xtom	
+0330	p'ora	noun	ember	loan from 1.6 (*kʷʼora), old	
+0331	volg	noun	light	loan from 1.6 (*volg), old	
+0332	ch'uot	noun	dark	old word lost at home	differs from the common word q'iev
+0333	mul	noun	shadow	loan from Retachiw (mul), Late Imperial, worn by the sound laws	once "dark"
+0334	gruow	noun	heat	inherited from *grow	
+0335	yak	noun	cold	loan from Retachiw (yak), Late Imperial, worn by the sound laws	
+0336	larp'in	noun	an eclipse	compound: sun + die	in business a bad debt; no contract sworn on the day of one binds
+0337	q'uogh	noun	the two moons full together	inherited from *Q'oq'	
+0338	ej	noun	day	inherited from *ech'	
+0339	uv	noun	night	inherited from *ub	
+0340	t'riesa	noun	dawn	inherited from *t'resa	
+0341	imilkef	noun	noon	loan from Retachiw (imëlkap), Late Imperial, worn by the sound laws	once "day's head"
+0342	tyuleu	noun	dusk	loan from 22.2 (*tyûlw), recent	the court hour when the ledgers are shut; country people say "pen-down"
+0343	krilk	noun	yesterday	inherited from *krilk	
+0344	haf	noun	today	inherited from *qap	
+0345	dig	noun	tomorrow	inherited from *dik'	
+0346	sifs	noun	week of the market or the rite	loan from Retachiw (sips), Late Imperial, worn by the sound laws	once "a sitting": the old empire's courts sat every fifth day, and the market came with them. A week has five days
+0347	q'iemel	noun	month (great moon)	inherited	a great-moon month of thirty-five days, also a month's wages
+0348	kol	noun	round of the small moon	loan from Retachiw (kol), Late Imperial, worn by the sound laws	twelve days; once "ring"
+0349	brun	noun	year	inherited from *brun	
+0350	brundret	noun	season	compound: year + split	
+0351	dokhdel	noun	dry season	loan from Retachiw (Dokhdēl), learned, from books	once a sect's name for half the year
+0352	brab	noun	wet season	inherited from *brap'	
+0353	xud	noun	winter	inherited from *xut'	
+0354	t'uvbrun	noun	spring	compound: come + year	the bank's root is the article's word for a spring of water, so the season was named anew: the year's coming
+0355	lav	noun	summer	inherited from *lab	
+0356	spieteb	noun	autumn	inherited from *spetap'	
+0357	dikh	noun	age, era	inherited from *diqu	
+0358	ch'eb	quality	big	inherited from *ch'ep'	
+0359	spin	quality	small	drift: once "weak"	
+0360	t'ix	quality	long	inherited from *t'ix	
+0361	sumt'ix	quality	short	compound: not + long	
+0362	yev	quality	tall	inherited from *geb	
+0363	hiel	quality	wide	inherited from *qel	
+0364	jiw	quality	narrow	loan from Retachiw (jiw), Late Imperial, worn by the sound laws	
+0365	ch'ij	quality	thick	drift: "fat" also "thick"	
+0366	t'rav	quality	thin	inherited from *t'rab	
+0367	spux	quality	deep	inherited from *spux	
+0368	sig	quality	shallow	inherited from *tzik'	
+0369	guzer	quality	full	inherited from *gudar (new root)	the bank's root sounds the same as "daughter"
+0370	q'uov	quality	empty	inherited from *q'ob	the blank in a god's frame is called this
+0371	haf	quality	heavy	loan from 1.6 (*xap), old	
+0372	hid	quality	light in weight	inherited from *jit'	
+0373	ur	quality	hard	inherited from *ur	
+0374	spiekh	quality	soft	inherited from *speq	
+0375	ch'id	quality	rough	inherited from *k'it'	
+0376	huv	quality	smooth	inherited from *qub	
+0377	kat	quality	sharp	loan from Retachiw (kāt), Late Imperial, worn by the sound laws	once "knife"
+0378	brul	quality	blunt	inherited from *brul	
+0379	item	quality	wet	inherited from *itam	
+0380	luvl	quality	dry	loan from 22.2 (*lûvla), recent	of wine, wit and people; land and wood are "without water"
+0381	t'rul	quality	hot	inherited from *t'rul	
+0382	ch'ekh	quality	cold to the touch	inherited from *k'ej	
+0383	nila	quality	warm	inherited from *nila	
+0384	ch'ekh	quality	cool	inherited	cool and cold to the touch are one word
+0385	bum	quality	new	inherited from *gwum	
+0386	chit	quality	old (of things)	inherited from *chit	
+0387	ekh	quality	young	inherited from *ej	
+0388	gruob	quality	good	inherited from *grop'	
+0389	buor	quality	bad	inherited from *bor	
+0390	reter	quality	true	loan from Retachiw (retar), Late Imperial, worn by the sound laws	"found"; of a fact shown in court. Learned twin retar "verified"
+0391	ch'os	quality	false	loan from 1.6 (*ťʼosu), old	
+0392	xuom	quality	strong	drift: once "pull"	
+0393	sumur	quality	weak	compound: not + hard	
+0394	rakh	quality	fast	loan from Retachiw (rah), Late Imperial, worn by the sound laws	once "a runner"
+0395	lam	quality	slow	loan from Retachiw (lam), Late Imperial, worn by the sound laws	once "long"
+0396	nilchil	quality	clean	inherited from *nilkil	
+0397+0500	kakah	quality	dirty; marsh	from 24.1; the salt flats behind the seaport	differs from the common word kut
+0398	naler	quality	beautiful	loan from Retachiw (nalar), Late Imperial, worn by the sound laws	once "loved"
+0399	lila	quality	ugly	loan from 1.6 (*lila), old	
+0400	tz'av	quality	straight	inherited from *tz'ab	
+0401	p'imiv	quality	crooked	inherited from *k'wimib	
+0402	t'riegh	quality	round	inherited from *t'req'	
+0403	ch'etz	quality	flat	inherited from *Ch'etz	
+0404	trux	quality	ripe	inherited from *trux	
+0405	buorxer	quality	rotten	compound: bad + smell	
+0406	k'am	quality	raw	inherited from *k'am	
+0407	druovel	quality	sweet	derived: "honeyed"	of water, "fit to drink"; of a debt, "easy"
+0408	q'el	quality	salty	loan from 1.6 (*qʼel), old	
+0409	hosta	quality	bitter	loan from 1.6 (*xostʼa), old	
+0410	hoser	quality	sour	loan from Retachiw (hōsar), Late Imperial, worn by the sound laws	once "rotted", of milk and wine
+0411	ilelk	quality	loud	inherited from *ilalk	
+0412	khviret	quality	silent	loan from 22.2 (*xwîret), recent	the silence of a court; a quiet child is "shut"
+0413	drav	quality	wild	inherited from *drab	
+0414	meter	quality	tame	loan from Retachiw (metar), Late Imperial, worn by the sound laws	once "held back"
+0415	rav	quality	rich	inherited from *rab	
+0416	p'iej	quality	poor	inherited from *p'ech'	
+0417	buov	quality	brave	inherited from *gwob	
+0418	lit	quality	wise	inherited from *lit	
+0419	k'ufq'uv	quality	foolish	compound: head + empty	half friendly; of a feast or a hat it now means "charming"
+0420	somnu	quality	kind	loan from Retachiw (tsom), learned, from books	"one who spares"
+0421	spuov	quality	cruel	inherited from *spob	
+0422	kiki	quality	holy, set apart	loan from 34.1 (*ʔíʔi), recent	a sailors' word for what may not be touched; now of shrines, wells and other men's ropes
+0424	p'if	quality	hollow	inherited from *k'wip	
+0425	guor	quality	steep	inherited from *gor	
+0426	ch'if	quality	shining	inherited from *ch'ip	
+0427	lena	quality	broken	loan from 22.2 (*lêna), old	
+0428	tz'ig	quality	left	inherited from *tz'ik'	
+0429	duokh	quality	right	inherited from *doq	
+0430	p'ul	quality	white	inherited from *p'ul	
+0431	tz'iek	quality	black	inherited from *tz'ek	also "ink"
+0432	brax	quality	red	inherited from *brax	
+0433	sar	quality	green	inherited from *tzar	
+0434	ch'er	quality	yellow	inherited from *k'eru	
+0435+0437	xem	quality	blue; grey	inherited from *xem	one word for blue and grey, as of the sea
+0436	guv	quality	brown	inherited from *gub	
+0438	bir	quality	violet	inherited from *bir	
+0439	pasmul	quality	spotted	loan from Retachiw (a compound by its own rules: pas + mul), learned, from books	"white-dark"; of cattle and dogs
+0440	spuokh	quality	striped	inherited from *sp'oq	
+0441	dal	noun	up, above	loan from Retachiw (dal), Late Imperial, worn by the sound laws	once "high"
+0442	q'ub	noun	down, below	inherited from *Q'up'	
+0443	bikhegha	noun	inside	derived: belly + locative	
+0444	hufa	noun	outside	loan from Retachiw (hufa), Late Imperial, worn by the sound laws	once "door"
+0445	q'uob	noun	front	inherited from *Q'op'	
+0446	yuxa	noun	behind	loan from 1.6 (*yūša), old	
+0447	q'ir	noun	near	inherited from *q'ir	
+0448	k'rikh	noun	far	drift: once "outside"	
+0449	tz'ikhil	noun	middle	inherited from *tz'iqil	
+0450	tiem	noun	edge	inherited from *tem	
+0451	p'artim	noun	side	compound: two + edge	one of a thing's two edges
+0452	p'in	noun	end, tip	inherited from *p'in	
+0453	p'iekh	noun	bottom, base	inherited from *p'eq	
+0454	kaf	noun	top, summit	loan from Retachiw (kap), Late Imperial, worn by the sound laws	once "head"
+0455	suj	noun	between	inherited from *tzuch'	
+0456	kolvin	noun	around	loan from Retachiw (kolbin), Late Imperial, worn by the sound laws	"with the ring"
+0457	t'rul	noun	sunrise side (east)	drift: "hot" also the hot side, the sunrise	
+0458	hat	noun	sunset side (west)	inherited from *qat	
+0459	hir	noun	north	loan from Retachiw (khir), Late Imperial, worn by the sound laws	
+0460	rilchir	noun	south	inherited from *rilkir	
+0461	k'ogha	noun	upstream	loan from 1.6 (*kʼoqʼa), old	
+0462	ch'uf	noun	downstream	inherited from *ch'up	
+0463	ch'ej	noun	inland	inherited from *Ch'ech'	
+0464	liekh	noun	seaward	inherited from *lej	
+0465	blielk	noun	this side	drift: once "side"	
+0466	p'ur	noun	the far side	inherited from *k'wur	
+0467	max	noun	the frame the language itself uses (wind, slope, bank)	loan from 1.6 (*maš), old	the slope: people give directions as up-slope and down-slope, not left and right
+0468	ul	noun	water	inherited from *ul	
+0469	q'uv	noun	river	inherited from *q'ub	
+0470	hanir	noun	great river	loan from Retachiw (a compound by its own rules: hanë + -ër), Late Imperial, worn by the sound laws	built like the empire's old river names
+0471	blep	noun	stream, brook	from 24.1	differs from the common word t'ar
+0472	ch'il	noun	spring, source	inherited from *ch'il	a spring only; a well is tzit
+0473	ilen	noun	seasonal stream, dry bed	loan from 22.2 (*ilan), old	
+0474	hyel	noun	headwaters	loan from 22.2 (*hyel), recent	
+0475	ortzi	noun	tributary	loan from Retachiw (ortsi), learned, from books	the surveyors' word; farmers say t'ar
+0476	kav	noun	confluence	inherited from *kab	
+0477	vuow	noun	river fork	inherited from *wow	
+0478	k'ril	noun	river mouth	inherited from *k'ril	
+0479	spuol	noun	delta	inherited from *spol	
+0480	skak	noun	estuary	inherited from *sk'ak	
+0481	serler	noun	meander, bend	loan from 22.2 (*sêrlar), old	
+0482	buos	noun	oxbow	drift: once "sickle"	
+0483	hafbek	noun	ford	loan from Retachiw (hapbek), Late Imperial, worn by the sound laws	once "water-going"
+0484	khwalkh	noun	rapids	loan from 11.1 (*qwałq), recent	
+0485	q'il	noun	waterfall	inherited from *Q'il	
+0486	k'uor	noun	gorge	inherited from *k'or	
+0487	stul	noun	river island	inherited from *xtul	
+0488	t'rak	noun	sandbar	inherited from *t'rak	
+0489	kinan	noun	bank (of a river)	from 24.1	differs from the common word chir
+0490	ch'uom	noun	floodplain	inherited from *ch'om	
+0491	stiv	noun	flood	inherited from *xtib	
+0492	vaneil	noun	canal	loan from 22.2 (new form), old	a canal with a towpath; the farmer's channel is krikh
+0493	krikh	noun	ditch	inherited from *kriq	
+0494	ulkrikh	noun	dam, weir	compound: water + shut	
+0495	hem	noun	pool	loan from Retachiw (khem), Late Imperial, worn by the sound laws	once "lake"; the pool a court sits by
+0496	bit	noun	pond	inherited from *bit	
+0497	spal	noun	lake	inherited from *spal	
+0499	t'imin	noun	lagoon	inherited from *t'imin	
+0501	ral	noun	reed swamp	inherited from *ral	
+0502	stir	noun	bog	inherited from *xtir	
+0503	kesan	noun	well	from 24.1, with a helping e	differs from the common word tzit
+0504	brum	noun	hot spring	inherited from *brum	
+0505	akh	noun	still water, slack	inherited from *aq	
+0506	griera	noun	whirlpool	drift: once "wheel"	
+0507	ulp'ur	noun	wide water crossing, ferry place	compound: water + far side	
+0508	aj	noun	earth, ground	inherited from *ach'	
+0509	t'uk	noun	land, country	inherited from *t'uk	
+0510	t'riem	noun	mountain	inherited from *t'rem	
+0511	krun	noun	mountain range	inherited from *krun	
+0512	skakhut	noun	peak	inherited from *sk'aqut	
+0513	ikhex	noun	ridge	inherited from *iqax	
+0514	isef	noun	saddle, pass	drift: "neck" also of a pass	
+0515	q'un	noun	spur	inherited from *q'un	
+0516	hielelk	noun	slope	inherited from *qelalk	
+0517	huw	noun	foot of a mountain	inherited from *quw	
+0518	bul	noun	hill	inherited from *bul	
+0519	bulp'it	noun	low round hill	compound: hill + child	
+0520	t'risa	noun	lone hill	inherited from *t'risa	
+0521	t'ast	noun	plateau, tableland	loan from 11.1 (*tł'ast'), old	
+0522	sirk	noun	cliff	loan from Retachiw (tsirk), Late Imperial, worn by the sound laws	
+0523	skav	noun	ledge, terrace	inherited from *sk'ab	
+0524	siv	noun	valley	inherited from *sib	
+0525	sem	noun	side valley	loan from Retachiw (tsem), Late Imperial, worn by the sound laws	
+0526	lul	noun	hollow, basin	inherited from *lul	
+0527	kemeh	noun	cave	from 24.1	differs from the common word tzueb
+0528	chuox	noun	overhang	inherited from *chox	
+0529	liech	noun	sinkhole	inherited from *lech	
+0530	q'ug	noun	ravine	inherited from *q'uk'	
+0531	yekhel	noun	boulder	inherited from *geqal	
+0532	cheg	noun	stone	inherited from *kek'	
+0533	daf	noun	gravel	inherited from *dap	
+0534	lugh	noun	scree	inherited from *luq'	
+0535	chin	noun	landslide	inherited from *chin	
+0536	tz'asta	noun	sunny side	loan from 1.6 (*tsʼastʼa), old	
+0537	mulrim	noun	shaded side	loan from Retachiw (mulrem), Late Imperial, worn by the sound laws	"shadow-edge"
+0538	trum	noun	crater	inherited from *trum	
+0539	dilkh	noun	earthquake	loan from 1.6 (*dīlx), old	
+0540	choz	noun	plain	from 24.1	differs from the common word forn
+0541	t'uor	noun	meadow	inherited from *t'or	
+0542	evkhuj	noun	pasture	compound: sheep + grass	
+0543	ch'of	noun	steppe	loan from 1.6 (*ťʼop), old	
+0544	guog	noun	heath	inherited from *gok'	
+0545	t'ula	noun	waste ground	loan from 1.6 (*tʼula), old	
+0546	nex	noun	clearing	loan from 1.6 (*ňeš), old	
+0547	stieb	noun	burnt ground	inherited from *xtep'	
+0548	jerap	noun	forest	from 24.1; the woods where resin is tapped	differs from the common word xuekh
+0549	kedap	noun	grove	from 24.1	differs from the common word t'itz
+0550	vax	noun	dense wood, thicket	inherited from *wax	
+0551	yort'	noun	edge of the forest	loan from 1.6 (*yortʼ), old	
+0552	ilkel	noun	lone tree	drift: once only "witness"	deeds name a lone tree as a witness to the boundary
+0553	tonk'	noun	mud	loan from 1.6 (*tōnkʼ), old	
+0554	tiekh	noun	clay	inherited from *teq	
+0555	yer	noun	sand	loan from 1.6 (*yēro), old	
+0556	drag	noun	silt	inherited from *drak'	
+0557	egh	noun	black soil	inherited from *eq'	
+0558	ch'eg	noun	red soil	inherited from *Ch'ek'	
+0559	t'ux	noun	chalk, pale rock	drift: "flour" also of chalky ground	
+0560	t'rur	noun	salt pan	inherited from *t'rur	
+0561	t'uxej	noun	dust	compound: flour + earth	
+0562	t'iev	noun	field	inherited from *t'eb	
+0563	spuolk	noun	fallow	inherited from *sp'olk	
+0564	galrel	noun	terrace field	loan from Retachiw (galral), Late Imperial, worn by the sound laws	once "hill-field"
+0565	isel	noun	orchard	inherited from *isal	
+0566	ukh	noun	garden	inherited from *uj	
+0567	tix	noun	hedge, boundary strip	inherited from *tix	
+0568	q'iliw	noun	sea	inherited from *q'ilew	
+0569	subaf	noun	open sea	loan from 24.1 (*sbap), recent	
+0570	tekal	noun	coast, shore	from 24.1	differs from the common word duse
+0571	bruox	noun	beach	inherited from *brox	
+0572	misam	noun	cape	loan from 24.1 (*msam), recent	
+0573	tz'ikht	noun	peninsula	loan from 11.1 (*ts'ix̱t), old	
+0574	ham	noun	bay	loan from Retachiw (kham), Late Imperial, worn by the sound laws	once "mouth"
+0575	q'iliwleb	noun	gulf	compound: sea + tongue	
+0576	lid	noun	strait	loan from 1.6 (*lītʼ), old	
+0577	pulak	noun	island	from 24.1	differs from the common word t'iex
+0578	kler	noun	islet	loan from 1.6 (*klør), old	
+0579	hilwen	noun	chain of islands	loan from Retachiw (hilwan), Late Imperial, worn by the sound laws	
+0580	sanub	noun	reef	from 24.1	differs from the common word bosi
+0581	sirk	noun	sea cliff	the common word for a cliff	differs from the common word ch'ev
+0582	zodal	noun	sea cave	loan from 24.1 (*zdal), recent	
+0583	q'iliwlukh	noun	tidal flat	compound: sea + threshing floor	
+0584	p'ulk	noun	salt marsh	inherited from *k'wulk	
+0585	nahoma	noun	harbour	loan from 34.1 (new form), crews' word	a harbour with quays
+0586	hin	noun	anchorage	drift: once "bed"	
+0587	niwa	noun	current	loan from 34.1 (*níwe), recent	
+0588	nezal	noun	tide	from 24.1	differs from the common word mewo
+0589	q'uogh	noun	the double spring tide	drift: "both moons full" also of the tide they bring	
+0590	ulch'il	noun	ebb	compound: water + go	
+0591	baleb	noun	wave	loan from 24.1 (*bleb), recent	
+0592	jezoch	noun	surf	from 24.1	differs from the common word hose
+0593	heso	noun	foam	loan from 34.1 (*hesó), recent	
+0594	ulbul	noun	shoal	compound: water + hill	
+0595	lira	noun	the drop to deep water	loan from 34.1 (*líre), recent	also "ruin of a firm"
+0610	bux	noun	glacier	inherited from *gwux	
+0612	kruokh	noun	snow on the ground	inherited from *kroj	
+0613	filbul	noun	snowdrift	compound: snow + hill	
+0615	krim	noun	sea ice	inherited from *krim	
+0618	vela	noun	tundra	loan from 22.2 (*vela), recent	known from the advisers' tales
+0619	tet	noun	northern forest	loan from 22.2 (*tet), recent	
+0620	latz	noun	thaw	inherited from *latz	
+0646	okht'iv	noun	homestead	compound: house + field	
+0647	von	noun	hamlet	loan from Retachiw (wōn), Late Imperial, worn by the sound laws	once "home"
+0648	jelor	noun	village	a village of the majority; a settlers' village is an et	differs from the common word et
+0649	sorvat	noun	market town	loan from 1.6 (new form), old	
+0650	q'utz	noun	town	inherited from *q'utz	
+0651	ben	noun	city	loan from Retachiw (bēn), Late Imperial, worn by the sound laws	a city with a court; learned twin ben "a polis" is spelled alike
+0652	vakhben	noun	capital, seat	"trade city", the seaport and seat	differs from the common word lomasa
+0653	wyern	noun	quarter of a town	loan from 22.2 (*wyern), recent	first the advisers' quarters in the port cities
+0654	sab	noun	street	from 24.1	differs from the common word gukh
+0655	vakhtir	noun	square	loan from Retachiw (wakhtër), Late Imperial, worn by the sound laws	"trade-place"
+0656	duogitz	noun	road	compound: foot + writing	a road is what feet have written; also "journey"
+0657	tz'egh	noun	path	loan from 1.6 (*tsʼøqʼ), old	
+0658	bemu	noun	crossroads	loan from 34.1 (*ɓemú), recent	
+0659	k'ex	noun	bridge	loan from 1.6 (*kʼeš), old	
+0660	hern	noun	gate	loan from 22.2 (*hern), old	
+0661	xolvan	noun	wall	loan from 22.2 (*syolvan), recent	a town wall
+0662	suza	noun	tower	loan from Retachiw (tsuza), Late Imperial, worn by the sound laws	
+0663	q'ietz	noun	fort	inherited from *q'etz	
+0664	saftir	noun	camp	loan from Retachiw (tsaptër), Late Imperial, worn by the sound laws	a garrison's camp
+0665	dertir	noun	way station, inn	loan from Retachiw (dertër), Late Imperial, worn by the sound laws	"foot-place", a day's stage; every stage had an inn
+0666	halk	noun	mill	inherited from *qalk	
+0667	spiv	noun	kiln	drift: "fire" also "kiln"	
+0668	bral	noun	mine	inherited from *bral	
+0669	tlurch'	noun	quarry	loan from 1.6 (*tlurčʼ), old	
+0670	kekht'a	noun	salt works	loan from 1.6 (*kextʼa), old	
+0671	ch'uv	noun	granary	inherited from *ch'ub	
+0672	ch'al	noun	landing	loan from 1.6 (*ťʼal), old	
+0673	harab	noun	border	the hedge between settler land and the rest; new form from 24.1	differs from the common word rem
+0674	remtel	noun	border stone	loan from Retachiw (a compound by its own rules: rem + tal), Late Imperial, worn by the sound laws	"edge-stone"
+0675	k'aqa	noun	ruin	loan from 11.1 (*k'aq), old	
+0676	dalg	noun	mound over a ruin	loan from 1.6 (*dalg), old	
+0677	q'am	noun	grave	drift: once "room"	
+0678	hurn	noun	graveyard	loan from 22.2 (*hûrn), recent	
+0679	broh	noun	shrine	a shrine of the majority	differs from the common word harsifs
+0680	harsot	noun	temple	loan from Retachiw (harsota), Late Imperial, worn by the sound laws	a built temple, above all one of the registered gods
+0681	sili	noun	watch hill	loan from 34.1 (*sili), recent	
+0682	nemerbin	noun	abandoned village	loan from Retachiw (a compound by its own rules: nemar + bēn), Late Imperial, worn by the sound laws	"left town"
+0683	bils	noun	new settlement	loan from Retachiw (bils), learned, from books	once "growth"
+0684	sepu	noun	land held by a lord	loan from 34.1 (*sepú), recent	land held from a great house for a rent in wine
+0685	kodul	noun	common land	from 24.1	differs from the common word hich
+0686	telem	noun	place of	loan from 22.2 (new form)	the archive's word, in names only
+0687	wan	noun	people of	loan from Retachiw (-wan), learned, from books	an ending: -wen after a stem, from the collective
+0688	vorta	noun	land of	loan from 1.6 (new form)	in names of country districts
+0689	dal	noun	upper	loan from Retachiw (dal)	
+0690	nuk	noun	lower	loan from 1.6 (new form)	
+0691	han	noun	great (in names)	loan from Retachiw (hanë), Late Imperial, worn by the sound laws	
+0692	p'it	noun	little (in names)	drift: "child" also "little"	goes before the name: P'it-
+0693	aru	noun	old (in names)	loan from Retachiw (aru), learned, from books	
+0694	bum	noun	new (in names)	inherited	
+0695	p'ar	noun	double	inherited	
+0696	skul	noun	seven (or the lucky number)	inherited	the lucky number is nine, for the ninth night, not seven
+0697	dal	noun	high (in names)	loan from Retachiw (dal)	
+0698	t'ix	noun	long (in names)	inherited	
+0699	sevel	noun	beyond	loan from 22.2 (new form)	
+0700	suj	noun	between two	inherited	
+0701	ham	noun	mouth of	loan from Retachiw (kham)	
+0702	kaf	noun	head of	loan from Retachiw (kap)	
+0703	k'ast	noun	foot of	loan from 11.1 (new form)	only in names of old forts under a mountain
+0704	dorn	noun	the one that has, abounding in	loan from 1.6 (new form)	
+0705	duof	noun	tree	inherited from *dop	
+0706	ruj	noun	leaf	inherited from *ruch'	
+0707	hux	noun	root	inherited from *jux	
+0708	fruf	noun	bark	inherited from *prup	
+0709	q'uow	noun	branch	inherited from *q'ow	
+0711	eb	noun	flower	inherited from *ep'	
+0712	dagh	noun	fruit	inherited from *daq'	
+0713	yelef	noun	seed	inherited from *gelap	
+0714	q'uol	noun	berry	inherited from *q'ol	
+0715	k'ruor	noun	nut	inherited from *k'ror	
+0716	gepad	noun	thorn	from 24.1	differs from the common word khi
+0717	huoj	noun	grass	inherited from *qoch'	
+0718	vult'	noun	reed	loan from 1.6 (*vultʼ), old	
+0719	k'aj	noun	moss	inherited from *k'ach'	
+0722	jemel	noun	herb	from 24.1	differs from the common word din
+0724	hebez	noun	resin	from 24.1; the colony's great export	differs from the common word fakh
+0725	k'akht	noun	sap	loan from 11.1 (*k'axt), old	
+0726	biw	noun	straw	inherited from *biw	
+0728	kewlil	noun	the tree that marks water here	from 24.1	differs from the common word hafele
+0729	xarna	noun	the tree of the high ground here	loan from 1.6 (new form)	a mountain pine
+0730	q'espa	noun	the holy or feared tree here	loan from 1.6 (new form), old	the yew of graveyards
+0731	yex	noun	the commonest weed here	drift: "stranger" also of a weed of ploughed land	a poppy-like red flower
+0732	chirsdin	noun	a healing plant here	compound: Retachiw chirs "healing" + native din "herb"	sage
+0733	umarhit	noun	a poison plant here	"boar-grass"	differs from the common word gotip
+0734	marv	noun	a dye plant here	loan from 1.6 (new form)	the red root
+0735	halel	noun	animal	derived: "living one"	
+0736	hebel	noun	bird	from 24.1; any small bird	differs from the common word ar
+0737	k'un	noun	fish	inherited from *k'un	
+0738	sax	noun	snake	inherited from *tzax	
+0739	ch'im	noun	louse	inherited from *ch'im	
+0741	chikht'	noun	mosquito	loan from 11.1 (*chixt'), old	
+0742	p'uch	noun	ant	inherited from *p'uch	
+0743	tz'irir	noun	bee	inherited from *tz'irer	
+0744	mepej	noun	spider	from 24.1	differs from the common word sch'el
+0745	guli	noun	worm	loan from Retachiw (guli), learned, from books	once "snake"; dried ones are sold as medicine
+0746	dich	noun	butterfly or moth	loan from Retachiw (dichi), Late Imperial, worn by the sound laws	once any insect
+0747	bier	noun	frog	inherited from *gwer	
+0749	nemaz	noun	turtle	from 24.1	differs from the common word xav
+0750	hiech	noun	mouse, rat	inherited from *jech	
+0751	gerel	noun	bat	from 24.1	differs from the common word uvhich
+0752	bufel	noun	hare	derived: "leaper"; bup- is the old word for "jump"	taboo: hunters never say the true name, which is lost
+0754	umar	noun	wild pig	from 24.1	differs from the common word wepa
+0755	furn	noun	wolf or wild dog	loan from 22.2 (*furn), recent	
+0756	noba	noun	bear	loan from 1.6 (*ňopʼa), old	polite; hunters use the name for the feared beast
+0757	mis	noun	the great cat here	loan from Retachiw (mīs), Late Imperial, worn by the sound laws	a wild cat of the scrub; the house cat too
+0759	drikhib	noun	monkey	inherited from *driqep'	
+0760	kechap	noun	seal	from 24.1	differs from the common word xuewel
+0761	nesan	noun	whale	from 24.1	differs from the common word kunadakh
+0762	niet	noun	eagle	inherited from *net	
+0763	nur	noun	crow	loan from 1.6 (*ňur), old	
+0764	t'ilk	noun	owl	inherited from *t'ilk	
+0765	gugur	noun	dove	imitative	
+0766	xes	noun	waterbird	inherited from *xes	
+0767	gilv	noun	crane	loan from 22.2 (*gîlw), recent	
+0768	buolk	noun	crab	inherited from *bolk	
+0769	ekh	noun	shellfish	inherited from *eq	
+0771	merev	noun	the large grazer here	loan from 22.2 (new form)	the red deer
+0772	hanumar	noun	the beast people fear here	"great boar"	differs from the common word xuekhbil
+0773	tak	noun	the bird that marks a season here	loan from Retachiw (tāk), Late Imperial, worn by the sound laws	the stork, whose return is the start of the year's work; country people name the pair of a town "father and mother"
+0774	t'ach	noun	dog	inherited from *t'ach	
+0775	ileb	noun	cattle	still "cattle", as once at home	differs from the common word lult
+0776	bien	noun	ox	inherited from *gwen	
+0777	raxa	noun	cow	loan from 1.6 (*raša), old	
+0778	got'	noun	calf	loan from 1.6 (*gōtʼ), recent	
+0779	ev	noun	sheep	inherited from *eb	
+0780	kriet	noun	goat	inherited from *kret	
+0781	gorna	noun	pig	loan from 1.6 (*gorna), old	
+0782	help'	noun	fowl	loan from 1.6 (*hēlpʼ), old	fowls; a wild bird is ar
+0783	tavo	noun	horse	loan from 1.6 (new form)	
+0784	varz	noun	donkey	loan from 1.6 (new form)	
+0785	muxar	noun	camel or other pack beast	loan from 1.6 (new form)	the mule
+0786	k'ruw	noun	milk	old word lost at home	differs from the common word skaz
+0787	mikh	noun	wool	loan from 1.6 (*mix), old	the staple of the uplands, sold under the farmers' own word
+0788	q'onk'	noun	herd	loan from 1.6 (*qʼonkʼ), old	
+0789	tz'edra	noun	flock	loan from 1.6 (*tsʼedra), old	
+0790	kaj	noun	herder	inherited from *kach'	as a word of abuse, a rude man
+0791	mitz	noun	bridle	loan from Retachiw (mits), Late Imperial, worn by the sound laws	once "restraint"
+0793	bient'ef	noun	cart	compound: ox + t'af "wheel"	
+0794	t'af	noun	wheel	loan from 11.1 (*tł'ap), old	
+0795	gol	verb (with -sin-)	ride	loan from 22.2 (*gôli), recent	
+0796	huojp'ek	verb	graze	compound: grass + eat	
+0797	fruof	verb	slaughter	drift: "cut" also "slaughter"	
+0798	hukhs	noun	grain	loan from 11.1 (*x̱uqs), old	grain in sacks; standing grain goes by its kind
+0799	xet	noun	the main crop here	inherited from *xet	barley: "grain" to a farmer here means barley
+0801	sol	noun	a foreign grain	loan from Retachiw (sōl), learned, from books	rice, from the southern stations
+0802	enzam	noun	bean	from 24.1	differs from the common word xughlef
+0803	akht'a	noun	onion or garlic	loan from 1.6 (*axtʼa), old	
+0804	heha	noun	root crop	loan from 1.6 (*hexa), old	the turnip
+0805	kilt'	noun	gourd	loan from 1.6 (*kīltʼ), old	
+0806	nalp'	noun	fruit tree	loan from 1.6 (*ňalpʼ), old	
+0807	liew	noun	oil	inherited from *lew	
+0808	zipad	noun	oil tree	the local tree; the settlers' own is a k'uol	differs from the common word k'uel
+0809	t'ux	noun	flour	inherited from *t'ux	
+0810	bukh	noun	bread or the staple dish	inherited from *buq	
+0811	melur	noun	porridge	from 24.1; the harbour's breakfast	differs from the common word ch'uste
+0814	frax	noun	salt	inherited from *prax	
+0815	druov	noun	honey	inherited from *drob	
+0816	delg	noun	cheese or curd	loan from 1.6 (*dēlg), old	
+0818	griemul	noun	wine or fruit drink	inherited from *gremul	"vine-water"
+0819	k'aluna	noun	strong drink	loan from 34.1 (new form)	cane spirit, a sailor's drink
+0820	rukhruj	noun	tea or steeped leaf	compound: drink + leaf	
+0821	q'iwsa	noun	spice	loan from 11.1 (new form)	
+0822	tz'ikhal	noun	pepper	loan from 11.1 (new form)	
+0823	tz'amat	noun	sugar	loan from 11.1 (new form)	from the overland caravans; loaves of it are a bride's gift
+0824	yalp	noun	smoke leaf	loan from 1.6 (new form)	
+0825	p'akel	noun	food	derived: "what is eaten"	
+0826	ch'eta	noun	meal	inherited from *Ch'eta	
+0827	ifs	noun	feast	loan from Retachiw (ips), Late Imperial, worn by the sound laws	once "eating"
+0829	spar	verb	sow	inherited from *spar-	
+0830	stiel	verb	reap	inherited from *xtel-	
+0831	t'ruokel	noun	plough (noun)	derived: "that which ploughs"	
+0832	t'ruok	verb	plough (verb)	inherited from *t'rok-	
+0834	okhnu	noun	sickle	loan from Retachiw (okhnu), Late Imperial, worn by the sound laws	"cutter"; the harvest hook
+0835	dieg	verb	thresh	inherited from *dek'-	
+0836	guj	verb	winnow	inherited from *guch'-	
+0837	diegh	noun	harvest	inherited from *deq'-	
+0838	q'uf	verb	dung the field	inherited from *q'up-	
+0839	fiex	verb	graft	inherited from *kwex-	
+0841	hit	verb	water the fields	inherited from *qit-	
+0842	xuv	verb	plant out	inherited from *xub-	
+0843	helen	verb	store	loan from Retachiw (khelan), Late Imperial, worn by the sound laws	to enter in a store and in its book at once; the noun khielen is the archive itself
+0844	blukhel	noun	millstone	derived: "grinder"	
+0845	yew	noun	sack	inherited from *gew	
+0846	tz'ich	noun	furrow	inherited from *tz'ich	
+0847	drixel	noun	scarecrow, field guard	derived	a boy with a rattle; also a petty official
+0848	okh	noun	house	inherited from *oj	
+0849	em	noun	door	drift: "mouth" also "door"	
+0850	vimhuf	noun	window	loan from Retachiw (a compound by its own rules: wim + hufa), Late Imperial, worn by the sound laws	"light-door"; country houses have only a smoke hole
+0851	cham	noun	roof	old word lost at home	differs from the common word kunk'
+0852	var	noun	wall of a house	loan from Retachiw (wār), Late Imperial, worn by the sound laws	
+0853	ohej	noun	floor	compound: house + earth	
+0854	hur	noun	hearth	loan from Retachiw (hur), learned, from books	once "fire"; the hearth as the seat of the house
+0855	guf	noun	room	loan from Retachiw (gūp), Late Imperial, worn by the sound laws	
+0856	paso	noun	bed	loan from 34.1 (*páso), recent	a bed with legs; first a ship's bunk
+0857	ch'uon	noun	mat	inherited from *ch'on	
+0858	imviln	noun	lamp	loan from 22.2 (*imwiln), recent	the one lamp of the evening; a clerk's day-lamp is wek
+0859	p'uol	noun	pot	inherited from *k'wol	
+0860	tz'us	noun	bowl	loan from 11.1 (*ts'uʔs), old	
+0861	arud	noun	basket	from 24.1	differs from the common word q'uewch'uv
+0862	q'ilka	noun	jar	inherited from *Q'ilka	
+0863	nurl	noun	box, chest	loan from 22.2 (*nyûrl), recent	
+0864	chuv	noun	knife	inherited from *chub	
+0865	duofdret	noun	axe	compound: tree + split	
+0866	suws	noun	hammer	loan from 11.1 (*suws), recent	
+0867	k'uw	noun	needle	inherited from *k'uw	
+0868	t'ij	noun	thread	inherited from *t'ich'	
+0869	chen	noun	rope	inherited from *ken	
+0870	sirep	noun	net	from 24.1	differs from the common word kawe
+0871	al	noun	stick	loan from Retachiw (ala), Late Imperial, worn by the sound laws	once "tree"
+0873	t'ak	noun	broom	loan from 11.1 (*t'ak), old	
+0874	halitzot	noun	spoon	loan from Retachiw (halitsot), Late Imperial, worn by the sound laws	"portion-thing"
+0875	q'elm	noun	key	loan from 1.6 (new form)	
+0876	sirven	noun	lock	loan from 22.2 (new form)	the archive lock with two keys
+0877	don	noun	bell	loan from Retachiw (dōn), Late Imperial, worn by the sound laws	
+0878	k'iwts	noun	mirror	loan from 11.1 (new form)	polished metal
+0879	solpa	noun	candle	loan from 1.6 (new form)	
+0880	vesk'	noun	paper	loan from 1.6 (new form)	named by the rag-pickers who make it; the written sheet is an itz
+0881	kal	noun	glass	loan from Retachiw (kāl), Late Imperial, worn by the sound laws	
+0882	tamelo	noun	table	loan from 34.1 (new form)	the ship's table; at home people eat from a board on the knees
+0883	softir	noun	chair	loan from Retachiw (a compound by its own rules: sop + -tër), Late Imperial, worn by the sound laws	"sitting-place"
+0884	fero	noun	blanket	loan from 22.2 (*fêro), recent	
+0885	p'itum	noun	cradle	compound: child + sleep	
+0886	hikht	noun	toy	loan from 11.1 (*ḥixt), recent	
+0887	doz	noun	cloth	from 24.1	differs from the common word vekhe
+0888	t'al	noun	garment	loan from 1.6 (*tʼal), old	
+0889	san	noun	shirt or upper wrap	drift: once any garment	
+0890	nawo	noun	lower garment	loan from 34.1 (*náwo), recent	
+0891	spurkrikh	noun	coat, cloak	compound: wind + shut	
+0892	yerno	noun	belt	loan from 1.6 (*yērno), old	
+0893	barum	noun	shoe	loan from 24.1 (*brum), recent	a sailor's soft shoe, now any shoe; taken before the lender lost the first vowel
+0894	k'ufguv	noun	hat	compound: head + cover	taken off before a judge, never before a lord
+0895	fena	noun	ring	loan from 2.1 (*fɛ́na), recent	
+0896	chep'it	noun	bead	compound: stone + child	
+0897	mebat	noun	veil	from 24.1	differs from the common word ranvekh
+0898	wakhtz'a	noun	silk	loan from 11.1 (new form)	the traders keep its home a secret
+0899	duofmikh	noun	cotton	compound: tree + mikh "wool"	
+0900	duok	noun	linen	inherited from *dok	
+0903	lin	noun	dye	inherited from *lin	
+0905	k'am	noun	naked	drift: "raw" also "naked"	
+0907	xildrig	noun	comb	compound: hair + tooth	
+0908	kelnu	noun	smith	loan from Retachiw (pelnu), learned, from books	"maker"; the old southern reading of the word with k
+0909	hukh	noun	potter	loan from 11.1 (*x̱ux), old	
+0910	vekhfelnu	noun	weaver	loan from Retachiw (a compound by its own rules: wekha + pelnu), Late Imperial, worn by the sound laws	"cloth-maker"
+0911	skiz	noun	carpenter	loan from 11.1 (*sk'its'), old	
+0912	hasun	noun	iron	inherited from *qasun, itself a Retachiw loan	
+0913	jerint	noun	copper	loan from Retachiw (a compound by its own rules: jer + rint), Late Imperial, worn by the sound laws	"red ore"
+0914	tz'ug	noun	gold	drift: once "yellow"	
+0915	fasrint	noun	silver	loan from Retachiw (a compound by its own rules: pas + rint), Late Imperial, worn by the sound laws	"white ore"
+0916	p'ulkhesun	noun	tin	compound: white + iron	
+0917	mulrint	noun	lead (metal)	loan from Retachiw (a compound by its own rules: mul + rint), learned, from books	"dark ore"
+0918	norg	noun	steel	loan from 1.6 (new form)	
+0919	xela	noun	coal	inherited from *xela	
+0920	k'wiks	noun	tool	loan from 11.1 (*k'wiks), recent	
+0921	drieg	noun	saw	drift: "tooth" also "saw"	
+0923	k'uolk	noun	forge	drift: once "smith"	
+0924	nilkh	noun	bellows	loan from 1.6 (*ňilx), old	
+0925	vils	noun	wheel for pots	loan from Retachiw (wils), Late Imperial, worn by the sound laws	once "a turning"
+0926	q'awt	noun	trade	loan from 11.1 (*q'awt), old	barter; the trade of the great houses is wakh
+0927	xuol	verb	buy	old word lost at home	differs from the common word ded
+0928	ham	verb	sell	drift: once "pay"	
+0929	k'ufq'if	noun	price	compound: head + debt	
+0930	k'uxt	noun	money, coin	loan from 11.1 (new form)	a struck coin; money lent is "white" and money owed "black"
+0931	q'ief	noun	debt	inherited from *q'ep	
+0932	niv	verb	pay	loan from 1.6 (*nīv), old	
+0933	vakh	noun	market	inherited from *waq	
+0934	vakhnu	noun	merchant	loan from Retachiw (wakhnu), Late Imperial, worn by the sound laws	a member or factor of a great house; a pedlar is a "foot-writer"
+0935	brakh	noun	goods	from 24.1 (brakh)	differs from the common word ileb
+0936	nelkh	verb	weigh	loan from 1.6 (*ňelx), old	
+0937	tl'ast	noun	scales	loan from 11.1 (new form)	
+0938	tz'aws	noun	profit	loan from 11.1 (*ts'aws), old	
+0939	hikt	verb	cheat	loan from 11.1 (*ḥix̱t), old	
+0940	tz'imak'	noun	caravan	loan from 11.1 (new form)	
+0941	haqsil	noun	bank, money-house	loan from 11.1 (new form)	"debt-house" in the lender
+0942	t'akhst	noun	guild	loan from 11.1 (new form)	
+0944	kana	noun	wage	loan from 1.6 (*kana), old	
+0945	up	verb (with -sin-)	hire	loan from 11.1 (*ʔūp), recent	
+0946	busen	noun	boat	inherited from *busan	
+0947	dawenu	noun	ship	loan from 34.1 (new form)	
+0948	hietz	noun	canoe or skin boat	drift: once "bowl"	
+0949	duofbusen	noun	raft	compound: tree + boat	
+0950	sepah	noun	paddle	from 24.1	differs from the common word fesu
+0951	suokh	noun	sail	inherited from *tzoq	
+0952	lena	noun	mast	loan from 34.1 (*lena), recent	
+0953	telaso	noun	rudder	loan from 34.1 (new form)	
+0954	mokeru	noun	anchor	loan from 34.1 (new form)	
+0955	dif	noun	steersman	inherited from *dip	
+0956	liku	noun	sailor	loan from 34.1 (*liʔú), recent	taken before the lender's k was lost
+0957	tila	noun	ferry	loan from 2.1 (*tíla), recent	
+0958	idar	noun	fisherman	from 24.1	differs from the common word lere
+0960	kupa	noun	harpoon	loan from 34.1 (*ʔupá), recent	taken before the lender's k was lost
+0961	ndogu	noun	tar	loan from 2.1 (*ndogu), recent	the only word that begins with nd-
+0962	hist	noun	hull	loan from 11.1 (*x̱ist), old	
+0963	uldux	verb	row	compound: water + push	
+0964	sena	verb (with -sin-)	float along	loan from 34.1 (*sena), recent	
+0967	mala	noun	pilot	loan from 34.1 (*mále), recent	
+0968	dosulnu	noun	ruler	the governor, "one who follows for the realm"	differs from the common word grikh
+0969	dobrag	noun	the ruler's title here	title of the governor, "hand of the realm"	differs from the common word tuwakh
+0970	firhen	noun	queen or ruler's spouse	loan from Retachiw (pirahenu), Late Imperial, worn by the sound laws	once "woman-king"
+0971	yelef	noun	heir	drift: "seed" also "heir"	
+0972	molap	noun	lord	a local lord; from 24.1	differs from the common word q'aw
+0975	enar	noun	elder	a local elder; from 24.1	differs from the common word or
+0976	dil	noun	judge	inherited from *dil-	
+0978	sukhel	noun	tax	inherited from *tzuqal	
+0979	sifs	noun	tribute	loan from Retachiw (tsips), Late Imperial, worn by the sound laws	once "giving"
+0981	enmor	noun	custom	local custom, which the harbour courts judge by	differs from the common word sim
+0982	khemsips	noun	court of law	a local court with its sworn interpreters, "pool session"	differs from the common word ximtir
+0983	ilkel	noun	witness	inherited from *ilkal	
+0984	k'ruofel	noun	oath	inherited from *k'ropal	in the street, a swearword: "he let fall three oaths"
+0985	ximokh	noun	crime	loan from Retachiw (a compound by its own rules: shim + okh), learned, from books	"law-cut"
+0986	difs	noun	theft	loan from Retachiw (dop, verbal noun), Late Imperial, worn by the sound laws	once "a taking"
+0988	hims	noun	punishment	loan from Retachiw (khims), Late Imperial, worn by the sound laws	once "a sentence"
+0989	simq'if	noun	fine	compound: custom + debt	
+0991	yeler	noun	free person	loan from Retachiw (yēlar), Late Imperial, worn by the sound laws	once "released"
+0992	noder	noun	bound servant, slave	loan from Retachiw (nodar), Late Imperial, worn by the sound laws	once "bound"
+0993	q'utzchev	noun	citizen, member	compound: town + person	
+0994	do	noun	realm	loan from Retachiw (dō), Late Imperial, worn by the sound laws	a land under one law
+0995	doben	noun	province	the colony is a province by law	differs from the common word daw
+0996	doben	noun	colony	loan from Retachiw (dōbēn), learned, from books	"stranger-town"
+0997	hornu	noun	envoy	loan from Retachiw (khornu), Late Imperial, worn by the sound laws	once "sayer"
+0998	k'ux	noun	treaty	inherited from *k'ux	
+1000	jef	noun	seal (stamp)	loan from Retachiw (jēp), Late Imperial, worn by the sound laws	also "wax"
+1001	dalwekha	noun	flag, standard	loan from Retachiw (a compound by its own rules: dal + wekha), learned, from books	"high cloth"
+1002	chavtzukh	noun	census	compound: person + count	a word of ill omen in the villages
+1003	xils	verb (with -sin-)	inherit	loan from Retachiw (shils), learned, from books	once "a following"
+1004	k'uokh	noun	rule (verb)	drift: once "lead"	
+1006	biej	verb	rebel	drift: once "flee"	
+1007	ralw	noun	petition	loan from 22.2 (*ralw), recent	
+1008	huor	noun	decree	inherited from *qor	
+1009	not'o	noun	war	loan from 1.6 (*ňōtʼo), recent	
+1010	trimil	noun	battle	inherited from *trimel	
+1011	volsk	noun	army	loan from 1.6 (new form)	
+1012	t'unk'	noun	soldier	loan from 1.6 (*tʼūnkʼ), old	a hired man with a gun
+1013	k'wiws	noun	warrior	loan from 11.1 (*k'wiws), recent	a fighter by birth
+1014	kvat	noun	guard	loan from 11.1 (*kwat), recent	
+1015	valmir	noun	captain	loan from 22.2 (new form)	also the captain of a merchant ship
+1016	k'walkh	noun	scout	loan from 11.1 (*k'wałq), recent	
+1017	k'waqs	noun	spear	loan from 11.1 (*k'waqs), recent	
+1018	q'ist	noun	sword	loan from 11.1 (new form)	
+1019	q'ulq	noun	bow	loan from 11.1 (*q'ułq), recent	
+1020	sulkh	noun	arrow	loan from 1.6 (*sulx), old	
+1021	hak	noun	shield	inherited from *qak	
+1022	hasunch'um	noun	armour	compound: iron + skin	
+1023	t'uq'al	noun	gun	loan from 11.1 (new form)	"the striker", bought first from the Berkapkhē forges
+1024	tz'uorej	noun	gunpowder	compound: burn + earth	
+1026	baba	noun	siege	loan from 1.6 (*gʷapʼa), old	also a long lawsuit
+1027	pirq	noun	raid	loan from 11.1 (*pirq), recent	
+1028	puws	noun	victory	loan from 11.1 (*puws), recent	
+1029	ch'uox	noun	defeat	drift: once "fall"	
+1030	tz'is	noun	peace	loan from 11.1 (*ts'īs), recent	peace by treaty; peace in a house is "a standing house"
+1031	yamar	noun	truce	loan from Retachiw (yamar), learned, from books	"sworn"
+1032	bub	noun	captive	loan from 1.6 (*bupʼ), old	
+1034	iqs	noun	plunder	loan from 11.1 (*ʔiqs), recent	
+1035	ch'urim	noun	wound	compound: blood + mouth	
+1036	wap	noun	spy	loan from 11.1 (*wap), recent	
+1037+1071	yet	verb	write; paint	loan from Retachiw (get), the oldest imperial layer	one word for writing and painting; writing on a deed, not as an author, for which there is jet-
+1038	hin	verb	read	inherited	to read is to call the words out; reading in silence is "looking"
+1041	rieta	noun	scribe	inherited from *reta, itself a Retachiw loan	a clerk; the scholar is reta
+1042	ila	noun	school	loan from Retachiw (gila), the oldest imperial layer	the village school where children learn to write; the academy's school is jila
+1044	yuna	noun	teacher	loan from Retachiw (yuna), learned, from books	
+1045	velsin	noun	academy	loan from 22.2 (new form)	the academy as a house of long memory; scholars themselves say "the School", jila
+1048	sikhs	noun	number (written)	loan from Retachiw (tsikhs), learned, from books	"a count"
+1049	sukhnu	noun	clock	loan from Retachiw (tsukhnu), learned, from books	"counter"; public clocks are new and are distrusted
+1050	k'art	noun	medicine	loan from 1.6 (*kʼart), old	
+1051	xulev	noun	healer	loan from 22.2 (*syûlv), recent	a trained healer; the village one is a cherel, "mender"
+1052	gorsen	noun	surgeon	loan from 1.6 (new form)	once the man who gelds
+1055	gruow	noun	fever	drift: "heat" also "fever"	
+1056	ch'itel	noun	madness	drift: "of the small moon", quick and fickle	
+1057	itzwig	noun	history	compound: writing + story	
+1058+1059	gena	noun	poem; song	loan from 22.2 (*data), recent	one word for song and poem; a poem that is not sung is "a dry song"
+1060	niks	noun	riddle	loan from Retachiw (niks), Late Imperial, worn by the sound laws	once "a question"
+1061	zuz	noun	proverb	from 24.1	differs from the common word khorer
+1062	chiw	noun	language	loan from Retachiw (chiw), learned, from books	a language with books; the speech of one's house is lab, "tongue"
+1063	p'arur	verb	translate	inherited from *p'arur	to say across, turn into another tongue
+1064	hamlab	noun	interpreter	"gate-tongue", a sworn interpreter at the harbour gate	differs from the common word imwalm
+1065	mum	noun	drum	loan from Retachiw (mum), Late Imperial, worn by the sound laws	once "a hum"
+1066	bram	noun	flute	inherited from *bram	
+1068	krug	noun	dance (noun)	inherited from *kruk'	
+1069	skuokh	noun	mask	inherited from *sk'oq	
+1070	rankhirs	noun	play, theatre	loan from Retachiw (a compound by its own rules: rān + khirs), learned, from books	"mask-telling"
+1072	chuvsin	verb	carve	derived: knife + causative	
+1073	t'elk'	noun	picture	loan from 1.6 (*tʼelkʼ), old	
+1074	ch'isikh	noun	statue	inherited from *ch'isej	
+1075	huof	noun	game	inherited	
+1076	kruochtzi	noun	dice	drift: "bones" also "dice"	always plural
+1077	k'uog	noun	wrestling	drift: once "dance"	
+1078	p'arch'il	noun	race	compound: two + go	
+1079	boch	noun	festival	from 24.1	differs from the common word vir
+1080	achez	noun	gift	from 24.1	differs from the common word delv
+1081	vig	noun	story	inherited from *wik'	
+1082	t'inel	noun	joke (noun)	derived	
+1083	sel	noun	toy or puppet	loan from Retachiw (seli), Late Imperial, worn by the sound laws	once "child"
+1085	qasunduru	noun	railway	loan from Retachiw (qasunduru), learned, from books	"iron road"; country people say "the smoke road"
+1086	hurtzot	noun	steam engine	loan from Retachiw (a compound by its own rules: hur + tsot), learned, from books	"fire-thing"
+1087	qasunhat	noun	steamship	loan from Retachiw (qasunhat), learned, from books	"iron boat"; crews say "kettle"
+1088	spuritz	noun	telegraph	compound: wind + writing	a new word made to look old by its newspapers
+1089	penuwa	noun	newspaper	loan from 34.1 (new form)	"quay talk", sold to crews first
+1090	ch'ivukh	noun	factory	compound: make + house	
+1091	t'apsa	noun	printed page	loan from 11.1 (new form)	"pressed"
+1092	imlir	noun	photograph or light-picture	loan from 22.2 (new form)	"light-memory"; the long-lived like having them made
+1093	gavort	noun	passport or travel paper	loan from 1.6 (new form)	"going-leave"
+1094	haqtil	noun	inspector, clerk	loan from 11.1 (new form)	the customs inspector; not liked
+1095	dimel	noun	birth	derived	
+1096	lilel	noun	naming	loan from 22.2 (*lîlel), recent	the registry naming, of the paper name; the other naming is not spoken of by day
+1097	bam	noun	coming of age	inherited from *gwam	
+1098	q'id	noun	betrothal	inherited from *q'it'	
+1099	gat	noun	marriage	inherited from *gat	
+1100	niev	noun	bride-wealth or dowry	drift: once "gift"	
+1103	p'ienel	noun	death	derived	people say "he put down the pen"
+1104	duch	noun	corpse	inherited from *duch	
+1106	nadukh	noun	funeral	from 24.1; the majority's burial steps	differs from the common word ras
+1107	nugh	noun	mourning	inherited from *nuq'	
+1109	k'ar	noun	birthday or year-count	inherited from *k'ar	
+1110	dolt	noun	honour	loan from 22.2 (*dôlt), recent	
+1111	p'iemel	noun	shame	derived: "being ashamed"	
+1114	tz'av	noun	justice	drift: "straight" also "justice"	
+1115	chumxulel	noun	freedom	derived: "being untied"	
+1117	dims	noun	patience	loan from Retachiw (dīms), Late Imperial, worn by the sound laws	once "a watch"
+1118	bliex	noun	greed	inherited from *blex	
+1120	mulin	noun	envy	loan from Retachiw (mulin), Late Imperial, worn by the sound laws	"dark eye"
+1121	ritz	noun	wisdom	loan from Retachiw (rits), learned, from books	
+1122+1145	vilch'il	noun	luck; mana well	compound: ghost + spring; drift: a mana well, so luck	"his well is full" means he is lucky
+1123	triv	noun	fate	inherited from *trib	
+1124	hirelm	noun	guilt	loan from 22.2 (*hîrelm), recent	
+1125	lef	noun	debt of thanks	loan from Retachiw (lēp), Late Imperial, worn by the sound laws	once "a loan"
+1126	gots	noun	insult	loan from Retachiw (got, verbal noun), Late Imperial, worn by the sound laws	
+1127	riks	noun	revenge	loan from Retachiw (riks), Late Imperial, worn by the sound laws	once "an answer"
+1129	limverv	noun	peace of mind	loan from 22.2 (*lîmwerv), recent	
+1131	viet	noun	beauty	drift: once "beautiful"	
+1132	xim	noun	order	loan from Retachiw (shim), learned, from books	also "state law"
+1133	natzim	noun	danger	loan from Retachiw (nātsëm), Late Imperial, worn by the sound laws	once "canyon"
+1135	hamtzifs	noun	the virtue this people prizes most	loan from Retachiw (a compound by its own rules: kham + tsips), Late Imperial, worn by the sound laws	"mouth-holding": to be told a thing and not repeat it
+1136	t'iekh	noun	power, god	inherited from *t'eq	
+1137	jeluj	noun	small local spirit	from 24.1	differs from the common word tz'orch'
+1138	hukht	noun	demon, hostile power	loan from 11.1 (*x̱uxt), old	
+1139	vil	noun	remnant, ghost	inherited from *wil	
+1140	kvupt	noun	soul or self	loan from 11.1 (*kwup't), recent	the soul that a contract binds
+1141	dakh	noun	breath-soul, if separate	drift: "breath" also the soul that leaves at death	
+1142	enlah	noun	the remembered dead	the dead on the ladder of forebears	differs from the common word vilv
+1143	ch'is	noun	the forgotten dead	loan from 11.1 (*ch'iʔs), old	those with no one to say the mouth name
+1144	chikh	noun	mana, as common people name it	inherited from *kiqu, itself a Retachiw loan	the pull of a place, felt in the teeth; not a thing one can store. The learned twin chikhu is the art
+1146	beler	noun	dense, strong ground	loan from Retachiw (belar), Late Imperial, worn by the sound laws	once "grown": ground that has set firm. A trustworthy man is "belar underfoot"
+1147	vaher	noun	thin, bad ground	loan from Retachiw (wahar), Late Imperial, worn by the sound laws	once "loosened". A nervous or false man is "thin ground"
+1148	um	noun	the uneasy feeling of a strong place	loan from Retachiw (ūm), learned, from books	once "dread"; the noun only, not the verb "sleep"
+1149	sofer	noun	haunted	loan from Retachiw (sopar), Late Imperial, worn by the sound laws	once "lived in"
+1150	ch'on	noun	sign, omen	loan from 1.6 (*ťʼoň), old	
+1151	mofu	noun	magic	loan from 34.1 (*mofu), recent	tricks and harm; what the academies do is chikhu
+1152	retnu	noun	magician	loan from Retachiw (retnu), Late Imperial, worn by the sound laws	"one who sees"
+1153	sebab	noun	witch or harmful magician	from 24.1	differs from the common word woma
+1154	sila	noun	diviner	loan from 1.6 (*sila), old	
+1155	pemum	noun	medium for the dead	from 24.1	differs from the common word khulnu
+1156	frum	noun	sensitive person	inherited from *prum	
+1157	sulnu	noun	familiar beast	loan from Retachiw (sulnu), Late Imperial, worn by the sound laws	"follower"
+1158	goter	noun	enchanted thing	loan from Retachiw (gotar), Late Imperial, worn by the sound laws	once "cursed"; now also of a lucky charm
+1159	harmits	noun	ward	loan from Retachiw (a compound by its own rules: har + mits), Late Imperial, worn by the sound laws	"god's restraint"
+1160	vilxen	noun	curse	compound: ghost + say	
+1161	ch'em	noun	blessing	inherited from *k'em	
+1162	hirs	noun	prophecy	loan from Retachiw (khirs), Late Imperial, worn by the sound laws	once "a telling"
+1163	vun	noun	sleeping god	loan from 22.2 (*vun), recent	
+1164	t'ruob	noun	a power that has two faces	inherited from *t'rop'	
+1165	bliej	noun	land spoiled by magic	inherited from *blech'	
+1166	khwust	noun	a gate or passing between far places	loan from 11.1 (*qwust), recent	
+1167	ret	verb	read the unseen	loan from Retachiw (ret), Late Imperial, worn by the sound laws	
+1168	fel	verb	press a shape on things, conjure	loan from Retachiw (pel), Late Imperial, worn by the sound laws	once "make"
+1169	spiet	verb	keep from fading, sustain	inherited from *spet-	
+1170	gum	verb	wear away, blight	drift: once "rub"	
+1171	nod	verb	bind two things	loan from Retachiw (nod), Late Imperial, worn by the sound laws	
+1172	far	verb	send across distance	loan from Retachiw (pār), Late Imperial, worn by the sound laws	once "carry"
+1173	huov	verb	feed a power	drift: once "remember"	to remember a god is to feed it
+1174	lak	verb	starve a power	loan from Retachiw (lak), Late Imperial, worn by the sound laws	once "forget"; of a hat or a song, "be out of fashion"
+1175	t'akh	verb	banish	drift: "throw" also "banish"	
+1176	dirtzir	verb	summon	loan from Retachiw (dirtsir), Late Imperial, worn by the sound laws	"make come"
+1177	gur	verb	raise the dead	loan from Retachiw (gur), Late Imperial, worn by the sound laws	once "wake"
+1178	huw	verb	true-killing (leaving nothing to linger)	inherited from *juw-	
+1179	filn	verb (with -sin-)	overreach and be spent	loan from 22.2 (*filn), recent	
+1180	chumxul	verb	lift a curse	drift: "untie" also of a curse	
+1181	q'ieg	verb	preserve food by craft	inherited from *Q'ek'-	to keep meat with smoke and a word
+1182	iptzot	noun	the substrate	loan from Retachiw (a compound by its own rules: ip + tsot), learned, from books	"root-thing"; the academies' term is not yet fixed: needs the author
+1183	yelvan	noun	mana (learned word)	loan from 22.2 (new form)	books only; needs the author, as the academies' own word is not in the dictionary
+1184	pils	noun	pattern	loan from Retachiw (pils), learned, from books	once "a making"
+1185	wis	noun	dissolution	loan from Retachiw (wīs), learned, from books	"loosening"
+1186	dils	noun	persistence	loan from Retachiw (dīls), learned, from books	"standing"
+1187	lovelin	noun	coupling	loan from 22.2 (new form)	
+1188	chikhureta	noun	thaumaturge	loan from Retachiw (chikhureta), learned, from books	
+1189	hurala	noun	mana store, battery wood	loan from Retachiw (a compound by its own rules: hur + ala), learned, from books	"fire-tree"; needs the author
+1190	chikhupelnu	noun	artificer	loan from Retachiw (a compound by its own rules: chikhu + pelnu), learned, from books	"magic-maker"
+1191	chikhutzot	noun	mana engine	loan from Retachiw (a compound by its own rules: chikhu + tsot), learned, from books	"magic-thing"; needs the author
+1192	chikhuror	noun	flow of mana through the land	loan from Retachiw (chikhuri or), learned, from books	"river of magic", worn in lectures; needs the author
+1193	jitzniks	noun	academy degree	loan from Retachiw (jitsniks), learned, from books	"writing-asking", the examination and what it gives
+1194	Ritzidehu	noun	the Gnosiclysm	loan from Retachiw (Ritsidëhu), learned, from books	
+1195	lamven	noun	human	loan from 22.2 (new form)	the advisers' polite word; the rude one, "brief one", is not used to a face
+1196	Okhtzi	noun	this people's name for itself	compound: "the houses"	a proposal: needs the author's approval
+1197	Okhlab	noun	its name for its own speech	compound: house + tongue	a proposal: needs the author's approval
+1198	Yirven	noun	each neighbouring people (own row each)	loan from 22.2 (new form)	the Berkapkhē, as the advisers call them; the common word is "horned ones"; needs the author's approval
+1200	loprun	noun	the hidden peoples among us	loan from 1.6 (new form)	the small folk who live hidden in old houses; to name them aloud drives them out
+1201	rohol	noun	a child of two peoples	loan from Retachiw (a compound by its own rules: rō + hol), learned, from books	"two-kin"
+1202	busenel	noun	foreigner	"one off the boat", a newcomer from home, half joking	differs from the common word do
+1203	p'arleb	noun	trader's go-between	compound: two + tongue	also "a liar"
+1204	Sorilv	noun	the elder makers or lost civilisation	loan from 22.2 (new form)	"those before the washing"; needs the author's approval
+1205	kruoch	noun	ruins of the lost civilisation	drift: "bone" also of the oldest ruins	"the land's bones"
+1206	Tuvelm	noun	the nearest great ocean	loan from 22.2 (new form)	the ocean of the west; needs the author's approval
+1207	Ekudo	noun	the continent, the known world	loan from Retachiw (Ēkudō), learned, from books	
+1208	dohen	noun	the world	loan from Retachiw (a compound by its own rules: dō + hanë), Late Imperial, worn by the sound laws	"the great land"
+1209	Retachiw	noun	the academy language (Retachiw)	loan from Retachiw (Retachiw), learned, from books	old ballads still have rieteghiw, from the first loan
+1210	lakh	verb	worship, serve	loan from Retachiw (lakhu), Late Imperial, worn by the sound laws	
+1211	dukniks	verb	pray or address	loan from Retachiw (dukniks), Late Imperial, worn by the sound laws	"dusk-asking"; at first only the evening prayer
+1212	dabel	noun	offering	derived: "what is given"	
+1213	velmar	noun	sacrifice	loan from 22.2 (new form)	foreign; the local gods get oil and wine, not blood
+1214	ims	noun	vow	loan from Retachiw (yims), Late Imperial, worn by the sound laws	
+1215	k'atzt	noun	go without food for a rite	loan from 11.1 (new form)	done before testimony by those who follow the lake courts
+1216	molt'a	noun	pilgrimage	loan from 1.6 (new form)	
+1217	harimil	noun	holy day	loan from Retachiw (a compound by its own rules: har + imël), Late Imperial, worn by the sound laws	"god-day"
+1218	lakhus	noun	rite	loan from Retachiw (lakhu), learned, from books	the learned plural sense, "rites"
+1219	vatz	noun	hymn or chant	loan from Retachiw (watsi), Late Imperial, worn by the sound laws	once any song
+1220	hebzan	noun	incense	from 24.1 resin, with an ending of ours	differs from the common word hurhan
+1221	haltir	noun	altar or place of offering	loan from Retachiw (a compound by its own rules: hali + -tër), Late Imperial, worn by the sound laws	"portion-place"
+1222	harran	noun	image of a power	loan from Retachiw (a compound by its own rules: har + rān), learned, from books	"god-face"; a thing foreigners have
+1223	harkha	noun	priest or keeper of rites	loan from Retachiw (harkhē), learned, from books	foreign priests; there are none here
+1224	lakhyun	noun	teacher or preacher	loan from Retachiw (a compound by its own rules: lakhu + yuna), learned, from books	
+1225	nemnu	noun	monk, renouncer	loan from Retachiw (nemnu), learned, from books	"one who leaves"
+1226	perevk'	noun	follower of the faith	loan from 1.6 (new form)	
+1227	dansimel	noun	stranger to the faith	"one of the other law"; the rulers must by law be this to the ruled	differs from the common word yetel
+1228	sutar	noun	convert	loan from Retachiw (tsutar), learned, from books	"changed"
+1229	ulvrin	noun	heretic	loan from 22.2 (new form)	
+1230	pasniz	noun	purity	loan from Retachiw (a compound by its own rules: pas + the native ending -nitz), learned, from books	needs the author: there is no Retachiw noun for "purity"
+1231	hoz	noun	impurity	loan from Retachiw (hōs), learned, from books	once "rot"
+1232	orkham	noun	sin, fault before the powers	loan from Retachiw (orkham), learned, from books	"river-mouthed": first a lie, then any fault
+1233	chirz	noun	atonement	loan from Retachiw (chirs), learned, from books	once "healing"
+1234	silmart	noun	holy text	loan from 22.2 (new form)	only other faiths have one
+1235	triemel	noun	saint or honoured dead	derived: "the known one"	a dead bearer whose line is still recited
+1236	elvir	noun	miracle	loan from 22.2 (new form)	
+1237	ukan	noun	the first beginning	loan from Retachiw (a compound by its own rules: uk + kan), learned, from books	"first dawn"
+1238	sohils	noun	the end of things	loan from Retachiw (Tsōnu Khils), learned, from books	"the last hearing", worn; from the lake courts
+1239	hirsbiks	noun	fate after death	loan from Retachiw (a compound by its own rules: hirs + biks), learned, from books	"death-going"
+1240	harbul	noun	holy hill	compound: Retachiw har "god" + native bul "hill"	
+1241	selmurn	noun	holy water or spring	loan from 22.2 (new form)	
+1242	t'iekhk'ruf	verb	swear by a power	compound: god + swear	
+1243	tedof	noun	taboo	loan from Retachiw (a compound by its own rules: tē + dop), Late Imperial, worn by the sound laws	"not-take"
+1244	harlen	noun	amulet	loan from Retachiw (a compound by its own rules: har + lēn), learned, from books	"god-line", a cord worn at the neck
+1245	duru	noun	religion, way	loan from Retachiw (duru), learned, from books	once "road"; the scholars' word is lakhu
+1246	Uvdret	noun	its self-name	compound: night + half (*ub-drat)	"the night side", the people's own name; Retachiw Mukdēl
+1247	Tejetarka	noun	what outsiders call it	loan from Retachiw (Tē Jetarka), learned, from books	"the unwritten things"; said by scholars and foreigners
+1248	sivt'ikh	noun	the god, power or first principle	compound: valley + god	the god of a valley, spring or ford; there is no highest one
+1249	ch'exspur	noun	second and third figures	compound: three + wind	the three winds, whose true names are whistled; Retachiw Mōs Hūlka
+1250	uwfruf	noun	the founder or first act	compound: name + cut	the Striking, when the people cut the gods' names from the temples; Retachiw Khilaokh
+1251	t'ildeb	noun	the central rite	compound: ear + give	passing on a god's true name, mouth to ear, at a deathbed
+1252	itzkrikh	noun	the daily act	compound: writing + shut	putting the pens away at dusk, with the evening prayer; Retachiw Dukniks
+1253	kriehij	noun	the weekly or monthly rite	compound: shut + day	the shut days, the three darkest nights of the great moon; Retachiw Nodar Imëlka
+1254	uvwekh	noun	the great feast	compound: night + market	the night fair at the full moon; Retachiw Mukwakhtër
+1255	uwkrevel	noun	the officiant	derived: name + hold + agent	the bearer of a god's true name; not a priest. Retachiw khilatsapnu
+1256	chuneltzi	noun	the assembly	derived: "the hearers"	the people who may hear the valley's deep tale; always plural
+1257	busent'ikh	noun	the building	"boat god": the settlers' niche in a sea chest	differs from the common word t'iekhukh
+1258	t'iekhim	noun	the object kept at home	compound: god + mouth	the shuttered niche in the wall; Retachiw Harsips
+1259	uvwig	noun	the text or teaching	compound: night + story	a tale of a god, told only after dark; Retachiw kolkhirs is a cycle of them
+1260	emkrikh	noun	the chief virtue	compound: mouth + shut	keeping one's mouth; the native twin of khamtzifs
+1261	uwit	noun	the chief fault	compound: name + write	writing down a mouth name or a god's name; Retachiw Gotar Jits
+1262	arch'il	noun	the state after death	compound: bird + go	the storks carry the names of the dead south
+1263	itzk'uv	noun	the word for an outsider	compound: writing + man	"paper man", an outsider
+1264	Uv bievum?	phrase	the greeting of the faithful	compound: "Does the night open?"	said at dusk; the answer is "Bievum". By day the greeting is "Okh owum?"
+1265	Uwru tzum yetikhin.	phrase	the oath formula	compound: "I will not write the name."	said with a hand over the mouth
+1266	Tzuol Uvwekh	noun	the name of its great holy place	compound: "the one night fair"	the first fair, a field in the uplands; Retachiw Kan Mukwakhtër
+1267	q'uovkul	noun	a term used wrongly by outsiders	compound: empty + Retachiw kol "ring"	the blank oval; foreigners call it an image or a mirror, and it is neither. Retachiw nemar kol
+1268	uwdret	noun	10-20 more terms from its article	compound: name + half	the two names of a person taken together; the other terms have entries of their own at the end
+1269	Khils	noun	its self-name (second faith)	loan from Retachiw (Khils), learned, from books	the Lake Courts, by their followers' own name; Retachiw Khemri Shimtërka
+1270	Riks	noun	its god or principle	loan from Retachiw (Riks), learned, from books	the Answer, the presence in the lake
+1271	hulnwa	noun	its officiant	loan from Retachiw (khulnwë), learned, from books	a judge of the lake courts; a Retachiw plural used here as a singular
+1272	hemtzi	noun	its place	loan from Retachiw (khemtsi), learned, from books	a basin court
+1273	hanesips	noun	its feast	loan from Retachiw (Hanë Sips), learned, from books	the month of hearings at the lake
+1274	ulilk	noun	its mocking name among others	compound: water + look	"water-lookers", the mocking name
+1275	tz'ierirxen	noun	the local household rite	compound: bee + say	telling the family's news to the oldest hive
+1276	ch'ilt'ikh	noun	the local power of the place	compound: spring + god	
+1277	griemdeb	noun	the local rite for crops, herds or catch	compound: vine + give	the first wine poured at the root of the oldest vine
+x1	ohin	small word	you (formal): one speaks to the household, not the person	inherited from *ojin	meaning = you (formal): one speaks to the household, not the person; to anyone outside one's own household
+x10	itz	noun	deed, written record	inherited from *gitz	meaning = deed, written record; the old twin of jits; "itz" after a verb also marks what is known from writing
+x11	jits	noun	scripture, learning	loan from Retachiw (jits), Late Imperial, worn by the sound laws	meaning = scripture, learning; the Classical twin of itz; both are taught as one word by schoolmasters
+x12	jet	verb	compose, write as an author	loan from Retachiw (jet), Late Imperial, worn by the sound laws	meaning = compose, write as an author; the Classical twin of yet
+x13	chikhu	noun	thaumaturgy, the art of the academies	loan from Retachiw (chikhu), learned, from books	meaning = thaumaturgy, the art of the academies; the learned twin of chikh
+x14	reta	noun	scholar	loan from Retachiw (reta), learned, from books	meaning = scholar; the learned twin of riete, "clerk"
+x15	jila	noun	academy school	loan from Retachiw (jila), learned, from books	meaning = academy school; the learned twin of ile, "village school"
+x16	hali	noun	ration, share laid down by rule	loan from Retachiw (hali), learned, from books	meaning = ration, share laid down by rule; the learned twin of hal
+x17	hol	noun	genus, order of monks	loan from Retachiw (hol), learned, from books	meaning = genus, order of monks; the learned twin of huel, "clan"
+x18	sota	noun	church, a body of the faithful	loan from Retachiw (sota), learned, from books	meaning = church, a body of the faithful; the learned twin of sote, "trading house"
+x19	wakh	noun	commerce	loan from Retachiw (wakh), learned, from books	meaning = commerce; the learned twin of vakh, "market"
+x2	ohintzi	small word	you (formal, many)	inherited from *ojintzi	meaning = you (formal, many)
+x20	kap	noun	chapter heading	loan from Retachiw (kap), learned, from books	meaning = chapter heading; the learned twin of kaf, "summit"
+x21	pas	noun	fair copy, clean text	loan from Retachiw (pas), learned, from books	meaning = fair copy, clean text; the learned word for "clear, white"
+x22	fas	quality	clean, of linen and accounts	loan from Retachiw (pas), Late Imperial, worn by the sound laws	meaning = clean, of linen and accounts; the old twin of pas
+x23	sips	noun	session of a court or a council	loan from Retachiw (sips), learned, from books	meaning = session of a court or a council; the learned twin of sifs, "week"
+x24	ukniks	noun	morning prayer	loan from Retachiw (ukniks), Late Imperial, worn by the sound laws	meaning = morning prayer; "dawn-asking"
+x25	itzbusen	noun	ledger chest	the ledger chest that came by ship	differs from the common word itzkhilen
+x26	itzuw	noun	paper name	compound: writing + name	meaning = paper name; used by day and on every deed; Retachiw jitskhila
+x27	emuw	noun	mouth name	compound: mouth + name	meaning = mouth name; given on the ninth night, never written; Retachiw khamkhila
+x28	ejuw	noun	call-name of a god	compound: day + name	meaning = call-name of a god; may be said by day; Retachiw khorkhila
+x29	uvuw	noun	telling-name of a god	compound: night + name	meaning = telling-name of a god; only after dark; Retachiw khirskhila
+x3	mutz	noun	mother's sister	inherited from *mutz	meaning = mother's sister
+x30	uwt'un	noun	true name of a god	compound: name + all	meaning = true name of a god; known to one living person; Retachiw retar khila
+x31	skuluv	noun	the ninth night, when a child gets its mouth name	compound: nine + night	meaning = the ninth night, when a child gets its mouth name; Retachiw Muk Teku
+x32	uvxenel	noun	teller of the night tales	derived: night + say + agent	meaning = teller of the night tales; Retachiw Mukkhornu
+x33	uwutel	noun	seeker of lost names	derived: name + seek + agent	meaning = seeker of lost names; Retachiw Khilagapnu
+x34	uwq'uv	noun	god whose true name is lost	compound: name + empty	meaning = god whose true name is lost; Retachiw khilanemar har
+x35	itzt'ikh	noun	registered god, a decoy	compound: writing + god	meaning = registered god, a decoy; once false names given to the tax office; Retachiw Khelanhar. Also "a man of straw"
+x36	itzsim	noun	clerks' honour: knowing what a record must leave out	compound: writing + custom	meaning = clerks' honour: knowing what a record must leave out; Retachiw Khelanretari Shim
+x37	chunt'ix	noun	grade of hearing	compound: hear + step	meaning = grade of hearing; Retachiw khuldertër
+x38	uwxil	noun	line of bearers, recited	compound: name + thread	meaning = line of bearers, recited; Retachiw khilaruzhi
+x39	k'ufq'uvuw	noun	the blank at the top of a pedigree, where a god-founder stood	compound: head + empty + name	meaning = the blank at the top of a pedigree, where a god-founder stood; Retachiw Kapnemar
+x4	viela	noun	father's sister	inherited from *wela	meaning = father's sister
+x40	fiettzuluv	noun	the Night of the Eleven, when no lamp is lit	compound: eleven + night	meaning = the Night of the Eleven, when no lamp is lit; Retachiw Lū Kanri Muk
+x41	griemij	noun	the vintage procession	compound: vine + day	meaning = the vintage procession; Retachiw Mokdopri Imël
+x42	takiv	noun	the Stork-Father of a town	compound: Retachiw tāk "stork" + iv	meaning = the Stork-Father of a town; Retachiw Tāksehu
+x43	tz'irukh	noun	the oldest hive	compound: bee + house	meaning = the oldest hive; Retachiw Aru Dichipumi
+x44	oruhar	noun	founder of a house honoured as a god	loan from Retachiw (a compound by its own rules: oru + har), learned, from books	meaning = founder of a house honoured as a god; Retachiw Oruhar
+x45	harkhelan	noun	the state's roll of gods	loan from Retachiw (Harkhelan), learned, from books	meaning = the state's roll of gods
+x46	hapkhirs	noun	the water-word: one true thing said at dawn over still water	loan from Retachiw (hapkhirs), learned, from books	meaning = the water-word: one true thing said at dawn over still water; Lake Courts
+x47	hapyims	noun	first oath of a young person	loan from Retachiw (hapyims), learned, from books	meaning = first oath of a young person; Lake Courts
+x48	Henurriks	noun	the Emperor's Answer, which ended the empire	loan from Retachiw (Henuri Riks), learned, from books	meaning = the Emperor's Answer, which ended the empire; Lake Courts; also "a plain no"
+x49	niknu	noun	asker, an advocate who frames questions	loan from Retachiw (niknu), learned, from books	meaning = asker, an advocate who frames questions; Lake Courts; also any lawyer
+x5	p'al	noun	brother	inherited from *k'wal	meaning = brother; of either age; the elder is imer, the younger lieb
+x50	yamkhirs	noun	final true words of a dying person	loan from Retachiw (tsōnu yamkhirs), learned, from books	meaning = final true words of a dying person; Lake Courts; in Retachiw yamkhirs is the sworn telling
+x51	Koltzap	noun	the Siege, a faith of the southern coasts	loan from Retachiw (Koltsap), learned, from books	meaning = the Siege, a faith of the southern coasts; the faithful say "the Post"
+x52	talruji	noun	cord with a lead weight, worn at the wrist by the watchers of the sea	loan from Retachiw (talruzhi), learned, from books	meaning = cord with a lead weight, worn at the wrist by the watchers of the sea; Siege
+x53	Kham	noun	the Mouth under the southern sea	loan from Retachiw (kham), learned, from books	meaning = the Mouth under the southern sea; Siege; other people call it Evik
+x54	hilatal	noun	name-stone sunk in the sea	loan from Retachiw (khilatal), learned, from books	meaning = name-stone sunk in the sea; Siege; the people here find it shocking, a written name for a god to read
+x55	okhp'ek	noun	the households that eat together for life	compound: house + eat	meaning = the households that eat together for life; Siege; Retachiw ipshol
+x56	q'iliwtremel	noun	sounder of the sea's height	derived: sea + know + agent	meaning = sounder of the sea's height; Siege
+x57	Kankhomnu	noun	the faith of the One Judge	loan from Retachiw (Kan Khomnu), learned, from books	meaning = the faith of the One Judge; its people say "the Oath"
+x58	yamara	noun	the sworn, followers of the One Judge	loan from Retachiw (yamarë), learned, from books	meaning = the sworn, followers of the One Judge; One Judge; the plural is used for one person too
+x59	rukhtal	noun	lie-stone, dropped in a jar for each lie	loan from Retachiw (rukhtal), learned, from books	meaning = lie-stone, dropped in a jar for each lie; One Judge; children here use the word for any pebble
+x6	ilut	noun	sister	inherited from *ilot	meaning = sister
+x60	himzkhirs	noun	the reading of the sentences, every fifth day	loan from Retachiw (khimskhirs), learned, from books	meaning = the reading of the sentences, every fifth day; One Judge
+x61	duda	noun	in default, not answering a summons	loan from Retachiw (dūdë), learned, from books	meaning = in default, not answering a summons; One Judge; also of a debtor who has run
+x62	haskal	noun	follower of the One Judge	derived in the port: "collar-man"	meaning = follower of the One Judge; mocking, from the white collar
+x63	Darwimlakhu	noun	the worship of the shafts of light	loan from Retachiw (Darwimri Lakhu), learned, from books	meaning = the worship of the shafts of light; kept by the Hanëinkhē; needs no name of the people's own here
+x64	darwim	noun	shaft of sunlight honoured as a visitor	loan from Retachiw (darwim), learned, from books	meaning = shaft of sunlight honoured as a visitor; Shafts
+x65	mulrem	noun	edge of the shadow where a shaft stops	loan from Retachiw (mulrem), learned, from books	meaning = edge of the shadow where a shaft stops; Shafts; the older twin mulrim is a shaded hillside
+x66	wimmum	noun	low hum that greets the light	loan from Retachiw (wimmum), learned, from books	meaning = low hum that greets the light; Shafts
+x67	dumka	noun	the grey hours when the light fails	loan from Retachiw (dumka), learned, from books	meaning = the grey hours when the light fails; Shafts; a plural used as a singular
+x68	remral	noun	strip of lit ground, a household's land	loan from Retachiw (remral), learned, from books	meaning = strip of lit ground, a household's land; Shafts; clerks in the colony tax by it
+x69	xughel	noun	a Berkapkhē, "horned one"	inherited from *xuq'al	meaning = a Berkapkhē, "horned one"; polite enough; they use it themselves in bargains
+x7	q'uokhchit	noun	father's brother's son	compound: father's brother + son	meaning = father's brother's son; each of the eight kinds of cousin has such a compound; courts write them out
+x70	q'ahet	noun	contract with a Berkapkhē	loan from 11 (*q'axt'), oldest layer	meaning = contract with a Berkapkhē; sealed twice
+x71	arum	noun	reign, term of an office	loan from 22 (*arum), oldest layer	meaning = reign, term of an office
+x72	orukhilen	noun	the advisers' own archive	compound: elder + archive	meaning = the advisers' own archive
+x73	griemitz	noun	deed of sale of a vineyard	compound: vine + writing	meaning = deed of sale of a vineyard; the commonest paper in the land
+x74	q'ifukh	noun	press house for wine and oil	compound: press + house	meaning = press house for wine and oil
+x75	t'ul	noun	wheat	inherited from *t'ul	meaning = wheat; the white bread of towns
+x76	k'ut	noun	oak	inherited from *k'ut	meaning = oak
+x77	spij	noun	thorn scrub	inherited from *spich'	meaning = thorn scrub
+x78	luokh	noun	threshing floor	inherited from *loq	meaning = threshing floor; shares of it are the oldest lawsuits
+x79	griemskev	noun	terraced vineyard	compound: vine + terrace	meaning = terraced vineyard
+x8	simchit	noun	mother's brother's son	compound: mother's brother + son	meaning = mother's brother's son
+x80	ammir	noun	adviser, one of the long-lived counsellors	loan from 22.2 (new form)	meaning = adviser, one of the long-lived counsellors; "long witness" in court
+x81	arulatnu	noun	long witness: a person who saw what others only read	loan from Retachiw (a compound by its own rules: aru + lātnu), learned, from books	meaning = long witness: a person who saw what others only read
+x82	wakhsotnu	noun	head of a trading house	loan from Retachiw (a compound by its own rules: wakhsota + -nu), learned, from books	meaning = head of a trading house
+x83	bak'uma	noun	ship's cook	loan from 34.1 (new form)	meaning = ship's cook
+x84	evukh	noun	shepherd's hut in the uplands	compound: sheep + house	meaning = shepherd's hut in the uplands
+x85	uwdebel	noun	the custom of naming in: giving a mouth name to a bride, a foundling or a bought servant	derived: name + give	meaning = the custom of naming in: giving a mouth name to a bride, a foundling or a bought servant
+x86	aruyitz	noun	"by custom or by deed?", so: prove it	compound: Retachiw aru + itz	meaning = "by custom or by deed?", so: prove it; a judge's question, now an everyday phrase
+x87	simq'a	phrase	"in the law", the opening of a ruling	derived: custom + locative	meaning = "in the law", the opening of a ruling; with itzq'e, "in the writing"
+x88	uvilkel	noun	night watchman	compound: night + witness	meaning = night watchman
+x89	sim	noun	mother's brother	inherited from *tzim	meaning = mother's brother
+x9	mutzruk	noun	mother's sister's daughter	compound: mother's sister + daughter	meaning = mother's sister's daughter
+x90	q'uokh	noun	father's brother	inherited from *q'oj	meaning = father's brother
+x91	ar	small word	by custom: put after a finished verb whose only source is "it has always been so"	loan from Retachiw (aru), Late Imperial, worn by the sound laws	meaning = by custom: put after a finished verb whose only source is "it has always been so"; the fifth way of knowing; courts rank it under the written and over the witnessed
+x92	hielen	noun	archive, land register	loan from 22 (*qêlan), oldest layer	meaning = archive, land register; the verb khelen "store" is the same word taken again later
+x93	wek	noun	clerk's day-lamp	loan from Retachiw (wēk), learned, from books	meaning = clerk's day-lamp; burning one after dusk for work is looked down on
+x94	cherel	noun	village healer, "mender"	derived: from cher "heal"	meaning = village healer, "mender"
+x95	ruji	noun	cord, fastening of a deed	loan from Retachiw (ruzhi), learned, from books	meaning = cord, fastening of a deed

@@ -1,0 +1,1059 @@
+id	meaning	proto	source
+0001	I	bhaam	bank
+0002	you (one)	ngeema	bank
+0003	he, she, it	ghiiri	bank
+0004	we (with you)	gheen	bank
+0005	we (without you)	ghaam	bank
+0006	you (many)	dhaar	bank
+0007	they	ngool	bank
+0008	this	loolo	bank
+0009	that	dhaam	bank
+0010	who	ghoor	bank
+0011	what	niil	bank
+0012	where	gheega	bank
+0013	when	raar	bank
+0014	how	leen	bank
+0015	why	dheengo	bank
+0016	not	wiim	bank
+0017	no	gweela	bank
+0018	yes	godo	bank
+0019	and	gwool	bank
+0020	or	bood	bank
+0021	if	deela	bank
+0022	because	hmoom	bank
+0023	all	gwoog	bank
+0024	some	beer	bank
+0025	none	bheem	bank
+0026	other	ngiig	bank
+0027	same	hmaal	bank
+0028	only	hnange	bank
+0029	again	degaar	bank
+0030	very	hnoonga	bank
+0031	perhaps	rruul	bank
+0033	there	liili	bank
+0034	now	domo	bank
+0035	then	yoor	bank
+0036	soon	haagu	bank
+0037	long ago	haaro	bank
+0038	always	ngolgo	bank
+0039	never	naar	bank
+0040	already	beera	bank
+0041	self	dood	bank
+0042	one	ghaalgu	bank
+0043	two	mood	bank
+0044	three	wiid	bank
+0045	four	gwoon	attested: hoof; four
+0046	five	hniin	bank
+0047	six	gheem	bank
+0048	seven	laaraar	bank
+0049	eight	rrabe	bank
+0050	nine	gwoor	bank
+0051	ten	haalgaam	bank
+0052	twenty	ghaan	bank
+0055	half	daaru	bank
+0056	first	boobu	bank
+0057	last	hooro	bank
+0058	many	dhuun	bank
+0059	few	haan	bank
+0060	enough	rraanu	bank
+0061	count	bhaar	bank
+0062	measure	biir	bank
+0064	a pace or arm's length (a unit)	dheelge	bank
+0065	a day's journey (a unit)	luul	bank
+0066	pair	dhaanu	bank
+0067	part, share	ghoog	bank
+0068	person	dooru	attested: person, a Hittup
+0069	man	dheen	bank
+0070	woman	noolga	bank
+0071	child	dhoomi	attested: child, foal
+0072	boy	dhoor	bank
+0073	girl	laad	bank
+0074	infant	daalu	bank
+0075	old person	dhooro	bank
+0076	name	hnuudu	bank
+0077	a people, folk	loor	bank
+0078	friend	dhaal	bank
+0079	enemy	reeme	bank
+0080	stranger	gwiil	bank
+0081	guest	gheelga	bank
+0082	neighbour	naad	bank
+0083	crowd	guumo	bank
+0084	mother	nuuma	attested: mother
+0085	father	dheelo	attested: father
+0086	elder sibling	giiri	attested: elder sibling
+0087	younger sibling	hmaari	attested: younger sibling
+0088	son	dhoongi	bank
+0089	daughter	beebe	bank
+0090	grandparent	riil	bank
+0091	grandchild	maad	bank
+0092	mother's sibling	hoolgi	bank
+0093	father's sibling	relaag	bank
+0094	husband	ware	attested: spouse
+0095	wife	hmiin	bank
+0096	parent-in-law	wuuro	bank
+0097	ancestor	dhaamo	bank
+0098	clan, lineage	biili	bank
+0099	household	heeru	bank
+0100	orphan	hnool	bank
+0101	widow, widower	meem	bank
+0102	head	deelga	bank
+0103	hair	ghaayo	bank
+0104	face	woor	bank
+0105	eye	hneed	attested: eye
+0106	ear	baal	attested: ear
+0107	nose	hmeraal	bank
+0108	mouth	miil	attested: mouth
+0109	tooth	geebu	bank
+0110	tongue	rriir	bank
+0111	neck	heeba	bank
+0112	throat	hmoor	bank
+0113	shoulder	goo	bank
+0114	arm	hneela	bank
+0115	hand	dheema	attested: hand
+0116	finger	dheeru	bank
+0117	nail, claw	rraag	bank
+0118	chest	hmaalo	bank
+0119	breast	ngaamo	bank
+0120	back	doom	attested: back
+0121	belly	ghood	bank
+0122	heart	diin	attested: heart
+0123	liver	riimi	bank
+0124	lung	huunu	attested: lung
+0125	bone	geel	attested: bone
+0126	skin, hide	yoom	bank
+0127	blood	raan	attested: blood
+0128	flesh	reengu	bank
+0129	fat	bhoom	bank
+0130	leg	gaam	attested: leg
+0131	knee	gaalu	bank
+0132	foot	hnuuri	bank
+0133	voice	booma	bank
+0134	breath	hoom	attested: breath
+0135	tear	heel	bank
+0136	sweat	hmaamu	bank
+0137	spit	gaan	bank
+0138	urine	dhare	bank
+0139	dung	raaru	bank
+0140	body	hmage	bank
+0141	tail	gwiili	attested: tail
+0142	horn	boom	bank
+0143	wing	hneera	bank
+0144	feather	laal	bank
+0145	egg	heen	bank
+0146	scar	gwuul	bank
+0147	see	weer	attested: see
+0148	look at	rraam	bank
+0149	hear	hnaal	attested: hear
+0150	listen	dhaaru	bank
+0151	smell	gaagu	bank
+0152	touch	noom	bank
+0153	taste	lyuur	bank
+0154	eat	gwaal	bank
+0155	drink	hniid	attested: drink
+0156	bite	neera	bank
+0157	chew	dhyuul	bank
+0158	swallow	ngoom	bank
+0159	suck	reega	bank
+0160	breathe	baayo	bank
+0161	cough	waal	bank
+0162	vomit	raamo	bank
+0163	laugh	giid	bank
+0164	weep	gwiig	bank
+0165	sing	doro	bank
+0166	sleep	hneeru	attested: sleep
+0167	dream	rroodo	bank
+0168	wake	dhiir	bank
+0169	be born	gwuulu	bank
+0170	bear a child	dhiid	bank
+0171	grow	ghyuur	bank
+0172	live	beeno	bank
+0173	die	ghuun	attested: die
+0174	kill	nuud	bank
+0175	be ill	naag	bank
+0176	heal	rraal	bank
+0177	ache	hmaar	bank
+0178	bleed	hoomo	bank
+0179	be tired	boon	bank
+0180	hunger	goom	bank
+0181	thirst	hnoor	bank
+0182	fear	hmood	bank
+0183	blush	ghaag	bank
+0184	go	loo	attested: go
+0185	come	heeg	attested: come
+0186	walk	boolo	attested: walk
+0187	run	ghaar	attested: run, trot
+0188	climb	baan	bank
+0189	fall	hnoolga	bank
+0190	jump	gwuum	bank
+0191	swim	ghoon	bank
+0192	fly	dhuumo	bank
+0193	crawl	woom	bank
+0194	dance	dhuul	bank
+0195	stand	weeli	bank
+0196	sit	bhuunu	bank
+0197	lie	goomo	bank
+0198	hang	haar	bank
+0199	turn	raal	bank
+0200	return	liimi	bank
+0201	arrive	dhuur	bank
+0202	leave	geedi	bank
+0203	enter	huuri	bank
+0204	go out	gwaari	bank
+0205	follow	hneel	bank
+0206	lead	hnuuro	bank
+0207	flee	bhoor	bank
+0208	hide	nuungi	bank
+0209	seek	dhaan	bank
+0210	find	nguuga	bank
+0211	lose	gaal	bank
+0212	stay	boor	bank
+0213	meet	neema	bank
+0214	pass by	liil	bank
+0215	cross over	baam	bank
+0216	hold	rrool	bank
+0217	take	gwaam	attested: take
+0218	give	doon	attested: give
+0219	put	lool	bank
+0220	carry	bhaan	attested: carry
+0221	throw	name	bank
+0222	pull	ruuri	bank
+0223	push	dyuum	bank
+0224	tie	weela	bank
+0225	untie	leera	bank
+0226	cut	boo	bank
+0227	split	roro	bank
+0228	break	heem	bank
+0229	hit	needa	bank
+0230	rub	hneeda	bank
+0231	scratch	meeru	bank
+0232	wash	ngaag	bank
+0233	wipe	ghuuga	bank
+0234	press, squeeze	bhiilgi	bank
+0235	fold	gwaad	bank
+0236	open	beraan	bank
+0237	shut	loodo	bank
+0238	dig	dheel	bank
+0239	cover	riir	bank
+0240	fill	nguun	bank
+0241	pour	boogi	bank
+0242	mix	hnuur	bank
+0243	make	rraan	bank
+0244	use	laar	bank
+0245	mend	ghool	bank
+0246	sew	reen	bank
+0247	weave	gwade	bank
+0248	plait	daaro	bank
+0249	beat with a hammer	hnaami	bank
+0250	burn (something)	daar	bank
+0251	cook	deer	bank
+0252	roast	hnaam	bank
+0253	boil	heegu	bank
+0254	grind	hmiir	bank
+0255	sharpen	woolo	bank
+0256	light (a fire)	guur	bank
+0257	put out (a fire)	woongo	bank
+0258	know	nool	attested: know
+0259	think	booli	bank
+0260	understand	leengo	bank
+0261	remember	raam	bank
+0262	forget	bhoolgu	bank
+0263	learn	diil	bank
+0264	teach	hmiiri	bank
+0265	want	door	bank
+0266	love	hiid	bank
+0267	hate	biim	bank
+0268	hope	dhaari	bank
+0269	trust	neen	bank
+0270	be angry	ruunu	bank
+0271	be ashamed	bhaal	bank
+0272	be glad	nuun	bank
+0273	grieve	gooru	bank
+0274	say	raag	attested: say
+0275	speak	ruuna	bank
+0276	ask	room	bank
+0277	answer	ngame	bank
+0278	call	heena	bank
+0279	shout	waaru	bank
+0280	whisper	beeri	bank
+0281	tell a story	luulgi	bank
+0282	promise	leeda	bank
+0283	lie, deceive	duura	bank
+0284	praise	hmiig	bank
+0285	mock	baangu	bank
+0286	curse (swear at)	leem	bank
+0287	thank	niid	bank
+0288	greet	goon	bank
+0289	agree	hneeno	bank
+0290	quarrel	niigi	bank
+0291	play	dyuun	bank
+0292	joke	ghaad	bank
+0293	be, exist	yaa	attested: be
+0294	become	leeg	bank
+0295	have	geeg	bank
+0296	be like	hnoom	bank
+0297	be able	dhuuru	bank
+0298	must	looma	bank
+0299	begin	gheeri	bank
+0300	end	ngaad	bank
+0301	happen	moom	bank
+0302	wait	booro	bank
+0303	change	hneelu	bank
+0304	help	dhoro	bank
+0305	hinder	nuug	bank
+0306	share	woog	bank
+0307	belong	heeni	bank
+0308	sun	ghaal	attested: sun
+0309	the great moon	weega	attested: the great moon; a month
+0310	the small moon	niini	attested: the small moon
+0311	star	hmeeli	attested: star
+0312	sky	daal	attested: sky
+0313	cloud	roo	bank
+0314	rain	baado	attested: rain
+0315	snow	naangu	bank
+0316	ice	gaayo	bank
+0317	frost	hiir	bank
+0318	hail	goonu	bank
+0319	fog, mist	hmoog	bank
+0320	dew	goodu	bank
+0321	wind	huuro	attested: wind
+0322	storm	wiiri	bank
+0323	thunder	doog	bank
+0324	lightning	weegu	bank
+0325	rainbow	ghiibi	bank
+0326	fire	ruul	attested: fire
+0327	flame	hmoolgi	bank
+0328	smoke	nuulu	bank
+0329	ash	gwaanu	bank
+0330	ember	gwuumu	bank
+0331	light	dhuum	bank
+0332	dark	maano	bank
+0333	shadow	hmaaru	attested: shadow
+0334	heat	dhuulu	bank
+0335	cold	reeni	bank
+0336	an eclipse	daag	bank
+0337	the two moons full together	beed	bank
+0338	day	dhelgaal	bank
+0339	night	rruulo	bank
+0340	dawn	gheemu	bank
+0341	noon	dhoog	bank
+0342	dusk	ghono	bank
+0343	yesterday	nood	bank
+0344	today	gwiiri	bank
+0345	tomorrow	goono	bank
+0347	month (great moon)	leeba	bank
+0348	round of the small moon	hnaaru	bank
+0349	year	wiin	bank
+0350	season	hnoon	bank
+0351	dry season	ghiir	attested: dry season
+0352	wet season	hoori	bank
+0353	winter	gweelu	bank
+0354	spring	dheera	bank
+0355	summer	geem	bank
+0356	autumn	maal	bank
+0357	age, era	woon	bank
+0358	big	hmoo	bank
+0359	small	hnaag	bank
+0360	long	bool	bank
+0361	short	hmeed	bank
+0362	tall	deega	bank
+0363	wide	weeri	bank
+0364	narrow	ghame	bank
+0365	thick	dyuul	bank
+0366	thin	giil	bank
+0367	deep	meema	bank
+0368	shallow	dheenga	bank
+0369	full	hmaamo	bank
+0370	empty	dhoom	bank
+0371	heavy	reemu	bank
+0372	light in weight	hnuuna	bank
+0373	hard	meen	bank
+0374	soft	hnono	bank
+0375	rough	hmegaad	bank
+0376	smooth	hiim	bank
+0377	sharp	rale	bank
+0378	blunt	liigi	bank
+0379	wet	ghoom	bank
+0380	dry	lood	bank
+0381	hot	miir	bank
+0382	cold to the touch	laani	bank
+0383	warm	rool	bank
+0384	cool	deelgu	bank
+0385	new	duumi	bank
+0386	old (of things)	gweera	bank
+0387	young	made	bank
+0388	good	gheero	bank
+0389	bad	hoogi	bank
+0390	true	hnaad	bank
+0391	false	deema	bank
+0392	strong	weem	bank
+0393	weak	demaad	bank
+0394	fast	rooda	bank
+0395	slow	hneelga	bank
+0396	clean	ngaamaar	bank
+0397	dirty	dhuuro	bank
+0398	beautiful	gaamu	bank
+0399	ugly	byuun	bank
+0400	straight	geed	bank
+0401	crooked	buudu	bank
+0402	round	daad	bank
+0403	flat	gaari	bank
+0404	ripe	noo	bank
+0405	rotten	huud	bank
+0406	raw	gool	bank
+0407	sweet	hmuuru	bank
+0408	salty	ngiimi	bank
+0409	bitter	ghaalgi	bank
+0410	sour	niir	bank
+0411	loud	diili	bank
+0412	silent	hmuugo	bank
+0413	wild	raari	bank
+0414	tame	baad	bank
+0415	rich	huulgo	bank
+0416	poor	bhaano	bank
+0417	brave	hnaayo	bank
+0418	wise	wuumi	bank
+0419	foolish	hmeen	bank
+0420	kind	hmuuno	bank
+0421	cruel	loora	bank
+0422	holy, set apart	hniir	bank
+0423	alone	nuum	bank
+0424	hollow	bheengi	bank
+0425	steep	dhoodi	bank
+0426	shining	byuul	bank
+0427	broken	laagu	bank
+0428	left	ngiid	bank
+0429	right	hmaami	bank
+0430	white	geeba	attested: white, grey-white
+0431	black	dhoon	attested: black
+0432	red	hmaad	bank
+0433	green	gheelgu	bank
+0434	yellow	gaago	bank
+0435	blue	boog	bank
+0436	brown	hmaali	bank
+0437	grey	leeli	bank
+0438	violet	guunu	bank
+0439	spotted	gwoo	bank
+0440	striped	hmaam	bank
+0441	up, above	hnaamu	bank
+0442	down, below	doola	bank
+0443	inside	wyuun	bank
+0444	outside	ngaayo	bank
+0445	front	hnaanu	bank
+0446	behind	liir	bank
+0447	near	raad	bank
+0448	far	gweeg	bank
+0449	middle	rroog	bank
+0450	edge	gwaamu	bank
+0451	side	lyuum	bank
+0452	end, tip	daani	bank
+0453	bottom, base	hnoo	bank
+0454	top, summit	ngiil	bank
+0455	between	daayo	bank
+0456	around	dhuunu	bank
+0457	sunrise side (east)	ghaagi	bank
+0458	sunset side (west)	deero	bank
+0459	north	dhaad	bank
+0460	south	huulgi	bank
+0461	upstream	dhuubu	bank
+0462	downstream	heema	bank
+0463	inland	bhyuum	bank
+0464	seaward	dhuud	bank
+0465	this side	niili	bank
+0466	the far side	womo	bank
+0467	the frame the language itself uses (wind, slope, bank)	huul	bank
+0468	water	neem	attested: water
+0469	river	goolo	attested: river
+0470	great river	naam	bank
+0471	stream, brook	bemaal	bank
+0472	spring, source	luud	bank
+0473	seasonal stream, dry bed	dhyuug	bank
+0474	headwaters	niim	bank
+0475	tributary	hnaango	bank
+0476	confluence	ghaabu	bank
+0477	river fork	guulu	bank
+0478	river mouth	wuulgu	bank
+0479	delta	holgo	bank
+0480	estuary	dheero	bank
+0481	meander, bend	huumi	bank
+0482	oxbow	rraamaad	bank
+0483	ford	weemu	bank
+0484	rapids	ghoolgi	bank
+0485	waterfall	duuda	bank
+0486	gorge	dhoolga	bank
+0487	river island	woo	bank
+0488	sandbar	rood	bank
+0489	bank (of a river)	doono	bank
+0490	floodplain	yoon	bank
+0491	flood	gwuudi	bank
+0493	ditch	dheeni	bank
+0494	dam, weir	neer	bank
+0495	pool	huubu	bank
+0496	pond	ngaar	bank
+0497	lake	dhiibi	bank
+0498	lake with no outlet	woomu	bank
+0499	lagoon	giin	bank
+0500	marsh	leere	bank
+0501	reed swamp	hnaagi	bank
+0502	bog	giili	bank
+0503	well	buun	bank
+0504	hot spring	loona	bank
+0505	still water, slack	gwaayo	bank
+0506	whirlpool	ruuru	bank
+0507	wide water crossing, ferry place	noodi	bank
+0508	earth, ground	ghuud	bank
+0509	land, country	nguulo	bank
+0510	mountain	dhaagu	attested: mountain
+0511	mountain range	ghaamaag	bank
+0512	peak	dhaalaar	bank
+0513	ridge	ghuug	bank
+0514	saddle, pass	gwaag	bank
+0515	spur	loom	bank
+0516	slope	hmaanu	bank
+0517	foot of a mountain	dhiig	bank
+0518	hill	boro	attested: hill
+0519	low round hill	hmeel	bank
+0520	lone hill	gage	bank
+0521	plateau, tableland	dobo	bank
+0522	cliff	hneega	bank
+0523	ledge, terrace	deen	bank
+0524	valley	hiimi	bank
+0525	side valley	dhood	bank
+0526	hollow, basin	buug	bank
+0527	cave	wuula	bank
+0528	overhang	gwuunu	bank
+0529	sinkhole	hmuudo	bank
+0530	ravine	woongi	bank
+0531	boulder	dhiil	bank
+0532	stone	gaar	attested: stone
+0533	gravel	bhuubu	bank
+0534	scree	hmeer	bank
+0535	landslide	waam	bank
+0536	sunny side	rruudo	bank
+0537	shaded side	lobo	bank
+0538	crater	rryuun	bank
+0539	earthquake	noro	bank
+0540	plain	liig	bank
+0541	meadow	dheelgu	bank
+0542	pasture	geera	bank
+0543	steppe	hnooru	bank
+0544	heath	meeba	bank
+0545	waste ground	bhoora	bank
+0546	clearing	hnaanaam	bank
+0547	burnt ground	nguuro	bank
+0548	forest	ngoora	attested: forest, thicket
+0549	grove	dhoobu	bank
+0550	dense wood, thicket	boona	bank
+0551	edge of the forest	gwiin	bank
+0552	lone tree	wooba	bank
+0553	mud	gaaraad	bank
+0554	clay	wengaar	bank
+0555	sand	rage	bank
+0556	silt	gheeno	bank
+0557	black soil	nuudi	bank
+0558	red soil	geeru	bank
+0559	chalk, pale rock	hmiid	bank
+0560	salt pan	dheeda	bank
+0561	dust	luumi	attested: dust
+0562	field	hiil	bank
+0563	fallow	geenu	bank
+0564	terrace field	hnoog	bank
+0565	orchard	rreem	bank
+0566	garden	melaal	bank
+0567	hedge, boundary strip	huum	bank
+0568	sea	ghoomo	bank
+0569	open sea	nguulu	bank
+0570	coast, shore	boomo	bank
+0571	beach	geema	bank
+0572	cape	hmoon	bank
+0573	peninsula	neeru	bank
+0574	bay	raanu	attested: bay ("blood")
+0575	gulf	ruun	bank
+0576	strait	laam	bank
+0577	island	bhaaro	bank
+0578	islet	roomo	bank
+0579	chain of islands	haamu	bank
+0580	reef	dhool	bank
+0581	sea cliff	rraaru	bank
+0582	sea cave	gaadaad	bank
+0583	tidal flat	hneer	bank
+0584	salt marsh	laag	bank
+0586	anchorage	golgo	bank
+0587	current	hoora	bank
+0588	tide	ngogo	bank
+0589	the double spring tide	hoo	bank
+0590	ebb	hmaayo	bank
+0591	wave	neeg	bank
+0592	surf	daangu	bank
+0593	foam	goog	bank
+0594	shoal	nguuru	bank
+0595	the drop to deep water	hmuungi	bank
+0596	dune	huudo	bank
+0597	dune sea	raangi	bank
+0598	stony desert	genaam	bank
+0599	dry wash	meed	bank
+0601	mirage	dhooru	bank
+0602	dust storm	hneere	bank
+0603	salt lake	biid	bank
+0604	date or desert palm	hmeeru	bank
+0605	thornbush	raalo	bank
+0606	caravan track	weera	bank
+0607	well shaft	geelu	bank
+0609	a rain that never reaches the ground	nuulgu	bank
+0610	glacier	hooma	bank
+0611	snowfield	gweelo	bank
+0612	snow on the ground	hmiim	bank
+0613	snowdrift	haani	bank
+0614	frozen ground	hnaan	bank
+0615	sea ice	bhiil	bank
+0616	ice edge	hiingi	bank
+0617	crevasse	haad	bank
+0618	tundra	rroo	bank
+0619	northern forest	hnyuug	bank
+0620	thaw	hyuum	bank
+0621	polar night	gwuuni	bank
+0622	midnight sun	liin	bank
+0623	sledge road	dhuugi	bank
+0624	lights in the night sky	dheega	bank
+0625	rainforest	weel	bank
+0626	canopy	muuri	bank
+0627	forest floor	ghuumu	bank
+0628	liana	naan	bank
+0629	buttress root	hniini	bank
+0630	flooded forest	guuli	bank
+0631	mangrove	rraabi	bank
+0632	cloud forest	baari	bank
+0633	giant tree	hnaadu	bank
+0634	bamboo or cane	hmuulgi	bank
+0635	tree fern	laadu	bank
+0636	leaf rain, drip	ngoog	bank
+0637	volcano	liingi	bank
+0638	lava	gaalgaan	bank
+0639	hardened lava	bhuur	bank
+0640	steam vent	haali	bank
+0641	pumice	hmeelu	bank
+0642	ash fall	giilgi	bank
+0643	crater lake	bhoon	bank
+0645	obsidian	ngodo	bank
+0646	homestead	loobi	bank
+0647	hamlet	woomo	bank
+0648	village	geela	bank
+0650	town	giigi	bank
+0653	quarter of a town	naayo	bank
+0654	street	nedaag	bank
+0655	square	haal	bank
+0656	road	yool	attested: road, track
+0657	path	waaro	bank
+0658	crossroads	gwuura	bank
+0659	bridge	noor	bank
+0660	gate	gongo	bank
+0661	wall	doobo	bank
+0662	tower	huulu	bank
+0663	fort	deemu	bank
+0664	camp	ngaamu	bank
+0666	mill	moog	bank
+0667	kiln	gwiimi	bank
+0668	mine	bhebaan	bank
+0669	quarry	dodo	bank
+0670	salt works	hyuun	bank
+0671	granary	nono	bank
+0672	landing	hnaadi	bank
+0673	border	ruubi	bank
+0674	border stone	hmaaro	bank
+0675	ruin	nobo	bank
+0676	mound over a ruin	bhaangi	bank
+0677	grave	duuma	bank
+0678	graveyard	bare	bank
+0679	shrine	roon	bank
+0681	watch hill	heeno	bank
+0682	abandoned village	duum	bank
+0683	new settlement	gweelgo	bank
+0684	land held by a lord	bheelgo	bank
+0685	common land	doomo	bank
+0705	tree	hneena	bank
+0706	leaf	wiig	bank
+0707	root	naalgi	bank
+0708	bark	ngange	bank
+0709	branch	deera	bank
+0710	trunk	dheeri	bank
+0711	flower	dhoo	bank
+0712	fruit	reeli	bank
+0713	seed	hmuum	bank
+0714	berry	gaadi	bank
+0715	nut	memaar	bank
+0716	thorn	diingi	bank
+0717	grass	nyuul	attested: grass
+0718	reed	hmoora	bank
+0719	moss	dhyuud	bank
+0720	mushroom	haag	bank
+0721	vine	daagaal	bank
+0722	herb	nale	bank
+0723	wood	dhoomu	bank
+0724	resin	hnoodi	bank
+0725	sap	hoola	bank
+0726	straw	gwaar	bank
+0735	animal	guuri	bank
+0736	bird	roor	bank
+0737	fish	hogo	bank
+0738	snake	neena	bank
+0739	louse	geeni	bank
+0740	fly (insect)	ngood	bank
+0741	mosquito	bhoomi	bank
+0742	ant	momo	bank
+0743	bee	hnoona	bank
+0744	spider	deeme	bank
+0745	worm	ghiil	bank
+0746	butterfly or moth	booru	bank
+0747	frog	dame	bank
+0748	lizard	noon	bank
+0749	turtle	gaali	bank
+0750	mouse, rat	reelu	bank
+0751	bat	nuuri	bank
+0752	hare	raayo	bank
+0753	deer	gweedi	bank
+0754	wild pig	maag	bank
+0755	wolf or wild dog	niin	bank
+0756	bear	hneen	bank
+0758	fox	moongu	bank
+0759	monkey	beebu	bank
+0760	seal	myuul	bank
+0761	whale	dheraam	bank
+0762	eagle	buum	bank
+0763	crow	hnaar	bank
+0764	owl	bhiin	bank
+0765	dove	gheer	bank
+0766	waterbird	hono	bank
+0767	crane	duud	bank
+0768	crab	miim	bank
+0769	shellfish	leelgu	bank
+0770	eel	ngoon	bank
+0774	dog	hnood	bank
+0775	cattle	muuru	attested: cattle
+0776	ox	ghooma	bank
+0777	cow	riin	bank
+0778	calf	hoon	bank
+0779	sheep	heeme	attested: sheep
+0780	goat	mool	bank
+0781	pig	dyuug	bank
+0782	fowl	lodo	bank
+0786	milk	liim	attested: milk
+0787	wool	ruumu	bank
+0788	herd	dool	attested: herd
+0789	flock	duulgi	bank
+0790	herder	hoor	bank
+0792	yoke	goobi	bank
+0793	cart	debaam	bank
+0794	wheel	gweena	bank
+0795	ride	baanu	bank
+0796	graze	nyuum	attested: graze, eat
+0797	slaughter	rrane	bank
+0798	grain	leel	bank
+0802	bean	ngyuum	bank
+0803	onion or garlic	riili	bank
+0804	root crop	geedu	bank
+0805	gourd	ngaan	bank
+0806	fruit tree	wiili	bank
+0807	oil	maadi	bank
+0808	oil tree	logo	bank
+0809	flour	haalgo	bank
+0810	bread or the staple dish	gwaadi	bank
+0811	porridge	haayo	bank
+0812	soup	gaalgu	bank
+0813	meat	daadu	bank
+0814	salt	hool	attested: salt
+0815	honey	hodo	bank
+0816	cheese or curd	naal	bank
+0817	beer	ghiin	bank
+0825	food	maalgaan	bank
+0826	meal	duul	bank
+0827	feast	gooro	bank
+0828	famine	bhoolo	bank
+0829	sow	rraamu	bank
+0830	reap	gaad	bank
+0831	plough (noun)	hmuulgu	bank
+0832	plough (verb)	reeg	bank
+0833	hoe	bheega	bank
+0834	sickle	gwaaro	bank
+0835	thresh	ngiini	bank
+0836	winnow	hnuugi	bank
+0837	harvest	deeri	bank
+0838	dung the field	weema	bank
+0839	graft	wuugu	bank
+0840	prune	liid	bank
+0841	water the fields	buulgi	bank
+0842	plant out	gwaadaar	bank
+0843	store	daan	bank
+0844	millstone	bhuugi	bank
+0845	sack	gwalge	bank
+0846	furrow	woonu	bank
+0847	scarecrow, field guard	ngaari	bank
+0848	house	hemaad	bank
+0849	door	duuru	bank
+0851	roof	ghaanu	bank
+0852	wall of a house	wuug	bank
+0853	floor	raagu	bank
+0854	hearth	baalaal	bank
+0855	room	ghoola	bank
+0856	bed	hmaani	bank
+0857	mat	laagi	bank
+0858	lamp	riim	bank
+0859	pot	hmolo	bank
+0860	bowl	heele	bank
+0861	basket	ghaali	bank
+0862	jar	hnuuli	bank
+0863	box, chest	wange	bank
+0864	knife	bheene	bank
+0865	axe	goomu	bank
+0866	hammer	nguud	bank
+0867	needle	loog	bank
+0868	thread	hnomo	bank
+0869	rope	ngooba	bank
+0870	net	rraalo	bank
+0871	stick	roogo	bank
+0872	ladder	deengi	bank
+0873	broom	wool	bank
+0874	spoon	gheelge	bank
+0884	blanket	ngeegi	bank
+0885	cradle	heer	bank
+0886	toy	beeru	bank
+0887	cloth	weeda	bank
+0888	garment	dhebaal	bank
+0889	shirt or upper wrap	neelgo	bank
+0890	lower garment	dhoobo	bank
+0891	coat, cloak	hmeera	bank
+0892	belt	geelo	bank
+0893	shoe	dhuulgi	bank
+0894	hat	reenga	bank
+0895	ring	niig	bank
+0896	bead	hnogo	bank
+0897	veil	gwoom	bank
+0900	linen	haalgi	bank
+0901	leather	dheene	bank
+0902	fur	daagi	bank
+0903	dye	bheel	bank
+0904	wear	bhoomo	bank
+0905	naked	noog	bank
+0906	tattoo or body mark	dhoolgu	bank
+0907	comb	bhuura	bank
+0908	smith	maali	bank
+0909	potter	gwood	bank
+0910	weaver	nemaag	bank
+0911	carpenter	nuuli	bank
+0912	iron	maar	bank
+0913	copper	maalu	bank
+0914	gold	ghaalgaar	attested: gold
+0915	silver	ghuungi	bank
+0919	coal	goodo	bank
+0920	tool	hniigi	bank
+0921	saw	ghaalo	bank
+0922	nail	doona	bank
+0923	forge	ngoor	bank
+0924	bellows	moodu	bank
+0925	wheel for pots	gaanaad	bank
+0926	trade	rruuda	bank
+0927	buy	beelga	bank
+0928	sell	bheeni	bank
+0929	price	ghaagu	bank
+0931	debt	roog	bank
+0932	pay	waag	bank
+0933	market	gwaan	bank
+0935	goods	waan	bank
+0936	weigh	geer	bank
+0938	profit	laalo	bank
+0939	cheat	gweemo	bank
+0943	contract	bhame	bank
+0944	wage	rroor	bank
+0945	hire	leelgi	bank
+0946	boat	woodi	bank
+0948	canoe or skin boat	geega	bank
+0949	raft	hiin	bank
+0950	paddle	gweem	bank
+0951	sail	reema	bank
+0952	mast	hmeela	bank
+0955	steersman	beero	bank
+0956	sailor	ghuulgo	bank
+0957	ferry	hoog	bank
+0958	fisherman	nguunu	bank
+0959	fish hook	roora	bank
+0960	harpoon	lyuug	bank
+0961	tar	ngaal	bank
+0962	hull	dheego	bank
+0963	row	gwaaru	bank
+0964	float along	weeru	bank
+0965	sink	gwaalgu	bank
+0966	wreck	hneeni	bank
+0967	pilot	bono	bank
+0968	ruler	gwuuli	bank
+0970	queen or ruler's spouse	ngeed	bank
+0971	heir	ghuuli	bank
+0972	lord	dyuud	bank
+0973	council	hnuuga	bank
+0974	assembly	hmelaal	bank
+0975	elder	gwoora	bank
+0976	judge	huuli	bank
+0979	tribute	deego	bank
+0980	law	hmaag	bank
+0981	custom	weelge	bank
+0982	court of law	rono	bank
+0983	witness	woodo	bank
+0984	oath	leelga	bank
+0985	crime	reem	bank
+0986	theft	ghaalgaam	bank
+0987	murder	hnaamaal	bank
+0988	punishment	ruuma	bank
+0989	fine	reego	bank
+0991	free person	ghaari	bank
+0992	bound servant, slave	nuuru	bank
+0993	citizen, member	goolgi	bank
+0994	realm	leelu	bank
+0997	envoy	huura	bank
+0998	treaty	waangu	bank
+0999	crown or badge of rule	myuud	bank
+1001	flag, standard	neela	bank
+1003	inherit	daam	bank
+1004	rule (verb)	hmuun	bank
+1005	obey	deel	bank
+1006	rebel	lelaam	bank
+1007	petition	gwongo	bank
+1009	war	hoobi	bank
+1010	battle	ruungo	bank
+1012	soldier	gween	bank
+1013	warrior	buumi	bank
+1014	guard	weedi	bank
+1016	scout	nongo	bank
+1017	spear	heed	bank
+1019	bow	bhuumi	bank
+1020	arrow	dhaaraan	bank
+1021	shield	ghiig	bank
+1026	siege	beene	bank
+1027	raid	gweeri	bank
+1028	victory	rooro	bank
+1029	defeat	gwuuri	bank
+1030	peace	maan	bank
+1031	truce	bhaanu	bank
+1032	captive	gwuulgu	bank
+1033	ransom	baar	bank
+1034	plunder	naalgo	bank
+1035	wound	haam	bank
+1036	spy	lane	bank
+1041	scribe	duulu	bank
+1043	student	wiil	bank
+1044	teacher	bheegi	bank
+1050	medicine	beengo	bank
+1051	healer	haado	bank
+1053	disease	ngeenu	bank
+1054	plague	duugo	bank
+1055	fever	hnoro	bank
+1056	madness	hmuulo	bank
+1057	history	leemu	bank
+1058	poem	hmiil	bank
+1059	song	laamu	bank
+1060	riddle	dhuuni	bank
+1061	proverb	reena	bank
+1062	language	waad	bank
+1063	translate	gwuulgi	bank
+1064	interpreter	hneelo	bank
+1065	drum	haaru	bank
+1066	flute	hneem	bank
+1068	dance (noun)	gwaangu	bank
+1069	mask	goolgo	bank
+1071	paint	muuro	bank
+1072	carve	bhaalu	bank
+1073	picture	hneemu	bank
+1074	statue	duun	bank
+1075	game	rooli	bank
+1077	wrestling	dheed	bank
+1078	race	rruugo	bank
+1079	festival	rreel	bank
+1080	gift	guumu	bank
+1081	story	beele	bank
+1082	joke (noun)	duuri	bank
+1083	toy or puppet	nuumu	bank
+1084	colour	gwoolgi	bank
+1095	birth	hneeli	bank
+1096	naming	hnuul	bank
+1097	coming of age	dhuungo	bank
+1098	betrothal	laali	bank
+1099	marriage	hiidi	bank
+1100	bride-wealth or dowry	wedaag	bank
+1101	divorce	mobo	bank
+1102	old age	gyuun	bank
+1103	death	beel	bank
+1104	corpse	nuubi	bank
+1105	burial or other way with the dead	ngeel	bank
+1106	funeral	reede	bank
+1107	mourning	bheela	bank
+1108	will, inheritance	buula	bank
+1109	birthday or year-count	hniili	bank
+1110	honour	gholgo	bank
+1111	shame	buungo	bank
+1112	duty	rreemu	bank
+1113	mercy	ghuulo	bank
+1114	justice	giim	bank
+1115	freedom	ghiingi	bank
+1116	courage	biil	bank
+1117	patience	loono	bank
+1118	greed	laaru	bank
+1119	pride	dhaali	bank
+1120	envy	heelge	bank
+1121	wisdom	hmaamaar	bank
+1122	luck	gheeg	bank
+1123	fate	gaani	bank
+1124	guilt	hobo	bank
+1125	debt of thanks	luulu	bank
+1126	insult	haalgaar	bank
+1127	revenge	hoongu	bank
+1128	truth	dhiin	bank
+1129	peace of mind	wiir	bank
+1130	abundance	bheeme	bank
+1131	beauty	rade	bank
+1132	order	reel	bank
+1133	danger	ngiim	bank
+1134	secret	gheeni	bank
+1135	the virtue this people prizes most	meemu	bank
+1136	power, god	guula	bank
+1137	small local spirit	bhooda	bank
+1138	demon, hostile power	needo	bank
+1139	remnant, ghost	rreelu	bank
+1140	soul or self	gwiim	bank
+1141	breath-soul, if separate	rruunu	bank
+1142	the remembered dead	loori	bank
+1143	the forgotten dead	ngyuug	bank
+1144	mana, as common people name it	leeru	bank
+1145	mana well	ngaam	bank
+1146	dense, strong ground	deebu	bank
+1147	thin, bad ground	wuulgo	bank
+1148	the uneasy feeling of a strong place	nguulga	bank
+1149	haunted	waar	bank
+1150	sign, omen	heelga	bank
+1151	magic	naadu	bank
+1152	magician	gweenu	bank
+1153	witch or harmful magician	beebo	bank
+1154	diviner	bheer	bank
+1155	medium for the dead	heera	bank
+1156	sensitive person	woori	bank
+1157	familiar beast	guulgu	bank
+1158	enchanted thing	meel	bank
+1159	ward	riiri	bank
+1160	curse	gaag	bank
+1161	blessing	ngiir	bank
+1162	prophecy	gaalgo	bank
+1163	sleeping god	rreelga	bank
+1164	a power that has two faces	haari	bank
+1165	land spoiled by magic	nenaam	bank
+1166	a gate or passing between far places	neel	bank
+1167	read the unseen	leer	bank
+1168	press a shape on things, conjure	reed	bank
+1169	keep from fading, sustain	biig	bank
+1170	wear away, blight	boomu	bank
+1171	bind two things	guud	bank
+1172	send across distance	ghaaraal	bank
+1173	feed a power	bhoomu	bank
+1174	starve a power	miid	bank
+1175	banish	maam	bank
+1176	summon	wood	bank
+1177	raise the dead	gheeli	bank
+1178	true-killing (leaving nothing to linger)	dhenaad	bank
+1179	overreach and be spent	leena	bank
+1180	lift a curse	nomo	bank
+1181	preserve food by craft	baanaam	bank
+1195	human	belgaam	attested: human

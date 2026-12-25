@@ -1,0 +1,1058 @@
+id	meaning	proto	source
+0001	I	tsunu	bank
+0002	you (one)	pelem	bank
+0003	he, she, it	gixu	bank
+0004	we (with you)	pib	bank
+0005	we (without you)	gozob	bank
+0006	you (many)	ozen	bank
+0007	they	zuju	bank
+0008	this	zope	bank
+0009	that	gozo	bank
+0010	who	boro	bank
+0011	what	tset	bank
+0012	where	pini	bank
+0013	when	pobo	bank
+0014	how	shemo	bank
+0015	why	soro	bank
+0016	not	pidi	bank
+0017	no	doxon	bank
+0018	yes	pili	bank
+0019	and	nere	bank
+0020	or	nowo	bank
+0021	if	hoxo	bank
+0022	because	sisu	bank
+0023	all	dukut	bank
+0024	some	omes	bank
+0025	none	tuku	bank
+0026	other	okon	bank
+0027	same	seze	bank
+0028	only	tsos	bank
+0029	again	lo	bank
+0030	very	kobo	bank
+0031	perhaps	koro	bank
+0033	there	somo	bank
+0034	now	gero	bank
+0035	then	zupi	bank
+0036	soon	dozo	bank
+0037	long ago	suli	bank
+0038	always	gowe	bank
+0039	never	beze	bank
+0040	already	mere	bank
+0041	self	gup	bank
+0042	one	hushu	bank
+0043	two	tsobo	bank
+0044	three	xodo	bank
+0045	four	bex	bank
+0046	five	xibi	bank
+0047	six	golo	bank
+0048	seven	gos	bank
+0049	eight	olok	bank
+0050	nine	xuri	bank
+0051	ten	nuki	bank
+0052	twenty	tumu	bank
+0055	half	gomot	bank
+0056	first	neze	bank
+0057	last	omo	bank
+0058	many	bos	bank
+0059	few	zobox	bank
+0060	enough	ishir	bank
+0061	count	hilun	attested: count
+0062	measure	noshop	bank
+0064	a pace or arm's length (a unit)	ulun	bank
+0065	a day's journey (a unit)	ulu	bank
+0066	pair	polo	bank
+0067	part, share	loso	bank
+0068	person	dulu	attested: person
+0069	man	tsozon	attested: man
+0070	woman	imil	attested: woman
+0071	child	budi	attested: child
+0072	boy	hohe	bank
+0073	girl	uzi	bank
+0074	infant	sili	bank
+0075	old person	obot	bank
+0076	name	bibu	bank
+0077	a people, folk	oleb	bank
+0078	friend	lazan	bank
+0079	enemy	pis	bank
+0080	stranger	yodo	bank
+0081	guest	dome	bank
+0082	neighbour	hom	bank
+0083	crowd	lizi	bank
+0084	mother	umi	attested: mother; mother's sister
+0085	father	epo	attested: father; father's brother
+0086	elder sibling	zono	bank
+0087	younger sibling	goyo	bank
+0088	son	pul	attested: son
+0089	daughter	hiji	attested: daughter
+0090	grandparent	xono	attested: grandparent
+0091	grandchild	gese	bank
+0092	mother's sibling	zo	bank
+0093	father's sibling	suxi	bank
+0094	husband	ores	attested: husband
+0095	wife	tsini	attested: wife
+0096	parent-in-law	puju	bank
+0097	ancestor	seshe	bank
+0098	clan, lineage	sodo	bank
+0099	household	dir	bank
+0100	orphan	dini	bank
+0101	widow, widower	hoho	bank
+0102	head	tubu	attested: head
+0103	hair	zorgo	attested: hair
+0104	face	kexeb	bank
+0105	eye	gilu	attested: eye
+0106	ear	kulik	attested: ear
+0107	nose	zomo	bank
+0108	mouth	obe	attested: mouth
+0109	tooth	diwi	bank
+0110	tongue	soso	bank
+0111	neck	ponol	bank
+0112	throat	xomo	bank
+0113	shoulder	limi	bank
+0114	arm	bowo	bank
+0115	hand	tseme	attested: hand
+0116	finger	ipib	bank
+0117	nail, claw	pimi	bank
+0118	chest	sunux	bank
+0119	breast	bidu	bank
+0120	back	ibin	bank
+0121	belly	duk	bank
+0122	heart	dobo	attested: heart
+0123	liver	tsulu	bank
+0124	lung	pelo	bank
+0125	bone	olos	attested: bone
+0126	skin, hide	kuku	bank
+0127	blood	suzi	attested: blood
+0128	flesh	kor	bank
+0129	fat	tsumu	bank
+0130	leg	edo	bank
+0131	knee	nizi	bank
+0132	foot	sibu	attested: foot
+0133	voice	dewe	bank
+0134	breath	huwi	attested: breath
+0135	tear	nisi	bank
+0136	sweat	hebe	bank
+0137	spit	tuwux	bank
+0138	urine	laxas	bank
+0139	dung	noso	bank
+0140	body	zuk	bank
+0141	tail	nuru	bank
+0142	horn	zobe	bank
+0143	wing	xuku	bank
+0144	feather	gunus	bank
+0145	egg	hozos	bank
+0146	scar	oso	bank
+0147	see	tsuk	attested: see
+0148	look at	zibi	bank
+0149	hear	dilu	attested: hear
+0150	listen	tselex	bank
+0151	smell	zaram	bank
+0152	touch	nirgi	bank
+0153	taste	doxo	bank
+0154	eat	tsimi	attested: eat
+0155	drink	sop	attested: drink
+0156	bite	goxo	bank
+0157	chew	xolo	bank
+0158	swallow	shihi	bank
+0159	suck	kex	bank
+0160	breathe	kimi	bank
+0161	cough	dodo	bank
+0162	vomit	xero	bank
+0163	laugh	gom	bank
+0164	weep	gomol	bank
+0165	sing	lele	attested: sing
+0166	sleep	noko	attested: sleep
+0167	dream	tok	bank
+0168	wake	hipu	bank
+0169	be born	sik	bank
+0170	bear a child	kozo	bank
+0171	grow	dashal	bank
+0172	live	poso	attested: live
+0173	die	xuru	attested: die
+0174	kill	tsushir	bank
+0175	be ill	yuzu	bank
+0176	heal	kixu	bank
+0177	ache	lolon	bank
+0178	bleed	sobo	bank
+0179	be tired	xox	bank
+0180	hunger	tsusu	bank
+0181	thirst	him	bank
+0182	fear	tsizu	bank
+0183	blush	gurgi	bank
+0184	go	pir	attested: go
+0185	come	dem	attested: come
+0186	walk	dushi	bank
+0187	run	hirgi	bank
+0188	climb	huzu	bank
+0189	fall	pixi	bank
+0190	jump	zurik	bank
+0191	swim	pishil	bank
+0192	fly	obo	bank
+0193	crawl	opo	bank
+0194	dance	pel	bank
+0195	stand	tsidi	bank
+0196	sit	nodol	bank
+0197	lie	puxu	bank
+0198	hang	odo	bank
+0199	turn	tsere	bank
+0200	return	nuni	bank
+0201	arrive	uxu	bank
+0202	leave	giwu	bank
+0203	enter	xixi	bank
+0204	go out	orol	bank
+0205	follow	peshe	bank
+0206	lead	pup	bank
+0207	flee	hizi	bank
+0208	hide	doro	bank
+0209	seek	opon	bank
+0210	find	hewe	bank
+0211	lose	zizu	bank
+0212	stay	kok	bank
+0213	meet	kebo	bank
+0214	pass by	nexet	bank
+0215	cross over	xizu	bank
+0216	hold	zudu	bank
+0217	take	kot	attested: take
+0218	give	nim	attested: give
+0219	put	tsazat	bank
+0220	carry	duli	bank
+0221	throw	oze	bank
+0222	pull	loro	bank
+0223	push	tsuru	bank
+0224	tie	korox	bank
+0225	untie	zub	bank
+0226	cut	milu	bank
+0227	split	duri	bank
+0228	break	tsuki	bank
+0229	hit	zoshox	bank
+0230	rub	sibik	bank
+0231	scratch	hihix	bank
+0232	wash	shibi	bank
+0233	wipe	kub	bank
+0234	press, squeeze	guru	bank
+0235	fold	hore	attested: fold, pen
+0236	open	goxot	bank
+0237	shut	nili	bank
+0238	dig	xebe	bank
+0239	cover	tilik	bank
+0240	fill	dor	bank
+0241	pour	ojom	bank
+0242	mix	kon	bank
+0243	make	hili	bank
+0244	use	hil	bank
+0245	mend	pisi	bank
+0246	sew	poyo	bank
+0247	weave	moko	bank
+0248	plait	kabak	bank
+0249	beat with a hammer	ton	bank
+0250	burn (something)	zoro	bank
+0251	cook	pozo	bank
+0252	roast	uri	bank
+0253	boil	yuhu	bank
+0254	grind	onol	bank
+0255	sharpen	xilu	bank
+0256	light (a fire)	nusu	bank
+0257	put out (a fire)	kojo	bank
+0258	know	nose	attested: know
+0259	think	yolo	bank
+0260	understand	uxi	bank
+0261	remember	debe	bank
+0262	forget	sos	bank
+0263	learn	girgi	bank
+0264	teach	kebe	bank
+0265	want	pabab	bank
+0266	love	onor	bank
+0267	hate	lol	bank
+0268	hope	tsele	bank
+0269	trust	bol	bank
+0270	be angry	uzut	bank
+0271	be ashamed	xopo	bank
+0272	be glad	zehe	bank
+0273	grieve	urgi	bank
+0274	say	xol	attested: say
+0275	speak	podo	bank
+0276	ask	ono	bank
+0277	answer	luki	bank
+0278	call	uhu	attested: call (animals)
+0279	shout	kubu	bank
+0280	whisper	dixu	bank
+0281	tell a story	popo	bank
+0282	promise	moro	bank
+0283	lie, deceive	subi	bank
+0284	praise	ulup	bank
+0285	mock	hixi	bank
+0286	curse (swear at)	hihi	bank
+0287	thank	sopo	bank
+0288	greet	deko	bank
+0289	agree	lujip	bank
+0290	quarrel	orob	bank
+0291	play	pebo	bank
+0292	joke	zumi	bank
+0293	be, exist	ho	attested: be
+0294	become	xoxo	bank
+0295	have	sixi	bank
+0296	be like	shibu	bank
+0297	be able	oxox	bank
+0298	must	nexex	bank
+0299	begin	tso	bank
+0300	end	tsowol	bank
+0301	happen	oxok	bank
+0302	wait	bebe	bank
+0303	change	hishi	bank
+0304	help	huru	bank
+0305	hinder	tsolo	bank
+0306	share	beno	bank
+0307	belong	opem	bank
+0308	sun	kuri	attested: sun
+0309	the great moon	neme	attested: ewe; the great moon
+0310	the small moon	dibi	attested: lamb; the small moon
+0311	star	sulu	attested: star
+0312	sky	olom	attested: sky; the sky-spirit
+0313	cloud	yobo	attested: cloud
+0314	rain	lulin	bank
+0315	snow	heze	attested: snow
+0316	ice	bozo	attested: ice
+0317	frost	sere	attested: frost
+0318	hail	tsuzuk	bank
+0319	fog, mist	kelo	bank
+0320	dew	pol	bank
+0321	wind	xoyo	attested: wind
+0322	storm	xoro	bank
+0323	thunder	disu	bank
+0324	lightning	kixi	bank
+0325	rainbow	yosho	bank
+0326	fire	hiri	attested: fire
+0327	flame	tili	bank
+0328	smoke	kuxu	attested: smoke
+0329	ash	yomo	bank
+0330	ember	pumu	bank
+0331	light	tunu	bank
+0332	dark	tsozo	bank
+0333	shadow	obor	bank
+0334	heat	tsishu	bank
+0335	cold	hidu	attested: cold
+0336	an eclipse	moyo	bank
+0337	the two moons full together	esho	bank
+0338	day	giri	attested: day
+0339	night	hese	attested: night
+0340	dawn	gumi	bank
+0341	noon	puxi	bank
+0342	dusk	puri	bank
+0343	yesterday	sin	bank
+0344	today	hoko	bank
+0345	tomorrow	musu	bank
+0347	month (great moon)	tsojo	bank
+0348	round of the small moon	zere	bank
+0349	year	poro	attested: year
+0350	season	buluk	bank
+0351	dry season	tuzis	bank
+0352	wet season	mol	bank
+0353	winter	nojo	bank
+0354	spring	derge	bank
+0355	summer	godo	bank
+0356	autumn	neke	bank
+0357	age, era	dili	bank
+0358	big	no	bank
+0359	small	sole	bank
+0360	long	shore	bank
+0361	short	lesho	bank
+0362	tall	yojo	bank
+0363	wide	ore	bank
+0364	narrow	seke	bank
+0365	thick	unuk	bank
+0366	thin	leshen	bank
+0367	deep	dur	bank
+0368	shallow	xozo	bank
+0369	full	zodo	bank
+0370	empty	zuki	bank
+0371	heavy	gilib	bank
+0372	light in weight	pem	bank
+0373	hard	nux	bank
+0374	soft	tsoje	bank
+0375	rough	tut	bank
+0376	smooth	goro	bank
+0377	sharp	tson	bank
+0378	blunt	kemo	bank
+0379	wet	newo	bank
+0380	dry	zulil	bank
+0381	hot	tsixi	bank
+0382	cold to the touch	pede	bank
+0383	warm	luluk	bank
+0384	cool	dolo	bank
+0385	new	shurgu	bank
+0386	old (of things)	pizi	bank
+0387	young	loke	bank
+0388	good	orok	bank
+0389	bad	pen	bank
+0390	true	ose	bank
+0391	false	hejex	bank
+0392	strong	gixi	bank
+0393	weak	sibi	bank
+0394	fast	lurux	bank
+0395	slow	sus	bank
+0396	clean	pelek	bank
+0397	dirty	huri	bank
+0398	beautiful	oho	bank
+0399	ugly	tsowe	bank
+0400	straight	dubi	bank
+0401	crooked	bazax	bank
+0402	round	lixul	bank
+0403	flat	zunu	bank
+0404	ripe	noshob	bank
+0405	rotten	zudi	bank
+0406	raw	domo	bank
+0407	sweet	zobo	bank
+0408	salty	zushi	bank
+0409	bitter	tsowo	bank
+0410	sour	shozo	bank
+0411	loud	supib	bank
+0412	silent	shiri	bank
+0413	wild	bumi	bank
+0414	tame	semem	bank
+0415	rich	mo	bank
+0416	poor	gaxan	bank
+0417	brave	lumu	bank
+0418	wise	pinu	bank
+0419	foolish	dumu	bank
+0420	kind	ole	bank
+0421	cruel	tuxi	bank
+0422	holy, set apart	solok	bank
+0423	alone	mero	bank
+0424	hollow	hos	bank
+0425	steep	luwi	bank
+0426	shining	xun	bank
+0427	broken	nuli	bank
+0428	left	gore	bank
+0429	right	guwu	bank
+0430	white	piri	attested: white
+0431	black	zoxo	attested: black
+0432	red	tere	attested: red
+0433	green	libi	attested: green
+0434	yellow	hulu	attested: yellow
+0435	blue	mozo	attested: blue
+0436	brown	urux	bank
+0437	grey	nosho	bank
+0438	violet	bibis	bank
+0439	spotted	gobe	bank
+0440	striped	xuli	bank
+0441	up, above	xeze	bank
+0442	down, below	gun	bank
+0443	inside	olo	bank
+0444	outside	ubuk	bank
+0445	front	hudu	bank
+0446	behind	nilu	bank
+0447	near	sul	bank
+0448	far	xom	bank
+0449	middle	loxe	bank
+0450	edge	sobot	bank
+0451	side	tsejeb	bank
+0452	end, tip	top	bank
+0453	bottom, base	huzi	bank
+0454	top, summit	kiki	bank
+0455	between	tsishi	bank
+0456	around	mumu	bank
+0457	sunrise side (east)	tsiri	bank
+0458	sunset side (west)	ibit	bank
+0459	north	monor	bank
+0460	south	bope	bank
+0461	upstream	sobe	bank
+0462	downstream	dedo	bank
+0463	inland	hul	bank
+0464	seaward	mihi	bank
+0465	this side	sore	bank
+0466	the far side	kowo	bank
+0467	the frame the language itself uses (wind, slope, bank)	zumu	bank
+0468	water	tsiwi	attested: water
+0469	river	ulul	attested: river
+0470	great river	non	bank
+0471	stream, brook	zol	bank
+0472	spring, source	doyo	bank
+0473	seasonal stream, dry bed	urum	bank
+0474	headwaters	kuru	bank
+0475	tributary	yudu	bank
+0476	confluence	momo	bank
+0477	river fork	nese	bank
+0478	river mouth	heho	bank
+0479	delta	doko	bank
+0480	estuary	tsolol	bank
+0481	meander, bend	tsosho	bank
+0482	oxbow	sosok	bank
+0483	ford	pobe	bank
+0484	rapids	susik	bank
+0485	waterfall	hib	bank
+0486	gorge	lodo	bank
+0487	river island	gusi	bank
+0488	sandbar	hel	bank
+0489	bank (of a river)	kedo	bank
+0490	floodplain	hen	bank
+0491	flood	pil	bank
+0493	ditch	geleb	bank
+0494	dam, weir	duni	bank
+0495	pool	lomo	bank
+0496	pond	zebe	bank
+0497	lake	nolo	attested: lake
+0498	lake with no outlet	siru	bank
+0499	lagoon	yulu	bank
+0500	marsh	hope	bank
+0501	reed swamp	xirik	bank
+0502	bog	kom	bank
+0503	well	hesel	attested: be well
+0504	hot spring	luku	bank
+0505	still water, slack	kuki	bank
+0506	whirlpool	diji	bank
+0507	wide water crossing, ferry place	yuru	bank
+0508	earth, ground	lebe	attested: earth
+0509	land, country	noro	bank
+0510	mountain	gizu	bank
+0511	mountain range	gowol	bank
+0512	peak	mis	bank
+0513	ridge	elo	bank
+0514	saddle, pass	poxe	bank
+0515	spur	lezel	bank
+0516	slope	tsuku	bank
+0517	foot of a mountain	zeko	bank
+0518	hill	dobol	attested: hill
+0519	low round hill	imik	bank
+0520	lone hill	xisi	bank
+0521	plateau, tableland	nishub	bank
+0522	cliff	sopom	bank
+0523	ledge, terrace	tsezeb	bank
+0524	valley	dudi	bank
+0525	side valley	pergem	bank
+0526	hollow, basin	hik	bank
+0527	cave	boxo	bank
+0528	overhang	tserge	bank
+0529	sinkhole	kuzu	bank
+0530	ravine	komo	bank
+0531	boulder	lole	bank
+0532	stone	gub	attested: stone
+0533	gravel	opol	bank
+0534	scree	sorgob	bank
+0535	landslide	kumub	bank
+0536	sunny side	tsul	bank
+0537	shaded side	mewe	bank
+0538	crater	gudup	bank
+0539	earthquake	tsuri	bank
+0540	plain	hix	bank
+0541	meadow	zili	bank
+0542	pasture	tsalat	attested: pasture
+0543	steppe	sizu	bank
+0544	heath	puru	bank
+0545	waste ground	shuru	bank
+0546	clearing	nibu	bank
+0547	burnt ground	tsalal	bank
+0548	forest	okom	attested: forest
+0549	grove	lili	bank
+0550	dense wood, thicket	kemel	bank
+0551	edge of the forest	tsiji	bank
+0552	lone tree	nebe	bank
+0553	mud	urgub	bank
+0554	clay	hode	bank
+0555	sand	suwux	bank
+0556	silt	obom	bank
+0557	black soil	buruk	bank
+0558	red soil	nibup	bank
+0559	chalk, pale rock	yunu	bank
+0560	salt pan	borgo	bank
+0561	dust	yozo	bank
+0562	field	hobo	bank
+0563	fallow	sox	bank
+0564	terrace field	giwi	bank
+0565	orchard	zox	bank
+0566	garden	zele	bank
+0567	hedge, boundary strip	gobon	bank
+0568	sea	gede	bank
+0569	open sea	dun	bank
+0570	coast, shore	gimi	bank
+0571	beach	hizu	bank
+0572	cape	shuli	bank
+0573	peninsula	hidik	bank
+0574	bay	liki	bank
+0575	gulf	tixi	bank
+0576	strait	owo	bank
+0577	island	eko	bank
+0578	islet	noxo	bank
+0579	chain of islands	dim	bank
+0580	reef	hubu	bank
+0581	sea cliff	dozop	bank
+0582	sea cave	uli	bank
+0583	tidal flat	powo	bank
+0584	salt marsh	gizix	bank
+0586	anchorage	tuxu	bank
+0587	current	zop	bank
+0588	tide	ozon	bank
+0589	the double spring tide	gumix	bank
+0590	ebb	nuku	bank
+0591	wave	oshe	bank
+0592	surf	biwi	bank
+0593	foam	lene	bank
+0594	shoal	lushu	bank
+0595	the drop to deep water	opex	bank
+0596	dune	goko	bank
+0597	dune sea	ilil	bank
+0598	stony desert	seher	bank
+0599	dry wash	uni	bank
+0601	mirage	zirgi	bank
+0602	dust storm	tsipi	bank
+0603	salt lake	zowom	bank
+0604	date or desert palm	depex	bank
+0605	thornbush	kilu	bank
+0606	caravan track	ludu	bank
+0607	well shaft	teze	bank
+0609	a rain that never reaches the ground	nene	bank
+0610	glacier	odel	bank
+0611	snowfield	bisi	bank
+0612	snow on the ground	dowo	bank
+0613	snowdrift	bulu	bank
+0614	frozen ground	lonot	bank
+0615	sea ice	zole	bank
+0616	ice edge	nun	bank
+0617	crevasse	nuwu	bank
+0618	tundra	kuli	bank
+0619	northern forest	huli	bank
+0620	thaw	gelo	bank
+0621	polar night	ebo	bank
+0622	midnight sun	norgo	bank
+0623	sledge road	nur	bank
+0624	lights in the night sky	gorge	bank
+0625	rainforest	luzik	bank
+0626	canopy	uru	bank
+0627	forest floor	nozo	bank
+0628	liana	nobo	bank
+0629	buttress root	gowo	bank
+0630	flooded forest	shodo	bank
+0631	mangrove	xiri	bank
+0632	cloud forest	zezo	bank
+0633	giant tree	oxo	bank
+0634	bamboo or cane	kix	bank
+0635	tree fern	bedet	bank
+0636	leaf rain, drip	horo	bank
+0637	volcano	gunu	bank
+0638	lava	giki	bank
+0639	hardened lava	dero	bank
+0640	steam vent	tsup	bank
+0641	pumice	kisut	bank
+0642	ash fall	hozo	bank
+0643	crater lake	diwu	bank
+0645	obsidian	tsur	bank
+0646	homestead	tox	bank
+0647	hamlet	bode	bank
+0648	village	ikim	bank
+0650	town	hibi	bank
+0653	quarter of a town	xene	bank
+0654	street	upi	bank
+0655	square	hene	bank
+0656	road	dole	bank
+0657	path	uzuk	bank
+0658	crossroads	shisi	bank
+0659	bridge	tilu	bank
+0660	gate	bubu	bank
+0661	wall	ezo	bank
+0662	tower	toxo	bank
+0663	fort	zik	bank
+0664	camp	pebe	bank
+0666	mill	poko	bank
+0667	kiln	nulu	bank
+0668	mine	shoso	bank
+0669	quarry	pihik	bank
+0670	salt works	holo	bank
+0671	granary	sim	bank
+0672	landing	kere	bank
+0673	border	buku	bank
+0674	border stone	yuku	bank
+0675	ruin	dishi	bank
+0676	mound over a ruin	omob	bank
+0677	grave	lusu	bank
+0678	graveyard	xirin	bank
+0679	shrine	sele	bank
+0681	watch hill	kudu	bank
+0682	abandoned village	dobe	bank
+0683	new settlement	isim	bank
+0684	land held by a lord	shojo	bank
+0685	common land	lobo	bank
+0705	tree	dere	attested: tree
+0706	leaf	boshom	bank
+0707	root	bere	bank
+0708	bark	sowob	bank
+0709	branch	beke	bank
+0710	trunk	hero	bank
+0711	flower	koxo	bank
+0712	fruit	tib	bank
+0713	seed	neso	bank
+0714	berry	idis	bank
+0715	nut	sisin	bank
+0716	thorn	tsudi	bank
+0717	grass	pesek	attested: grass
+0718	reed	yoho	bank
+0719	moss	dozot	bank
+0720	mushroom	pum	bank
+0721	vine	mobo	bank
+0722	herb	gep	bank
+0723	wood	shixu	bank
+0724	resin	dahap	bank
+0725	sap	husi	bank
+0726	straw	ubu	bank
+0735	animal	mut	bank
+0736	bird	tsipim	bank
+0737	fish	kizi	bank
+0738	snake	duru	bank
+0739	louse	mipi	bank
+0740	fly (insect)	homo	bank
+0741	mosquito	hoyo	bank
+0742	ant	hodo	bank
+0743	bee	dexe	bank
+0744	spider	nishu	bank
+0745	worm	toro	bank
+0746	butterfly or moth	pene	bank
+0747	frog	hixu	bank
+0748	lizard	kinu	bank
+0749	turtle	turi	bank
+0750	mouse, rat	susu	bank
+0751	bat	nidi	bank
+0752	hare	poxon	bank
+0753	deer	tsomok	bank
+0754	wild pig	shopo	bank
+0755	wolf or wild dog	luzum	bank
+0756	bear	sergen	bank
+0758	fox	sebeb	bank
+0759	monkey	onok	bank
+0760	seal	goso	bank
+0761	whale	ko	bank
+0762	eagle	zidi	bank
+0763	crow	horob	bank
+0764	owl	dup	bank
+0765	dove	dowe	bank
+0766	waterbird	lizu	bank
+0767	crane	hehe	bank
+0768	crab	izik	bank
+0769	shellfish	kiri	bank
+0770	eel	oshok	bank
+0774	dog	nuzu	attested: dog
+0775	cattle	xiril	bank
+0776	ox	lihik	bank
+0777	cow	sheko	attested: cow; cattle
+0778	calf	zubi	attested: calf
+0779	sheep	turu	attested: sheep
+0780	goat	guli	bank
+0781	pig	tebek	bank
+0782	fowl	zisi	bank
+0786	milk	ozo	attested: milk
+0787	wool	yuxu	attested: wool
+0788	herd	sorob	attested: drive (animals), herd
+0789	flock	hushi	bank
+0790	herder	mirim	bank
+0792	yoke	hishu	bank
+0793	cart	gebem	bank
+0794	wheel	ushut	bank
+0795	ride	humu	bank
+0796	graze	sishi	bank
+0797	slaughter	hezo	bank
+0798	grain	xobo	bank
+0802	bean	orox	bank
+0803	onion or garlic	nerge	bank
+0804	root crop	huk	bank
+0805	gourd	okol	bank
+0806	fruit tree	guzu	bank
+0807	oil	zini	bank
+0808	oil tree	tsuli	bank
+0809	flour	tsisi	bank
+0810	bread or the staple dish	pinux	bank
+0811	porridge	doso	bank
+0812	soup	poxo	bank
+0813	meat	pot	bank
+0814	salt	muxi	bank
+0815	honey	hoze	bank
+0816	cheese or curd	gowos	bank
+0817	beer	xus	bank
+0825	food	seko	bank
+0826	meal	tsizi	bank
+0827	feast	doshe	bank
+0828	famine	pizu	bank
+0829	sow	lixi	bank
+0830	reap	lob	bank
+0831	plough (noun)	xosho	bank
+0832	plough (verb)	dirip	bank
+0833	hoe	umul	bank
+0834	sickle	meke	bank
+0835	thresh	tsom	bank
+0836	winnow	olol	bank
+0837	harvest	xel	bank
+0838	dung the field	olot	bank
+0839	graft	loxol	bank
+0840	prune	luk	bank
+0841	water the fields	ximi	bank
+0842	plant out	nekem	bank
+0843	store	sisi	bank
+0844	millstone	kubi	bank
+0845	sack	pezes	bank
+0846	furrow	lupi	bank
+0847	scarecrow, field guard	som	bank
+0848	house	luwus	bank
+0849	door	nexek	bank
+0851	roof	kili	bank
+0852	wall of a house	zuli	bank
+0853	floor	serges	bank
+0854	hearth	xip	bank
+0855	room	tozo	bank
+0856	bed	soko	bank
+0857	mat	olor	bank
+0858	lamp	gini	bank
+0859	pot	dizu	bank
+0860	bowl	luzu	bank
+0861	basket	lelo	bank
+0862	jar	buwu	bank
+0863	box, chest	irit	bank
+0864	knife	tsoke	bank
+0865	axe	gisi	bank
+0866	hammer	hosho	bank
+0867	needle	onem	bank
+0868	thread	umu	bank
+0869	rope	obel	bank
+0870	net	bilub	bank
+0871	stick	tisi	bank
+0872	ladder	nuxu	bank
+0873	broom	noje	bank
+0874	spoon	dosho	bank
+0884	blanket	himi	bank
+0885	cradle	odek	bank
+0886	toy	xubi	bank
+0887	cloth	niru	bank
+0888	garment	sun	bank
+0889	shirt or upper wrap	mim	bank
+0890	lower garment	orot	bank
+0891	coat, cloak	hele	bank
+0892	belt	kene	bank
+0893	shoe	simuk	bank
+0894	hat	gim	bank
+0895	ring	gubu	bank
+0896	bead	hibu	bank
+0897	veil	oke	bank
+0900	linen	one	bank
+0901	leather	geren	attested: leather
+0902	fur	tebe	bank
+0903	dye	zuluk	bank
+0904	wear	ten	bank
+0905	naked	tsodo	bank
+0906	tattoo or body mark	gudu	bank
+0907	comb	kudi	bank
+0908	smith	hede	bank
+0909	potter	tsazal	bank
+0910	weaver	sawat	bank
+0911	carpenter	usi	bank
+0912	iron	onex	bank
+0913	copper	yusu	bank
+0914	gold	yoxo	bank
+0915	silver	pishim	bank
+0919	coal	sozo	bank
+0920	tool	huxi	bank
+0921	saw	didik	bank
+0922	nail	odop	bank
+0923	forge	depe	bank
+0924	bellows	yushu	bank
+0925	wheel for pots	ome	bank
+0926	trade	ulux	bank
+0927	buy	luli	bank
+0928	sell	gibix	bank
+0929	price	kushin	bank
+0931	debt	lezem	bank
+0932	pay	sheshe	bank
+0933	market	giji	bank
+0935	goods	nohe	bank
+0936	weigh	sunu	bank
+0938	profit	muki	bank
+0939	cheat	tizu	bank
+0943	contract	duki	bank
+0944	wage	texe	bank
+0945	hire	pobos	bank
+0946	boat	susi	bank
+0948	canoe or skin boat	so	bank
+0949	raft	duji	bank
+0950	paddle	huzun	bank
+0951	sail	bolob	bank
+0952	mast	kuzi	bank
+0955	steersman	xamab	bank
+0956	sailor	nepe	bank
+0957	ferry	hesho	bank
+0958	fisherman	kumi	bank
+0959	fish hook	sirgi	bank
+0960	harpoon	luxis	bank
+0961	tar	nubis	bank
+0962	hull	hor	bank
+0963	row	yoro	bank
+0964	float along	lulu	bank
+0965	sink	gesek	bank
+0966	wreck	tsubuk	bank
+0967	pilot	shorgos	bank
+0968	ruler	nol	bank
+0970	queen or ruler's spouse	piki	bank
+0971	heir	gul	bank
+0972	lord	kibi	bank
+0973	council	orem	bank
+0974	assembly	humi	bank
+0975	elder	olox	bank
+0976	judge	kese	bank
+0979	tribute	sehel	bank
+0980	law	mozot	bank
+0981	custom	zoyo	bank
+0982	court of law	buru	bank
+0983	witness	pono	bank
+0984	oath	zok	bank
+0985	crime	hol	bank
+0986	theft	gilir	bank
+0987	murder	kokom	bank
+0988	punishment	siri	bank
+0989	fine	zeso	bank
+0991	free person	numu	bank
+0992	bound servant, slave	tsix	bank
+0993	citizen, member	disi	bank
+0994	realm	xeshe	bank
+0997	envoy	omom	bank
+0998	treaty	desel	bank
+0999	crown or badge of rule	kono	bank
+1001	flag, standard	hebel	bank
+1003	inherit	dihu	bank
+1004	rule (verb)	beme	bank
+1005	obey	bili	bank
+1006	rebel	pibu	bank
+1007	petition	gomo	bank
+1009	war	pamax	bank
+1010	battle	tseke	bank
+1012	soldier	sux	bank
+1013	warrior	tsexek	bank
+1014	guard	bokot	bank
+1016	scout	nizu	bank
+1017	spear	kidik	bank
+1019	bow	tore	bank
+1020	arrow	bero	bank
+1021	shield	somor	bank
+1026	siege	nidu	bank
+1027	raid	hox	bank
+1028	victory	pubu	bank
+1029	defeat	merge	bank
+1030	peace	keje	bank
+1031	truce	tsimu	bank
+1032	captive	kexe	bank
+1033	ransom	toko	bank
+1034	plunder	bohe	bank
+1035	wound	korgok	bank
+1036	spy	pele	bank
+1041	scribe	xobox	bank
+1043	student	tupu	bank
+1044	teacher	lulit	bank
+1050	medicine	nini	bank
+1051	healer	irgis	bank
+1053	disease	kini	bank
+1054	plague	peme	bank
+1055	fever	solo	bank
+1056	madness	herek	bank
+1057	history	tene	bank
+1058	poem	bimu	bank
+1059	song	suwu	bank
+1060	riddle	zebo	bank
+1061	proverb	tsarab	bank
+1062	language	bot	bank
+1063	translate	uku	bank
+1064	interpreter	guxu	bank
+1065	drum	nibi	bank
+1066	flute	yoko	bank
+1068	dance (noun)	tizik	bank
+1069	mask	nojok	bank
+1071	paint	olon	bank
+1072	carve	xili	bank
+1073	picture	kobot	bank
+1074	statue	nolon	bank
+1075	game	teje	bank
+1077	wrestling	nubi	bank
+1078	race	tsek	bank
+1079	festival	nuhi	bank
+1080	gift	yumu	bank
+1081	story	duhu	bank
+1082	joke (noun)	tidit	bank
+1083	toy or puppet	hihu	bank
+1084	colour	zome	bank
+1095	birth	lepe	bank
+1096	naming	pesho	bank
+1097	coming of age	bosho	bank
+1098	betrothal	usum	bank
+1099	marriage	shubi	bank
+1100	bride-wealth or dowry	ihis	bank
+1101	divorce	nunu	bank
+1102	old age	tuzu	bank
+1103	death	pidu	bank
+1104	corpse	sheno	bank
+1105	burial or other way with the dead	hobol	bank
+1106	funeral	zeze	bank
+1107	mourning	tiru	bank
+1108	will, inheritance	suki	bank
+1109	birthday or year-count	bizi	bank
+1110	honour	luru	bank
+1111	shame	soze	bank
+1112	duty	gebek	bank
+1113	mercy	xaxab	bank
+1114	justice	hono	bank
+1115	freedom	luni	bank
+1116	courage	tsilu	bank
+1117	patience	hum	bank
+1118	greed	obok	bank
+1119	pride	hoke	bank
+1120	envy	gehe	bank
+1121	wisdom	ojob	bank
+1122	luck	bolo	attested: luck
+1123	fate	kun	bank
+1124	guilt	go	bank
+1125	debt of thanks	shirgi	bank
+1126	insult	xuni	bank
+1127	revenge	tsode	bank
+1128	truth	kewe	bank
+1129	peace of mind	orom	bank
+1130	abundance	tuli	bank
+1131	beauty	kele	bank
+1132	order	sum	bank
+1133	danger	kuhu	bank
+1134	secret	xizul	bank
+1135	the virtue this people prizes most	lolo	bank
+1136	power, god	siki	bank
+1137	small local spirit	norox	bank
+1138	demon, hostile power	uki	bank
+1139	remnant, ghost	kuzuk	attested: ghost
+1140	soul or self	nohom	bank
+1141	breath-soul, if separate	tsurgi	bank
+1142	the remembered dead	bilit	bank
+1143	the forgotten dead	kuju	bank
+1144	mana, as common people name it	tibi	bank
+1145	mana well	gosho	bank
+1146	dense, strong ground	bon	bank
+1147	thin, bad ground	nuzi	bank
+1148	the uneasy feeling of a strong place	niwi	bank
+1149	haunted	gipi	bank
+1150	sign, omen	osos	bank
+1151	magic	tsili	bank
+1152	magician	gibi	bank
+1153	witch or harmful magician	bojo	bank
+1154	diviner	zos	bank
+1155	medium for the dead	lis	bank
+1156	sensitive person	hobe	bank
+1157	familiar beast	shedo	bank
+1158	enchanted thing	ojel	bank
+1159	ward	ikix	bank
+1160	curse	lurgi	bank
+1161	blessing	duxi	bank
+1162	prophecy	porol	bank
+1163	sleeping god	shur	bank
+1164	a power that has two faces	heler	bank
+1165	land spoiled by magic	geze	bank
+1166	a gate or passing between far places	sirik	bank
+1167	read the unseen	uhur	bank
+1168	press a shape on things, conjure	geke	bank
+1169	keep from fading, sustain	zerge	bank
+1170	wear away, blight	lowok	bank
+1171	bind two things	tsoro	bank
+1172	send across distance	exo	bank
+1173	feed a power	tsubi	bank
+1174	starve a power	tsidin	bank
+1175	banish	pupu	bank
+1176	summon	hir	bank
+1177	raise the dead	hok	bank
+1178	true-killing (leaving nothing to linger)	imib	bank
+1179	overreach and be spent	lux	bank
+1180	lift a curse	bebes	bank
+1181	preserve food by craft	xewo	bank

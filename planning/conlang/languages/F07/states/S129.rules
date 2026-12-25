@@ -1,0 +1,13 @@
+# State 129: standard of 7.1.1, the old forest colony, settled about 940 years ago; most of its clerks speak 40.2 or 28.3 at home.
+V = a e i o u
+# 1. uo is kept: the settlers left before it became ue.
+ue -> uo
+# 2. The last a is kept.
+({V}[^#]*)e# => \1a#
+# 3. kh is h before a vowel everywhere, not only at the start: bikhe > biha (belly). Shared in part with the other old colony.
+kh(?=[aeiou]) => h
+# 4. New: ie is long i, written i: fiet > fit (ten), t'iev > t'iv (field).
+ie -> i
+# 5. New: gh is lost at the end of a word and w-like between vowels: xugh > xu (horn).
+gh# => #
+gh -> w / {V}_{V}

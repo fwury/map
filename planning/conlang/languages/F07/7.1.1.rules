@@ -1,0 +1,58 @@
+# 7.1.1: sound laws from Proto-7.1 (about 3,000 years ago) to today's common speech
+# Input: forms spelled as Proto-7.1 is spelled in the article (kh = uvular fricative, x = "sh", j = "ch" of "loch", ' = ejective).
+# Classical Retachiw loans enter here too; their "j" of "jam" is typed dzh in the input.
+V = a e i o u
+L = p t k q ʦ ʧ
+K = b d g ɣ z ʒ
+# --- Spelling: one symbol per sound (not sound changes) ---
+dzh -> ʒ
+kh -> χ
+gh -> ɣ
+dh -> ð
+tz -> ʦ
+ch -> ʧ
+j -> h
+' -> ʼ
+# 1. After s and x an ejective loses its pop: sp'ur > spur (wind), sk'av > skav (terrace).
+(?<=[sx])([ptk])ʼ => \1
+# 2. x before a consonant becomes s: xtiel > stiel (reap), xtuom > stuom (ash).
+x(?=[ptkʧmnlr]) => s
+# 3. Ejectives after a vowel become voiced; at the start of a word and after a consonant they keep the pop:
+#    brak' > brag (hand), lap' > lab (tongue), ch'ap'- but k'uov, p'it. The old voiced stops had already moved out of the way.
+(?<=[aeiou]){L}ʼ => <\g<0>>
+<pʼ> -> b
+<tʼ> -> d
+<kʼ> -> g
+<qʼ> -> ɣ
+<ʦʼ> -> z
+<ʧʼ> -> ʒ
+# 4. Plain p becomes f, except after s and in mp: prax > frax (salt), piet > fiet (ten). So a plain p today marks a later loan.
+p(?!ʼ)(?<![sm]p) => f
+# 5. w at the start of a word becomes v: wil > vil (ghost), wakh > vakh (market). After a vowel it stays.
+w -> v / #_
+# 6. (the sound j of "loch", typed h from here on) stays h before a vowel, elsewhere joins kh: oj > okh (house), but ojin > ohin (you, formal).
+h(?![aeiou]) => χ
+# 7. The rising diphthong ie loses its i after ch, ch', x, y and the j of "jam": ch'iel > ch'el (go), xiet > xet (barley); y before i is lost: yitz > itz.
+(?<=[ʧʼxyʒ])(?<!ptʼ)ie => IE
+((?:ʧʼ|ʧ|x|y|ʒ))IE => \1e
+IE -> ie
+#yi => #i
+([^aeiou#])yi => \1i
+# 8. uo becomes ue: k'uov > k'uev (man), tzuol > tzuel (one).
+uo -> ue
+# 8b. g between a vowel and x or p' is swallowed: *sparak'xan > sparexen (sowed, I am told).
+(?<=[aeiou])g(?=x|pʼ) => 
+# 9. a after the first syllable becomes e: ilkal > ilkel (witness), sparak'- > spareg- (sowed).
+({V}[^aeiou]+)a => \1e
+({V}[^aeiou#]+)a => \1e
+# 10. Short i and u at the end of a word of two syllables or more are lost, unless two consonants stand before them: rieta keeps its vowel, chikhu > chikh (the pull of a place), oru > or.
+({V})(ʧʼ|[^aeiou#])[iu]# => \1\2#
+# 11. dh becomes z after the time of rule 3: chadh- > chaz-.
+ð -> z
+# --- Romanization (spelling only) ---
+χ -> kh
+ɣ -> gh
+ʦ -> tz
+ʧ -> ch
+ʒ -> j
+ʼ -> '

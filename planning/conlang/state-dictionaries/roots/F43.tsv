@@ -1,0 +1,1060 @@
+id	meaning	proto	source
+0001	I	sux	bank
+0002	you (one)	ttir	bank
+0003	he, she, it	fen	bank
+0004	we (with you)	nan	bank
+0005	we (without you)	la	bank
+0006	you (many)	pik	bank
+0007	they	nnos	bank
+0008	this	mman	bank
+0009	that	tek	bank
+0010	who	ttar	bank
+0011	what	ssel	bank
+0012	where	sol	bank
+0013	when	sa	bank
+0014	how	vay	bank
+0015	why	mmin	bank
+0016	not	fa	bank
+0017	no	kil	bank
+0018	yes	rak	bank
+0019	and	nil	bank
+0020	or	llil	bank
+0021	if	ttik	bank
+0022	because	ssok	bank
+0023	all	nner	bank
+0024	some	hur	bank
+0025	none	fe	bank
+0026	other	mmix	bank
+0027	same	po	bank
+0028	only	kel	bank
+0029	again	kis	bank
+0030	very	kkul	bank
+0031	perhaps	mi	bank
+0033	there	mmun	bank
+0034	now	tol	bank
+0035	then	vas	bank
+0036	soon	mil	bank
+0037	long ago	kur	bank
+0038	always	li	bank
+0039	never	lul	bank
+0040	already	kex	bank
+0041	self	nir	bank
+0042	one	kkil	bank
+0043	two	hhok	bank
+0044	three	kal	bank
+0045	four	nul	bank
+0046	five	hi	bank
+0047	six	vos	bank
+0048	seven	le	bank
+0049	eight	ttos	bank
+0050	nine	hhu	bank
+0051	ten	nal	bank
+0052	twenty	rin	bank
+0055	half	lix	bank
+0056	first	mix	bank
+0057	last	re	bank
+0058	many	mor	bank
+0059	few	fan	bank
+0060	enough	gex	bank
+0061	count	fak	attested: count
+0062	measure	pon	bank
+0064	a pace or arm's length (a unit)	ssul	bank
+0065	a day's journey (a unit)	tti	bank
+0066	pair	nnes	bank
+0067	part, share	muy	bank
+0068	person	pal	attested: person, of any kind
+0069	man	nis	bank
+0070	woman	ka	bank
+0071	child	llir	bank
+0072	boy	pex	bank
+0073	girl	ven	bank
+0074	infant	par	bank
+0075	old person	ttax	bank
+0076	name	pa	bank
+0077	a people, folk	llos	bank
+0078	friend	pur	bank
+0079	enemy	vuy	bank
+0080	stranger	nnik	bank
+0081	guest	vis	bank
+0082	neighbour	tox	bank
+0083	crowd	rek	bank
+0084	mother	ken	attested: mother, mother's sister
+0085	father	kek	attested: father, father's brother
+0086	elder sibling	hik	bank
+0087	younger sibling	mun	bank
+0088	son	nuk	attested: son
+0089	daughter	nun	attested: daughter
+0090	grandparent	mmis	bank
+0091	grandchild	ten	bank
+0092	mother's sibling	pil	bank
+0093	father's sibling	na	bank
+0094	husband	mmal	attested: spouse
+0095	wife	fax	bank
+0096	parent-in-law	llen	bank
+0097	ancestor	mmax	bank
+0098	clan, lineage	kol	bank
+0099	household	hen	bank
+0100	orphan	ne	bank
+0101	widow, widower	tan	bank
+0102	head	ssen	bank
+0103	hair	nnen	bank
+0104	face	vax	bank
+0105	eye	pe	attested: eye
+0106	ear	ttel	bank
+0107	nose	tis	bank
+0108	mouth	nen	bank
+0109	tooth	ssas	bank
+0110	tongue	vo	bank
+0111	neck	vox	bank
+0112	throat	sak	bank
+0113	shoulder	tik	bank
+0114	arm	fix	bank
+0115	hand	ta	attested: hand
+0116	finger	kkan	bank
+0117	nail, claw	fon	bank
+0118	chest	nay	bank
+0119	breast	gi	bank
+0120	back	ves	bank
+0121	belly	nna	bank
+0122	heart	llu	bank
+0123	liver	kos	bank
+0124	lung	non	bank
+0125	bone	sso	bank
+0126	skin, hide	tos	bank
+0127	blood	ha	bank
+0128	flesh	ggax	bank
+0129	fat	kir	bank
+0130	leg	nix	bank
+0131	knee	ttas	bank
+0132	foot	mmas	bank
+0133	voice	puk	bank
+0134	breath	mas	bank
+0135	tear	mux	bank
+0136	sweat	nar	bank
+0137	spit	ttun	bank
+0138	urine	fok	bank
+0139	dung	tex	bank
+0140	body	llik	bank
+0141	tail	llol	bank
+0142	horn	se	bank
+0143	wing	me	bank
+0144	feather	ttan	bank
+0145	egg	hhus	bank
+0146	scar	may	bank
+0147	see	sel	attested: see
+0148	look at	vil	bank
+0149	hear	fik	bank
+0150	listen	kkik	bank
+0151	smell	mel	bank
+0152	touch	nak	bank
+0153	taste	sun	bank
+0154	eat	mes	attested: eat
+0155	drink	nes	attested: drink
+0156	bite	hu	bank
+0157	chew	fas	bank
+0158	swallow	pak	bank
+0159	suck	sis	bank
+0160	breathe	ful	bank
+0161	cough	pin	bank
+0162	vomit	mal	bank
+0163	laugh	ttil	bank
+0164	weep	nnuk	bank
+0165	sing	ser	bank
+0166	sleep	ttes	attested: sleep
+0167	dream	ssox	bank
+0168	wake	mo	bank
+0169	be born	ho	bank
+0170	bear a child	nox	bank
+0171	grow	lil	bank
+0172	live	fil	bank
+0173	die	pux	attested: die
+0174	kill	so	bank
+0175	be ill	pix	bank
+0176	heal	fin	bank
+0177	ache	mmek	bank
+0178	bleed	tter	bank
+0179	be tired	ggen	bank
+0180	hunger	llul	bank
+0181	thirst	gek	bank
+0182	fear	fux	bank
+0183	blush	hho	bank
+0184	go	vor	attested: go
+0185	come	vok	attested: come
+0186	walk	rer	bank
+0187	run	kan	bank
+0188	climb	rir	attested: climb
+0189	fall	ggak	bank
+0190	jump	hek	bank
+0191	swim	kkek	bank
+0192	fly	sox	bank
+0193	crawl	gun	bank
+0194	dance	val	bank
+0195	stand	go	bank
+0196	sit	lel	bank
+0197	lie	han	bank
+0198	hang	kes	bank
+0199	turn	ras	bank
+0200	return	ma	bank
+0201	arrive	gguk	bank
+0202	leave	kox	bank
+0203	enter	he	bank
+0204	go out	va	bank
+0205	follow	kar	bank
+0206	lead	ggun	bank
+0207	flee	hhon	bank
+0208	hide	ggok	bank
+0209	seek	rax	bank
+0210	find	hor	bank
+0211	lose	san	bank
+0212	stay	ttin	bank
+0213	meet	llor	bank
+0214	pass by	sser	bank
+0215	cross over	vul	bank
+0216	hold	ssar	bank
+0217	take	nok	attested: take
+0218	give	nor	attested: give
+0219	put	hux	bank
+0220	carry	kka	attested: carry
+0221	throw	tus	bank
+0222	pull	kor	bank
+0223	push	ro	bank
+0224	tie	pu	bank
+0225	untie	hhuy	bank
+0226	cut	sson	bank
+0227	split	mir	bank
+0228	break	ttor	bank
+0229	hit	lin	bank
+0230	rub	su	bank
+0231	scratch	hhir	bank
+0232	wash	ttay	bank
+0233	wipe	vur	bank
+0234	press, squeeze	sir	bank
+0235	fold	lus	bank
+0236	open	tu	bank
+0237	shut	ttul	bank
+0238	dig	ssor	bank
+0239	cover	von	bank
+0240	fill	tten	bank
+0241	pour	mmi	bank
+0242	mix	gol	bank
+0243	make	gal	attested: make, build
+0244	use	nnir	bank
+0245	mend	suk	bank
+0246	sew	hhex	bank
+0247	weave	llas	attested: weave
+0248	plait	ttu	bank
+0249	beat with a hammer	ri	bank
+0250	burn (something)	til	bank
+0251	cook	vuk	bank
+0252	roast	ner	bank
+0253	boil	pos	bank
+0254	grind	sek	bank
+0255	sharpen	mmux	bank
+0256	light (a fire)	run	bank
+0257	put out (a fire)	vin	bank
+0258	know	ke	attested: know
+0259	think	nik	bank
+0260	understand	ggu	bank
+0261	remember	mmo	bank
+0262	forget	ssal	bank
+0263	learn	nos	bank
+0264	teach	pir	bank
+0265	want	las	bank
+0266	love	nel	bank
+0267	hate	ray	bank
+0268	hope	nax	bank
+0269	trust	guk	bank
+0270	be angry	sar	bank
+0271	be ashamed	tin	bank
+0272	be glad	ttus	bank
+0273	grieve	kken	bank
+0274	say	pax	attested: tell, say
+0275	speak	mmik	bank
+0276	ask	hun	bank
+0277	answer	ga	bank
+0278	call	nnex	bank
+0279	shout	ki	bank
+0280	whisper	pan	bank
+0281	tell a story	gar	bank
+0282	promise	mik	bank
+0283	lie, deceive	hin	bank
+0284	praise	nek	bank
+0285	mock	ral	bank
+0286	curse (swear at)	lal	bank
+0287	thank	fek	bank
+0288	greet	gux	bank
+0289	agree	fer	bank
+0290	quarrel	kku	bank
+0291	play	ggol	bank
+0292	joke	tel	bank
+0293	be, exist	vik	bank
+0294	become	mmen	bank
+0295	have	mol	bank
+0296	be like	luk	bank
+0297	be able	nnar	bank
+0298	must	no	bank
+0299	begin	nnek	bank
+0300	end	max	bank
+0301	happen	hhak	bank
+0302	wait	gen	bank
+0303	change	sen	bank
+0304	help	ttok	bank
+0305	hinder	ler	bank
+0306	share	mar	bank
+0307	belong	por	bank
+0308	sun	sin	attested: sun
+0309	the great moon	nin	attested: the great moon; a month
+0310	the small moon	min	attested: the small moon
+0311	star	sal	bank
+0312	sky	ti	attested: sky
+0313	cloud	rur	bank
+0314	rain	fir	attested: rain
+0315	snow	mus	bank
+0316	ice	fal	bank
+0317	frost	ssik	attested: frost
+0318	hail	nnol	bank
+0319	fog, mist	tux	bank
+0320	dew	mmon	bank
+0321	wind	hol	attested: wind
+0322	storm	rux	bank
+0323	thunder	ssun	bank
+0324	lightning	has	bank
+0325	rainbow	kon	bank
+0326	fire	six	attested: fire
+0327	flame	ses	bank
+0328	smoke	kkos	bank
+0329	ash	hak	bank
+0330	ember	sses	bank
+0331	light	for	bank
+0332	dark	nnak	bank
+0333	shadow	mmak	bank
+0334	heat	ssur	bank
+0335	cold	hhax	bank
+0336	an eclipse	nur	bank
+0337	the two moons full together	llex	bank
+0338	day	ttex	attested: day
+0339	night	tte	attested: night
+0340	dawn	gu	bank
+0341	noon	ger	bank
+0342	dusk	pel	bank
+0343	yesterday	kuk	bank
+0344	today	gak	bank
+0345	tomorrow	mme	bank
+0347	month (great moon)	fuy	bank
+0348	round of the small moon	pok	bank
+0349	year	nol	bank
+0350	season	hex	bank
+0351	dry season	pus	bank
+0352	wet season	vex	bank
+0353	winter	ssay	bank
+0354	spring	nnur	bank
+0355	summer	ttur	bank
+0356	autumn	tak	bank
+0357	age, era	lar	bank
+0358	big	ssak	bank
+0359	small	lan	bank
+0360	long	tuk	bank
+0361	short	kkur	bank
+0362	tall	kkin	bank
+0363	wide	ttal	bank
+0364	narrow	hok	bank
+0365	thick	ssan	bank
+0366	thin	kuy	bank
+0367	deep	tir	bank
+0368	shallow	llis	bank
+0369	full	ttix	bank
+0370	empty	lex	bank
+0371	heavy	lak	bank
+0372	light in weight	ggir	bank
+0373	hard	fex	bank
+0374	soft	rul	bank
+0375	rough	lir	bank
+0376	smooth	si	bank
+0377	sharp	rel	bank
+0378	blunt	ggi	bank
+0379	wet	gix	bank
+0380	dry	nex	bank
+0381	hot	lek	bank
+0382	cold to the touch	mmuy	bank
+0383	warm	sax	attested: red and yellow, "warm"
+0384	cool	vi	bank
+0385	new	llok	bank
+0386	old (of things)	lun	bank
+0387	young	ges	bank
+0388	good	ggan	bank
+0389	bad	vu	bank
+0390	true	ku	bank
+0391	false	muk	bank
+0392	strong	hhar	bank
+0393	weak	llin	bank
+0394	fast	hox	bank
+0395	slow	ssis	bank
+0396	clean	vus	bank
+0397	dirty	tok	bank
+0398	beautiful	ruk	bank
+0399	ugly	lok	bank
+0400	straight	his	bank
+0401	crooked	pi	bank
+0402	round	ssir	bank
+0403	flat	sul	bank
+0404	ripe	ggo	bank
+0405	rotten	nnix	bank
+0406	raw	lo	bank
+0407	sweet	tas	bank
+0408	salty	mox	bank
+0409	bitter	hal	bank
+0410	sour	huy	bank
+0411	loud	hhen	bank
+0412	silent	lluk	bank
+0413	wild	ttuk	bank
+0414	tame	tul	bank
+0415	rich	nu	bank
+0416	poor	hhek	bank
+0417	brave	far	bank
+0418	wise	pes	bank
+0419	foolish	kul	bank
+0420	kind	per	bank
+0421	cruel	lles	bank
+0422	holy, set apart	hhuk	bank
+0423	alone	ros	bank
+0424	hollow	lla	bank
+0425	steep	rar	bank
+0426	shining	kkix	bank
+0427	broken	sex	bank
+0428	left	ker	bank
+0429	right	nnil	bank
+0430	white	tix	attested: white
+0431	black	tun	attested: black
+0432	red	mmok	bank
+0433	green	fo	attested: green
+0434	yellow	ssus	bank
+0435	blue	to	attested: blue
+0436	brown	gguy	bank
+0437	grey	pul	bank
+0438	violet	vol	bank
+0439	spotted	kkol	bank
+0440	striped	fi	bank
+0441	up, above	gas	bank
+0442	down, below	nus	bank
+0443	inside	ra	bank
+0444	outside	kkuy	bank
+0445	front	len	bank
+0446	behind	te	bank
+0447	near	llek	bank
+0448	far	ter	bank
+0449	middle	mer	bank
+0450	edge	ssek	bank
+0451	side	fox	bank
+0452	end, tip	lux	bank
+0453	bottom, base	rik	bank
+0454	top, summit	mon	bank
+0455	between	nuy	bank
+0456	around	pas	bank
+0457	sunrise side (east)	kax	bank
+0458	sunset side (west)	ttuy	bank
+0459	north	sur	bank
+0460	south	lur	bank
+0461	upstream	lol	bank
+0462	downstream	hay	bank
+0463	inland	ssin	bank
+0464	seaward	fun	bank
+0465	this side	ssax	bank
+0466	the far side	lon	bank
+0467	the frame the language itself uses (wind, slope, bank)	vek	bank
+0468	water	nux	attested: water
+0469	river	hul	attested: river
+0470	great river	ssol	bank
+0471	stream, brook	ran	bank
+0472	spring, source	vun	bank
+0473	seasonal stream, dry bed	llal	bank
+0474	headwaters	nnun	bank
+0475	tributary	lu	bank
+0476	confluence	mmir	bank
+0477	river fork	gos	bank
+0478	river mouth	ller	bank
+0479	delta	llur	bank
+0480	estuary	llix	bank
+0481	meander, bend	nni	bank
+0482	oxbow	ssix	bank
+0483	ford	hix	bank
+0484	rapids	kux	bank
+0485	waterfall	mur	bank
+0486	gorge	fes	bank
+0487	river island	rok	bank
+0488	sandbar	ttis	bank
+0489	bank (of a river)	sik	bank
+0490	floodplain	vel	bank
+0491	flood	mex	bank
+0493	ditch	mmel	bank
+0494	dam, weir	hhun	bank
+0495	pool	kok	bank
+0496	pond	her	bank
+0497	lake	pen	bank
+0498	lake with no outlet	rix	bank
+0499	lagoon	ssu	bank
+0500	marsh	hhan	bank
+0501	reed swamp	kkox	bank
+0502	bog	nnan	bank
+0503	well	sse	bank
+0504	hot spring	nnax	bank
+0505	still water, slack	kko	bank
+0506	whirlpool	ttek	bank
+0507	wide water crossing, ferry place	kak	bank
+0508	earth, ground	mmer	bank
+0509	land, country	ggas	bank
+0510	mountain	ggor	bank
+0511	mountain range	pol	bank
+0512	peak	ssex	bank
+0513	ridge	gox	bank
+0514	saddle, pass	ru	bank
+0515	spur	hhox	bank
+0516	slope	llan	bank
+0517	foot of a mountain	ni	bank
+0518	hill	lax	bank
+0519	low round hill	gir	bank
+0520	lone hill	lli	bank
+0521	plateau, tableland	hil	bank
+0522	cliff	hir	attested: cliff
+0523	ledge, terrace	res	bank
+0524	valley	kke	bank
+0525	side valley	tar	bank
+0526	hollow, basin	fos	bank
+0527	cave	kkuk	bank
+0528	overhang	hus	bank
+0529	sinkhole	ril	bank
+0530	ravine	ssil	bank
+0531	boulder	kkun	bank
+0532	stone	ko	attested: stone
+0533	gravel	gik	bank
+0534	scree	fol	bank
+0535	landslide	ssos	bank
+0536	sunny side	gin	bank
+0537	shaded side	ggar	bank
+0538	crater	lik	bank
+0539	earthquake	sas	bank
+0540	plain	tto	attested: plain, open land
+0541	meadow	kas	bank
+0542	pasture	ggel	bank
+0543	steppe	suy	bank
+0544	heath	ttak	bank
+0545	waste ground	kkar	bank
+0546	clearing	son	bank
+0547	burnt ground	kay	bank
+0548	forest	les	bank
+0549	grove	mmil	bank
+0550	dense wood, thicket	kkis	bank
+0551	edge of the forest	ttux	bank
+0552	lone tree	ver	bank
+0553	mud	tes	bank
+0554	clay	lis	bank
+0555	sand	llun	bank
+0556	silt	sil	bank
+0557	black soil	gor	bank
+0558	red soil	fuk	bank
+0559	chalk, pale rock	llar	bank
+0560	salt pan	sor	bank
+0561	dust	sok	bank
+0562	field	tta	attested: field, terrace
+0563	fallow	los	bank
+0564	terrace field	ris	bank
+0565	orchard	kkak	bank
+0566	garden	ggil	bank
+0567	hedge, boundary strip	pun	bank
+0568	sea	nno	bank
+0569	open sea	gon	bank
+0570	coast, shore	hhe	bank
+0571	beach	ssux	bank
+0572	cape	gge	bank
+0573	peninsula	fis	bank
+0574	bay	hhol	bank
+0575	gulf	gan	bank
+0576	strait	kix	bank
+0577	island	llay	bank
+0578	islet	pek	bank
+0579	chain of islands	pay	bank
+0580	reef	hhik	bank
+0581	sea cliff	gok	bank
+0582	sea cave	hax	bank
+0583	tidal flat	tay	bank
+0584	salt marsh	hhel	bank
+0586	anchorage	har	bank
+0587	current	nas	bank
+0588	tide	kkay	bank
+0589	the double spring tide	mul	bank
+0590	ebb	hhos	bank
+0591	wave	llax	bank
+0592	surf	ssuy	bank
+0593	foam	ttox	bank
+0594	shoal	hos	bank
+0595	the drop to deep water	mma	bank
+0596	dune	rex	bank
+0597	dune sea	ggox	bank
+0598	stony desert	hhil	bank
+0599	dry wash	ruy	bank
+0601	mirage	nnon	bank
+0602	dust storm	var	bank
+0603	salt lake	tax	bank
+0604	date or desert palm	gger	bank
+0605	thornbush	huk	bank
+0606	caravan track	lox	bank
+0607	well shaft	pox	bank
+0609	a rain that never reaches the ground	mis	bank
+0610	glacier	ron	bank
+0611	snowfield	hel	bank
+0612	snow on the ground	mmex	bank
+0613	snowdrift	hon	bank
+0614	frozen ground	nne	bank
+0615	sea ice	tor	bank
+0616	ice edge	vix	bank
+0617	crevasse	kkir	bank
+0618	tundra	nnel	bank
+0619	northern forest	gus	bank
+0620	thaw	ggis	bank
+0621	polar night	mmos	bank
+0622	midnight sun	nnox	bank
+0623	sledge road	mmul	bank
+0624	lights in the night sky	vux	bank
+0625	rainforest	fus	bank
+0626	canopy	nnas	bank
+0627	forest floor	kus	bank
+0628	liana	gis	bank
+0629	buttress root	nnal	bank
+0630	flooded forest	mos	bank
+0631	mangrove	ge	bank
+0632	cloud forest	sos	bank
+0633	giant tree	hhin	bank
+0634	bamboo or cane	fur	bank
+0635	tree fern	nnok	bank
+0636	leaf rain, drip	mmol	bank
+0637	volcano	hha	bank
+0638	lava	tuy	bank
+0639	hardened lava	kkux	bank
+0640	steam vent	kkes	bank
+0641	pumice	kkax	bank
+0642	ash fall	nnor	bank
+0643	crater lake	ggik	bank
+0645	obsidian	kki	bank
+0646	homestead	hhor	bank
+0647	hamlet	llon	bank
+0648	village	gil	bank
+0650	town	ggex	bank
+0653	quarter of a town	rol	bank
+0654	street	ssuk	bank
+0655	square	ggin	bank
+0656	road	hhis	bank
+0657	path	hhes	bank
+0658	crossroads	ton	bank
+0659	bridge	ttol	attested: bridge
+0660	gate	sus	bank
+0661	wall	nnin	bank
+0662	tower	hher	bank
+0663	fort	ggus	bank
+0664	camp	fay	bank
+0666	mill	hhal	bank
+0667	kiln	kkok	bank
+0668	mine	hhix	bank
+0669	quarry	mmor	bank
+0670	salt works	guy	bank
+0671	granary	say	bank
+0672	landing	gax	bank
+0673	border	lluy	bank
+0674	border stone	llo	bank
+0675	ruin	rus	bank
+0676	mound over a ruin	mmu	bank
+0677	grave	ggon	bank
+0678	graveyard	gur	bank
+0679	shrine	ggos	bank
+0681	watch hill	rox	bank
+0682	abandoned village	tur	bank
+0683	new settlement	mmar	bank
+0684	land held by a lord	llel	bank
+0685	common land	kkel	bank
+0705	tree	vir	attested: tree
+0706	leaf	gay	bank
+0707	root	nnul	bank
+0708	bark	nnux	bank
+0709	branch	mmus	bank
+0710	trunk	ren	bank
+0711	flower	kkas	bank
+0712	fruit	kkal	bank
+0713	seed	mok	attested: seed
+0714	berry	mmur	bank
+0715	nut	mmay	bank
+0716	thorn	hhay	bank
+0717	grass	fu	attested: grass
+0718	reed	lle	bank
+0719	moss	kkus	bank
+0720	mushroom	mmox	bank
+0721	vine	kkor	bank
+0722	herb	nnis	bank
+0723	wood	llux	bank
+0724	resin	mmuk	bank
+0725	sap	hhux	bank
+0726	straw	nnay	bank
+0735	animal	ggix	bank
+0736	bird	kker	bank
+0737	fish	puy	bank
+0738	snake	llak	bank
+0739	louse	kkex	bank
+0740	fly (insect)	tto	bank
+0741	mosquito	llox	bank
+0742	ant	hhas	bank
+0743	bee	llus	bank
+0744	spider	ggay	bank
+0745	worm	nnuy	bank
+0746	butterfly or moth	ggek	bank
+0747	frog	ggux	bank
+0748	lizard	kkon	bank
+0749	turtle	ggal	bank
+0750	mouse, rat	nnus	bank
+0751	bat	mmes	bank
+0752	hare	la	bank
+0753	deer	ggur	bank
+0754	wild pig	hhi	bank
+0755	wolf or wild dog	gul	bank
+0756	bear	ro	bank
+0758	fox	vol	bank
+0759	monkey	ggul	bank
+0760	seal	gges	bank
+0761	whale	lon	bank
+0762	eagle	tte	bank
+0763	crow	na	bank
+0764	owl	sal	bank
+0765	dove	hhul	bank
+0766	waterbird	kken	bank
+0767	crane	sek	bank
+0768	crab	llo	bank
+0769	shellfish	ttan	bank
+0770	eel	hux	bank
+0774	dog	hhi	bank
+0775	cattle	les	bank
+0776	ox	fe	bank
+0777	cow	kka	bank
+0778	calf	sir	bank
+0779	sheep	lluk	bank
+0780	goat	vor	bank
+0781	pig	hor	bank
+0782	fowl	mas	bank
+0786	milk	fe	bank
+0787	wool	vor	bank
+0788	herd	kal	bank
+0789	flock	llay	bank
+0790	herder	sin	bank
+0792	yoke	ho	bank
+0793	cart	mi	bank
+0794	wheel	fek	bank
+0795	ride	lin	bank
+0796	graze	sar	bank
+0797	slaughter	ler	bank
+0798	grain	mu	attested: grain
+0802	bean	mmis	bank
+0803	onion or garlic	tta	bank
+0804	root crop	vos	bank
+0805	gourd	mil	bank
+0806	fruit tree	pex	bank
+0807	oil	lir	bank
+0808	oil tree	tten	bank
+0809	flour	gak	bank
+0810	bread or the staple dish	mux	bank
+0811	porridge	fin	bank
+0812	soup	lo	bank
+0813	meat	ttol	bank
+0814	salt	ggu	bank
+0815	honey	tol	bank
+0816	cheese or curd	fin	bank
+0817	beer	ttay	bank
+0825	food	tik	bank
+0826	meal	hek	bank
+0827	feast	her	bank
+0828	famine	fur	bank
+0829	sow	nen	bank
+0830	reap	lla	bank
+0831	plough (noun)	kes	bank
+0832	plough (verb)	mek	bank
+0833	hoe	ka	bank
+0834	sickle	hil	bank
+0835	thresh	har	bank
+0836	winnow	te	bank
+0837	harvest	ssun	bank
+0838	dung the field	te	bank
+0839	graft	vol	bank
+0840	prune	fik	bank
+0841	water the fields	kil	bank
+0842	plant out	ve	bank
+0843	store	tok	bank
+0844	millstone	ka	bank
+0845	sack	min	bank
+0846	furrow	hak	bank
+0847	scarecrow, field guard	fex	bank
+0848	house	gga	attested: house
+0849	door	kix	bank
+0851	roof	tox	bank
+0852	wall of a house	vo	bank
+0853	floor	ttex	bank
+0854	hearth	kus	bank
+0855	room	no	bank
+0856	bed	ssuy	bank
+0857	mat	ha	bank
+0858	lamp	ssel	bank
+0859	pot	nnu	attested: pot, bowl
+0860	bowl	sek	bank
+0861	basket	tus	bank
+0862	jar	ver	bank
+0863	box, chest	ttik	bank
+0864	knife	vox	bank
+0865	axe	mu	bank
+0866	hammer	va	bank
+0867	needle	man	bank
+0868	thread	lor	attested: thread, cable
+0869	rope	vur	bank
+0870	net	te	bank
+0871	stick	rek	bank
+0872	ladder	ttol	bank
+0873	broom	puk	bank
+0874	spoon	mol	bank
+0884	blanket	ni	bank
+0885	cradle	kul	bank
+0886	toy	vek	bank
+0887	cloth	tton	attested: cloth
+0888	garment	mmen	bank
+0889	shirt or upper wrap	ha	bank
+0890	lower garment	mun	bank
+0891	coat, cloak	luy	bank
+0892	belt	nnul	bank
+0893	shoe	tel	bank
+0894	hat	nnol	bank
+0895	ring	ku	bank
+0896	bead	mmer	bank
+0897	veil	llon	bank
+0898	silk	luy	attested: silk
+0900	linen	ssil	bank
+0901	leather	vun	bank
+0902	fur	hhun	bank
+0903	dye	pex	bank
+0904	wear	ssis	bank
+0905	naked	nix	bank
+0906	tattoo or body mark	fok	bank
+0907	comb	ner	bank
+0908	smith	tas	bank
+0909	potter	vux	bank
+0910	weaver	fo	bank
+0911	carpenter	tta	bank
+0912	iron	nen	bank
+0913	copper	so	bank
+0914	gold	mis	bank
+0915	silver	lek	bank
+0919	coal	pex	bank
+0920	tool	vun	bank
+0921	saw	pak	bank
+0922	nail	sax	bank
+0923	forge	tik	bank
+0924	bellows	hhes	bank
+0925	wheel for pots	non	bank
+0926	trade	ke	bank
+0927	buy	kin	bank
+0928	sell	hin	bank
+0929	price	no	bank
+0931	debt	kar	bank
+0932	pay	ros	bank
+0933	market	nnir	bank
+0935	goods	vo	bank
+0936	weigh	ken	bank
+0938	profit	sson	bank
+0939	cheat	ran	bank
+0943	contract	sal	bank
+0944	wage	hos	bank
+0945	hire	pel	bank
+0946	boat	lis	bank
+0948	canoe or skin boat	sel	bank
+0949	raft	gis	bank
+0950	paddle	sux	bank
+0951	sail	gil	bank
+0952	mast	ttux	bank
+0955	steersman	kux	bank
+0956	sailor	su	bank
+0957	ferry	sok	bank
+0958	fisherman	sos	bank
+0959	fish hook	tta	bank
+0960	harpoon	hhin	bank
+0961	tar	ttux	bank
+0962	hull	vin	bank
+0963	row	ttin	bank
+0964	float along	ke	bank
+0965	sink	san	bank
+0966	wreck	hox	bank
+0967	pilot	hun	bank
+0968	ruler	go	bank
+0970	queen or ruler's spouse	llen	bank
+0971	heir	mes	bank
+0972	lord	tin	bank
+0973	council	llek	bank
+0974	assembly	nin	bank
+0975	elder	nu	bank
+0976	judge	ttax	bank
+0979	tribute	ve	bank
+0980	law	ggo	bank
+0981	custom	kek	bank
+0982	court of law	ggil	bank
+0983	witness	may	bank
+0984	oath	fax	bank
+0985	crime	ka	bank
+0986	theft	ho	bank
+0987	murder	ren	bank
+0988	punishment	nuy	bank
+0989	fine	kek	bank
+0991	free person	fo	bank
+0992	bound servant, slave	hel	bank
+0993	citizen, member	tte	bank
+0994	realm	mul	bank
+0997	envoy	sis	bank
+0998	treaty	vuk	bank
+0999	crown or badge of rule	sse	bank
+1001	flag, standard	mes	bank
+1003	inherit	nin	bank
+1004	rule (verb)	kix	bank
+1005	obey	se	bank
+1006	rebel	ttal	bank
+1007	petition	sa	bank
+1009	war	he	bank
+1010	battle	kol	bank
+1012	soldier	hus	bank
+1013	warrior	les	bank
+1014	guard	men	bank
+1016	scout	pex	bank
+1017	spear	vos	bank
+1019	bow	pir	bank
+1020	arrow	vo	bank
+1021	shield	lo	bank
+1026	siege	nuk	bank
+1027	raid	nak	bank
+1028	victory	kor	bank
+1029	defeat	mox	bank
+1030	peace	hon	bank
+1031	truce	no	bank
+1032	captive	fok	bank
+1033	ransom	tay	bank
+1034	plunder	fe	bank
+1035	wound	mix	bank
+1036	spy	fal	bank
+1041	scribe	sir	bank
+1043	student	mek	bank
+1044	teacher	ko	bank
+1050	medicine	mmer	bank
+1051	healer	ten	bank
+1053	disease	nul	bank
+1054	plague	sso	bank
+1055	fever	han	bank
+1056	madness	tin	bank
+1057	history	kus	bank
+1058	poem	kel	bank
+1059	song	gga	bank
+1060	riddle	ses	bank
+1061	proverb	te	bank
+1062	language	sex	bank
+1063	translate	has	bank
+1064	interpreter	mas	bank
+1065	drum	ma	bank
+1066	flute	ssel	bank
+1068	dance (noun)	ttik	bank
+1069	mask	lar	bank
+1071	paint	tta	bank
+1072	carve	gi	bank
+1073	picture	sar	bank
+1074	statue	tix	bank
+1075	game	vik	bank
+1077	wrestling	lak	bank
+1078	race	nir	bank
+1079	festival	sik	bank
+1080	gift	fin	bank
+1081	story	kuk	bank
+1082	joke (noun)	fe	bank
+1083	toy or puppet	llal	bank
+1084	colour	ko	bank
+1095	birth	ggok	bank
+1096	naming	fel	bank
+1097	coming of age	vuy	bank
+1098	betrothal	fox	bank
+1099	marriage	gar	bank
+1100	bride-wealth or dowry	hhes	bank
+1101	divorce	ka	bank
+1102	old age	hos	bank
+1103	death	mmox	bank
+1104	corpse	fis	bank
+1105	burial or other way with the dead	fuk	bank
+1106	funeral	vix	bank
+1107	mourning	ttor	bank
+1108	will, inheritance	ttir	bank
+1109	birthday or year-count	ssa	bank
+1110	honour	kku	bank
+1111	shame	ssuk	bank
+1112	duty	sas	bank
+1113	mercy	ssuk	bank
+1114	justice	har	bank
+1115	freedom	me	bank
+1116	courage	max	bank
+1117	patience	vak	bank
+1118	greed	fen	bank
+1119	pride	lox	bank
+1120	envy	vak	bank
+1121	wisdom	huy	bank
+1122	luck	fel	attested: luck
+1123	fate	mme	bank
+1124	guilt	rak	bank
+1125	debt of thanks	go	bank
+1126	insult	kin	bank
+1127	revenge	nor	bank
+1128	truth	ris	bank
+1129	peace of mind	ran	bank
+1130	abundance	nax	bank
+1131	beauty	kir	bank
+1132	order	vo	bank
+1133	danger	ggil	bank
+1134	secret	mmun	bank
+1135	the virtue this people prizes most	ten	bank
+1136	power, god	kul	bank
+1137	small local spirit	tak	bank
+1138	demon, hostile power	kas	bank
+1139	remnant, ghost	pis	attested: ghost
+1140	soul or self	ses	bank
+1141	breath-soul, if separate	ggar	bank
+1142	the remembered dead	hhik	bank
+1143	the forgotten dead	man	bank
+1144	mana, as common people name it	sa	bank
+1145	mana well	six	bank
+1146	dense, strong ground	hun	bank
+1147	thin, bad ground	gar	bank
+1148	the uneasy feeling of a strong place	nux	bank
+1149	haunted	tun	bank
+1150	sign, omen	nas	bank
+1151	magic	kas	bank
+1152	magician	hor	bank
+1153	witch or harmful magician	llik	bank
+1154	diviner	kak	bank
+1155	medium for the dead	ro	bank
+1156	sensitive person	llu	bank
+1157	familiar beast	ra	bank
+1158	enchanted thing	nnun	bank
+1159	ward	puk	bank
+1160	curse	mex	bank
+1161	blessing	kis	bank
+1162	prophecy	nun	bank
+1163	sleeping god	sil	bank
+1164	a power that has two faces	ssex	bank
+1165	land spoiled by magic	mel	bank
+1166	a gate or passing between far places	kar	bank
+1167	read the unseen	hhes	bank
+1168	press a shape on things, conjure	kkal	bank
+1169	keep from fading, sustain	nus	bank
+1170	wear away, blight	ttak	bank
+1171	bind two things	ssar	bank
+1172	send across distance	re	bank
+1173	feed a power	mmal	bank
+1174	starve a power	tok	bank
+1175	banish	mu	bank
+1176	summon	vil	bank
+1177	raise the dead	nnol	bank
+1178	true-killing (leaving nothing to linger)	te	bank
+1179	overreach and be spent	hok	bank
+1180	lift a curse	go	bank
+1181	preserve food by craft	fun	bank
+1195	human	tal	attested: human

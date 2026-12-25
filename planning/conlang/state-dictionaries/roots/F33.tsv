@@ -1,0 +1,1063 @@
+id	meaning	proto	source
+0001	I	gakl	bank
+0002	you (one)	ladn	bank
+0003	he, she, it	wazulk	bank
+0004	we (with you)	bulq	bank
+0005	we (without you)	yuqusq	bank
+0006	you (many)	zirâm	bank
+0007	they	dawx	bank
+0008	this	tal	bank
+0009	that	lakl	bank
+0010	who	hisi	bank
+0011	what	shimq	bank
+0012	where	hulp	bank
+0013	when	puk	bank
+0014	how	qaqramsh	bank
+0015	why	kaq	bank
+0016	not	paralp	bank
+0017	no	hâbix	bank
+0018	yes	lan	bank
+0019	and	suxd	bank
+0020	or	ġib	bank
+0021	if	tanakl	bank
+0022	because	diwsh	bank
+0023	all	labiwx	bank
+0024	some	xaq	bank
+0025	none	mimsh	bank
+0026	other	qanz	bank
+0027	same	xaly	bank
+0028	only	parîk	bank
+0029	again	zidn	bank
+0030	very	mart	bank
+0031	perhaps	faralq	bank
+0033	there	qakax	bank
+0034	now	tidn	bank
+0035	then	filqânz	bank
+0036	soon	pasûk	bank
+0037	long ago	damalk	bank
+0038	always	sabadn	bank
+0039	never	rafab	bank
+0040	already	namarp	bank
+0041	self	qany	bank
+0042	one	qad	attested: one
+0043	two	tiwi	attested: two
+0044	three	hamk	attested: three
+0045	four	zubl	attested: four
+0046	five	labuq	attested: five
+0047	six	yugur	attested: six
+0048	seven	pimalq	bank
+0049	eight	dafil	attested: eight
+0050	nine	kiraz	attested: nine
+0051	ten	tilb	attested: ten
+0052	twenty	yix	bank
+0053	hundred	garab	attested: hundred
+0055	half	sal	bank
+0056	first	daramz	bank
+0057	last	hawsh	bank
+0058	many	xalamz	bank
+0059	few	gisl	bank
+0060	enough	padaq	bank
+0061	count	paqar	attested: count
+0062	measure	bush	bank
+0064	a pace or arm's length (a unit)	nânirt	bank
+0065	a day's journey (a unit)	lid	bank
+0066	pair	tagn	bank
+0067	part, share	lalz	bank
+0068	person	tamy	attested: person
+0069	man	xidn	attested: man
+0070	woman	qaly	attested: woman
+0071	child	zalqân	attested: child
+0072	boy	disht	bank
+0073	girl	sabar	bank
+0074	infant	damagp	bank
+0075	old person	salab	bank
+0076	name	yaradn	bank
+0077	a people, folk	darab	bank
+0078	friend	fif	bank
+0079	enemy	shazûpq	bank
+0080	stranger	salib	bank
+0081	guest	yâmit	attested: guest
+0082	neighbour	maqasl	bank
+0083	crowd	danibl	bank
+0084	mother	lumay	attested: mother
+0085	father	dawaġ	attested: father
+0086	elder sibling	xagâlk	bank
+0087	younger sibling	manafn	bank
+0088	son	yil	bank
+0089	daughter	sinq	bank
+0090	grandparent	ġan	bank
+0091	grandchild	xafy	bank
+0092	mother's sibling	tawsh	bank
+0093	father's sibling	xisi	bank
+0094	husband	rimq	attested: spouse
+0095	wife	qabapq	bank
+0096	parent-in-law	zamil	bank
+0097	ancestor	maraġ	bank
+0098	clan, lineage	qamy	bank
+0099	household	sisq	bank
+0100	orphan	ġuway	bank
+0101	widow, widower	higb	bank
+0102	head	qumd	attested: head
+0103	hair	ligâwsh	bank
+0104	face	niq	bank
+0105	eye	pisl	attested: eye
+0106	ear	shanq	attested: ear
+0107	nose	yazagp	bank
+0108	mouth	hulk	attested: mouth
+0109	tooth	ġadagn	bank
+0110	tongue	yiq	bank
+0111	neck	xalifn	bank
+0112	throat	besip	bank
+0113	shoulder	qanamt	bank
+0114	arm	xifġ	bank
+0115	hand	xamt	attested: hand
+0116	finger	wil	bank
+0117	nail, claw	shasl	bank
+0118	chest	tidr	bank
+0119	breast	naqamsh	bank
+0120	back	danz	bank
+0121	belly	tarak	bank
+0122	heart	laxd	attested: heart
+0123	liver	lut	bank
+0124	lung	zaggîfġ	bank
+0125	bone	qisht	attested: bone
+0126	skin, hide	nipq	attested: skin
+0127	blood	zafr	attested: blood
+0128	flesh	parimt	bank
+0129	fat	paramsh	bank
+0130	leg	qin	bank
+0131	knee	sanz	bank
+0132	foot	sagp	attested: foot
+0133	voice	xifr	bank
+0134	breath	hawx	attested: breath
+0135	tear	yawashb	bank
+0136	sweat	fuk	bank
+0137	spit	pizasht	bank
+0138	urine	shaqraq	bank
+0139	dung	taxin	bank
+0140	body	yâqrirp	bank
+0141	tail	marx	bank
+0142	horn	xiwsh	bank
+0143	wing	dimâmd	bank
+0144	feather	zarab	bank
+0145	egg	qagagn	bank
+0146	scar	yidn	bank
+0147	see	xazap	attested: see
+0148	look at	pixk	bank
+0149	hear	halk	bank
+0150	listen	laqas	attested: listen
+0151	smell	himân	bank
+0152	touch	hazât	bank
+0153	taste	nawût	bank
+0154	eat	taraz	attested: eat
+0155	drink	lapaq	attested: drink
+0156	bite	hawaqr	bank
+0157	chew	xalaq	bank
+0158	swallow	barudr	bank
+0159	suck	lim	bank
+0160	breathe	xip	bank
+0161	cough	xapak	bank
+0162	vomit	hirâqs	bank
+0163	laugh	sanimk	bank
+0164	weep	yawamt	bank
+0165	sing	hanab	attested: sing
+0166	sleep	dawash	attested: sleep
+0167	dream	faqaf	bank
+0168	wake	hasiqr	bank
+0169	be born	hilp	bank
+0170	bear a child	fuxay	bank
+0171	grow	laqragp	bank
+0172	live	xanab	attested: live
+0173	die	sapax	attested: die
+0174	kill	hat	bank
+0175	be ill	kifl	bank
+0176	heal	timt	bank
+0177	ache	tabafr	bank
+0178	bleed	mapalk	bank
+0179	be tired	zanawx	bank
+0180	hunger	qagid	bank
+0181	thirst	lalimt	bank
+0182	fear	raxamz	bank
+0183	blush	hash	bank
+0184	go	dalax	attested: go
+0185	come	daqrimsh	bank
+0186	walk	zib	bank
+0187	run	taggy	bank
+0188	climb	lazaz	bank
+0189	fall	zafy	bank
+0190	jump	yugguk	bank
+0191	swim	baxd	bank
+0192	fly	dakl	bank
+0193	crawl	heligp	bank
+0194	dance	laggar	bank
+0195	stand	pamûsh	bank
+0196	sit	shasq	bank
+0197	lie	nadaz	bank
+0198	hang	hafaxd	bank
+0199	turn	lamd	bank
+0200	return	sasl	bank
+0201	arrive	yamat	attested: arrive
+0202	leave	zaqrash	bank
+0203	enter	laz	bank
+0204	go out	taxaq	bank
+0205	follow	limd	bank
+0206	lead	yâkib	bank
+0207	flee	lâxilb	bank
+0208	hide	laqadn	bank
+0209	seek	xamk	bank
+0210	find	yimk	bank
+0211	lose	numâxk	bank
+0212	stay	qamar	bank
+0213	meet	duqr	bank
+0214	pass by	yadalk	bank
+0215	cross over	pumâgn	bank
+0216	hold	fabak	bank
+0217	take	kadash	attested: take
+0218	give	yasab	attested: give
+0219	put	lisht	bank
+0220	carry	xifi	bank
+0221	throw	dinq	bank
+0222	pull	haxadn	bank
+0223	push	hârishb	bank
+0224	tie	hagân	bank
+0225	untie	shiwi	bank
+0226	cut	fanafl	bank
+0227	split	xazal	bank
+0228	break	sabilq	bank
+0229	hit	napaġ	bank
+0230	rub	ranq	bank
+0231	scratch	lalakl	bank
+0232	wash	qadn	bank
+0233	wipe	hit	bank
+0234	press, squeeze	magadn	bank
+0235	fold	dafl	bank
+0236	open	kanq	bank
+0237	shut	naqafr	bank
+0238	dig	bir	bank
+0239	cover	pimk	bank
+0240	fill	bidr	bank
+0241	pour	mini	bank
+0242	mix	rufâsh	bank
+0243	make	himi	bank
+0244	use	xafr	bank
+0245	mend	shamk	bank
+0246	sew	dudn	bank
+0247	weave	zit	bank
+0248	plait	risq	bank
+0249	beat with a hammer	girp	bank
+0250	burn (something)	yâpis	bank
+0251	cook	hif	bank
+0252	roast	harp	bank
+0253	boil	lurġ	bank
+0254	grind	nusay	bank
+0255	sharpen	xalabl	bank
+0256	light (a fire)	tipq	bank
+0257	put out (a fire)	ham	bank
+0258	know	tanax	attested: know
+0259	think	mulay	bank
+0260	understand	qasûd	bank
+0261	remember	sagaz	bank
+0262	forget	qamt	bank
+0263	learn	daġ	bank
+0264	teach	lawagb	bank
+0265	want	zulk	bank
+0266	love	shigp	bank
+0267	hate	hax	bank
+0268	hope	sib	bank
+0269	trust	tad	bank
+0270	be angry	lirġ	bank
+0271	be ashamed	paggan	bank
+0272	be glad	yaralz	bank
+0273	grieve	sasht	bank
+0274	say	nagad	attested: say
+0275	speak	laggax	bank
+0276	ask	mit	bank
+0277	answer	gifġ	bank
+0278	call	bab	bank
+0279	shout	shagadn	bank
+0280	whisper	hafy	bank
+0281	tell a story	baf	bank
+0282	promise	hâpirx	bank
+0283	lie, deceive	lamt	bank
+0284	praise	saxart	bank
+0285	mock	qeziq	bank
+0286	curse (swear at)	laqrakl	bank
+0287	thank	hamaf	bank
+0288	greet	habûbl	bank
+0289	agree	mub	bank
+0290	quarrel	humâz	bank
+0291	play	dalqat	bank
+0292	joke	sâmin	bank
+0293	be, exist	bawat	attested: be
+0294	become	xiwi	bank
+0295	have	pis	bank
+0296	be like	tamt	bank
+0297	be able	malq	bank
+0298	must	tanab	bank
+0299	begin	hasaq	bank
+0300	end	kulk	bank
+0301	happen	mawafġ	bank
+0302	wait	namz	bank
+0303	change	has	bank
+0304	help	labapq	bank
+0305	hinder	kafawx	bank
+0306	share	shaq	bank
+0307	belong	yirġ	bank
+0308	sun	hurp	attested: sun
+0309	the great moon	darish	attested: the great moon; a month
+0310	the small moon	zibâk	attested: the small moon
+0311	star	yilq	attested: star
+0312	sky	libâd	attested: sky
+0313	cloud	taq	bank
+0314	rain	zam	bank
+0315	snow	bibâq	bank
+0316	ice	teniqs	bank
+0317	frost	qirx	attested: frost
+0318	hail	salqy	bank
+0319	fog, mist	larat	bank
+0320	dew	zabapq	bank
+0321	wind	fasq	attested: wind
+0322	storm	sisâsh	bank
+0323	thunder	yadadn	bank
+0324	lightning	qaralq	bank
+0325	rainbow	kalqamq	bank
+0326	fire	daq	bank
+0327	flame	hagb	bank
+0328	smoke	qaqas	bank
+0329	ash	tis	bank
+0330	ember	sâfixk	bank
+0331	light	zun	bank
+0332	dark	pawamk	bank
+0333	shadow	nasalq	bank
+0334	heat	kâsish	bank
+0335	cold	yuqun	bank
+0336	an eclipse	razalz	bank
+0337	the two moons full together	qaqr	bank
+0338	day	tagb	attested: day
+0339	night	xawsh	attested: night
+0340	dawn	laxk	bank
+0341	noon	ramy	bank
+0342	dusk	zafîmt	bank
+0343	yesterday	zax	bank
+0344	today	magûrt	bank
+0345	tomorrow	xadaxd	bank
+0347	month (great moon)	kimd	bank
+0348	round of the small moon	han	bank
+0349	year	mif	bank
+0350	season	gal	bank
+0351	dry season	hab	bank
+0352	wet season	xalqâbl	bank
+0353	winter	qâlinq	bank
+0354	spring	tadiq	bank
+0355	summer	zarimd	bank
+0356	autumn	xaf	bank
+0357	age, era	digaq	bank
+0358	big	ġakafn	bank
+0359	small	taman	bank
+0360	long	kaxabl	bank
+0361	short	dinamk	bank
+0362	tall	ġirânz	bank
+0363	wide	gis	bank
+0364	narrow	qarx	bank
+0365	thick	tafr	bank
+0366	thin	pagalb	bank
+0367	deep	yupumz	bank
+0368	shallow	nisq	bank
+0369	full	yanasht	bank
+0370	empty	xupq	bank
+0371	heavy	fab	bank
+0372	light in weight	qarin	bank
+0373	hard	bumz	bank
+0374	soft	xikl	bank
+0375	rough	pusht	bank
+0376	smooth	siwsh	bank
+0377	sharp	dipq	bank
+0378	blunt	xish	bank
+0379	wet	mifr	bank
+0380	dry	bixk	bank
+0381	hot	yagashb	bank
+0382	cold to the touch	hinâmk	bank
+0383	warm	lapq	bank
+0384	cool	nal	bank
+0385	new	famiqr	bank
+0386	old (of things)	laralk	bank
+0387	young	tâbiz	bank
+0388	good	shilz	bank
+0389	bad	pawamt	bank
+0390	true	fasht	bank
+0391	false	qanad	bank
+0392	strong	qub	bank
+0393	weak	funz	bank
+0394	fast	zip	bank
+0395	slow	lalqy	bank
+0396	clean	kazabl	bank
+0397	dirty	xâggimsh	bank
+0398	beautiful	qaxaf	bank
+0399	ugly	yanak	bank
+0400	straight	tanz	bank
+0401	crooked	daxd	bank
+0402	round	lis	bank
+0403	flat	was	bank
+0404	ripe	xilz	bank
+0405	rotten	tishb	bank
+0406	raw	lasht	bank
+0407	sweet	gaqr	bank
+0408	salty	qimt	bank
+0409	bitter	pab	bank
+0410	sour	buf	bank
+0411	loud	tak	bank
+0412	silent	saqashb	bank
+0413	wild	gidr	bank
+0414	tame	suwâx	bank
+0415	rich	ralk	bank
+0416	poor	sirġ	bank
+0417	brave	safl	bank
+0418	wise	sanamq	bank
+0419	foolish	yaraqs	bank
+0420	kind	tiqr	bank
+0421	cruel	six	bank
+0422	holy, set apart	daz	bank
+0423	alone	qawalk	bank
+0424	hollow	kamuwsh	bank
+0425	steep	niggi	bank
+0426	shining	lux	bank
+0427	broken	hul	bank
+0428	left	ġifn	bank
+0429	right	tawaq	bank
+0430	white	yuwulk	bank
+0431	black	kagb	bank
+0432	red	lixk	bank
+0433	green	qagp	bank
+0434	yellow	gagn	bank
+0435	blue	barib	bank
+0436	brown	zapûxk	bank
+0437	grey	ġaban	bank
+0438	violet	kagp	bank
+0439	spotted	papan	bank
+0440	striped	fanamk	bank
+0441	up, above	yuqrulq	bank
+0442	down, below	karp	bank
+0443	inside	yâxish	bank
+0444	outside	saġ	bank
+0445	front	hugn	bank
+0446	behind	magal	bank
+0447	near	lazad	bank
+0448	far	fifl	bank
+0449	middle	pipq	bank
+0450	edge	panaq	bank
+0451	side	naxâgn	bank
+0452	end, tip	damal	bank
+0453	bottom, base	tary	bank
+0454	top, summit	zamarp	bank
+0455	between	xagît	bank
+0456	around	naxaq	bank
+0457	sunrise side (east)	damd	bank
+0458	sunset side (west)	qusâlp	bank
+0459	north	samawx	bank
+0460	south	zigb	bank
+0461	upstream	pirâmt	bank
+0462	downstream	qulk	bank
+0463	inland	xadal	bank
+0464	seaward	labamk	bank
+0465	this side	hulay	bank
+0466	the far side	nagaqs	bank
+0467	the frame the language itself uses (wind, slope, bank)	saq	bank
+0468	water	dagn	attested: water
+0469	river	zilk	bank
+0470	great river	pan	bank
+0471	stream, brook	ġuqs	bank
+0472	spring, source	haqab	bank
+0473	seasonal stream, dry bed	damûlp	bank
+0474	headwaters	xazamt	bank
+0475	tributary	qawax	bank
+0476	confluence	tabul	bank
+0477	river fork	miwsh	bank
+0478	river mouth	hamt	bank
+0479	delta	tilp	bank
+0480	estuary	waqâz	bank
+0481	meander, bend	ġawaz	bank
+0482	oxbow	tash	bank
+0483	ford	lamy	bank
+0484	rapids	ġamz	bank
+0485	waterfall	qart	bank
+0486	gorge	hashb	bank
+0487	river island	fit	bank
+0488	sandbar	zafl	bank
+0489	bank (of a river)	shâsit	bank
+0490	floodplain	qawawx	bank
+0491	flood	yit	bank
+0493	ditch	pin	bank
+0494	dam, weir	faqib	bank
+0495	pool	paf	bank
+0496	pond	faġ	bank
+0497	lake	qupay	bank
+0498	lake with no outlet	niri	bank
+0499	lagoon	pif	bank
+0500	marsh	hafn	bank
+0501	reed swamp	kasq	bank
+0502	bog	lir	bank
+0503	well	baxûl	attested: well
+0504	hot spring	paz	bank
+0505	still water, slack	habafr	bank
+0506	whirlpool	tasl	bank
+0507	wide water crossing, ferry place	haz	bank
+0508	earth, ground	tafn	attested: ground
+0509	land, country	padâq	bank
+0510	mountain	palqafr	bank
+0511	mountain range	yarax	bank
+0512	peak	sulq	bank
+0513	ridge	laq	bank
+0514	saddle, pass	babûz	bank
+0515	spur	siqrâl	bank
+0516	slope	qapawsh	bank
+0517	foot of a mountain	disl	bank
+0518	hill	bulp	bank
+0519	low round hill	yabalb	bank
+0520	lone hill	sabalk	bank
+0521	plateau, tableland	karâwsh	bank
+0522	cliff	lasamz	bank
+0523	ledge, terrace	haxaf	bank
+0524	valley	sat	bank
+0525	side valley	qamz	bank
+0526	hollow, basin	zaxur	bank
+0527	cave	huxk	bank
+0528	overhang	hâgilk	bank
+0529	sinkhole	shirâsl	bank
+0530	ravine	samz	bank
+0531	boulder	xaxaq	bank
+0532	stone	kimt	attested: stone
+0533	gravel	qamul	bank
+0534	scree	bâlirx	bank
+0535	landslide	yupud	bank
+0536	sunny side	mamîs	bank
+0537	shaded side	shaxy	bank
+0538	crater	farġ	bank
+0539	earthquake	hirâsh	bank
+0540	plain	madn	bank
+0541	meadow	yâmisht	bank
+0542	pasture	naqrarġ	bank
+0543	steppe	zamalq	bank
+0544	heath	baqamq	bank
+0545	waste ground	yarat	bank
+0546	clearing	lawâb	bank
+0547	burnt ground	xagat	bank
+0548	forest	laqâd	bank
+0549	grove	badash	bank
+0550	dense wood, thicket	salafl	bank
+0551	edge of the forest	zimt	bank
+0552	lone tree	yâlqix	bank
+0553	mud	danax	bank
+0554	clay	ximt	bank
+0555	sand	sifġ	attested: sand
+0556	silt	zafûl	bank
+0557	black soil	yamaq	bank
+0558	red soil	mabafn	bank
+0559	chalk, pale rock	zim	bank
+0560	salt pan	kasâfn	bank
+0561	dust	ġafl	attested: dust
+0562	field	maq	bank
+0563	fallow	napq	bank
+0564	terrace field	bamax	bank
+0565	orchard	famapq	bank
+0566	garden	yunudn	bank
+0567	hedge, boundary strip	laxaxk	bank
+0568	sea	bamarġ	bank
+0569	open sea	mashb	bank
+0570	coast, shore	paxiq	bank
+0571	beach	kagiz	bank
+0572	cape	hip	bank
+0573	peninsula	hish	bank
+0574	bay	hign	bank
+0575	gulf	famak	bank
+0576	strait	shalâsq	bank
+0577	island	habisq	bank
+0578	islet	qimasq	bank
+0579	chain of islands	kukl	bank
+0580	reef	tanat	bank
+0581	sea cliff	yafar	bank
+0582	sea cave	zaxy	bank
+0583	tidal flat	pazâfr	bank
+0584	salt marsh	qaggib	bank
+0586	anchorage	kanalp	bank
+0587	current	dabaq	bank
+0588	tide	qilq	bank
+0589	the double spring tide	wasl	bank
+0590	ebb	hanaqr	bank
+0591	wave	migp	bank
+0592	surf	tamûd	bank
+0593	foam	zapab	bank
+0594	shoal	mudr	bank
+0595	the drop to deep water	dawîqr	bank
+0596	dune	dalk	attested: dune
+0597	dune sea	bamk	bank
+0598	stony desert	sar	bank
+0599	dry wash	damûsh	bank
+0600	oasis	tawîf	attested: oasis
+0601	mirage	mazy	bank
+0602	dust storm	tinz	bank
+0603	salt lake	zewip	bank
+0604	date or desert palm	dalaxk	bank
+0605	thornbush	qinz	attested: thornbush
+0606	caravan track	hidn	bank
+0607	well shaft	larîlp	bank
+0609	a rain that never reaches the ground	baqas	bank
+0610	glacier	sus	bank
+0611	snowfield	pubâx	bank
+0612	snow on the ground	kawaq	bank
+0613	snowdrift	qasl	bank
+0614	frozen ground	zaf	bank
+0615	sea ice	kisq	bank
+0616	ice edge	hamâf	bank
+0617	crevasse	sisi	bank
+0618	tundra	kip	bank
+0619	northern forest	xakl	bank
+0620	thaw	bawart	bank
+0621	polar night	pasab	bank
+0622	midnight sun	pas	bank
+0623	sledge road	bigb	bank
+0624	lights in the night sky	banîd	bank
+0625	rainforest	xaqamt	bank
+0626	canopy	zalab	bank
+0627	forest floor	fakl	bank
+0628	liana	ġamawsh	bank
+0629	buttress root	ramûsh	bank
+0630	flooded forest	damâl	bank
+0631	mangrove	qarash	bank
+0632	cloud forest	ġiggamd	bank
+0633	giant tree	salqip	bank
+0634	bamboo or cane	qash	bank
+0635	tree fern	napasq	bank
+0636	leaf rain, drip	rax	bank
+0637	volcano	tapad	bank
+0638	lava	xaxal	bank
+0639	hardened lava	kamaqr	bank
+0640	steam vent	ġadisl	bank
+0641	pumice	haggasq	bank
+0642	ash fall	zapq	bank
+0643	crater lake	yuruwsh	bank
+0645	obsidian	kamsh	bank
+0646	homestead	pakir	bank
+0647	hamlet	qish	bank
+0648	village	shirġ	bank
+0650	town	sarġ	bank
+0653	quarter of a town	xibi	bank
+0654	street	warp	bank
+0655	square	zakalb	bank
+0656	road	tamk	bank
+0657	path	saxk	attested: path
+0658	crossroads	nib	bank
+0659	bridge	mawapq	bank
+0660	gate	hemik	bank
+0661	wall	ġaq	bank
+0662	tower	xapq	bank
+0663	fort	zikan	bank
+0664	camp	harġ	bank
+0666	mill	nisâf	bank
+0667	kiln	tarat	bank
+0668	mine	yaragn	bank
+0669	quarry	din	bank
+0670	salt works	nilq	bank
+0671	granary	xawy	bank
+0672	landing	taz	bank
+0673	border	tanis	bank
+0674	border stone	zarax	bank
+0675	ruin	lunârt	bank
+0676	mound over a ruin	tiz	bank
+0677	grave	lal	bank
+0678	graveyard	tagapq	bank
+0679	shrine	taqad	bank
+0681	watch hill	takaq	bank
+0682	abandoned village	xax	bank
+0683	new settlement	zagy	bank
+0684	land held by a lord	kâpim	bank
+0685	common land	xini	bank
+0696	seven (or the lucky number)	nusq	attested: seven
+0705	tree	danârp	bank
+0706	leaf	kawagp	bank
+0707	root	xaqr	bank
+0708	bark	zinâq	bank
+0709	branch	hasixk	bank
+0710	trunk	safn	bank
+0711	flower	piqr	bank
+0712	fruit	dak	bank
+0713	seed	saxd	bank
+0714	berry	tamifr	bank
+0715	nut	mibâm	bank
+0716	thorn	gawaq	bank
+0717	grass	qaggagp	bank
+0718	reed	zat	bank
+0719	moss	ximak	bank
+0720	mushroom	dadr	bank
+0721	vine	mamanz	bank
+0722	herb	fagn	bank
+0723	wood	tabîshb	bank
+0724	resin	taxalb	bank
+0725	sap	xagalq	bank
+0726	straw	shaqs	bank
+0735	animal	xâbifl	bank
+0736	bird	hepisl	bank
+0737	fish	rarat	bank
+0738	snake	tanashb	bank
+0739	louse	kumâmd	bank
+0740	fly (insect)	shafaqr	bank
+0741	mosquito	pagb	bank
+0742	ant	bisht	bank
+0743	bee	xas	bank
+0744	spider	zaz	bank
+0745	worm	karafġ	bank
+0746	butterfly or moth	naqragn	bank
+0747	frog	sarar	bank
+0748	lizard	qigp	bank
+0749	turtle	zipâx	bank
+0750	mouse, rat	ziwsh	bank
+0751	bat	xisht	bank
+0752	hare	qakagp	bank
+0753	deer	nasht	bank
+0754	wild pig	dafimd	bank
+0755	wolf or wild dog	dar	bank
+0756	bear	yarad	bank
+0758	fox	piz	bank
+0759	monkey	siradr	bank
+0760	seal	zanalk	bank
+0761	whale	faqradr	bank
+0762	eagle	pagp	bank
+0763	crow	halqâgb	bank
+0764	owl	nabâd	bank
+0765	dove	zar	bank
+0766	waterbird	turâlz	bank
+0767	crane	xumk	bank
+0768	crab	yirp	bank
+0769	shellfish	nulp	bank
+0770	eel	garâr	bank
+0774	dog	hadr	attested: dog
+0775	cattle	wan	bank
+0776	ox	dibl	bank
+0777	cow	zadap	bank
+0778	calf	qazîlk	bank
+0779	sheep	kishb	bank
+0780	goat	maqr	attested: goat
+0781	pig	paq	bank
+0782	fowl	rabanz	bank
+0786	milk	ġanadn	bank
+0787	wool	qamd	bank
+0788	herd	tazam	attested: herd
+0789	flock	ziran	bank
+0790	herder	zixd	bank
+0792	yoke	punz	bank
+0793	cart	habax	bank
+0794	wheel	kamamsh	bank
+0795	ride	lazal	bank
+0796	graze	bafanz	bank
+0797	slaughter	zin	bank
+0798	grain	simz	bank
+0802	bean	gazâp	bank
+0803	onion or garlic	lagaqs	bank
+0804	root crop	xil	bank
+0805	gourd	gawud	bank
+0806	fruit tree	pigp	bank
+0807	oil	wigal	bank
+0808	oil tree	qaxk	bank
+0809	flour	hirt	bank
+0810	bread or the staple dish	shalân	bank
+0811	porridge	nit	bank
+0812	soup	laxûsht	bank
+0813	meat	nish	bank
+0814	salt	shikl	attested: salt
+0815	honey	rady	bank
+0816	cheese or curd	salqubl	bank
+0817	beer	qady	bank
+0825	food	maxaxd	bank
+0826	meal	tirp	bank
+0827	feast	hifġ	bank
+0828	famine	gaxal	bank
+0829	sow	haxalb	bank
+0830	reap	man	bank
+0831	plough (noun)	bil	bank
+0832	plough (verb)	lawamt	bank
+0833	hoe	nakagn	bank
+0834	sickle	baxk	bank
+0835	thresh	gaqapq	bank
+0836	winnow	qapixd	bank
+0837	harvest	tib	bank
+0838	dung the field	xar	bank
+0839	graft	sashb	bank
+0840	prune	xarp	bank
+0841	water the fields	wamy	bank
+0842	plant out	nixâmq	bank
+0843	store	xagb	bank
+0844	millstone	midr	bank
+0845	sack	timâq	bank
+0846	furrow	seqimz	bank
+0847	scarecrow, field guard	fibâwx	bank
+0848	house	talk	bank
+0849	door	fawalb	bank
+0851	roof	qabar	bank
+0852	wall of a house	shanart	bank
+0853	floor	xap	bank
+0854	hearth	tab	bank
+0855	room	hus	bank
+0856	bed	yaxalp	bank
+0857	mat	gârim	bank
+0858	lamp	zik	bank
+0859	pot	maral	bank
+0860	bowl	tabl	bank
+0861	basket	parp	bank
+0862	jar	zasak	bank
+0863	box, chest	xâril	bank
+0864	knife	sarabl	bank
+0865	axe	ganar	bank
+0866	hammer	talqafl	bank
+0867	needle	shat	bank
+0868	thread	shanawx	bank
+0869	rope	talan	bank
+0870	net	shazab	bank
+0871	stick	dilb	bank
+0872	ladder	samd	bank
+0873	broom	xasasq	bank
+0874	spoon	bagax	bank
+0884	blanket	samat	bank
+0885	cradle	xepib	bank
+0886	toy	tanamq	bank
+0887	cloth	nuzâfġ	bank
+0888	garment	kafl	bank
+0889	shirt or upper wrap	daxakl	bank
+0890	lower garment	hiqs	bank
+0891	coat, cloak	shash	bank
+0892	belt	ġamt	bank
+0893	shoe	rin	bank
+0894	hat	mamûxd	bank
+0895	ring	qalqamz	bank
+0896	bead	xawixk	bank
+0897	veil	lerirx	bank
+0900	linen	zaban	bank
+0901	leather	gazâlz	bank
+0902	fur	galqalp	bank
+0903	dye	fadn	bank
+0904	wear	salk	bank
+0905	naked	shibl	bank
+0906	tattoo or body mark	qaggarx	bank
+0907	comb	qaq	bank
+0908	smith	maqrap	bank
+0909	potter	qiz	bank
+0910	weaver	pimd	bank
+0911	carpenter	râdim	bank
+0912	iron	sarûshb	bank
+0913	copper	parâx	bank
+0914	gold	hawad	bank
+0915	silver	xakâfl	bank
+0917	lead (metal)	saxak	attested: keep to the path; lead
+0919	coal	labâkl	bank
+0920	tool	mis	bank
+0921	saw	surâlk	bank
+0922	nail	kupay	bank
+0923	forge	dalz	bank
+0924	bellows	biqrâmz	bank
+0925	wheel for pots	daggirġ	bank
+0926	trade	shalq	bank
+0927	buy	pamsh	bank
+0928	sell	ganap	bank
+0929	price	zaggad	bank
+0931	debt	qulp	bank
+0932	pay	falirx	bank
+0933	market	qit	bank
+0935	goods	bamirx	bank
+0936	weigh	damamq	bank
+0938	profit	daxaġ	bank
+0939	cheat	gilz	bank
+0940	caravan	wakâsh	attested: caravan
+0943	contract	dapisq	bank
+0944	wage	dign	bank
+0945	hire	lak	bank
+0946	boat	safġ	bank
+0948	canoe or skin boat	haqrat	bank
+0949	raft	dush	bank
+0950	paddle	pufġ	bank
+0951	sail	babarp	bank
+0952	mast	mush	bank
+0955	steersman	saxâq	bank
+0956	sailor	kal	bank
+0957	ferry	qikâmsh	bank
+0958	fisherman	leggirt	bank
+0959	fish hook	ramafn	bank
+0960	harpoon	lish	bank
+0961	tar	zadab	bank
+0962	hull	madalb	bank
+0963	row	qal	bank
+0964	float along	saqrax	bank
+0965	sink	nimk	bank
+0966	wreck	paramq	bank
+0967	pilot	lad	bank
+0968	ruler	qirâp	bank
+0970	queen or ruler's spouse	texisl	bank
+0971	heir	sudn	bank
+0972	lord	waxk	bank
+0973	council	zâbirt	bank
+0974	assembly	lapar	bank
+0975	elder	tarġ	bank
+0976	judge	kabâfġ	bank
+0979	tribute	hixi	bank
+0980	law	gamy	bank
+0981	custom	sarîrp	bank
+0982	court of law	fawâfl	bank
+0983	witness	zapux	bank
+0984	oath	raxd	bank
+0985	crime	hasash	bank
+0986	theft	qilp	bank
+0987	murder	xaraqs	bank
+0988	punishment	qus	bank
+0989	fine	dish	bank
+0991	free person	timk	bank
+0992	bound servant, slave	sigb	bank
+0993	citizen, member	peniq	bank
+0994	realm	zaggax	bank
+0997	envoy	gimsh	bank
+0998	treaty	zan	bank
+0999	crown or badge of rule	naral	bank
+1001	flag, standard	salqapq	bank
+1003	inherit	yagash	bank
+1004	rule (verb)	papash	bank
+1005	obey	narasl	bank
+1006	rebel	daxûxd	bank
+1007	petition	xinz	bank
+1009	war	mamz	bank
+1010	battle	salqaxd	bank
+1012	soldier	zabam	bank
+1013	warrior	hamsh	bank
+1014	guard	xamas	bank
+1016	scout	qawabl	bank
+1017	spear	xugp	bank
+1019	bow	lanadn	bank
+1020	arrow	hawamsh	bank
+1021	shield	gapâlk	bank
+1026	siege	shamsh	bank
+1027	raid	habaq	attested: raid
+1028	victory	nirġ	bank
+1029	defeat	bawûwsh	bank
+1030	peace	dash	bank
+1031	truce	xanîrx	bank
+1032	captive	zamd	bank
+1033	ransom	qat	bank
+1034	plunder	dir	bank
+1035	wound	karîlz	bank
+1036	spy	samsh	bank
+1041	scribe	duq	bank
+1043	student	garal	bank
+1044	teacher	xixâsh	bank
+1050	medicine	xasq	bank
+1051	healer	suf	bank
+1053	disease	burt	bank
+1054	plague	hawâlq	bank
+1055	fever	bagp	bank
+1056	madness	tamz	bank
+1057	history	hilk	bank
+1058	poem	timq	bank
+1059	song	gabaqr	bank
+1060	riddle	rany	bank
+1061	proverb	ġifr	bank
+1062	language	naqaġ	bank
+1063	translate	zawsh	bank
+1064	interpreter	xagibl	bank
+1065	drum	duway	bank
+1066	flute	turx	bank
+1068	dance (noun)	linz	bank
+1069	mask	daqr	bank
+1071	paint	lalarx	bank
+1072	carve	kush	bank
+1073	picture	tazab	bank
+1074	statue	pakûr	bank
+1075	game	halarġ	bank
+1077	wrestling	zapax	bank
+1078	race	yâkiq	bank
+1079	festival	lawy	bank
+1080	gift	bixd	bank
+1081	story	damak	bank
+1082	joke (noun)	zabax	bank
+1083	toy or puppet	daf	bank
+1084	colour	qamisl	bank
+1095	birth	banash	bank
+1096	naming	xarasl	bank
+1097	coming of age	ralqîlz	bank
+1098	betrothal	bisq	bank
+1099	marriage	maly	bank
+1100	bride-wealth or dowry	sagn	bank
+1101	divorce	shal	bank
+1102	old age	naqagn	bank
+1103	death	fudn	bank
+1104	corpse	farâq	bank
+1105	burial or other way with the dead	hawâgn	bank
+1106	funeral	danad	bank
+1107	mourning	dinz	bank
+1108	will, inheritance	shadn	bank
+1109	birthday or year-count	padr	bank
+1110	honour	lun	bank
+1111	shame	yababl	bank
+1112	duty	safr	bank
+1113	mercy	xart	bank
+1114	justice	habagn	bank
+1115	freedom	ġash	bank
+1116	courage	biġ	bank
+1117	patience	zamt	bank
+1118	greed	xâqrimsh	bank
+1119	pride	zaramd	bank
+1120	envy	xashb	bank
+1121	wisdom	nilk	bank
+1122	luck	namsh	attested: luck
+1123	fate	xâdit	bank
+1124	guilt	simi	bank
+1125	debt of thanks	nidr	bank
+1126	insult	qafġ	bank
+1127	revenge	zugb	bank
+1128	truth	yuwumt	bank
+1129	peace of mind	wapal	bank
+1130	abundance	sipq	bank
+1131	beauty	kimq	bank
+1132	order	yaqramt	bank
+1133	danger	lib	bank
+1134	secret	qafash	bank
+1135	the virtue this people prizes most	hamigp	bank
+1136	power, god	qanâmz	bank
+1137	small local spirit	bâximq	bank
+1138	demon, hostile power	kat	bank
+1139	remnant, ghost	luqs	attested: ghost, "listener"
+1140	soul or self	sawil	bank
+1141	breath-soul, if separate	kumsh	bank
+1142	the remembered dead	sawaq	bank
+1143	the forgotten dead	sawsh	bank
+1144	mana, as common people name it	hil	bank
+1145	mana well	hapûsq	bank
+1146	dense, strong ground	zilalk	bank
+1147	thin, bad ground	xukâxk	bank
+1148	the uneasy feeling of a strong place	saxam	bank
+1149	haunted	qabagn	bank
+1150	sign, omen	zalaqr	bank
+1151	magic	bugn	bank
+1152	magician	kabawsh	bank
+1153	witch or harmful magician	tirân	bank
+1154	diviner	hawafn	bank
+1155	medium for the dead	naxanq	bank
+1156	sensitive person	shamafġ	bank
+1157	familiar beast	yid	bank
+1158	enchanted thing	tiraxk	bank
+1159	ward	qawamz	bank
+1160	curse	zirġ	bank
+1161	blessing	dut	bank
+1162	prophecy	xuf	bank
+1163	sleeping god	xaxd	bank
+1164	a power that has two faces	kas	bank
+1165	land spoiled by magic	ramk	bank
+1166	a gate or passing between far places	tabamsh	bank
+1167	read the unseen	qadûbl	bank
+1168	press a shape on things, conjure	ziwanq	bank
+1169	keep from fading, sustain	timz	bank
+1170	wear away, blight	fus	bank
+1171	bind two things	gash	bank
+1172	send across distance	shix	bank
+1173	feed a power	shawsh	bank
+1174	starve a power	haqâqs	bank
+1175	banish	xad	bank
+1176	summon	harash	bank
+1177	raise the dead	tasad	bank
+1178	true-killing (leaving nothing to linger)	daqâkl	bank
+1179	overreach and be spent	ġufl	bank
+1180	lift a curse	yaggaq	bank
+1181	preserve food by craft	hamalk	bank

@@ -1,0 +1,1214 @@
+id	meaning	domain	tier	deal	family root	branch form	lender form
+0001	I	pronouns and small words	core	inherit	kʰaka	káka	
+0002	you (one)	pronouns and small words	core	inherit	quq	ʔuʔ	
+0003	he, she, it	pronouns and small words	core	inherit	qera	ʔera	
+0004	we (with you)	pronouns and small words	core	inherit	kʰāpʰ	káp	
+0005	we (without you)	pronouns and small words	core	inherit	pʰesa	pésa	
+0006	you (many)	pronouns and small words	core	inherit	qūrt	ʔur	
+0007	they	pronouns and small words	core	drift	tʰloldi	tlóldì	
+0008	this	pronouns and small words	core	inherit	ťima	čima	
+0009	that	pronouns and small words	core	inherit	lalx	lal	
+0010	who	pronouns and small words	core	drift	kʰelk	kél	
+0011	what	pronouns and small words	core	loan 34.1	tsix	tsih	34.1 wáne (< *wáne)
+0012	where	pronouns and small words	core	inherit	yot	yot	
+0013	when	pronouns and small words	core	coin	reb	reb	
+0014	how	pronouns and small words	core	inherit	qiqa	ʔiʔa	
+0015	why	pronouns and small words	core	inherit	apa	apa	
+0016	not	pronouns and small words	core	inherit	ďurd	ǰùr	
+0017	no	pronouns and small words	core	loan 22.1	līrd	lir	22.1 hwerl (< *hwerl)
+0018	yes	pronouns and small words	core	inherit	kʰōdro	kúodrò	
+0019	and	pronouns and small words	core	inherit	yolk	yol	
+0020	or	pronouns and small words	core	inherit	darx	dàr	
+0021	if	pronouns and small words	core	inherit	nūt	nut	
+0022	because	pronouns and small words	core	inherit	tʰan	tán	
+0023	all	pronouns and small words	core	inherit	brunk	brùn	
+0024	some	pronouns and small words	core	inherit	ros	ros	
+0025	none	pronouns and small words	core	inherit	lat	lat	
+0026	other	pronouns and small words	core	inherit	xort	hor	
+0027	same	pronouns and small words	core	inherit	ďum	ǰùm	
+0028	only	pronouns and small words	core	inherit	hūr	ur	
+0029	again	pronouns and small words	core	inherit	ňar	ñar	
+0030	very	pronouns and small words	core	inherit	xol	hol	
+0031	perhaps	pronouns and small words	core	loan older people of the land (Pumiin)	kʰalda	káldà	
+0032	here	pronouns and small words	core	coin			
+0033	there	pronouns and small words	core	inherit	ges	gès	
+0034	now	pronouns and small words	core	coin	seg	seg	
+0035	then	pronouns and small words	core	inherit	pʰut	pút	
+0036	soon	pronouns and small words	core	inherit	pʰaxta	páhta	
+0037	long ago	pronouns and small words	core	inherit	kʰlemb	klém	
+0038	always	pronouns and small words	core	drift	ňosi	ñosi	
+0039	never	pronouns and small words	core	inherit	pʰīň	píñ	
+0040	already	pronouns and small words	core	inherit	tʰom	tóm	
+0041	self	pronouns and small words	core	loan Old Imperial	xūš	huš	
+0042	one	numbers and measure	core	inherit	yob	yob	
+0043	two	numbers and measure	core	inherit	heg	eg	
+0044	three	numbers and measure	core	inherit	tʰox	tóh	
+0045	four	numbers and measure	core	inherit	ruš	ruš	
+0046	five	numbers and measure	core	drift	sut	sut	
+0047	six	numbers and measure	core	inherit	belta	bèlta	
+0048	seven	numbers and measure	core	inherit	ďeq	ǰèʔ	
+0049	eight	numbers and measure	core	inherit	mīnk	min	
+0050	nine	numbers and measure	core	inherit	roqi	roʔi	
+0051	ten	numbers and measure	core	inherit	wats	wats	
+0052	twenty	numbers and measure	core	inherit	goq	gòʔ	
+0053	hundred	numbers and measure	core	inherit	kʰolu	kólu	
+0054	thousand	numbers and measure	core	loan 34.1			34.1 (coin a form in its sounds)
+0055	half	numbers and measure	core	inherit	mola	mola	
+0056	first	numbers and measure	core	coin	hadra	adrà	
+0057	last	numbers and measure	core	inherit	mūts	muts	
+0058	many	numbers and measure	core	loan 22.1	kʰlerd	klér	22.1 lorm (< *Lorm)
+0059	few	numbers and measure	core	drift	mub	mub	
+0060	enough	numbers and measure	core	loan 34.1	qeši	ʔeši	34.1 kóle (< *tóle)
+0061	count	numbers and measure	core	inherit	tsūq	tsuʔ	
+0062	measure	numbers and measure	core	inherit	pʰird	pír	
+0063	heavy load (a unit)	numbers and measure	core	loan Old Imperial			
+0064	a pace or arm's length (a unit)	numbers and measure	core	inherit	xureqa	hureʔa	
+0065	a day's journey (a unit)	numbers and measure	core	coin	tsild	tsil	
+0066	pair	numbers and measure	core	loan Old Imperial	desa	dèsa	
+0067	part, share	numbers and measure	core	inherit	wosu	wosu	
+0068	person	people	core	inherit	yūqa	yuʔa	
+0069	man	people	core	inherit	kʰadra	kádrà	
+0070	woman	people	core	inherit	yuta	yuta	
+0071	child	people	core	inherit	mepa	mepa	
+0072	boy	people	core	inherit	isa	isa	
+0073	girl	people	core	drift	ďulda	ǰùldà	
+0074	infant	people	core	inherit	tʰemi	témi	
+0075	old person	people	core	inherit	ēdro	iedrò	
+0076	name	people	core	inherit	ťeli	čeli	
+0077	a people, folk	people	core	inherit	tʰlūl	tlúl	
+0078	friend	people	core	loan 7.1	som	som	7.1 bip' (< *bip')
+0079	enemy	people	core	inherit	yoš	yoš	
+0080	stranger	people	core	drift	pʰub	púb	
+0081	guest	people	core	inherit	lasta	lasta	
+0082	neighbour	people	core	loan Old Imperial	qalk	ʔal	
+0083	crowd	people	core	loan older people of the land (Pumiin)	xāpo	hapo	
+0084	mother	kin	core	inherit	ama	ama	
+0085	father	kin	core	inherit	tʰata	táta	
+0086	elder sibling	kin	core	inherit	kora	kora	
+0087	younger sibling	kin	core	inherit	ilda	ildà	
+0088	son	kin	core	inherit	brertʰ	brèr	
+0089	daughter	kin	core	inherit	pʰalp	pál	
+0090	grandparent	kin	core	inherit	mes	mes	
+0091	grandchild	kin	core	inherit	lūr	lur	
+0092	mother's sibling	kin	core	inherit	kʰōlk	kúol	
+0093	father's sibling	kin	core	inherit	xam	ham	
+0094	husband	kin	core	inherit	waxa	waha	
+0095	wife	kin	core	drift	tsin	tsin	
+0096	parent-in-law	kin	core	inherit	kʷeš	peš	
+0097	ancestor	kin	core	coin	pʰurt-	púr	
+0098	clan, lineage	kin	core	inherit	tʰlorn	tlórn	
+0099	household	kin	core	loan 34.1	kʷedra	pedrà	34.1 ɓolo (< *ɓolo)
+0100	orphan	kin	core	loan Old Imperial	druterna	drùterna	
+0101	widow, widower	kin	core	coin	tīq	tiʔ	
+0102	head	body	core	inherit	kʰiq	kíʔ	
+0103	hair	body	core	inherit	tsaň	tsañ	
+0104	face	body	core	inherit	drup	drùp	
+0105	eye	body	core	inherit	tsīb	tsib	
+0106	ear	body	core	inherit	tʰul	túl	
+0107	nose	body	core	inherit	qōg	ʔuog	
+0108	mouth	body	core	inherit	kʷuš	puš	
+0109	tooth	body	core	inherit	tol	tol	
+0110	tongue	body	core	inherit	darč	dàr	
+0111	neck	body	core	inherit	hird	ir	
+0112	throat	body	core	drift	sūn	sun	
+0113	shoulder	body	core	inherit	sosa	sosa	
+0114	arm	body	core	inherit	kʰīlb	kíl	
+0115	hand	body	core	inherit	sut	sut	
+0116	finger	body	core	inherit	ara	ara	
+0117	nail, claw	body	core	inherit	pʰeš	péš	
+0118	chest	body	core	inherit	mōb	muob	
+0119	breast	body	core	loan 34.1	ralda	raldà	34.1 ɓuli (< *ɓuli)
+0120	back	body	core	inherit	kʰlēn	klíen	
+0121	belly	body	core	inherit	mēlq	mielʔ	
+0122	heart	body	core	inherit	kʷil	pil	
+0123	liver	body	core	inherit	qoq	ʔoʔ	
+0124	lung	body	core	loan Old Imperial	sap	sap	
+0125	bone	body	core	inherit	xelk	hel	
+0126	skin, hide	body	core	inherit	wūl	wul	
+0127	blood	body	core	inherit	woš	woš	
+0128	flesh	body	core	inherit	kʷupʰ	pup	
+0129	fat	body	core	inherit	nuxepa	nuhepa	
+0130	leg	body	core	inherit	rul	rul	
+0131	knee	body	core	inherit	tʰax	táh	
+0132	foot	body	core	inherit	ďib	ǰìb	
+0133	voice	body	core	inherit	tsama	tsama	
+0134	breath	body	core	inherit	hosi	osi	
+0135	tear	body	core	inherit	gap	gàp	
+0136	sweat	body	core	inherit	kʰlarna	klárna	
+0137	spit	body	core	inherit	pʰim	pím	
+0138	urine	body	core	inherit	pʰūrn	púrn	
+0139	dung	body	core	inherit	ixtart	ihta	
+0140	body	body	core	inherit	kʰāto	káto	
+0141	tail	body	core	inherit	kirn	kirn	
+0142	horn	body	core	inherit	nōb	nuob	
+0143	wing	body	core	inherit	tʰes	tés	
+0144	feather	body	core	inherit	gʷīr	bìr	
+0145	egg	body	core	inherit	tsēlk	tsiel	
+0146	scar	body	core	inherit	ťirx	čir	
+0147	see	body actions and states	core	inherit	lōt-	luot	
+0148	look at	body actions and states	core	inherit	ďaq-	ǰàʔ	
+0149	hear	body actions and states	core	inherit	kʰob-	kób	
+0150	listen	body actions and states	core	inherit	mog-	mog	
+0151	smell	body actions and states	core	drift	tʰuq-	túʔ	
+0152	touch	body actions and states	core	coin	wōt-	wuot	
+0153	taste	body actions and states	core	inherit	tub-	tub	
+0154	eat	body actions and states	core	inherit	tsom-	tsom	
+0155	drink	body actions and states	core	inherit	tʰelb-	tél	
+0156	bite	body actions and states	core	inherit	dom-	dòm	
+0157	chew	body actions and states	core	inherit	wert-	wer	
+0158	swallow	body actions and states	core	inherit	pʰom-	póm	
+0159	suck	body actions and states	core	inherit	tsern-	tsern	
+0160	breathe	body actions and states	core	inherit	kōš-	kuoš	
+0161	cough	body actions and states	core	inherit	wex-	weh	
+0162	vomit	body actions and states	core	loan Old Imperial	kʰlaň-	kláñ	
+0163	laugh	body actions and states	core	inherit	ňapʰ-	ñap	
+0164	weep	body actions and states	core	inherit	qerč-	ʔer	
+0165	sing	body actions and states	core	inherit	xel-	hel	
+0166	sleep	body actions and states	core	inherit	ňol-	ñol	
+0167	dream	body actions and states	core	inherit	ňoli	ñoli	
+0168	wake	body actions and states	core	drift	nōld-	nuol	
+0169	be born	body actions and states	core	inherit	qus-	ʔus	
+0170	bear a child	body actions and states	core	coin	nūlb-	nul	
+0171	grow	body actions and states	core	inherit	sulk-	sul	
+0172	live	body actions and states	core	inherit	tʰōg-	túog	
+0173	die	body actions and states	core	inherit	nuld-	nul	
+0174	kill	body actions and states	core	inherit	brul-	brùl	
+0175	be ill	body actions and states	core	inherit	xets-	hets	
+0176	heal	body actions and states	core	inherit	kʰōrn-	kúorn	
+0177	ache	body actions and states	core	inherit	tarč-	tar	
+0178	bleed	body actions and states	core	loan Old Imperial	lalt-	lal	
+0179	be tired	body actions and states	core	inherit	tʰlalp-	tlál	
+0180	hunger	body actions and states	core	inherit	wač-	wač	
+0181	thirst	body actions and states	core	inherit	kʰōg-	kúog	
+0182	fear	body actions and states	core	inherit	wen-	wen	
+0183	blush	body actions and states	core	inherit	tsob-	tsob	
+0184	go	movement and position	core	inherit	tʰor-	tór	
+0185	come	movement and position	core	inherit	nek-	nek	
+0186	walk	movement and position	core	inherit	xeb-	heb	
+0187	run	movement and position	core	loan Old Imperial	xōň-	huoñ	
+0188	climb	movement and position	core	drift	ňelt-	ñel	
+0189	fall	movement and position	core	loan 34.1	relq-	relʔ	34.1 ɗeʔá (< *ɗeká)
+0190	jump	movement and position	core	inherit	kʷos-	pos	
+0191	swim	movement and position	core	coin	help-	el	
+0192	fly	movement and position	core	loan Old Imperial	ler-	ler	
+0193	crawl	movement and position	core	inherit	kʷeč-	peč	
+0194	dance	movement and position	core	inherit	tʰald-	tál	
+0195	stand	movement and position	core	inherit	tʰamb-	tám	
+0196	sit	movement and position	core	inherit	ňerx-	ñer	
+0197	lie	movement and position	core	inherit	lelg-	lel	
+0198	hang	movement and position	core	inherit	ron-	ron	
+0199	turn	movement and position	core	inherit	meg-	meg	
+0200	return	movement and position	core	inherit	tʰlum-	tlúm	
+0201	arrive	movement and position	core	inherit	kʷeň-	peñ	
+0202	leave	movement and position	core	inherit	mew-	mew	
+0203	enter	movement and position	core	drift	ťōw-	čuow	
+0204	go out	movement and position	core	inherit	pʰal-	pál	
+0205	follow	movement and position	core	drift	kʰer-	kér	
+0206	lead	movement and position	core	inherit	heň-	eñ	
+0207	flee	movement and position	core	inherit	ňelq-	ñelʔ	
+0208	hide	movement and position	core	inherit	ďam-	ǰàm	
+0209	seek	movement and position	core	inherit	tʰut-	tút	
+0210	find	movement and position	core	inherit	tʰlus-	tlús	
+0211	lose	movement and position	core	inherit	il-	il	
+0212	stay	movement and position	core	inherit	sox-	soh	
+0213	meet	movement and position	core	inherit	pʰem-	pém	
+0214	pass by	movement and position	core	inherit	tsōrtʰ-	tsuor	
+0215	cross over	movement and position	core	inherit	tʰoň-	tóñ	
+0216	hold	handling and work	core	inherit	hom-	om	
+0217	take	handling and work	core	inherit	qem-	ʔem	
+0218	give	handling and work	core	inherit	ral-	ral	
+0219	put	handling and work	core	inherit	kʷelp-	pel	
+0220	carry	handling and work	core	loan 34.1	qōrx-	ʔuor	34.1 kíʔi (< *tíki)
+0221	throw	handling and work	core	inherit	sel-	sel	
+0222	pull	handling and work	core	coin	tsert-	tser	
+0223	push	handling and work	core	inherit	ren-	ren	
+0224	tie	handling and work	core	inherit	mulq-	mulʔ	
+0225	untie	handling and work	core	inherit	qak-	ʔak	
+0226	cut	handling and work	core	inherit	dralk-	dràl	
+0227	split	handling and work	core	inherit	qelk-	ʔel	
+0228	break	handling and work	core	inherit	kʰlet-	klét	
+0229	hit	handling and work	core	inherit	drerč-	drèr	
+0230	rub	handling and work	core	loan Old Imperial	ďeg-	ǰèg	
+0231	scratch	handling and work	core	loan Old Imperial	kʰerč-	kér	
+0232	wash	handling and work	core	inherit	gortʰ-	gòr	
+0233	wipe	handling and work	core	inherit	im-	im	
+0234	press, squeeze	handling and work	core	inherit	sulq-	sulʔ	
+0235	fold	handling and work	core	inherit	ig-	ig	
+0236	open	handling and work	core	inherit	gʷeb-	bèb	
+0237	shut	handling and work	core	inherit	balb-	bàl	
+0238	dig	handling and work	core	inherit	kʰoq-	kóʔ	
+0239	cover	handling and work	core	inherit	gʷel-	bèl	
+0240	fill	handling and work	core	loan 22.1	gʷern-	bèrn	22.1 sil- (< *sil-)
+0241	pour	handling and work	core	inherit	tsūb-	tsub	
+0242	mix	handling and work	core	coin	sūts-	suts	
+0243	make	handling and work	core	inherit	ďerx-	ǰèr	
+0244	use	handling and work	core	drift	mul-	mul	
+0245	mend	handling and work	core	inherit	drux-	drùh	
+0246	sew	handling and work	core	inherit	qen-	ʔen	
+0247	weave	handling and work	core	inherit	xub-	hub	
+0248	plait	handling and work	core	drift	gʷūň-	bùñ	
+0249	beat with a hammer	handling and work	core	inherit	mač-	mač	
+0250	burn (something)	handling and work	core	inherit	xer-	her	
+0251	cook	handling and work	core	inherit	rōt-	ruot	
+0252	roast	handling and work	core	coin	keq-	keʔ	
+0253	boil	handling and work	core	loan 22.1	ralg-	ral	22.1 hyirm- (< *hyirm-)
+0254	grind	handling and work	core	inherit	qord-	ʔor	
+0255	sharpen	handling and work	core	loan older people of the land (Pumiin)	tʰalk-	tál	
+0256	light (a fire)	handling and work	core	inherit	pʰep-	pép	
+0257	put out (a fire)	handling and work	core	inherit	ďoq-	ǰòʔ	
+0258	know	mind and speech	core	inherit	damb-	dàm	
+0259	think	mind and speech	core	loan 34.1	hum-	um	34.1 wowe (< *wowe)
+0260	understand	mind and speech	core	loan Old Imperial	lal-	lal	
+0261	remember	mind and speech	core	inherit	ker-	ker	
+0262	forget	mind and speech	core	loan older people of the land (Pumiin)	drord-	dròr	
+0263	learn	mind and speech	core	inherit	ňem-	ñem	
+0264	teach	mind and speech	core	inherit	tʰol-	tól	
+0265	want	mind and speech	core	inherit	rulk-	rul	
+0266	love	mind and speech	core	inherit	tsertʰ-	tser	
+0267	hate	mind and speech	core	inherit	drelk-	drèl	
+0268	hope	mind and speech	core	inherit	mots-	mots	
+0269	trust	mind and speech	core	inherit	qol-	ʔol	
+0270	be angry	mind and speech	core	loan Old Imperial	kʷob-	pob	
+0271	be ashamed	mind and speech	core	inherit	rax-	rah	
+0272	be glad	mind and speech	core	inherit	born-	bòrn	
+0273	grieve	mind and speech	core	inherit	kʰloq-	klóʔ	
+0274	say	mind and speech	core	drift	xab-	hab	
+0275	speak	mind and speech	core	drift	tenk-	ten	
+0276	ask	mind and speech	core	inherit	hōrč-	uor	
+0277	answer	mind and speech	core	inherit	tʰlor-	tlór	
+0278	call	mind and speech	core	inherit	xūlx-	hul	
+0279	shout	mind and speech	core	drift	kem-	kem	
+0280	whisper	mind and speech	core	inherit	hūl-	ul	
+0281	tell a story	mind and speech	core	loan 7.1	rer-	rer	7.1 priew (< *prew-)
+0282	promise	mind and speech	core	inherit	tʰag-	tág	
+0283	lie, deceive	mind and speech	core	drift	rūt-	rut	
+0284	praise	mind and speech	core	drift	mel-	mel	
+0285	mock	mind and speech	core	inherit	kʰurd-	kúr	
+0286	curse (swear at)	mind and speech	core	inherit	dog-	dòg	
+0287	thank	mind and speech	core	drift	ňolk-	ñol	
+0288	greet	mind and speech	core	inherit	ken-	ken	
+0289	agree	mind and speech	core	inherit	kulp-	kul	
+0290	quarrel	mind and speech	core	coin	tʰlub-	tlúb	
+0291	play	mind and speech	core	inherit	tsel-	tsel	
+0292	joke	mind and speech	core	inherit	ďelk-	ǰèl	
+0293	be, exist	being and becoming	core	inherit	hug-	ug	
+0294	become	being and becoming	core	inherit	werd-	wer	
+0295	have	being and becoming	core	inherit	tsew-	tsew	
+0296	be like	being and becoming	core	drift	tʰōs-	túos	
+0297	be able	being and becoming	core	inherit	brol-	bròl	
+0298	must	being and becoming	core	inherit	leš-	leš	
+0299	begin	being and becoming	core	coin	irx-	ir	
+0300	end	being and becoming	core	inherit	sūpʰ-	sup	
+0301	happen	being and becoming	core	inherit	qūš-	ʔuš	
+0302	wait	being and becoming	core	inherit	pʰelk-	pél	
+0303	change	being and becoming	core	inherit	ťolk-	čol	
+0304	help	being and becoming	core	inherit	xet-	het	
+0305	hinder	being and becoming	core	inherit	is-	is	
+0306	share	being and becoming	core	inherit	lert-	ler	
+0307	belong	being and becoming	core	inherit	qaw-	ʔaw	
+0308	sun	sky, weather, fire	core	inherit	ēro	iero	
+0309	the great moon	sky, weather, fire	core	inherit	lōro	luoro	
+0310	the small moon	sky, weather, fire	core	inherit	tisa	tisa	
+0311	star	sky, weather, fire	core	inherit	dōs	dùos	
+0312	sky	sky, weather, fire	core	inherit	ňōw	ñuow	
+0313	cloud	sky, weather, fire	core	inherit	hulp	ul	
+0314	rain	sky, weather, fire	core	inherit	hul	ul	
+0315	snow	sky, weather, fire	core	inherit	pʰolk	pól	
+0316	ice	sky, weather, fire	core	drift	pʰama	páma	
+0317	frost	sky, weather, fire	core	inherit	riš	riš	
+0318	hail	sky, weather, fire	core	drift	yolp	yol	
+0319	fog, mist	sky, weather, fire	core	inherit	tʰēb	tíeb	
+0320	dew	sky, weather, fire	core	loan Old Imperial	nera	nera	
+0321	wind	sky, weather, fire	core	loan Old Imperial	qaš	ʔaš	
+0322	storm	sky, weather, fire	core	loan Old Imperial	pʰelti	pélti	
+0323	thunder	sky, weather, fire	core	coin	irnax	irna	
+0324	lightning	sky, weather, fire	core	inherit	tsuna	tsuna	
+0325	rainbow	sky, weather, fire	core	inherit	mūb	mub	
+0326	fire	sky, weather, fire	core	inherit	xera	hera	
+0327	flame	sky, weather, fire	core	drift	dēg	dìeg	
+0328	smoke	sky, weather, fire	core	inherit	tʰlemi	tlémi	
+0329	ash	sky, weather, fire	core	coin	yūna	yuna	
+0330	ember	sky, weather, fire	core	inherit	kʷora	pora	
+0331	light	sky, weather, fire	core	inherit	wolg	wol	
+0332	dark	sky, weather, fire	core	inherit	ďex	ǰèh	
+0333	shadow	sky, weather, fire	core	inherit	tsixta	tsihta	
+0334	heat	sky, weather, fire	core	inherit	gosu	gòsu	
+0335	cold	sky, weather, fire	core	inherit	tipa	tipa	
+0336	an eclipse	sky, weather, fire	core	inherit	kēlq	kielʔ	
+0337	the two moons full together	sky, weather, fire	core	inherit	pʰata	páta	
+0338	day	time	core	inherit	kēb	kieb	
+0339	night	time	core	inherit	buč	bùč	
+0340	dawn	time	core	inherit	xista	hista	
+0341	noon	time	core	inherit	iqa	iʔa	
+0342	dusk	time	core	loan Old Imperial	kʰēp	kíep	
+0343	yesterday	time	core	inherit	sīlq	silʔ	
+0344	today	time	core	inherit	los	los	
+0345	tomorrow	time	core	loan Old Imperial	kʰok	kók	
+0346	week of the market or the rite	time	core	loan 34.1			34.1 (coin a form in its sounds)
+0347	month (great moon)	time	core	coin	qīlp	ʔil	
+0348	round of the small moon	time	core	inherit	kumeta	kumeta	
+0349	year	time	core	inherit	qāb	ʔab	
+0350	season	time	core	coin	kʰaqa	káʔa	
+0351	dry season	time	core	coin	keta	keta	
+0352	wet season	time	core	drift	tupʰ	tup	
+0353	winter	time	core	inherit	tʰunk	tún	
+0354	spring	time	core	inherit	xām	ham	
+0355	summer	time	core	inherit	ilan	ila	
+0356	autumn	time	core	inherit	mut	mut	
+0357	age, era	time	core	coin	tsul	tsul	
+0358	big	qualities	core	inherit	qīlk	ʔil	
+0359	small	qualities	core	inherit	ďata	ǰàta	
+0360	long	qualities	core	inherit	xuqa	huʔa	
+0361	short	qualities	core	inherit	brāš	bràš	
+0362	tall	qualities	core	inherit	ťiň	čiñ	
+0363	wide	qualities	core	inherit	lim	lim	
+0364	narrow	qualities	core	inherit	tʰlut	tlút	
+0365	thick	qualities	core	inherit	dela	dèla	
+0366	thin	qualities	core	inherit	pʰok	pók	
+0367	deep	qualities	core	inherit	kʰot	kót	
+0368	shallow	qualities	core	coin	pʰerna	pérna	
+0369	full	qualities	core	inherit	muqa	muʔa	
+0370	empty	qualities	core	drift	tsog	tsog	
+0371	heavy	qualities	core	inherit	xapʰ	hap	
+0372	light in weight	qualities	core	inherit	brāts	bràts	
+0373	hard	qualities	core	loan Old Imperial	hūš	uš	
+0374	soft	qualities	core	inherit	wisa	wisa	
+0375	rough	qualities	core	inherit	soka	soka	
+0376	smooth	qualities	core	inherit	tasa	tasa	
+0377	sharp	qualities	core	loan older people of the land (Pumiin)	kʰortʰ	kór	
+0378	blunt	qualities	core	inherit	xodra	hodrà	
+0379	wet	qualities	core	loan older people of the land (Pumiin)	xūn	hun	
+0380	dry	qualities	core	inherit	bilda	bìldà	
+0381	hot	qualities	core	inherit	ďāšo	ǰàšo	
+0382	cold to the touch	qualities	core	inherit	tʰoxti	tóhti	
+0383	warm	qualities	core	inherit	qasta	ʔasta	
+0384	cool	qualities	core	drift	ňult	ñul	
+0385	new	qualities	core	inherit	roq	roʔ	
+0386	old (of things)	qualities	core	drift	kat	kat	
+0387	young	qualities	core	coin	kula	kula	
+0388	good	qualities	core	inherit	ēso	ieso	
+0389	bad	qualities	core	inherit	noxu	nohu	
+0390	true	qualities	core	inherit	pʰarč	pár	
+0391	false	qualities	core	inherit	ťosu	čosu	
+0392	strong	qualities	core	inherit	pʰirč	pír	
+0393	weak	qualities	core	inherit	ďol	ǰòl	
+0394	fast	qualities	core	inherit	rodra	rodrà	
+0395	slow	qualities	core	inherit	tʰlūs	tlús	
+0396	clean	qualities	core	inherit	madra	madrà	
+0397	dirty	qualities	core	inherit	kāb	kab	
+0398	beautiful	qualities	core	inherit	kʰūq	kúʔ	
+0399	ugly	qualities	core	inherit	lila	lila	
+0400	straight	qualities	core	inherit	kīq	kiʔ	
+0401	crooked	qualities	core	inherit	nara	nara	
+0402	round	qualities	core	inherit	dēš	dìeš	
+0403	flat	qualities	core	inherit	ika	ika	
+0404	ripe	qualities	core	coin	dēt	dìet	
+0405	rotten	qualities	core	inherit	ďul	ǰùl	
+0406	raw	qualities	core	inherit	reš	reš	
+0407	sweet	qualities	core	inherit	tsuld	tsul	
+0408	salty	qualities	core	inherit	qel	ʔel	
+0409	bitter	qualities	core	inherit	xosta	hosta	
+0410	sour	qualities	core	inherit	surč	sur	
+0411	loud	qualities	core	inherit	huš	uš	
+0412	silent	qualities	core	inherit	dalq	dàlʔ	
+0413	wild	qualities	core	loan older people of the land (Pumiin)	yūka	yuka	
+0414	tame	qualities	core	inherit	tsilk	tsil	
+0415	rich	qualities	core	inherit	lōrtʰ	luor	
+0416	poor	qualities	core	inherit	xuš	huš	
+0417	brave	qualities	core	inherit	rel	rel	
+0418	wise	qualities	core	inherit	meqa	meʔa	
+0419	foolish	qualities	core	inherit	niň	niñ	
+0420	kind	qualities	core	coin	mīts	mits	
+0421	cruel	qualities	core	inherit	kʷōlq	puolʔ	
+0422	holy, set apart	qualities	core	inherit	wala	wala	
+0423	alone	qualities	core	inherit	kʰlīlq	klílʔ	
+0424	hollow	qualities	core	inherit	kʷomb	pom	
+0425	steep	qualities	core	inherit	tsag	tsag	
+0426	shining	qualities	core	inherit	xīq	hiʔ	
+0427	broken	qualities	core	inherit	hālo	alo	
+0428	left	qualities	core	coin	sosi	sosi	
+0429	right	qualities	core	inherit	kema	kema	
+0430	white	colours	core	inherit	kʰirx	kír	
+0431	black	colours	core	inherit	ťeši	češi	
+0432	red	colours	core	inherit	ťog	čog	
+0433	green	colours	core	drift	adra	adrà	
+0434	yellow	colours	core	inherit	tepʰ	tep	
+0435	blue	colours	core	loan Old Imperial	dal	dàl	
+0436	brown	colours	core	inherit	tīš	tiš	
+0437	grey	colours	core	inherit	lolq	lolʔ	
+0438	violet	colours	core	inherit	ňalx	ñal	
+0439	spotted	colours	core	loan older people of the land (Pumiin)	dalx	dàl	
+0440	striped	colours	core	loan Old Imperial	kʰipʰ	kíp	
+0441	up, above	directions and places	core	inherit	ďīlp	ǰìl	
+0442	down, below	directions and places	core	inherit	yula	yula	
+0443	inside	directions and places	core	loan 34.1	xālb	hal	34.1 femo (< *femo)
+0444	outside	directions and places	core	inherit	xem	hem	
+0445	front	directions and places	core	inherit	ipa	ipa	
+0446	behind	directions and places	core	inherit	yūša	yuša	
+0447	near	directions and places	core	inherit	relb	rel	
+0448	far	directions and places	core	inherit	lulk	lul	
+0449	middle	directions and places	core	inherit	kʷet	pet	
+0450	edge	directions and places	core	inherit	ēpo	iepo	
+0451	side	directions and places	core	loan 22.1	yulta	yulta	22.1 lêma (< *Lêma)
+0452	end, tip	directions and places	core	inherit	supa	supa	
+0453	bottom, base	directions and places	core	inherit	ňoqu	ñoʔu	
+0454	top, summit	directions and places	core	loan 34.1	ēsto	iesto	34.1 nóke (< *nóte)
+0455	between	directions and places	core	loan 34.1	hunk	un	34.1 ʔusá (< *kusá)
+0456	around	directions and places	core	inherit	melq	melʔ	
+0457	sunrise side (east)	directions and places	core	inherit	yor	yor	
+0458	sunset side (west)	directions and places	core	coin	qūg	ʔug	
+0459	north	directions and places	core	inherit	bon	bòn	
+0460	south	directions and places	core	loan Old Imperial	ďun	ǰùn	
+0461	upstream	directions and places	core	inherit	koqa	koʔa	
+0462	downstream	directions and places	core	inherit	tsub	tsub	
+0463	inland	directions and places	core	loan 34.1	woxu	wohu	34.1 ʔéhi (< *kéhi)
+0464	seaward	directions and places	core	inherit	hulg	ul	
+0465	this side	directions and places	core	inherit	hīš	iš	
+0466	the far side	directions and places	core	inherit	kʰlon	klón	
+0467	the frame the language itself uses (wind, slope, bank)	directions and places	core	drift	maš	maš	
+0468	water	water on the land	land	inherit	kʷum	pum	
+0469	river	water on the land	land	inherit	yuka	yuka	
+0470	great river	water on the land	land	loan Old Imperial	ilaň	ila	
+0471	stream, brook	water on the land	land	inherit	gera	gèra	
+0472	spring, source	water on the land	land	inherit	kʰūš	kúš	
+0473	seasonal stream, dry bed	water on the land	land	inherit	yulda	yuldà	
+0474	headwaters	water on the land	land	loan 34.1	kʰira	kíra	34.1 ɓénu (< *ɓénu)
+0475	tributary	water on the land	land	inherit	sal	sal	
+0476	confluence	water on the land	land	coin	yēšo	yiešo	
+0477	river fork	water on the land	land	loan Old Imperial	lus	lus	
+0478	river mouth	water on the land	land	coin	pʰisa	písa	
+0479	delta	water on the land	land	inherit	tila	tila	
+0480	estuary	water on the land	land	inherit	tʰōro	túoro	
+0481	meander, bend	water on the land	land	inherit	kum	kum	
+0482	oxbow	water on the land	land	inherit	kuld	kul	
+0483	ford	water on the land	land	inherit	ňurd	ñur	
+0484	rapids	water on the land	land	inherit	tʰuresa	túresa	
+0485	waterfall	water on the land	land	inherit	rug	rug	
+0486	gorge	water on the land	land	loan 11.1	tʰis	tís	11.1 q'uk (< *q'uk)
+0487	river island	water on the land	land	inherit	lāko	lako	
+0488	sandbar	water on the land	land	inherit	xuts	huts	
+0489	bank (of a river)	water on the land	land	inherit	tʰalb	tál	
+0490	floodplain	water on the land	land	loan 22.1	ilta	ilta	22.1 hwêla (< *hwêla)
+0491	flood	water on the land	land	coin	kʰēx	kíeh	
+0492	canal	water on the land	land	coin			
+0493	ditch	water on the land	land	inherit	qotu	ʔotu	
+0494	dam, weir	water on the land	land	inherit	tʰādro	tádrò	
+0495	pool	water on the land	land	inherit	tuq	tuʔ	
+0496	pond	water on the land	land	inherit	mama	mama	
+0497	lake	water on the land	land	inherit	sāqo	saʔo	
+0498	lake with no outlet	water on the land	land	coin	kʷuša	puša	
+0499	lagoon	water on the land	land	inherit	kʷab	pab	
+0500	marsh	water on the land	land	inherit	tʰora	tóra	
+0501	reed swamp	water on the land	land	coin	kʰoltu	kóltu	
+0502	bog	water on the land	land	inherit	holp	ol	
+0503	well	water on the land	land	inherit	lita	lita	
+0504	hot spring	water on the land	land	inherit	tsesa	tsesa	
+0505	still water, slack	water on the land	land	inherit	kerč	ker	
+0506	whirlpool	water on the land	land	coin	kʷux	puh	
+0507	wide water crossing, ferry place	water on the land	land	loan Old Imperial	mus	mus	
+0508	earth, ground	high ground	land	inherit	bam	bàm	
+0509	land, country	high ground	land	inherit	tʰaqa	táʔa	
+0510	mountain	high ground	land	inherit	gʷaň	bàñ	
+0511	mountain range	high ground	land	loan 34.1	kob	kob	34.1 húla (< *húla)
+0512	peak	high ground	land	inherit	draš	dràš	
+0513	ridge	high ground	land	inherit	dord	dòr	
+0514	saddle, pass	high ground	land	loan 7.1	hirt	ir	7.1 chal (< *chal)
+0515	spur	high ground	land	inherit	dum	dùm	
+0516	slope	high ground	land	inherit	keka	keka	
+0517	foot of a mountain	high ground	land	coin	dul	dùl	
+0518	hill	high ground	land	inherit	tsolk	tsol	
+0519	low round hill	high ground	land	drift	qōrn	ʔuorn	
+0520	lone hill	high ground	land	inherit	kʰōn	kúon	
+0521	plateau, tableland	high ground	land	inherit	nulx	nul	
+0522	cliff	high ground	land	inherit	yūdra	yudrà	
+0523	ledge, terrace	high ground	land	inherit	geri	gèri	
+0524	valley	high ground	land	inherit	tʰēx	tíeh	
+0525	side valley	high ground	land	inherit	him	im	
+0526	hollow, basin	high ground	land	inherit	ixa	iha	
+0527	cave	high ground	land	inherit	xurtʰ	hur	
+0528	overhang	high ground	land	loan Old Imperial	yots	yots	
+0529	sinkhole	high ground	land	inherit	ďoqi	ǰòʔi	
+0530	ravine	high ground	land	inherit	pʰepa	pépa	
+0531	boulder	high ground	land	loan 34.1	heq	eʔ	34.1 súsu (< *súsu)
+0532	stone	high ground	land	inherit	kux	kuh	
+0533	gravel	high ground	land	drift	yolx	yol	
+0534	scree	high ground	land	loan 7.1	rolp	rol	7.1 luq' (< *luq')
+0535	landslide	high ground	land	inherit	nis	nis	
+0536	sunny side	high ground	land	inherit	tsasta	tsasta	
+0537	shaded side	high ground	land	inherit	ňōsto	ñuosto	
+0538	crater	high ground	land	loan older people of the land (Pumiin)	xūrn	hurn	
+0539	earthquake	high ground	land	inherit	dīlx	dìl	
+0540	plain	open ground	land	loan Old Imperial	pʰōrn	púorn	
+0541	meadow	open ground	land	inherit	tʰīg	tíg	
+0542	pasture	open ground	land	inherit	dolb	dòl	
+0543	steppe	open ground	land	inherit	ťopʰ	čop	
+0544	heath	open ground	land	loan Old Imperial	yopʰ	yop	
+0545	waste ground	open ground	land	coin	tula	tula	
+0546	clearing	open ground	land	loan Old Imperial	ňeš	ñeš	
+0547	burnt ground	open ground	land	inherit	senk	sen	
+0548	forest	open ground	land	inherit	heš	eš	
+0549	grove	open ground	land	inherit	lew	lew	
+0550	dense wood, thicket	open ground	land	loan Old Imperial	ďīš	ǰìš	
+0551	edge of the forest	open ground	land	loan Old Imperial	yort	yor	
+0552	lone tree	open ground	land	inherit	sum	sum	
+0553	mud	open ground	land	coin	tʰōnk	túon	
+0554	clay	open ground	land	inherit	ipab	ipa	
+0555	sand	open ground	land	inherit	yēro	yiero	
+0556	silt	open ground	land	inherit	rem	rem	
+0557	black soil	open ground	land	inherit	kērč	kier	
+0558	red soil	open ground	land	inherit	sank	san	
+0559	chalk, pale rock	open ground	land	coin	qūlq	ʔulʔ	
+0560	salt pan	open ground	land	inherit	qiš	ʔiš	
+0561	dust	open ground	land	inherit	ďalp	ǰàl	
+0562	field	open ground	land	inherit	pʰord	pór	
+0563	fallow	open ground	land	inherit	tʰlew	tléw	
+0564	terrace field	open ground	land	loan Old Imperial	kʰīr	kír	
+0565	orchard	open ground	land	inherit	tʰos	tós	
+0566	garden	open ground	land	inherit	tudrela	tudrèla	
+0567	hedge, boundary strip	open ground	land	inherit	pʰaš	páš	
+0568	sea	coast and sea	land	inherit	kʷara	para	
+0569	open sea	coast and sea	land	drift	kʰeg	kég	
+0570	coast, shore	coast and sea	land	coin	rob	rob	
+0571	beach	coast and sea	land	coin	tʰulb	túl	
+0572	cape	coast and sea	land	loan 34.1	kʰīp	kíp	34.1 ɓosá (< *ɓosá)
+0573	peninsula	coast and sea	land	coin	ňoxti	ñohti	
+0574	bay	coast and sea	land	coin	hex	eh	
+0575	gulf	coast and sea	land	loan 34.1	ňonu	ñonu	34.1 hiha (< *hiha)
+0576	strait	coast and sea	land	coin	līt	lit	
+0577	island	coast and sea	land	inherit	hob	ob	
+0578	islet	coast and sea	land	loan 34.1	kʰlori	klóri	34.1 núsu (< *núsu)
+0579	chain of islands	coast and sea	land	loan 34.1	meš	meš	34.1 safá (< *safá)
+0580	reef	coast and sea	land	loan 34.1	kʷaqa	paʔa	34.1 ɓosi (< *ɓosi)
+0581	sea cliff	coast and sea	land	inherit	mur	mur	
+0582	sea cave	coast and sea	land	coin	halq	alʔ	
+0583	tidal flat	coast and sea	land	inherit	xeš	heš	
+0584	salt marsh	coast and sea	land	loan 34.1	qōs	ʔuos	34.1 ɗówe (< *ɗówe)
+0585	harbour	coast and sea	land	loan 34.1			34.1 (coin a form in its sounds)
+0586	anchorage	coast and sea	land	loan 34.1	web	web	34.1 loʔa (< *loka)
+0587	current	coast and sea	land	coin	siš	siš	
+0588	tide	coast and sea	land	coin	mīrt	mir	
+0589	the double spring tide	coast and sea	land	loan 34.1	torni	torni	34.1 pewi (< *peɓi)
+0590	ebb	coast and sea	land	inherit	yēlto	yielto	
+0591	wave	coast and sea	land	drift	brom	bròm	
+0592	surf	coast and sea	land	loan 34.1	nurn	nurn	34.1 hose (< *hose)
+0593	foam	coast and sea	land	loan 34.1	aqa	aʔa	34.1 hesó (< *hesó)
+0594	shoal	coast and sea	land	loan 11.1	xib	hib	11.1 sk'axt' (< *sk'axt')
+0595	the drop to deep water	coast and sea	land	loan 34.1	ďēt	ǰìet	34.1 líre (< *líɗe)
+0610	glacier	cold lands	land	inherit	tolq	tolʔ	
+0611	snowfield	cold lands	land	loan Old Imperial	nīň	niñ	
+0612	snow on the ground	cold lands	land	coin	kulx	kul	
+0613	snowdrift	cold lands	land	inherit	tsalda	tsaldà	
+0614	frozen ground	cold lands	land	inherit	ixta	ihta	
+0615	sea ice	cold lands	land	inherit	kʰīl	kíl	
+0616	ice edge	cold lands	land	coin	tʰlār	tlár	
+0617	crevasse	cold lands	land	inherit	hāko	ako	
+0618	tundra	cold lands	land	inherit	pʰurč	púr	
+0619	northern forest	cold lands	land	inherit	kʰel	kél	
+0620	thaw	cold lands	land	inherit	malp	mal	
+0621	polar night	cold lands	land	inherit	kʷon	pon	
+0622	midnight sun	cold lands	land	inherit	kʷug	pug	
+0623	sledge road	cold lands	land	inherit	kʰal	kál	
+0624	lights in the night sky	cold lands	land	inherit	xōrd	huor	
+0625	rainforest	wet forest	land	inherit	sul	sul	
+0626	canopy	wet forest	land	inherit	kʰarn	kárn	
+0627	forest floor	wet forest	land	inherit	qeš	ʔeš	
+0628	liana	wet forest	land	coin	yēdro	yiedrò	
+0629	buttress root	wet forest	land	loan 34.1	nira	nira	34.1 ɓife (< *ɓife)
+0630	flooded forest	wet forest	land	inherit	kʰoň	kóñ	
+0631	mangrove	wet forest	land	loan 22.1	hedra	edrà	22.1 fûna (< *Fôna)
+0632	cloud forest	wet forest	land	inherit	yuna	yuna	
+0633	giant tree	wet forest	land	loan older people of the land (Pumiin)	solq	solʔ	
+0634	bamboo or cane	wet forest	land	inherit	tʰeg	tég	
+0635	tree fern	wet forest	land	inherit	tōš	tuoš	
+0636	leaf rain, drip	wet forest	land	inherit	pʰolb	pól	
+0637	volcano	fire mountains	land	inherit	teb	teb	
+0638	lava	fire mountains	land	drift	kūl	kul	
+0639	hardened lava	fire mountains	land	loan Old Imperial	ňald	ñal	
+0640	steam vent	fire mountains	land	inherit	ňesti	ñesti	
+0641	pumice	fire mountains	land	coin	kʷixta	pihta	
+0642	ash fall	fire mountains	land	inherit	ňela	ñela	
+0643	crater lake	fire mountains	land	loan Old Imperial	tʰlara	tlára	
+0644	sulphur	fire mountains	land	coin			
+0645	obsidian	fire mountains	land	inherit	sirt	sir	
+0646	homestead	settled land	land	inherit	ňēw	ñiew	
+0647	hamlet	settled land	land	drift	wiw	wiw	
+0648	village	settled land	land	inherit	sartʰ	sar	
+0649	market town	settled land	land	loan 34.1			34.1 (coin a form in its sounds)
+0650	town	settled land	land	coin	dol	dòl	
+0651	city	settled land	land	loan older people of the land (Pumiin)			
+0652	capital, seat	settled land	land	loan 34.1			34.1 (coin a form in its sounds)
+0653	quarter of a town	settled land	land	loan 11.1	ixan	iha	11.1 sats (< *sats)
+0654	street	settled land	land	coin	tsīt	tsit	
+0655	square	settled land	land	drift	din	dìn	
+0656	road	settled land	land	inherit	xold	hol	
+0657	path	settled land	land	drift	tsoqi	tsoʔi	
+0658	crossroads	settled land	land	drift	wat	wat	
+0659	bridge	settled land	land	loan Old Imperial	keš	keš	
+0660	gate	settled land	land	coin	asa	asa	
+0661	wall	settled land	land	coin	gūn	gùn	
+0662	tower	settled land	land	inherit	yolq	yolʔ	
+0663	fort	settled land	land	inherit	lera	lera	
+0664	camp	settled land	land	drift	būš	bùš	
+0665	way station, inn	settled land	land	loan Old Imperial			
+0666	mill	settled land	land	inherit	droru	dròru	
+0667	kiln	settled land	land	drift	kʰoku	kóku	
+0668	mine	settled land	land	loan Old Imperial	ťuna	čuna	
+0669	quarry	settled land	land	loan 11.1	tʰlurč	tlúr	11.1 łuk (< *łuk)
+0670	salt works	settled land	land	inherit	kʰexta	kéhta	
+0671	granary	settled land	land	inherit	kʷala	pala	
+0672	landing	settled land	land	drift	ťal	čal	
+0673	border	settled land	land	coin	hala	ala	
+0674	border stone	settled land	land	inherit	weka	weka	
+0675	ruin	settled land	land	loan 22.1	xoš	hoš	22.1 derla (< *derla)
+0676	mound over a ruin	settled land	land	loan 11.1	dalg	dàl	11.1 tł'ix (< *tł'ix)
+0677	grave	settled land	land	loan 34.1	molx	mol	34.1 nufá (< *nufá)
+0678	graveyard	settled land	land	loan Old Imperial	ēxto	iehto	
+0679	shrine	settled land	land	loan older people of the land (Pumiin)	hōx	uoh	
+0680	temple	settled land	land	coin			
+0681	watch hill	settled land	land	loan 22.1	suň	suñ	22.1 felmi (< *Felmi)
+0682	abandoned village	settled land	land	drift	ďus	ǰùs	
+0683	new settlement	settled land	land	inherit	kʷalda	paldà	
+0684	land held by a lord	settled land	land	coin	dāb	dàb	
+0685	common land	settled land	land	inherit	besa	bèsa	
+0686	place of	words that finish a place name	land	loan 22.1			22.1 (coin a form in its sounds)
+0687	people of	words that finish a place name	land	drift			
+0688	land of	words that finish a place name	land	coin			
+0689	upper	words that finish a place name	land	coin			
+0690	lower	words that finish a place name	land	drift			
+0691	great (in names)	words that finish a place name	land	loan 34.1			34.1 (coin a form in its sounds)
+0692	little (in names)	words that finish a place name	land	loan 34.1			34.1 (coin a form in its sounds)
+0693	old (in names)	words that finish a place name	land	loan Old Imperial			
+0694	new (in names)	words that finish a place name	land	coin			
+0695	double	words that finish a place name	land	loan Old Imperial			
+0696	seven (or the lucky number)	words that finish a place name	land	coin			
+0697	high (in names)	words that finish a place name	land	coin			
+0698	long (in names)	words that finish a place name	land	loan Old Imperial			
+0699	beyond	words that finish a place name	land	loan Old Imperial			
+0700	between two	words that finish a place name	land	coin			
+0701	mouth of	words that finish a place name	land	drift			
+0702	head of	words that finish a place name	land	coin			
+0703	foot of	words that finish a place name	land	loan 34.1			34.1 (coin a form in its sounds)
+0704	the one that has, abounding in	words that finish a place name	land	coin			
+0705	tree	plants	everyday	inherit	pʰelt	pél	
+0706	leaf	plants	everyday	inherit	kʷar	par	
+0707	root	plants	everyday	inherit	nasa	nasa	
+0708	bark	plants	everyday	inherit	tʰomu	tómu	
+0709	branch	plants	everyday	loan older people of the land (Pumiin)	pʰūš	púš	
+0710	trunk	plants	everyday	inherit	tʰexi	téhi	
+0711	flower	plants	everyday	inherit	ďōq	ǰùoʔ	
+0712	fruit	plants	everyday	inherit	pʰeň	péñ	
+0713	seed	plants	everyday	inherit	pʰīn	pín	
+0714	berry	plants	everyday	drift	sem	sem	
+0715	nut	plants	everyday	loan Old Imperial	ďīm	ǰìm	
+0716	thorn	plants	everyday	coin	ďorč	ǰòr	
+0717	grass	plants	everyday	inherit	tʰiš	tíš	
+0718	reed	plants	everyday	inherit	wult	wul	
+0719	moss	plants	everyday	inherit	tsald	tsal	
+0720	mushroom	plants	everyday	loan 34.1	pʰōrtʰ	púor	34.1 wáku (< *wátu)
+0721	vine	plants	everyday	inherit	nord	nor	
+0722	herb	plants	everyday	coin	broldi	bròldì	
+0723	wood	plants	everyday	coin	lilk	lil	
+0724	resin	plants	everyday	inherit	xats	hats	
+0725	sap	plants	everyday	inherit	tʰosi	tósi	
+0726	straw	plants	everyday	inherit	xīlp	hil	
+0727	the main timber tree here	plants	everyday	drift			
+0728	the tree that marks water here	plants	everyday	coin			
+0729	the tree of the high ground here	plants	everyday	loan older people of the land (Pumiin)			
+0730	the holy or feared tree here	plants	everyday	loan Old Imperial			
+0731	the commonest weed here	plants	everyday	loan older people of the land (Pumiin)			
+0732	a healing plant here	plants	everyday	loan Old Imperial			
+0733	a poison plant here	plants	everyday	drift			
+0734	a dye plant here	plants	everyday	loan 34.1			34.1 (coin a form in its sounds)
+0735	animal	wild animals	everyday	coin	qidra	ʔidrà	
+0736	bird	wild animals	everyday	inherit	quň	ʔuñ	
+0737	fish	wild animals	everyday	inherit	tʰīš	tíš	
+0738	snake	wild animals	everyday	inherit	sertʰ	ser	
+0739	louse	wild animals	everyday	inherit	xeli	heli	
+0740	fly (insect)	wild animals	everyday	inherit	gʷolx	bòl	
+0741	mosquito	wild animals	everyday	inherit	luš	luš	
+0742	ant	wild animals	everyday	inherit	xēpʰ	hiep	
+0743	bee	wild animals	everyday	loan 34.1	pʰāp	páp	34.1 wufu (< *wufu)
+0744	spider	wild animals	everyday	inherit	ňūl	ñul	
+0745	worm	wild animals	everyday	inherit	ďula	ǰùla	
+0746	butterfly or moth	wild animals	everyday	inherit	mērtʰ	mier	
+0748	lizard	wild animals	everyday	loan older people of the land (Pumiin)	kola	kola	
+0749	turtle	wild animals	everyday	loan older people of the land (Pumiin)	hata	ata	
+0751	bat	wild animals	everyday	inherit	tsiša	tsiša	
+0752	hare	wild animals	everyday	inherit	lold	lol	
+0753	deer	wild animals	everyday	inherit	delg	dèl	
+0754	wild pig	wild animals	everyday	inherit	nonk	non	
+0755	wolf or wild dog	wild animals	everyday	inherit	sudreqa	sudrèʔa	
+0756	bear	wild animals	everyday	inherit	ňopa	ñopa	
+0757	the great cat here	wild animals	everyday	loan 34.1			34.1 (coin a form in its sounds)
+0758	fox	wild animals	everyday	inherit	wog	wog	
+0759	monkey	wild animals	everyday	inherit	pʰuč	púč	
+0760	seal	wild animals	everyday	loan 34.1	ďur	ǰùr	34.1 héwe (< *héɓe)
+0761	whale	wild animals	everyday	inherit	teki	teki	
+0763	crow	wild animals	everyday	inherit	ňur	ñur	
+0764	owl	wild animals	everyday	inherit	lalta	lalta	
+0765	dove	wild animals	everyday	drift	ňulema	ñulema	
+0766	waterbird	wild animals	everyday	inherit	ďat	ǰàt	
+0767	crane	wild animals	everyday	inherit	hab	ab	
+0768	crab	wild animals	everyday	inherit	rom	rom	
+0769	shellfish	wild animals	everyday	inherit	gets	gèts	
+0771	the large grazer here	wild animals	everyday	loan older people of the land (Pumiin)			
+0772	the beast people fear here	wild animals	everyday	drift			
+0773	the bird that marks a season here	wild animals	everyday	loan older people of the land (Pumiin)			
+0774	dog	farm animals	everyday	inherit	xulta	hulta	
+0775	cattle	farm animals	everyday	loan Old Imperial	ťemb	čem	
+0777	cow	farm animals	everyday	inherit	raša	raša	
+0778	calf	farm animals	everyday	drift	gōt	gùot	
+0780	goat	farm animals	everyday	drift	tʰālo	tálo	
+0781	pig	farm animals	everyday	inherit	gorna	gòrna	
+0782	fowl	farm animals	everyday	coin	hēlp	iel	
+0783	horse	farm animals	everyday	loan Old Imperial			
+0784	donkey	farm animals	everyday	loan 7.1			7.1 (coin a form in its sounds)
+0785	camel or other pack beast	farm animals	everyday	loan 22.1			22.1 (coin a form in its sounds)
+0786	milk	farm animals	everyday	coin	don	dòn	
+0787	wool	farm animals	everyday	drift	mix	mih	
+0788	herd	farm animals	everyday	coin	qonk	ʔon	
+0789	flock	farm animals	everyday	inherit	tsedra	tsedrà	
+0792	yoke	farm animals	everyday	inherit	dold	dòl	
+0793	cart	farm animals	everyday	inherit	pʰesta	pésta	
+0794	wheel	farm animals	everyday	inherit	dūb	dùb	
+0795	ride	farm animals	everyday	loan older people of the land (Pumiin)	dem	dèm	
+0796	graze	farm animals	everyday	loan 34.1	gʷig	bìg	34.1 ɓewá (< *ɓewá)
+0797	slaughter	farm animals	everyday	inherit	sāro	saro	
+0798	grain	crops and food	everyday	inherit	kʰoš	kóš	
+0799	the main crop here	crops and food	everyday	loan 34.1			34.1 (coin a form in its sounds)
+0800	the second crop here	crops and food	everyday	coin			
+0801	a foreign grain	crops and food	everyday	loan Old Imperial			
+0802	bean	crops and food	everyday	inherit	lārno	larno	
+0804	root crop	crops and food	everyday	loan 34.1	hexa	eha	34.1 ʔehá (< *kehá)
+0805	gourd	crops and food	everyday	coin	kʰīlt	kíl	
+0806	fruit tree	crops and food	everyday	drift	ňalp	ñal	
+0809	flour	crops and food	everyday	inherit	tsūr	tsur	
+0810	bread or the staple dish	crops and food	everyday	inherit	tsaša	tsaša	
+0812	soup	crops and food	everyday	loan 22.1	tut	tut	22.1 irnal (< *irnal)
+0813	meat	crops and food	everyday	inherit	dema	dèma	
+0814	salt	crops and food	everyday	inherit	xēs	hies	
+0815	honey	crops and food	everyday	inherit	ňul	ñul	
+0816	cheese or curd	crops and food	everyday	coin	dēlg	dìel	
+0818	wine or fruit drink	crops and food	everyday	loan Old Imperial			
+0819	strong drink	crops and food	everyday	loan 34.1			34.1 (coin a form in its sounds)
+0821	spice	crops and food	everyday	loan Old Imperial			
+0822	pepper	crops and food	everyday	coin			
+0824	smoke leaf	crops and food	everyday	coin			
+0825	food	crops and food	everyday	drift	bulp	bùl	
+0826	meal	crops and food	everyday	coin	kʰesa	késa	
+0827	feast	crops and food	everyday	drift	lāld	lal	
+0828	famine	crops and food	everyday	coin	lopu	lopu	
+0829	sow	farm work	everyday	inherit	pʰen-	pén	
+0830	reap	farm work	everyday	drift	kʷolx-	pol	
+0832	plough (verb)	farm work	everyday	inherit	drom-	dròm	
+0833	hoe	farm work	everyday	inherit	suts-	suts	
+0834	sickle	farm work	everyday	inherit	merd-	mer	
+0836	winnow	farm work	everyday	inherit	kʰlolp-	klól	
+0838	dung the field	farm work	everyday	drift	solg-	sol	
+0839	graft	farm work	everyday	inherit	xonk-	hon	
+0840	prune	farm work	everyday	inherit	tʰelx-	tél	
+0841	water the fields	farm work	everyday	inherit	kʰūlq-	kúlʔ	
+0842	plant out	farm work	everyday	inherit	soň-	soñ	
+0843	store	farm work	everyday	inherit	pʰoq-	póʔ	
+0844	millstone	farm work	everyday	inherit	ďalq	ǰàlʔ	
+0845	sack	farm work	everyday	inherit	nurx-	nur	
+0846	furrow	farm work	everyday	inherit	xeg-	heg	
+0847	scarecrow, field guard	farm work	everyday	inherit	xos-	hos	
+0848	house	house and things	everyday	inherit	lupʰ	lup	
+0849	door	house and things	everyday	loan Old Imperial	draxta	dràhta	
+0850	window	house and things	everyday	coin			
+0851	roof	house and things	everyday	inherit	kʰunk	kún	
+0852	wall of a house	house and things	everyday	loan 11.1	ilak	ila	11.1 t'ā (< *t'aʕ)
+0853	floor	house and things	everyday	coin	isart	isa	
+0854	hearth	house and things	everyday	inherit	qub	ʔub	
+0855	room	house and things	everyday	inherit	somb	som	
+0856	bed	house and things	everyday	loan older people of the land (Pumiin)	hōč	uoč	
+0857	mat	house and things	everyday	coin	kʰulb	kúl	
+0858	lamp	house and things	everyday	loan Old Imperial	yupa	yupa	
+0859	pot	house and things	everyday	inherit	dolq	dòlʔ	
+0860	bowl	house and things	everyday	coin	tsilq	tsilʔ	
+0861	basket	house and things	everyday	inherit	tsurtʰ	tsur	
+0862	jar	house and things	everyday	inherit	kʷapa	papa	
+0863	box, chest	house and things	everyday	loan Old Imperial	qeň	ʔeñ	
+0864	knife	house and things	everyday	inherit	kʰloqa	klóʔa	
+0865	axe	house and things	everyday	inherit	toldu	toldù	
+0866	hammer	house and things	everyday	loan Old Imperial	lak	lak	
+0868	thread	house and things	everyday	loan Old Imperial	wow	wow	
+0869	rope	house and things	everyday	inherit	tiň	tiñ	
+0870	net	house and things	everyday	loan 22.1	tsepa	tsepa	22.1 rêna (< *rêna)
+0871	stick	house and things	everyday	inherit	xūk	huk	
+0872	ladder	house and things	everyday	coin	pʰulda	púldà	
+0873	broom	house and things	everyday	inherit	qālx	ʔal	
+0874	spoon	house and things	everyday	drift	pʰūs	pús	
+0875	key	house and things	everyday	loan Old Imperial			
+0877	bell	house and things	everyday	loan 22.1			22.1 (coin a form in its sounds)
+0878	mirror	house and things	everyday	loan older people of the land (Pumiin)			
+0879	candle	house and things	everyday	loan 34.1			34.1 (coin a form in its sounds)
+0880	paper	house and things	everyday	loan older people of the land (Pumiin)			
+0881	glass	house and things	everyday	loan 34.1			34.1 (coin a form in its sounds)
+0882	table	house and things	everyday	loan Old Imperial			
+0883	chair	house and things	everyday	loan Old Imperial			
+0884	blanket	house and things	everyday	coin	murx	mur	
+0885	cradle	house and things	everyday	inherit	qul	ʔul	
+0886	toy	house and things	everyday	drift	ňalta	ñalta	
+0887	cloth	clothing	everyday	inherit	pʰexi	péhi	
+0888	garment	clothing	everyday	coin	tal	tal	
+0889	shirt or upper wrap	clothing	everyday	loan Old Imperial	karna	karna	
+0890	lower garment	clothing	everyday	drift	tʰīx	tíh	
+0891	coat, cloak	clothing	everyday	coin	mot	mot	
+0893	shoe	clothing	everyday	loan older people of the land (Pumiin)	yēlo	yielo	
+0894	hat	clothing	everyday	inherit	tʰib	tíb	
+0895	ring	clothing	everyday	loan Old Imperial	mol	mol	
+0897	veil	clothing	everyday	loan older people of the land (Pumiin)	renk	ren	
+0898	silk	clothing	everyday	loan 22.1			22.1 (coin a form in its sounds)
+0899	cotton	clothing	everyday	loan 11.1			11.1 (coin a form in its sounds)
+0900	linen	clothing	everyday	drift	ňog	ñog	
+0901	leather	clothing	everyday	loan 22.1	brūts	brùts	22.1 thîlmen (< *thîlmen)
+0904	wear	clothing	everyday	drift	ēldo	ieldò	
+0905	naked	clothing	everyday	drift	xaxta	hahta	
+0906	tattoo or body mark	clothing	everyday	coin	dēx	dìeh	
+0907	comb	clothing	everyday	inherit	lux	luh	
+0908	smith	craft, metal, trade	everyday	coin	guč	gùč	
+0909	potter	craft, metal, trade	everyday	drift	yoč	yoč	
+0911	carpenter	craft, metal, trade	everyday	coin	ňala	ñala	
+0912	iron	craft, metal, trade	everyday	loan Old Imperial	delt	dèl	
+0913	copper	craft, metal, trade	everyday	coin	tʰlāš	tláš	
+0914	gold	craft, metal, trade	everyday	loan 34.1	kʰlāl	klál	34.1 háʔo (< *háko)
+0915	silver	craft, metal, trade	everyday	loan Old Imperial	kʷūg	pug	
+0916	tin	craft, metal, trade	everyday	coin			
+0917	lead (metal)	craft, metal, trade	everyday	loan 34.1			34.1 (coin a form in its sounds)
+0918	steel	craft, metal, trade	everyday	loan Old Imperial			
+0919	coal	craft, metal, trade	everyday	loan 34.1	kox	koh	34.1 nási (< *nási)
+0920	tool	craft, metal, trade	everyday	loan Old Imperial	wīg	wig	
+0921	saw	craft, metal, trade	everyday	coin	pʰig	píg	
+0923	forge	craft, metal, trade	everyday	loan 34.1	nar	nar	34.1 ʔimi (< *kimi)
+0924	bellows	craft, metal, trade	everyday	loan 34.1	ňilx	ñil	34.1 ɓenu (< *ɓenu)
+0925	wheel for pots	craft, metal, trade	everyday	coin	dep	dèp	
+0926	trade	craft, metal, trade	everyday	loan 34.1	yog	yog	34.1 wuwu (< *wuwu)
+0927	buy	craft, metal, trade	everyday	coin	det	dèt	
+0928	sell	craft, metal, trade	everyday	loan 34.1	brīnk	brìn	34.1 fáʔu (< *fáku)
+0929	price	craft, metal, trade	everyday	coin	drama	dràma	
+0930	money, coin	craft, metal, trade	everyday	loan 34.1			34.1 (coin a form in its sounds)
+0931	debt	craft, metal, trade	everyday	loan 34.1	moli	moli	34.1 ɗúho (< *ɗúho)
+0933	market	craft, metal, trade	everyday	inherit	kʷot	pot	
+0934	merchant	craft, metal, trade	everyday	loan 34.1			34.1 (coin a form in its sounds)
+0935	goods	craft, metal, trade	everyday	loan 22.1	wos	wos	22.1 hîlve (< *Hîlve)
+0936	weigh	craft, metal, trade	everyday	coin	ňelx	ñel	
+0937	scales	craft, metal, trade	everyday	loan 34.1			34.1 (coin a form in its sounds)
+0938	profit	craft, metal, trade	everyday	loan 34.1	wub	wub	34.1 pehé (< *pehé)
+0939	cheat	craft, metal, trade	everyday	inherit	tsūl	tsul	
+0940	caravan	craft, metal, trade	everyday	loan 34.1			34.1 (coin a form in its sounds)
+0941	bank, money-house	craft, metal, trade	everyday	loan 22.1			22.1 (coin a form in its sounds)
+0942	guild	craft, metal, trade	everyday	loan 34.1			34.1 (coin a form in its sounds)
+0943	contract	craft, metal, trade	everyday	loan 34.1	gur	gùr	34.1 ɗósu (< *ɗósu)
+0944	wage	craft, metal, trade	everyday	loan 34.1	kʰana	kána	34.1 ɗómu (< *ɗómu)
+0945	hire	craft, metal, trade	everyday	coin	xaš	haš	
+0946	boat	boats	everyday	inherit	durna	dùrna	
+0947	ship	boats	everyday	loan 34.1			34.1 (coin a form in its sounds)
+0948	canoe or skin boat	boats	everyday	inherit	qats	ʔats	
+0949	raft	boats	everyday	loan 34.1	tʰurt	túr	34.1 winú (< *winú)
+0950	paddle	boats	everyday	drift	rosi	rosi	
+0951	sail	boats	everyday	inherit	pʰīrn	pírn	
+0952	mast	boats	everyday	coin	ďoš	ǰòš	
+0953	rudder	boats	everyday	loan 7.1			7.1 (coin a form in its sounds)
+0954	anchor	boats	everyday	loan 34.1			34.1 (coin a form in its sounds)
+0955	steersman	boats	everyday	coin	xeta	heta	
+0956	sailor	boats	everyday	loan 34.1	ira	ira	34.1 liʔú (< *likú)
+0957	ferry	boats	everyday	coin	kōň	kuoñ	
+0958	fisherman	boats	everyday	drift	kʰelti	kélti	
+0959	fish hook	boats	everyday	coin	hiq	iʔ	
+0960	harpoon	boats	everyday	loan 34.1	rosu	rosu	34.1 ʔupá (< *kupá)
+0962	hull	boats	everyday	inherit	desi	dèsi	
+0963	row	boats	everyday	inherit	dupʰ	dùp	
+0964	float along	boats	everyday	drift	kʰoli	kóli	
+0965	sink	boats	everyday	inherit	tač	tač	
+0966	wreck	boats	everyday	coin	irnas	irna	
+0968	ruler	rule and rank	society	inherit	pʰexta	péhta	
+0969	the ruler's title here	rule and rank	society	coin			
+0970	queen or ruler's spouse	rule and rank	society	loan Old Imperial	wulq	wulʔ	
+0971	heir	rule and rank	society	loan Old Imperial	brela	brèla	
+0972	lord	rule and rank	society	loan Old Imperial	drexa	drèha	
+0973	council	rule and rank	society	coin	sama	sama	
+0975	elder	rule and rank	society	coin	pʰīs	pís	
+0976	judge	rule and rank	society	inherit	gʷil	bìl	
+0977	official	rule and rank	society	loan Old Imperial			
+0978	tax	rule and rank	society	loan Old Imperial			
+0979	tribute	rule and rank	society	coin	pʰūr	púr	
+0980	law	rule and rank	society	inherit	sīm	sim	
+0981	custom	rule and rank	society	coin	ťor	čor	
+0982	court of law	rule and rank	society	loan Old Imperial	ďira	ǰìra	
+0983	witness	rule and rank	society	drift	pʰag	pág	
+0984	oath	rule and rank	society	drift	tsāto	tsato	
+0985	crime	rule and rank	society	loan Old Imperial	sika	sika	
+0986	theft	rule and rank	society	loan Old Imperial	qoš	ʔoš	
+0987	murder	rule and rank	society	loan Old Imperial	bot	bòt	
+0988	punishment	rule and rank	society	loan Old Imperial	kʷern	pern	
+0989	fine	rule and rank	society	loan Old Imperial	korni	korni	
+0990	prison	rule and rank	society	loan Old Imperial			
+0991	free person	rule and rank	society	loan Old Imperial	pʰug	púg	
+0992	bound servant, slave	rule and rank	society	coin	qulp	ʔul	
+0993	citizen, member	rule and rank	society	loan Old Imperial	mōld	muol	
+0994	realm	rule and rank	society	coin	napʰ	nap	
+0995	province	rule and rank	society	loan 34.1			34.1 (coin a form in its sounds)
+0996	colony	rule and rank	society	loan Old Imperial			
+0997	envoy	rule and rank	society	drift	dot	dòt	
+0998	treaty	rule and rank	society	loan Old Imperial	riň	riñ	
+1001	flag, standard	rule and rank	society	loan Old Imperial	xun	hun	
+1002	census	rule and rank	society	loan 11.1			11.1 (coin a form in its sounds)
+1003	inherit	rule and rank	society	loan Old Imperial	ňolx	ñol	
+1004	rule (verb)	rule and rank	society	coin	yon	yon	
+1005	obey	rule and rank	society	inherit	rolg	rol	
+1007	petition	rule and rank	society	coin	pʰulx	púl	
+1008	decree	rule and rank	society	loan Old Imperial			
+1009	war	war	society	inherit	ňōto	ñuoto	
+1011	army	war	society	loan Old Imperial			
+1012	soldier	war	society	loan Old Imperial	tūnk	tun	
+1013	warrior	war	society	coin	mas	mas	
+1014	guard	war	society	loan Old Imperial	bruq	brùʔ	
+1016	scout	war	society	coin	boxta	bòhta	
+1017	spear	war	society	loan Old Imperial	ďirtʰ	ǰìr	
+1018	sword	war	society	loan Old Imperial			
+1019	bow	war	society	coin	kʷer	per	
+1021	shield	war	society	drift	rana	rana	
+1022	armour	war	society	loan Old Imperial			
+1023	gun	war	society	loan Old Imperial			
+1025	cannon	war	society	loan Old Imperial			
+1026	siege	war	society	loan Old Imperial	gʷapa	bàpa	
+1027	raid	war	society	loan Old Imperial	wōq	wuoʔ	
+1029	defeat	war	society	coin	xoku	hoku	
+1030	peace	war	society	loan Old Imperial	xana	hana	
+1031	truce	war	society	drift	ďupesta	ǰùpesta	
+1032	captive	war	society	inherit	bup	bùp	
+1034	plunder	war	society	drift	nista	nista	
+1035	wound	war	society	drift	rets	rets	
+1037	write	learning and letters	society	coin			
+1038	read	learning and letters	society	coin			
+1039	letter of a script	learning and letters	society	loan Old Imperial			
+1040	book	learning and letters	society	coin			
+1041	scribe	learning and letters	society	loan Old Imperial	qab	ʔab	
+1042	school	learning and letters	society	loan Old Imperial			
+1043	student	learning and letters	society	coin	dral	dràl	
+1045	academy	learning and letters	society	loan Old Imperial			
+1046	scholar	learning and letters	society	loan Old Imperial			
+1047	map	learning and letters	society	coin			
+1048	number (written)	learning and letters	society	loan Old Imperial			
+1049	clock	learning and letters	society	loan 34.1			34.1 (coin a form in its sounds)
+1050	medicine	learning and letters	society	loan Old Imperial	kartʰ	kar	
+1051	healer	learning and letters	society	loan Old Imperial	pʰīč	píč	
+1052	surgeon	learning and letters	society	loan 34.1			34.1 (coin a form in its sounds)
+1053	disease	learning and letters	society	coin	ňuš	ñuš	
+1054	plague	learning and letters	society	coin	waka	waka	
+1055	fever	learning and letters	society	inherit	kʷoma	poma	
+1056	madness	learning and letters	society	drift	tʰlalg	tlál	
+1057	history	learning and letters	society	drift	lara	lara	
+1058	poem	learning and letters	society	loan Old Imperial	tsūň	tsuñ	
+1059	song	learning and letters	society	loan Old Imperial	taš	taš	
+1060	riddle	learning and letters	society	coin	serna	serna	
+1061	proverb	learning and letters	society	loan Old Imperial	tʰlun	tlún	
+1062	language	learning and letters	society	inherit	tsik	tsik	
+1063	translate	learning and letters	society	loan Old Imperial	sālo	salo	
+1064	interpreter	learning and letters	society	drift	pʰib	píb	
+1066	flute	arts and pleasure	society	coin	kʰolt	kól	
+1067	string instrument	arts and pleasure	society	loan 22.1			22.1 (coin a form in its sounds)
+1069	mask	arts and pleasure	society	inherit	ťul	čul	
+1070	play, theatre	arts and pleasure	society	loan Old Imperial			
+1071	paint	arts and pleasure	society	loan 11.1	lut	lut	11.1 k'ux̱t (< *k'uqt)
+1072	carve	arts and pleasure	society	inherit	gʷima	bìma	
+1073	picture	arts and pleasure	society	loan Old Imperial	telk	tel	
+1074	statue	arts and pleasure	society	loan older people of the land (Pumiin)	kila	kila	
+1075	game	arts and pleasure	society	loan Old Imperial	kʷīx	pih	
+1076	dice	arts and pleasure	society	loan Old Imperial			
+1077	wrestling	arts and pleasure	society	inherit	tsadra	tsadrà	
+1078	race	arts and pleasure	society	inherit	kʷeqa	peʔa	
+1079	festival	arts and pleasure	society	coin	qōrno	ʔuorno	
+1080	gift	arts and pleasure	society	loan Old Imperial	tsata	tsata	
+1081	story	arts and pleasure	society	loan older people of the land (Pumiin)	dub	dùb	
+1082	joke (noun)	arts and pleasure	society	loan 34.1	keň	keñ	34.1 wuha (< *wuha)
+1084	colour	arts and pleasure	society	inherit	qit	ʔit	
+1085	railway	new things of the age	society	loan 7.1			7.1 (coin a form in its sounds)
+1086	steam engine	new things of the age	society	loan Retachiw			
+1088	telegraph	new things of the age	society	loan 7.1			7.1 (coin a form in its sounds)
+1089	newspaper	new things of the age	society	coin			
+1090	factory	new things of the age	society	loan Retachiw			
+1092	photograph or light-picture	new things of the age	society	loan Retachiw			
+1093	passport or travel paper	new things of the age	society	loan Old Imperial			
+1094	inspector, clerk	new things of the age	society	loan 7.1			7.1 (coin a form in its sounds)
+1095	birth	life's turnings	society	inherit	tsēq	tsieʔ	
+1096	naming	life's turnings	society	inherit	delq	dèlʔ	
+1097	coming of age	life's turnings	society	inherit	ňirna	ñirna	
+1098	betrothal	life's turnings	society	inherit	kʰutera	kútera	
+1099	marriage	life's turnings	society	inherit	ďila	ǰìla	
+1101	divorce	life's turnings	society	inherit	drīlg	drìl	
+1102	old age	life's turnings	society	inherit	kʰērd	kíer	
+1103	death	life's turnings	society	inherit	leq	leʔ	
+1104	corpse	life's turnings	society	inherit	lam	lam	
+1105	burial or other way with the dead	life's turnings	society	loan 34.1	kʰar	kár	34.1 lemú (< *lemú)
+1106	funeral	life's turnings	society	inherit	xīt	hit	
+1107	mourning	life's turnings	society	loan 34.1	wank	wan	34.1 lúma (< *lúma)
+1108	will, inheritance	life's turnings	society	inherit	kʰolb	kól	
+1109	birthday or year-count	life's turnings	society	loan Old Imperial	tsopʰ	tsop	
+1112	duty	virtue and fault	society	inherit	rertʰ	rer	
+1113	mercy	virtue and fault	society	coin	tʰlex	tléh	
+1114	justice	virtue and fault	society	inherit	kapa	kapa	
+1115	freedom	virtue and fault	society	loan Old Imperial	ňarx	ñar	
+1116	courage	virtue and fault	society	coin	kʰolk	kól	
+1117	patience	virtue and fault	society	loan Old Imperial	kʰēlt	kíel	
+1118	greed	virtue and fault	society	loan Old Imperial	tʰit	tít	
+1119	pride	virtue and fault	society	loan Old Imperial	kʰodri	kódrì	
+1120	envy	virtue and fault	society	inherit	mora	mora	
+1121	wisdom	virtue and fault	society	drift	ita	ita	
+1122	luck	virtue and fault	society	coin	qēl	ʔiel	
+1123	fate	virtue and fault	society	loan Old Imperial	qosa	ʔosa	
+1124	guilt	virtue and fault	society	inherit	net	net	
+1125	debt of thanks	virtue and fault	society	inherit	dreg	drèg	
+1126	insult	virtue and fault	society	coin	ēqo	ieʔo	
+1127	revenge	virtue and fault	society	inherit	lornu	lornu	
+1128	truth	virtue and fault	society	inherit	kʰuma	kúma	
+1129	peace of mind	virtue and fault	society	loan Old Imperial	kʰori	kóri	
+1130	abundance	virtue and fault	society	loan Old Imperial	leta	leta	
+1131	beauty	virtue and fault	society	loan Old Imperial	kʰib	kíb	
+1132	order	virtue and fault	society	inherit	moq	moʔ	
+1134	secret	virtue and fault	society	coin	xan	han	
+1135	the virtue this people prizes most	virtue and fault	society	drift	kōrd	kuor	
+1136	power, god	the unseen	world	inherit	xāro	haro	
+1137	small local spirit	the unseen	world	loan Old Imperial	tsorč	tsor	
+1138	demon, hostile power	the unseen	world	inherit	goš	gòš	
+1139	remnant, ghost	the unseen	world	inherit	pʰuk	púk	
+1140	soul or self	the unseen	world	loan Old Imperial	tʰoqa	tóʔa	
+1141	breath-soul, if separate	the unseen	world	loan 7.1	ēko	ieko	7.1 pik' (< *kwik')
+1142	the remembered dead	the unseen	world	loan older people of the land (Pumiin)	yuqa	yuʔa	
+1143	the forgotten dead	the unseen	world	inherit	qulq	ʔulʔ	
+1144	mana, as common people name it	the unseen	world	inherit	ďīrx	ǰìr	
+1145	mana well	the unseen	world	loan 22.1	hera	era	22.1 dîvev (< *dhîvev)
+1146	dense, strong ground	the unseen	world	coin	yūra	yura	
+1147	thin, bad ground	the unseen	world	drift	kʰlāro	kláro	
+1148	the uneasy feeling of a strong place	the unseen	world	loan 11.1	tʰord	tór	11.1 sk'ift (< *sk'ipt)
+1149	haunted	the unseen	world	loan 34.1	losti	losti	34.1 ɗisi (< *ɗisi)
+1150	sign, omen	the unseen	world	loan Old Imperial	ťoň	čoñ	
+1151	magic	the unseen	world	inherit	kima	kima	
+1152	magician	the unseen	world	loan Old Imperial	pʰolq	pólʔ	
+1153	witch or harmful magician	the unseen	world	loan older people of the land (Pumiin)	yonk	yon	
+1154	diviner	the unseen	world	loan 7.1	sila	sila	7.1 khuoq' (< *qoq')
+1155	medium for the dead	the unseen	world	inherit	yēsto	yiesto	
+1156	sensitive person	the unseen	world	coin	kʷoru	poru	
+1157	familiar beast	the unseen	world	coin	hōro	uoro	
+1158	enchanted thing	the unseen	world	inherit	kʰlulb	klúl	
+1159	ward	the unseen	world	loan 11.1	kʰis	kís	11.1 ḥum (< *ḥum)
+1160	curse	the unseen	world	inherit	lil	lil	
+1161	blessing	the unseen	world	inherit	yēpo	yiepo	
+1162	prophecy	the unseen	world	inherit	golq	gòlʔ	
+1163	sleeping god	the unseen	world	inherit	lum	lum	
+1164	a power that has two faces	the unseen	world	inherit	kʰlim	klím	
+1165	land spoiled by magic	the unseen	world	coin	xarn	harn	
+1166	a gate or passing between far places	the unseen	world	drift	pʰoxi	póhi	
+1167	read the unseen	workings of magic	world	loan Old Imperial	kʰeq-	kéʔ	
+1168	press a shape on things, conjure	workings of magic	world	inherit	kʰonk-	kón	
+1169	keep from fading, sustain	workings of magic	world	loan older people of the land (Pumiin)	lepʰ-	lep	
+1170	wear away, blight	workings of magic	world	drift	bōm-	bùom	
+1171	bind two things	workings of magic	world	drift	kʷep-	pep	
+1172	send across distance	workings of magic	world	loan 34.1	gamb-	gàm	34.1 fóʔo (< *fóko)
+1173	feed a power	workings of magic	world	loan Old Imperial	tʰlemb-	tlém	
+1174	starve a power	workings of magic	world	coin	kʰōq-	kúoʔ	
+1175	banish	workings of magic	world	coin	gem-	gèm	
+1176	summon	workings of magic	world	inherit	nōň-	nuoñ	
+1177	raise the dead	workings of magic	world	loan 34.1	lerd-	ler	34.1 fése (< *fése)
+1178	true-killing (leaving nothing to linger)	workings of magic	world	loan Old Imperial	nelq-	nelʔ	
+1179	overreach and be spent	workings of magic	world	coin	wek-	wek	
+1180	lift a curse	workings of magic	world	loan 34.1	tot-	tot	34.1 híʔi (< *híki)
+1181	preserve food by craft	workings of magic	world	loan Old Imperial	tsōnk-	tsuon	
+1182	the substrate	learned words of thaumaturgy	world	loan 7.1			7.1 (coin a form in its sounds)
+1183	mana (learned word)	learned words of thaumaturgy	world	loan Retachiw			
+1184	pattern	learned words of thaumaturgy	world	loan Retachiw			
+1185	dissolution	learned words of thaumaturgy	world	coin			
+1186	persistence	learned words of thaumaturgy	world	loan Retachiw			
+1187	coupling	learned words of thaumaturgy	world	loan Retachiw			
+1188	thaumaturge	learned words of thaumaturgy	world	loan Retachiw			
+1189	mana store, battery wood	learned words of thaumaturgy	world	loan Old Imperial			
+1190	artificer	learned words of thaumaturgy	world	loan Retachiw			
+1191	mana engine	learned words of thaumaturgy	world	loan Retachiw			
+1192	flow of mana through the land	learned words of thaumaturgy	world	loan older people of the land (Pumiin)			
+1193	academy degree	learned words of thaumaturgy	world	coin			
+1194	the Gnosiclysm	learned words of thaumaturgy	world	loan Retachiw			
+1195	human	peoples of the world	world	loan Old Imperial			
+1196	this people's name for itself	peoples of the world	world	coin			
+1197	its name for its own speech	peoples of the world	world	loan 34.1			34.1 (coin a form in its sounds)
+1198	each neighbouring people (own row each)	peoples of the world	world	coin			
+1199	each neighbouring state (own row each)	peoples of the world	world	coin			
+1200	the hidden peoples among us	peoples of the world	world	loan Old Imperial			
+1201	a child of two peoples	peoples of the world	world	drift			
+1202	foreigner	peoples of the world	world	coin			
+1203	trader's go-between	peoples of the world	world	loan older people of the land (Pumiin)			
+1204	the elder makers or lost civilisation	peoples of the world	world	drift			
+1205	ruins of the lost civilisation	peoples of the world	world	loan older people of the land (Pumiin)			
+1206	the nearest great ocean	peoples of the world	world	loan Old Imperial			
+1207	the continent, the known world	peoples of the world	world	loan 7.1			7.1 (coin a form in its sounds)
+1208	the world	peoples of the world	world	loan Old Imperial			
+1209	the academy language (Retachiw)	peoples of the world	world	loan older people of the land (Pumiin)			
+1210	worship, serve	worship, for every religion	faith	loan Old Imperial			
+1211	pray or address	worship, for every religion	faith	loan Old Imperial			
+1212	offering	worship, for every religion	faith	coin			
+1213	sacrifice	worship, for every religion	faith	loan Old Imperial			
+1214	vow	worship, for every religion	faith	loan Old Imperial			
+1215	go without food for a rite	worship, for every religion	faith	loan Old Imperial			
+1216	pilgrimage	worship, for every religion	faith	coin			
+1217	holy day	worship, for every religion	faith	drift			
+1218	rite	worship, for every religion	faith	coin			
+1219	hymn or chant	worship, for every religion	faith	drift			
+1220	incense	worship, for every religion	faith	loan Old Imperial			
+1221	altar or place of offering	worship, for every religion	faith	loan Old Imperial			
+1222	image of a power	worship, for every religion	faith	drift			
+1223	priest or keeper of rites	worship, for every religion	faith	loan Old Imperial			
+1224	teacher or preacher	worship, for every religion	faith	loan Old Imperial			
+1225	monk, renouncer	worship, for every religion	faith	loan Old Imperial			
+1226	follower of the faith	worship, for every religion	faith	loan Old Imperial			
+1227	stranger to the faith	worship, for every religion	faith	loan Old Imperial			
+1228	convert	worship, for every religion	faith	loan Old Imperial			
+1229	heretic	worship, for every religion	faith	coin			
+1230	purity	worship, for every religion	faith	coin			
+1231	impurity	worship, for every religion	faith	loan Old Imperial			
+1232	sin, fault before the powers	worship, for every religion	faith	coin			
+1233	atonement	worship, for every religion	faith	loan Old Imperial			
+1234	holy text	worship, for every religion	faith	loan older people of the land (Pumiin)			
+1235	saint or honoured dead	worship, for every religion	faith	loan older people of the land (Pumiin)			
+1236	miracle	worship, for every religion	faith	drift			
+1237	the first beginning	worship, for every religion	faith	loan Old Imperial			
+1238	the end of things	worship, for every religion	faith	loan Old Imperial			
+1239	fate after death	worship, for every religion	faith	drift			
+1240	holy hill	worship, for every religion	faith	loan Old Imperial			
+1241	holy water or spring	worship, for every religion	faith	drift			
+1242	swear by a power	worship, for every religion	faith	loan Old Imperial			
+1243	taboo	worship, for every religion	faith	coin			
+1244	amulet	worship, for every religion	faith	loan Old Imperial			
+1245	religion, way	worship, for every religion	faith	loan Old Imperial			
+1246	its self-name	state religion, from its own file	faith	from file			
+1247	what outsiders call it	state religion, from its own file	faith	from file			
+1248	the god, power or first principle	state religion, from its own file	faith	from file			
+1249	second and third figures	state religion, from its own file	faith	from file			
+1250	the founder or first act	state religion, from its own file	faith	from file			
+1251	the central rite	state religion, from its own file	faith	from file			
+1252	the daily act	state religion, from its own file	faith	from file			
+1253	the weekly or monthly rite	state religion, from its own file	faith	from file			
+1254	the great feast	state religion, from its own file	faith	from file			
+1255	the officiant	state religion, from its own file	faith	from file			
+1256	the assembly	state religion, from its own file	faith	from file			
+1257	the building	state religion, from its own file	faith	from file			
+1258	the object kept at home	state religion, from its own file	faith	from file			
+1259	the text or teaching	state religion, from its own file	faith	from file			
+1260	the chief virtue	state religion, from its own file	faith	from file			
+1261	the chief fault	state religion, from its own file	faith	from file			
+1262	the state after death	state religion, from its own file	faith	from file			
+1263	the word for an outsider	state religion, from its own file	faith	from file			
+1264	the greeting of the faithful	state religion, from its own file	faith	from file			
+1265	the oath formula	state religion, from its own file	faith	from file			
+1266	the name of its great holy place	state religion, from its own file	faith	from file			
+1267	a term used wrongly by outsiders	state religion, from its own file	faith	from file			
+1268	10-20 more terms from its article	state religion, from its own file	faith	from file			
+1269	its self-name (second faith)	second faith and local rites	faith	from file			
+1270	its god or principle	second faith and local rites	faith	from file			
+1271	its officiant	second faith and local rites	faith	from file			
+1272	its place	second faith and local rites	faith	from file			
+1273	its feast	second faith and local rites	faith	from file			
+1274	its mocking name among others	second faith and local rites	faith	from file			
+1275	the local household rite	second faith and local rites	faith	from file			
+1276	the local power of the place	second faith and local rites	faith	from file			
+1277	the local rite for crops, herds or catch	second faith and local rites	faith	from file			

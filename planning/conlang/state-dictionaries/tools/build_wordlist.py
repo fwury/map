@@ -114,7 +114,7 @@ for blk in B.strip().split('\n@'):
         seen[e]=dom
         n+=1; rows.append((f'{n:04d}',e,dom,tier,b,cond))
 import collections,os
-with open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'wordlist.tsv'),'w') as f:
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','wordlist.tsv'),'w') as f:
     f.write('id\tmeaning\tdomain\ttier\tborrowing\tonly if\n'); [f.write('\t'.join(r)+'\n') for r in rows]
 print(n,collections.Counter(r[3] for r in rows)); print(collections.Counter(r[4] for r in rows)); print('conditional',sum(bool(r[5]) for r in rows))
 c=collections.Counter((r[2],r[3]) for r in rows); print(c)

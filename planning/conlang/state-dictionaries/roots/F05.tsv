@@ -1,0 +1,1058 @@
+id	meaning	proto	source
+0001	I	em	attested: I
+0002	you (one)	gichech	bank
+0003	he, she, it	ol	attested: he, she, it
+0004	we (with you)	delchir	bank
+0005	we (without you)	nun	attested: we
+0006	you (many)	tith	attested: you (to a man)
+0007	they	ir	attested: they
+0008	this	tothiam	bank
+0009	that	bemeth	bank
+0010	who	nevlen	bank
+0011	what	tas	bank
+0012	where	ochel	bank
+0013	when	dhoryth	bank
+0014	how	feth	bank
+0015	why	thali	bank
+0016	not	menach	bank
+0017	no	cubym	bank
+0018	yes	bather	bank
+0019	and	cemen	bank
+0020	or	pemes	bank
+0021	if	choth	bank
+0022	because	cesin	bank
+0023	all	tumyl	bank
+0024	some	guwel	bank
+0025	none	nales	bank
+0026	other	methal	bank
+0027	same	tum	bank
+0028	only	crovech	bank
+0029	again	lelmas	bank
+0030	very	olen	bank
+0031	perhaps	felen	bank
+0033	there	dhobiarch	bank
+0034	now	onen	bank
+0035	then	broljef	bank
+0036	soon	emoth	bank
+0037	long ago	tamus	bank
+0038	always	dunys	bank
+0039	never	timrol	bank
+0040	already	gef	bank
+0041	self	manan	bank
+0042	one	uch	attested: one
+0043	two	sem	attested: two
+0044	three	gol	attested: three
+0045	four	amyr	attested: four
+0046	five	cirn	attested: five
+0047	six	tira	bank
+0048	seven	calmelch	bank
+0049	eight	or	bank
+0050	nine	mesolch	bank
+0051	ten	talef	attested: ten
+0052	twenty	gyrdh	attested: score, twenty
+0055	half	buvlath	bank
+0056	first	in	bank
+0057	last	tewech	bank
+0058	many	lecath	bank
+0059	few	techil	bank
+0060	enough	dranun	bank
+0061	count	thin	bank
+0062	measure	techen	bank
+0064	a pace or arm's length (a unit)	ech	bank
+0065	a day's journey (a unit)	ith	bank
+0066	pair	bemes	bank
+0067	part, share	gin	bank
+0068	person	drevan	attested: person
+0069	man	teloch	attested: man
+0070	woman	mesir	attested: woman
+0071	child	pythen	attested: child
+0072	boy	delmoch	bank
+0073	girl	nemrech	bank
+0074	infant	drilon	bank
+0075	old person	selchyl	bank
+0076	name	thundar	bank
+0077	a people, folk	dreven	attested: people (plural of drevan)
+0078	friend	uth	bank
+0079	enemy	thadham	bank
+0080	stranger	echor	attested: stranger, guest
+0081	guest	lathi	bank
+0082	neighbour	alys	bank
+0083	crowd	fila	bank
+0084	mother	mem	attested: mother
+0085	father	ochen	attested: father
+0086	elder sibling	cedh	bank
+0087	younger sibling	fethyl	bank
+0088	son	dethyn	attested: son
+0089	daughter	ilen	attested: daughter
+0090	grandparent	thobel	attested: grandparent
+0091	grandchild	suroch	bank
+0092	mother's sibling	cravlan	bank
+0093	father's sibling	uf	bank
+0094	husband	gered	attested: husband
+0095	wife	gerys	attested: wife
+0096	parent-in-law	saseth	bank
+0097	ancestor	telcherch	bank
+0098	clan, lineage	siror	bank
+0099	household	pel	bank
+0100	orphan	cursoch	bank
+0101	widow, widower	heson	bank
+0102	head	cudhan	attested: head
+0103	hair	heryr	bank
+0104	face	cilmyrch	bank
+0105	eye	sirol	attested: eye
+0106	ear	drelen	bank
+0107	nose	techach	bank
+0108	mouth	amyl	attested: mouth
+0109	tooth	arlys	bank
+0110	tongue	codhial	bank
+0111	neck	sus	bank
+0112	throat	corer	bank
+0113	shoulder	ithen	bank
+0114	arm	hicoch	bank
+0115	hand	ciron	attested: hand
+0116	finger	trerloth	bank
+0117	nail, claw	dhydherch	bank
+0118	chest	syn	bank
+0119	breast	eth	bank
+0120	back	gith	bank
+0121	belly	criloth	bank
+0122	heart	bolyth	attested: heart
+0123	liver	silchim	bank
+0124	lung	on	bank
+0125	bone	githech	bank
+0126	skin, hide	padhel	bank
+0127	blood	ythel	attested: blood
+0128	flesh	thomer	bank
+0129	fat	heljyl	bank
+0130	leg	drurern	bank
+0131	knee	torserch	bank
+0132	foot	sarech	attested: foot
+0133	voice	mabas	bank
+0134	breath	oren	bank
+0135	tear	gom	bank
+0136	sweat	cyrich	bank
+0137	spit	belel	bank
+0138	urine	celmu	bank
+0139	dung	pirsa	bank
+0140	body	chyndeth	bank
+0141	tail	tucym	bank
+0142	horn	cech	bank
+0143	wing	tumar	bank
+0144	feather	daral	bank
+0145	egg	cira	bank
+0146	scar	guchylch	bank
+0147	see	calen	attested: see
+0148	look at	corech	bank
+0149	hear	pesyl	attested: hear
+0150	listen	arys	bank
+0151	smell	amam	bank
+0152	touch	ther	bank
+0153	taste	daruth	bank
+0154	eat	bilen	attested: eat
+0155	drink	sulath	attested: drink
+0156	bite	bocherch	bank
+0157	chew	bradharch	bank
+0158	swallow	ceryn	bank
+0159	suck	crelylth	bank
+0160	breathe	ylmen	bank
+0161	cough	herler	bank
+0162	vomit	dhemrod	bank
+0163	laugh	thica	bank
+0164	weep	chadhes	bank
+0165	sing	teljath	bank
+0166	sleep	owem	bank
+0167	dream	delmoth	bank
+0168	wake	crurerch	bank
+0169	be born	sorsath	bank
+0170	bear a child	dredhedh	bank
+0171	grow	nan	bank
+0172	live	muren	attested: live
+0173	die	derch	attested: die
+0174	kill	alych	bank
+0175	be ill	croces	bank
+0176	heal	sechith	bank
+0177	ache	hevech	bank
+0178	bleed	gosar	bank
+0179	be tired	nathus	bank
+0180	hunger	lanen	bank
+0181	thirst	neth	bank
+0182	fear	hemos	bank
+0183	blush	bemrith	bank
+0184	go	crath	attested: go
+0185	come	tuvan	attested: come
+0186	walk	terych	bank
+0187	run	githor	bank
+0188	climb	galmach	bank
+0189	fall	dir	bank
+0190	jump	othen	bank
+0191	swim	tuleth	bank
+0192	fly	tithon	bank
+0193	crawl	dhulam	bank
+0194	dance	gycem	bank
+0195	stand	darar	bank
+0196	sit	es	bank
+0197	lie	sorel	bank
+0198	hang	ramrerdh	bank
+0199	turn	thachuch	bank
+0200	return	serel	bank
+0201	arrive	tecy	bank
+0202	leave	moreth	bank
+0203	enter	tulchen	bank
+0204	go out	sothan	bank
+0205	follow	truvlalch	bank
+0206	lead	alath	bank
+0207	flee	halun	bank
+0208	hide	achyn	bank
+0209	seek	cosach	bank
+0210	find	boch	bank
+0211	lose	brathus	bank
+0212	stay	golias	bank
+0213	meet	crebardh	bank
+0214	pass by	il	bank
+0215	cross over	craman	bank
+0216	hold	bomym	bank
+0217	take	garan	attested: take
+0218	give	dorech	attested: give
+0219	put	eron	bank
+0220	carry	troryn	bank
+0221	throw	suvlath	bank
+0222	pull	fes	bank
+0223	push	hadhed	bank
+0224	tie	osem	bank
+0225	untie	rolchech	bank
+0226	cut	gethem	bank
+0227	split	thedholch	bank
+0228	break	ces	bank
+0229	hit	gelam	bank
+0230	rub	tul	bank
+0231	scratch	geloch	bank
+0232	wash	mis	bank
+0233	wipe	dhumen	bank
+0234	press, squeeze	irech	bank
+0235	fold	gathi	bank
+0236	open	itherdh	bank
+0237	shut	mon	bank
+0238	dig	denden	bank
+0239	cover	dhylmel	bank
+0240	fill	pelch	bank
+0241	pour	teches	bank
+0242	mix	ytheth	bank
+0243	make	emon	bank
+0244	use	en	bank
+0245	mend	garech	bank
+0246	sew	coriar	bank
+0247	weave	orch	bank
+0248	plait	gymeth	bank
+0249	beat with a hammer	chochem	bank
+0250	burn (something)	lelmalth	bank
+0251	cook	chursan	bank
+0252	roast	yven	bank
+0253	boil	orel	bank
+0254	grind	brethel	attested: grind
+0255	sharpen	hochial	bank
+0256	light (a fire)	tirod	bank
+0257	put out (a fire)	rilmeth	bank
+0258	know	tumach	attested: know
+0259	think	ovan	bank
+0260	understand	dyth	bank
+0261	remember	thenel	bank
+0262	forget	brarlath	bank
+0263	learn	breledh	bank
+0264	teach	barsurdh	bank
+0265	want	thechaf	bank
+0266	love	ithe	bank
+0267	hate	son	bank
+0268	hope	sacheth	bank
+0269	trust	torsef	bank
+0270	be angry	tern	bank
+0271	be ashamed	pulerch	bank
+0272	be glad	irer	bank
+0273	grieve	iren	bank
+0274	say	masen	attested: say
+0275	speak	paluth	bank
+0276	ask	tel	bank
+0277	answer	mondyn	bank
+0278	call	leworn	bank
+0279	shout	gerin	bank
+0280	whisper	cheven	bank
+0281	tell a story	mil	bank
+0282	promise	remon	bank
+0283	lie, deceive	sylech	attested: lie, deceive
+0284	praise	ylel	bank
+0285	mock	cachi	bank
+0286	curse (swear at)	tethos	bank
+0287	thank	cheth	bank
+0288	greet	esol	bank
+0289	agree	inal	bank
+0290	quarrel	beny	bank
+0291	play	im	bank
+0292	joke	memres	bank
+0293	be, exist	oth	attested: be
+0294	become	drudhen	bank
+0295	have	rani	bank
+0296	be like	cusalth	bank
+0297	be able	omres	bank
+0298	must	misor	bank
+0299	begin	gawath	bank
+0300	end	orem	bank
+0301	happen	telolch	bank
+0302	wait	col	bank
+0303	change	miwoch	bank
+0304	help	nanach	bank
+0305	hinder	thesor	bank
+0306	share	tuvarn	bank
+0307	belong	firel	bank
+0308	sun	gorian	attested: sun
+0309	the great moon	nethor	attested: the great moon; a month
+0310	the small moon	subardh	bank
+0311	star	bunder	bank
+0312	sky	ocheth	bank
+0313	cloud	decoch	bank
+0314	rain	trosen	attested: rain
+0315	snow	och	bank
+0316	ice	alym	bank
+0317	frost	rethyn	attested: frost
+0318	hail	checith	bank
+0319	fog, mist	omen	bank
+0320	dew	hebu	bank
+0321	wind	dachelch	bank
+0322	storm	puljal	bank
+0323	thunder	itheth	bank
+0324	lightning	murdh	bank
+0325	rainbow	tevam	bank
+0326	fire	elth	attested: fire
+0327	flame	cirol	bank
+0328	smoke	alyn	bank
+0329	ash	cemar	bank
+0330	ember	cibon	bank
+0331	light	dhondech	bank
+0332	dark	nuven	bank
+0333	shadow	anach	bank
+0334	heat	belmeth	bank
+0335	cold	luchel	bank
+0336	an eclipse	cothyl	bank
+0337	the two moons full together	telych	bank
+0338	day	talan	attested: day
+0339	night	mores	attested: night
+0340	dawn	owas	bank
+0341	noon	ochath	bank
+0342	dusk	soses	bank
+0343	yesterday	gech	bank
+0344	today	merach	bank
+0345	tomorrow	mamem	bank
+0347	month (great moon)	thoner	bank
+0348	round of the small moon	nytheth	bank
+0349	year	hunoch	attested: year
+0350	season	cylin	bank
+0351	dry season	rudhoch	bank
+0352	wet season	fam	bank
+0353	winter	simelth	bank
+0354	spring	thursel	attested: spring
+0355	summer	thely	bank
+0356	autumn	cersu	bank
+0357	age, era	dechy	bank
+0358	big	crathi	bank
+0359	small	crerselch	bank
+0360	long	drurlen	bank
+0361	short	omrerdh	bank
+0362	tall	lamech	bank
+0363	wide	tina	bank
+0364	narrow	ime	bank
+0365	thick	menath	bank
+0366	thin	perym	bank
+0367	deep	senylth	bank
+0368	shallow	bevlech	bank
+0369	full	meth	bank
+0370	empty	achalch	bank
+0371	heavy	gechof	bank
+0372	light in weight	rem	bank
+0373	hard	sedhen	bank
+0374	soft	brychedh	bank
+0375	rough	avyth	bank
+0376	smooth	charuch	bank
+0377	sharp	ise	bank
+0378	blunt	drilth	bank
+0379	wet	trurar	bank
+0380	dry	lyber	bank
+0381	hot	methen	bank
+0382	cold to the touch	ythedh	bank
+0383	warm	nemel	bank
+0384	cool	liven	bank
+0385	new	pes	bank
+0386	old (of things)	geselth	bank
+0387	young	mechen	bank
+0388	good	gilol	bank
+0389	bad	almym	bank
+0390	true	sovlern	bank
+0391	false	tonder	bank
+0392	strong	gimin	bank
+0393	weak	muneth	bank
+0394	fast	melelch	bank
+0395	slow	tarus	bank
+0396	clean	pech	bank
+0397	dirty	odhath	bank
+0398	beautiful	iselth	bank
+0399	ugly	pirlel	bank
+0400	straight	milith	bank
+0401	crooked	tunar	bank
+0402	round	sorsyth	bank
+0403	flat	cochyth	bank
+0404	ripe	mocel	bank
+0405	rotten	menel	bank
+0406	raw	tethech	bank
+0407	sweet	mulmath	bank
+0408	salty	trod	bank
+0409	bitter	oses	bank
+0410	sour	tyrsedh	bank
+0411	loud	meris	bank
+0412	silent	dreryl	bank
+0413	wild	thelich	bank
+0414	tame	cuvyn	bank
+0415	rich	aryr	bank
+0416	poor	iwal	bank
+0417	brave	celeth	bank
+0418	wise	cudhel	bank
+0419	foolish	bronel	bank
+0420	kind	orer	bank
+0421	cruel	bases	bank
+0422	holy, set apart	bolel	bank
+0423	alone	talel	bank
+0424	hollow	mesel	bank
+0425	steep	cheljeth	bank
+0426	shining	dhin	bank
+0427	broken	ceves	bank
+0428	left	thechys	bank
+0429	right	pendos	bank
+0430	white	peleth	attested: white
+0431	black	thomen	attested: black
+0432	red	tersel	attested: red
+0433	green	thedhaf	bank
+0434	yellow	ilchen	attested: yellow
+0435	blue	om	bank
+0436	brown	caruch	attested: brown
+0437	grey	dhelech	bank
+0438	violet	gichef	bank
+0439	spotted	nor	bank
+0440	striped	moselth	bank
+0441	up, above	dethy	bank
+0442	down, below	ythen	bank
+0443	inside	huryr	bank
+0444	outside	gersech	bank
+0445	front	trem	bank
+0446	behind	taserdh	bank
+0447	near	sabar	bank
+0448	far	pechon	bank
+0449	middle	drelidh	bank
+0450	edge	syr	bank
+0451	side	dhelmim	bank
+0452	end, tip	cilmen	bank
+0453	bottom, base	celel	bank
+0454	top, summit	thener	bank
+0455	between	mendes	bank
+0456	around	telyth	bank
+0457	sunrise side (east)	pumas	bank
+0458	sunset side (west)	gen	bank
+0459	north	pathen	bank
+0460	south	ersom	bank
+0461	upstream	crasi	bank
+0462	downstream	pyrseth	bank
+0463	inland	thel	bank
+0464	seaward	thyren	bank
+0465	this side	lolem	bank
+0466	the far side	cronern	bank
+0467	the frame the language itself uses (wind, slope, bank)	crer	bank
+0468	water	mylin	attested: water
+0469	river	sathi	bank
+0470	great river	caberdh	bank
+0471	stream, brook	oveth	bank
+0472	spring, source	cen	bank
+0473	seasonal stream, dry bed	fisyth	bank
+0474	headwaters	trom	bank
+0475	tributary	mech	bank
+0476	confluence	culmerdh	bank
+0477	river fork	sumer	bank
+0478	river mouth	melchylch	bank
+0479	delta	chases	bank
+0480	estuary	rumar	bank
+0481	meander, bend	dasi	bank
+0482	oxbow	sedhon	bank
+0483	ford	drendym	bank
+0484	rapids	creles	bank
+0485	waterfall	nechen	bank
+0486	gorge	drerem	bank
+0487	river island	senen	bank
+0488	sandbar	iner	bank
+0489	bank (of a river)	trelech	bank
+0490	floodplain	facal	bank
+0491	flood	gyber	bank
+0493	ditch	din	bank
+0494	dam, weir	ferer	bank
+0495	pool	roner	bank
+0496	pond	thersos	bank
+0497	lake	duvys	bank
+0498	lake with no outlet	drerlol	bank
+0499	lagoon	dimith	bank
+0500	marsh	tevel	bank
+0501	reed swamp	irath	bank
+0502	bog	thabes	bank
+0503	well	chelol	bank
+0504	hot spring	tomyl	bank
+0505	still water, slack	saler	bank
+0506	whirlpool	then	bank
+0507	wide water crossing, ferry place	asyl	bank
+0508	earth, ground	orlen	bank
+0509	land, country	selech	bank
+0510	mountain	nenelth	bank
+0511	mountain range	isen	bank
+0512	peak	mim	bank
+0513	ridge	ich	bank
+0514	saddle, pass	roneth	bank
+0515	spur	pyreth	bank
+0516	slope	tusoth	bank
+0517	foot of a mountain	turlech	bank
+0518	hill	tulym	attested: hill
+0519	low round hill	sirla	bank
+0520	lone hill	babi	bank
+0521	plateau, tableland	galeth	bank
+0522	cliff	hidhel	bank
+0523	ledge, terrace	ylches	bank
+0524	valley	drel	bank
+0525	side valley	cruljas	bank
+0526	hollow, basin	binim	bank
+0527	cave	drin	bank
+0528	overhang	talji	bank
+0529	sinkhole	tynen	bank
+0530	ravine	tosach	bank
+0531	boulder	drevlydh	bank
+0532	stone	creth	attested: stone
+0533	gravel	sivla	bank
+0534	scree	aryrch	bank
+0535	landslide	taren	bank
+0536	sunny side	un	bank
+0537	shaded side	nuchad	bank
+0538	crater	gersyr	bank
+0539	earthquake	tely	bank
+0540	plain	thalel	bank
+0541	meadow	erch	bank
+0542	pasture	dreram	bank
+0543	steppe	paljuch	bank
+0544	heath	lylmer	bank
+0545	waste ground	nemom	bank
+0546	clearing	fenod	bank
+0547	burnt ground	gerylch	bank
+0548	forest	helom	attested: forest
+0549	grove	curen	bank
+0550	dense wood, thicket	falan	bank
+0551	edge of the forest	cenyr	bank
+0552	lone tree	balardh	bank
+0553	mud	gilelth	bank
+0554	clay	calath	bank
+0555	sand	lanach	bank
+0556	silt	seches	bank
+0557	black soil	ovel	bank
+0558	red soil	tuler	bank
+0559	chalk, pale rock	lelys	bank
+0560	salt pan	cel	bank
+0561	dust	ireth	bank
+0562	field	torlan	attested: field
+0563	fallow	narli	bank
+0564	terrace field	drelchirdh	bank
+0565	orchard	mathen	bank
+0566	garden	drarul	bank
+0567	hedge, boundary strip	pathel	bank
+0568	sea	amrath	attested: sea
+0569	open sea	mebyn	bank
+0570	coast, shore	iwem	bank
+0571	beach	cryrlech	bank
+0572	cape	sely	bank
+0573	peninsula	bochyr	bank
+0574	bay	asych	bank
+0575	gulf	thelmel	bank
+0576	strait	solth	bank
+0577	island	rocyn	bank
+0578	islet	fich	bank
+0579	chain of islands	irarch	bank
+0580	reef	soch	bank
+0581	sea cliff	corem	bank
+0582	sea cave	eror	bank
+0583	tidal flat	def	bank
+0584	salt marsh	nudhech	bank
+0586	anchorage	bulel	bank
+0587	current	nesel	bank
+0588	tide	trened	bank
+0589	the double spring tide	chulan	bank
+0590	ebb	hovyth	bank
+0591	wave	can	bank
+0592	surf	roveth	bank
+0593	foam	drirch	bank
+0594	shoal	menech	bank
+0595	the drop to deep water	crethys	bank
+0596	dune	hyn	bank
+0597	dune sea	crolth	bank
+0598	stony desert	duth	bank
+0599	dry wash	ceroth	bank
+0601	mirage	sosem	bank
+0602	dust storm	dhyrsil	bank
+0603	salt lake	pereth	bank
+0604	date or desert palm	solmyrch	bank
+0605	thornbush	luthach	bank
+0606	caravan track	corerdh	bank
+0607	well shaft	amyf	bank
+0609	a rain that never reaches the ground	brursarn	bank
+0610	glacier	seth	bank
+0611	snowfield	ilmal	bank
+0612	snow on the ground	arlyn	bank
+0613	snowdrift	desir	bank
+0614	frozen ground	imen	bank
+0615	sea ice	muras	bank
+0616	ice edge	powech	bank
+0617	crevasse	um	bank
+0618	tundra	cymredh	bank
+0619	northern forest	garseth	bank
+0620	thaw	chamres	bank
+0621	polar night	dathur	bank
+0622	midnight sun	toth	bank
+0623	sledge road	sosech	bank
+0624	lights in the night sky	men	bank
+0625	rainforest	yvelth	bank
+0626	canopy	thelth	bank
+0627	forest floor	drechyl	bank
+0628	liana	iwadh	bank
+0629	buttress root	garun	bank
+0630	flooded forest	yreth	bank
+0631	mangrove	thethith	bank
+0632	cloud forest	tin	bank
+0633	giant tree	alchylth	bank
+0634	bamboo or cane	peberch	bank
+0635	tree fern	seryn	bank
+0636	leaf rain, drip	methyrn	bank
+0637	volcano	cevich	bank
+0638	lava	lathus	bank
+0639	hardened lava	bremod	bank
+0640	steam vent	tarleth	bank
+0641	pumice	pathan	bank
+0642	ash fall	byrel	bank
+0643	crater lake	herdh	bank
+0645	obsidian	gisolch	bank
+0646	homestead	hodhem	bank
+0647	hamlet	tirn	bank
+0648	village	orlan	attested: farmstead, village
+0650	town	ines	bank
+0653	quarter of a town	thadher	bank
+0654	street	soryth	bank
+0655	square	ten	bank
+0656	road	broch	bank
+0657	path	crulych	bank
+0658	crossroads	tyl	bank
+0659	bridge	melen	bank
+0660	gate	syth	bank
+0661	wall	nasel	bank
+0662	tower	nylel	bank
+0663	fort	el	bank
+0664	camp	sinil	bank
+0666	mill	drecal	bank
+0667	kiln	palmi	bank
+0668	mine	lir	bank
+0669	quarry	sevlych	bank
+0670	salt works	neloth	bank
+0671	granary	fomes	bank
+0672	landing	mevlel	bank
+0673	border	chinyth	bank
+0674	border stone	crulerch	bank
+0675	ruin	iche	bank
+0676	mound over a ruin	neseth	bank
+0677	grave	nursam	bank
+0678	graveyard	sethel	bank
+0679	shrine	pursech	bank
+0681	watch hill	cuvam	bank
+0682	abandoned village	mersoch	bank
+0683	new settlement	gothyn	bank
+0684	land held by a lord	deljoth	bank
+0685	common land	murlech	bank
+0705	tree	sylem	attested: tree
+0706	leaf	nech	bank
+0707	root	muner	bank
+0708	bark	suchem	bank
+0709	branch	thodherdh	bank
+0710	trunk	dolardh	bank
+0711	flower	nus	bank
+0712	fruit	bersath	bank
+0713	seed	beror	bank
+0714	berry	andath	bank
+0715	nut	cebim	bank
+0716	thorn	edh	bank
+0717	grass	tecen	bank
+0718	reed	golerch	bank
+0719	moss	cecu	bank
+0720	mushroom	hom	bank
+0721	vine	genith	attested: vine
+0722	herb	drelil	bank
+0723	wood	hursam	bank
+0724	resin	malmech	bank
+0725	sap	pirn	bank
+0726	straw	irsas	bank
+0735	animal	folchelth	bank
+0736	bird	pural	bank
+0737	fish	dhomer	bank
+0738	snake	darlel	bank
+0739	louse	dredhech	bank
+0740	fly (insect)	dilith	bank
+0741	mosquito	cunal	bank
+0742	ant	oces	bank
+0743	bee	ruvlod	bank
+0744	spider	lulyf	bank
+0745	worm	crecarch	bank
+0746	butterfly or moth	lorach	bank
+0747	frog	sithem	bank
+0748	lizard	sed	bank
+0749	turtle	galjen	bank
+0750	mouse, rat	dredhes	bank
+0751	bat	cherel	bank
+0752	hare	celyn	bank
+0753	deer	civleth	bank
+0754	wild pig	irlel	bank
+0755	wolf or wild dog	caref	bank
+0756	bear	lowarn	bank
+0758	fox	methirch	bank
+0759	monkey	metheth	bank
+0760	seal	cos	bank
+0761	whale	thynen	bank
+0762	eagle	cis	bank
+0763	crow	tithol	bank
+0764	owl	pasi	bank
+0765	dove	cumoch	bank
+0766	waterbird	padhem	bank
+0767	crane	theveth	bank
+0768	crab	gosias	bank
+0769	shellfish	onech	bank
+0770	eel	oched	bank
+0774	dog	tecan	attested: dog; the small moon
+0775	cattle	mesem	bank
+0776	ox	drerdh	bank
+0777	cow	gor	bank
+0778	calf	tendon	bank
+0779	sheep	borech	attested: sheep
+0780	goat	tisyl	attested: goat
+0781	pig	dryth	bank
+0782	fowl	thyl	bank
+0786	milk	irelth	bank
+0787	wool	cevlech	bank
+0788	herd	gysen	bank
+0789	flock	dech	bank
+0790	herder	bemol	bank
+0792	yoke	tadhur	bank
+0793	cart	oran	bank
+0794	wheel	suberch	bank
+0795	ride	thadhach	bank
+0796	graze	barlad	bank
+0797	slaughter	manuch	bank
+0798	grain	simel	attested: grain
+0802	bean	nechorn	bank
+0803	onion or garlic	achych	bank
+0804	root crop	crowen	bank
+0805	gourd	tenyn	bank
+0806	fruit tree	amrylch	bank
+0807	oil	palchas	bank
+0808	oil tree	mulech	attested: oil tree
+0809	flour	ydheth	bank
+0810	bread or the staple dish	gelmy	bank
+0811	porridge	lon	bank
+0812	soup	irdh	bank
+0813	meat	fondan	bank
+0814	salt	cerer	bank
+0815	honey	ilech	attested: honey
+0816	cheese or curd	gorlym	bank
+0817	beer	beth	bank
+0825	food	cethech	bank
+0826	meal	corlych	bank
+0827	feast	lanudh	bank
+0828	famine	gadhi	bank
+0829	sow	teren	attested: sow
+0830	reap	codhyr	attested: reap
+0831	plough (noun)	solad	bank
+0832	plough (verb)	saran	attested: plough; to plough
+0833	hoe	truven	bank
+0834	sickle	dhelch	attested: sickle
+0835	thresh	tich	bank
+0836	winnow	dhiroth	bank
+0837	harvest	chuchedh	bank
+0838	dung the field	lechyrdh	bank
+0839	graft	ciroth	bank
+0840	prune	ovath	bank
+0841	water the fields	corsel	bank
+0842	plant out	brerech	bank
+0843	store	len	bank
+0844	millstone	cherer	bank
+0845	sack	ledhin	bank
+0846	furrow	omral	bank
+0847	scarecrow, field guard	crewen	bank
+0848	house	techel	attested: house
+0849	door	drulchar	bank
+0851	roof	thereth	bank
+0852	wall of a house	cochiam	bank
+0853	floor	pethen	bank
+0854	hearth	bemaf	bank
+0855	room	sitha	bank
+0856	bed	lewen	bank
+0857	mat	gewen	bank
+0858	lamp	doren	bank
+0859	pot	ones	bank
+0860	bowl	crel	bank
+0861	basket	lef	bank
+0862	jar	gechyth	bank
+0863	box, chest	didhor	bank
+0864	knife	salel	bank
+0865	axe	sarem	bank
+0866	hammer	tuvleth	bank
+0867	needle	muvelch	bank
+0868	thread	tathul	bank
+0869	rope	sam	bank
+0870	net	bridha	bank
+0871	stick	urdh	bank
+0872	ladder	borch	bank
+0873	broom	thos	bank
+0874	spoon	sunan	bank
+0884	blanket	herych	bank
+0885	cradle	teloth	bank
+0886	toy	leron	bank
+0887	cloth	dhabur	bank
+0888	garment	tran	bank
+0889	shirt or upper wrap	han	bank
+0890	lower garment	othach	bank
+0891	coat, cloak	suror	bank
+0892	belt	drersod	bank
+0893	shoe	reth	bank
+0894	hat	onan	bank
+0895	ring	githoch	bank
+0896	bead	tandelch	bank
+0897	veil	persel	bank
+0900	linen	dhof	bank
+0901	leather	tumeth	bank
+0902	fur	budhem	bank
+0903	dye	gychen	bank
+0904	wear	idhen	bank
+0905	naked	dhomreth	bank
+0906	tattoo or body mark	crasud	bank
+0907	comb	bivlyl	bank
+0908	smith	terech	bank
+0909	potter	erorn	bank
+0910	weaver	borel	bank
+0911	carpenter	sar	bank
+0912	iron	drathuth	bank
+0913	copper	sethal	bank
+0914	gold	tyth	bank
+0915	silver	dreneth	bank
+0919	coal	thimed	bank
+0920	tool	tamrul	bank
+0921	saw	drathulch	bank
+0922	nail	heledh	bank
+0923	forge	irar	bank
+0924	bellows	cusach	bank
+0925	wheel for pots	dicha	bank
+0926	trade	palcherch	bank
+0927	buy	bravlelch	bank
+0928	sell	memeth	bank
+0929	price	guled	bank
+0931	debt	drevis	bank
+0932	pay	fesam	bank
+0933	market	ile	bank
+0935	goods	purlas	bank
+0936	weigh	ben	bank
+0938	profit	crulech	bank
+0939	cheat	chelman	bank
+0943	contract	cruthes	bank
+0944	wage	treleth	bank
+0945	hire	bochas	bank
+0946	boat	drelef	bank
+0948	canoe or skin boat	selyth	bank
+0949	raft	bryveth	bank
+0950	paddle	polchedh	bank
+0951	sail	pis	bank
+0952	mast	pylern	bank
+0955	steersman	bach	bank
+0956	sailor	drethech	bank
+0957	ferry	orsech	bank
+0958	fisherman	durlel	bank
+0959	fish hook	tid	bank
+0960	harpoon	thavef	bank
+0961	tar	orn	bank
+0962	hull	tulman	bank
+0963	row	cerelch	bank
+0964	float along	cythes	bank
+0965	sink	bira	bank
+0966	wreck	brith	bank
+0967	pilot	achym	bank
+0968	ruler	gich	bank
+0970	queen or ruler's spouse	hatheth	bank
+0971	heir	byrelch	bank
+0972	lord	calmeth	attested: lord, head of a landholding
+0973	council	thirsol	bank
+0974	assembly	crumras	bank
+0975	elder	cidhin	bank
+0976	judge	idhech	bank
+0979	tribute	iben	bank
+0980	law	rochych	bank
+0981	custom	celmen	bank
+0982	court of law	nyrsel	bank
+0983	witness	arydh	bank
+0984	oath	hethyrn	bank
+0985	crime	mathum	bank
+0986	theft	dath	bank
+0987	murder	sudhas	bank
+0988	punishment	mursych	bank
+0989	fine	draledh	bank
+0991	free person	teth	bank
+0992	bound servant, slave	pevyn	bank
+0993	citizen, member	mynel	bank
+0994	realm	sur	bank
+0997	envoy	asyn	bank
+0998	treaty	bewem	bank
+0999	crown or badge of rule	cryrem	bank
+1001	flag, standard	checirdh	bank
+1003	inherit	bareth	bank
+1004	rule (verb)	tholen	bank
+1005	obey	acath	bank
+1006	rebel	nisoth	bank
+1007	petition	dhachen	bank
+1009	war	dheradh	bank
+1010	battle	les	bank
+1012	soldier	nolech	bank
+1013	warrior	polel	bank
+1014	guard	ern	bank
+1016	scout	ron	bank
+1017	spear	nasech	bank
+1019	bow	mathelth	bank
+1020	arrow	crumeth	bank
+1021	shield	barem	bank
+1026	siege	til	bank
+1027	raid	bymen	bank
+1028	victory	tilos	bank
+1029	defeat	chamed	bank
+1030	peace	sison	bank
+1031	truce	hemir	bank
+1032	captive	huwyth	bank
+1033	ransom	breru	bank
+1034	plunder	gan	bank
+1035	wound	dres	bank
+1036	spy	olch	bank
+1041	scribe	tinon	bank
+1043	student	aralch	bank
+1044	teacher	tithech	bank
+1050	medicine	pothel	bank
+1051	healer	chimryrn	bank
+1053	disease	erdh	bank
+1054	plague	bomrech	bank
+1055	fever	gebof	bank
+1056	madness	tothym	bank
+1057	history	pesach	bank
+1058	poem	midhoch	bank
+1059	song	lybed	bank
+1060	riddle	dima	bank
+1061	proverb	cedholth	bank
+1062	language	gosyth	bank
+1063	translate	geljem	bank
+1064	interpreter	theth	bank
+1065	drum	cridhes	bank
+1066	flute	crelirn	bank
+1068	dance (noun)	hyven	bank
+1069	mask	reseth	bank
+1071	paint	powen	bank
+1072	carve	bethef	bank
+1073	picture	feseth	bank
+1074	statue	nerodh	bank
+1075	game	tutham	bank
+1077	wrestling	tersem	bank
+1078	race	alyr	bank
+1079	festival	dhelilch	bank
+1080	gift	idhel	bank
+1081	story	dabus	bank
+1082	joke (noun)	tech	bank
+1083	toy or puppet	sechim	bank
+1084	colour	coner	bank
+1095	birth	thoriar	bank
+1096	naming	mamri	bank
+1097	coming of age	dhamri	bank
+1098	betrothal	denel	bank
+1099	marriage	oles	bank
+1100	bride-wealth or dowry	ileth	bank
+1101	divorce	nach	bank
+1102	old age	penylth	bank
+1103	death	fovyrdh	bank
+1104	corpse	acharn	bank
+1105	burial or other way with the dead	fusal	bank
+1106	funeral	turn	bank
+1107	mourning	teler	bank
+1108	will, inheritance	dyches	bank
+1109	birthday or year-count	thedhych	bank
+1110	honour	brathech	bank
+1111	shame	thathel	bank
+1112	duty	thechech	bank
+1113	mercy	ocen	bank
+1114	justice	edhoch	bank
+1115	freedom	devon	bank
+1116	courage	badhech	bank
+1117	patience	telyn	bank
+1118	greed	dewyr	bank
+1119	pride	dren	bank
+1120	envy	thurar	bank
+1121	wisdom	thysen	bank
+1122	luck	gedhan	attested: luck, blessing
+1123	fate	croniach	bank
+1124	guilt	dhelth	bank
+1125	debt of thanks	nilorn	bank
+1126	insult	sulch	bank
+1127	revenge	cusal	bank
+1128	truth	broreth	bank
+1129	peace of mind	tulath	bank
+1130	abundance	brovlardh	bank
+1131	beauty	bul	bank
+1132	order	meled	bank
+1133	danger	thith	bank
+1134	secret	omerch	bank
+1135	the virtue this people prizes most	drar	bank
+1136	power, god	ithal	attested: god
+1137	small local spirit	pan	bank
+1138	demon, hostile power	dulel	bank
+1139	remnant, ghost	celmer	attested: ghost
+1140	soul or self	cilch	bank
+1141	breath-soul, if separate	lydhen	bank
+1142	the remembered dead	nyvlirdh	bank
+1143	the forgotten dead	serem	bank
+1144	mana, as common people name it	edhor	bank
+1145	mana well	chersym	bank
+1146	dense, strong ground	imech	bank
+1147	thin, bad ground	toredh	bank
+1148	the uneasy feeling of a strong place	ponder	bank
+1149	haunted	caljelch	bank
+1150	sign, omen	ithan	bank
+1151	magic	brevlarch	bank
+1152	magician	arlardh	bank
+1153	witch or harmful magician	mubydh	bank
+1154	diviner	othelth	bank
+1155	medium for the dead	gover	bank
+1156	sensitive person	corych	bank
+1157	familiar beast	rechoch	bank
+1158	enchanted thing	nirlich	bank
+1159	ward	pom	bank
+1160	curse	ruchel	attested: curse
+1161	blessing	punas	bank
+1162	prophecy	dothel	bank
+1163	sleeping god	modhyn	bank
+1164	a power that has two faces	thomreth	bank
+1165	land spoiled by magic	gysech	bank
+1166	a gate or passing between far places	tusal	bank
+1167	read the unseen	ochelch	bank
+1168	press a shape on things, conjure	bal	bank
+1169	keep from fading, sustain	domym	bank
+1170	wear away, blight	cisyn	bank
+1171	bind two things	thelys	bank
+1172	send across distance	ycheth	bank
+1173	feed a power	tothem	bank
+1174	starve a power	ochaf	bank
+1175	banish	enoth	bank
+1176	summon	checes	bank
+1177	raise the dead	foch	bank
+1178	true-killing (leaving nothing to linger)	bomias	bank
+1179	overreach and be spent	ruthorn	bank
+1180	lift a curse	gir	bank
+1181	preserve food by craft	dhacher	bank

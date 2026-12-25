@@ -1,0 +1,881 @@
+id	form	stage	class	origin	note
+# --- small words: the article's pronouns win over the bank
+0001	ni	proto		inherited from *ni	
+0002	ak	proto		inherited from *ak	familiar: one's own household, children, close friends; judges also use it downwards; the formal word is ohin
+0003	sul	proto		inherited from *sul	
+0004+0005	nit	proto		inherited from *nit	one word for both kinds of "we"
+0006	akir	proto		inherited from *akir	familiar; the formal plural is ohintz
+0007	sultzi	proto		inherited from *sultzi	
+0011	tzot	branch		loan from Retachiw (tsot), Late Imperial, worn by the sound laws	drift in the lender's word: once "thing" in clerks' questions ("the thing is?"), now plain "what"; still "thing, matter" after a number
+0012	tzotq'a	branch		derived: tzot "what" + locative	literally "in what"
+0015	tzotma	branch		derived: tzot "what" + dative	literally "for what"
+0016	tzum	proto		inherited from *tzum	
+0017	te	branch		loan from Retachiw (tē), Late Imperial, worn by the sound laws	the court "no", now everyone's; country people answer tzum
+0020	dan	branch		loan from Retachiw (dan), Late Imperial, worn by the sound laws	once "the other", from two-sided deeds: "this dan that"
+0027	tzolich	proto		derived: "of one"	
+0028+0423	up'	proto		drift: once only "alone"	before a noun "only", after it "alone"
+0030	chuqal	proto		drift: once "frightful"	goes before the quality: chukhel grueb "very good"
+0031	sitz'	branch		loan from 11.1 (*sits'), old	
+0032	tz'amq'a	proto		derived: "this" + locative, worn	
+0035	dirxid	branch		loan from Retachiw (dirshidë), Late Imperial, worn by the sound laws	once "at the coming (of that)", a clause of old rulings
+0036	k'eliq	proto		drift: once "will go"	also marks a near future: "ch'elikh sparum" he is about to sow
+0038	lamid	branch		loan from Retachiw (lāmdë), Late Imperial, worn by the sound laws	once "in the age", from oaths
+0040	tzohar	branch		loan from Retachiw (tsohar), Late Imperial, worn by the sound laws	once "ended, closed", from ledgers
+0041+0140	k'otz	proto		drift: "body" now also "self"	with the case endings: k'uetzru "himself, herself"
+0042	tzol	proto		inherited from *tzol	
+0043	p'ar	proto		inherited from *p'ar	
+0044	k'ex	proto		inherited from *k'ex	
+0045	nob	proto		inherited from *nob	
+0046	xop	proto		inherited from *xop	
+0047	t'aro	proto		inherited from *t'aro	
+0048	q'enu	proto		inherited from *q'enu	
+0049	bret	proto		inherited from *bret	
+0050	sk'ul	proto		inherited from *sk'ul	the number of the mouth name, which is given on the ninth night
+0051	kwet	proto		inherited from *kwet	
+0052	p'arkwet	proto		compound: two + ten, worn into one word	the later tens are still two words: ch'ex fiet "thirty"
+0053	tz'ap	proto		inherited from *tz'ap	
+0054	melven	late		loan from 22.2 (new form), old archive word	the advisers count years by it; hundreds of hundreds are left to clerks
+0056	kan	branch		loan from Retachiw (kan), Late Imperial, worn by the sound laws	"first in a list"; the native ordinal is a genitive: p'arich "second"
+0058	klerd	branch		loan from 1.6 (*klerd), old	
+0062	hali	branch		loan from Retachiw (hali), Late Imperial, worn by the sound laws	a due portion; the measure of oil or grain a shrine gets. The learned twin is hali
+0063	pirs	branch		loan from Retachiw (pīrs), Late Imperial, worn by the sound laws	a man's load; the unit of the harbour porters
+0064	0130	same		drift: "leg" also as a measure, a pace	
+0065	biks	branch		loan from Retachiw (biks), Late Imperial, worn by the sound laws	once "a going"
+0067	dratal	proto		derived: "a split-off thing"	
+# --- people
+0072	gelmel	late		loan from 22.2 (*gêlmelm), recent	first a page at court; in the country a boy is p'it
+0077	kheven	branch		loan from Retachiw (khēwan), Late Imperial, worn by the sound laws	a people of one speech and law
+0078	len	branch		loan from 22.2 (*lyen), old	
+0079	yox	branch		loan from 1.6 (*yoš), old	
+0081	nuzu	branch		loan from Retachiw (nuzu), Late Imperial, worn by the sound laws	an invited guest; one who only arrives is yex, "stranger", which also does for "guest" in the country
+0083	jop'u	branch		loan from 1.6 (*xōpʼo), old	
+0084	nan	proto		inherited from *nan	
+0085	ib	proto		inherited from *ib	
+0088	chet	proto		inherited from *chet	
+0089	ruk	proto		inherited from *ruk	
+0092		gap		gap	no word covers both: the mother's brother is tzim, the mother's sister mutz, since land passes along named links
+0093		gap		gap	no word covers both: the father's brother is q'uekh, the father's sister viele
+0094	las	branch		loan from 11.1 (*łaʔs), old	said to have come with contracts of marriage beside the Berkapkhē
+0098	jol	proto		loan from Retachiw (khol, hol), the oldest imperial layer	taken before the empire's x became h; the blood clan of a village. The learned twin hol is a genus or an order
+0099	sota	branch		loan from Retachiw (sota), Late Imperial, worn by the sound laws	a great trading house, with its ships and clerks; the people under one roof are okh
+0100	nemar	branch		loan from Retachiw (nemar), Late Imperial, worn by the sound laws	once "left, abandoned"; also "empty" of a house or shrine
+# --- body
+0104	drup'	branch		loan from 1.6 (*drupʼ), old	
+0112	1066	same		drift: once "flute"	
+0113	sosa	branch		loan from 1.6 (*sosa), old	
+0114	kilb	branch		loan from 1.6 (*kīlb), old	
+0120	klen	branch		loan from 1.6 (*klēn), old	
+0122	nuk'	proto		inherited from *nuk'	
+0124	k'uk'	proto		drift: once "bellows"	
+0128+0813	mor	branch		loan from Retachiw (mōr), Late Imperial, worn by the sound laws	once "body"; one word for flesh and meat
+0135	khakht	branch		loan from 11.1 (*x̱ax̱t), old	
+0136	tilt	branch		loan from 11.1 (*tłiłt), old	
+0139	kop	branch		loan from Retachiw (kōp), Late Imperial, worn by the sound laws	
+0142	xuq'	proto		inherited from *xuq'	
+0146+1039	serk	branch		loan from Retachiw (serk), Late Imperial, worn by the sound laws	a scar; a letter of a script, since the first letters were cut marks
+0152	tz'ist	branch	verb	loan from 11.1 (*ts'ist), old	
+0154	p'ak-	proto	verb	inherited from *p'ak	
+0157	ep	branch	verb	loan from Retachiw (ep), Late Imperial, worn by the sound laws	once "eat"; now only "chew"
+0158	k'ulk	late	verb	imitative	
+0161	ust	late	verb (with -sin-)	loan from 11.1 (*ʔust'), recent	imitative in the lender too
+0163	sen-	proto	verb	inherited from *sen	
+0175	hos	branch	verb	loan from Retachiw (hōs), Late Imperial, worn by the sound laws	once "rot"; people avoid it of children and say "he is low", nukhum
+0176	cher	branch	verb	loan from Retachiw (cher), Late Imperial, worn by the sound laws	
+0177	t'arch'	branch	verb	loan from 1.6 (*tʼarčʼ), old	of a tooth or a joint; the pain of labour is spuer
+0179	tlalp'	branch	verb	loan from 1.6 (*tlalpʼ), old	
+0180	tzal	branch	verb	loan from Retachiw (tsāl), Late Imperial, worn by the sound laws	once "famine"
+0181	dokh	branch	verb	loan from Retachiw (dokh), Late Imperial, worn by the sound laws	once "dry"
+0183	q'ip	late	verb (with -sin-)	loan from 11.1 (*q'ip), recent	
+0187	k'iko	late	verb (with -sin-)	loan from 34.1 (*ʔíʔo), recent	first of crews: "run to the ropes"
+0189	nukh	branch	verb	loan from Retachiw (nukh), Late Imperial, worn by the sound laws	also "fail" and "go out of business"; a court word that went down to the street
+0190	dirm	late	verb (with -sin-)	loan from 22.2 (*dirm), recent	once a court dance step
+0191	nah	branch	verb	loan from Retachiw (nah), Late Imperial, worn by the sound laws	
+0192	q'ap'-	proto	verb	inherited from *q'ap'-	
+0194	0291	same	verb	inherited	one word for playing and dancing
+0195	dol	branch	verb	loan from Retachiw (dōl), Late Imperial, worn by the sound laws	to stand on one's feet; to be standing, of houses and rights, is ow-
+0199	wel	branch	verb	loan from Retachiw (wel), Late Imperial, worn by the sound laws	
+0203	ch'ov	branch	verb	loan from 1.6 (*ťʼōv), old	
+0204	hirn	branch	verb	loan from 22.2 (*hirn), old	to leave a room with permission; court, now general
+0205	p'ot-	proto	verb	drift: once "track" (from "footprint")	
+0206	beltzir	late	verb (with -sin-)	loan from Retachiw (beltsir), learned, from books	once "make grow, guide a wall"; the old native word now means "rule"
+0207	nem	branch	verb	loan from Retachiw (nem), Late Imperial, worn by the sound laws	
+0208	k'ofo	late	verb (with -sin-)	loan from 34.1 (*ʔófo), recent	sailors' word for stowing goods from the customs men
+0209	gap	branch	verb	loan from Retachiw (gap), Late Imperial, worn by the sound laws	once "hunt"; hunters now say "seek the hare"
+0210	ot-	proto	verb	drift: once "seek"	
+0211	nukhsin	branch	verb	derived: "let fall"	
+0214	tz'ort	branch	verb	loan from 1.6 (*tsʼōrt), old	
+0215	ton	branch	verb	loan from 1.6 (*toň), old	
+0216+0295	krab-	proto	verb	drift: "hold" and "have" fell together	
+0222	dop	branch	verb	loan from Retachiw (dop), Late Imperial, worn by the sound laws	once "take"
+0225	chumxol	proto	verb	compound: tie + from	
+0226	prop-	proto	verb	inherited from *prop	
+0228	ch'oq-	proto	verb	drift: once "scratch, tear"	
+0230	skhal	branch	verb	loan from Retachiw (skhal), Late Imperial, worn by the sound laws	once "grind"
+0231	kerch'	branch	verb	loan from 1.6 (*kerčʼ), old	
+0240	tzap	branch	verb	loan from Retachiw (tsap), Late Imperial, worn by the sound laws	once "hold"
+0242	hem	branch	verb	loan from Retachiw (hēm), Late Imperial, worn by the sound laws	once "meet"
+0248	k'exsk'ub-	proto	verb	compound: three + fold	
+0249	t'ank	late	verb	imitative	the name of a smith's day as well
+0251	gom	branch	verb	loan from Retachiw (gom), Late Imperial, worn by the sound laws	once "bake"
+0253	ralg	branch	verb	loan from 1.6 (*ralg), old	
+0255	talk'	branch	verb	loan from 1.6 (*talkʼ), old	
+0256	0168	same	verb	drift: once only "wake"	one wakes a fire; "to burn" a fire means to waste wood
+0260	un-	proto	verb	drift: once "grasp"	
+0261	lat	branch	verb	loan from Retachiw (lāt), Late Imperial, worn by the sound laws	
+0265	rulk'	branch	verb	loan from 1.6 (*rulkʼ), old	
+0267	kos	branch	verb	loan from Retachiw (kos), Late Imperial, worn by the sound laws	once "rage"
+0272	nuk'beb-	proto	verb	compound: heart + open	
+0273	nuk'tz'or-	proto	verb	compound: heart + burn	
+0276	nik	branch	verb	loan from Retachiw (nik), Late Imperial, worn by the sound laws	
+0277	hyin	late	verb (with -sin-)	loan from 22.2 (*hyin), recent	to answer before a judge; at home people say "say back"
+0279	t'as	branch	verb	loan from 11.1 (*tł'aʔs), old	
+0280	truq-	proto	verb	drift: once "be weary, sigh"	
+0281	wik'sen-	proto	verb	derived: story + causative	only of tales told after dark; a report by day is xan-
+0283	rut'	branch	verb	loan from 1.6 (*rūtʼ), old	
+0284	mel	branch	verb	loan from 1.6 (*mel), old	
+0286	gin	branch	verb	loan from 22.2 (*gin), old	
+0287	liren	branch	verb	loan from 22.2 (*lyirn), old	
+0288	khviv	late	verb (with -sin-)	loan from 22.2 (*xwiv), recent	
+0290	tlub	branch	verb	loan from 1.6 (*tlub), old	
+0294	tzut	branch	verb	loan from Retachiw (tsut), Late Imperial, worn by the sound laws	
+0296	ran	branch	verb	loan from Retachiw (rān), Late Imperial, worn by the sound laws	once "face": to be like is "to face"
+0298	wit	branch	verb	loan from 22.2 (*wit), old	
+0299	irkh	branch	verb	loan from 1.6 (*irx), old	
+0302	tz'ast	branch	verb	loan from 11.1 (*ts'ast'), old	
+0306	dratsen-	proto	verb	derived: split + causative	
+0307	ojq'aw-	proto	verb	compound: "be in the house"	
+# --- sky, time
+0316	0315	same		inherited	snow and ice are one word here; ice on a pond is "hard snow", ur fil
+0317	p'uldaq	proto		compound: white + breath	
+0318	tal	branch		loan from Retachiw (tal), Late Imperial, worn by the sound laws	once "stone"
+0322	pelt'	branch		loan from 1.6 (*peltʼ), old	
+0324	lurl	late		loan from 22.2 (*lûrl), recent	
+0325	truk'	proto		drift: once "cloth"	a god's cloth hung out to dry
+0326	sp'ib	proto		drift: once "hearth"	the oldest word for fire, af, was given up here and lives on in the colonies; nobody says why
+0328	sp'ibxiw	proto		compound: fire + cloud	
+0330	p'ora	branch		loan from 1.6 (*kʷʼora), old	
+0331	volg	branch		loan from 1.6 (*volg), old	
+0332	q'eb	proto		drift: once "shadow"	also of the hours when nothing may be written
+0333	mul	branch		loan from Retachiw (mul), Late Imperial, worn by the sound laws	once "dark"
+0335	yak	branch		loan from Retachiw (yak), Late Imperial, worn by the sound laws	
+0336	lark'wen	proto		compound: sun + die	in business a bad debt; no contract sworn on the day of one binds
+0341	imilkap	branch		loan from Retachiw (imëlkap), Late Imperial, worn by the sound laws	once "day's head"
+0342	tyuleu	late		loan from 22.2 (*tyûlw), recent	the court hour when the ledgers are shut; country people say "pen-down"
+0346	sips	branch		loan from Retachiw (sips), Late Imperial, worn by the sound laws	once "a sitting": the old empire's courts sat every fifth day, and the market came with them. A week has five days
+0348	kol	branch		loan from Retachiw (kol), Late Imperial, worn by the sound laws	twelve days; once "ring"
+0350	brundrat	proto		compound: year + split	
+0351	dokhdel	late		loan from Retachiw (Dokhdēl), learned, from books	once a sect's name for half the year
+0354	t'ubbrun	proto		compound: come + year	the bank's root is the article's word for a spring of water, so the season was named anew: the year's coming
+0359	spin	proto		drift: once "weak"	
+0361	tzumt'ix	proto		compound: not + long	
+0364	dzhiw	branch		loan from Retachiw (jiw), Late Imperial, worn by the sound laws	
+0365	0129	same		drift: "fat" also "thick"	
+0369	gudar	proto		inherited from *gudar (new root)	the bank's root sounds the same as "daughter"
+0370	q'ob	proto		inherited from *q'ob	the blank in a god's frame is called this
+0371	jap	branch		loan from 1.6 (*xap), old	
+0377	kat	branch		loan from Retachiw (kāt), Late Imperial, worn by the sound laws	once "knife"
+0378	brul	proto		inherited from *brul	
+0380	luvl	late		loan from 22.2 (*lûvla), recent	of wine, wit and people; land and wood are "without water"
+0384	0382	same		inherited	cool and cold to the touch are one word
+0390	retar	branch		loan from Retachiw (retar), Late Imperial, worn by the sound laws	"found"; of a fact shown in court. Learned twin retar "verified"
+0391	ch'osu	branch		loan from 1.6 (*ťʼosu), old	
+0392	xom-	proto	quality	drift: once "pull"	
+0393	tzumur	proto		compound: not + hard	
+0394	raj	branch		loan from Retachiw (rah), Late Imperial, worn by the sound laws	once "a runner"
+0395	lam	branch		loan from Retachiw (lam), Late Imperial, worn by the sound laws	once "long"
+0397+0500	kut	branch		loan from Retachiw (kutë), Late Imperial, worn by the sound laws	once "marsh", and still that in the lowlands
+0398	nalar	branch		loan from Retachiw (nalar), Late Imperial, worn by the sound laws	once "loved"
+0399	lila	branch		loan from 1.6 (*lila), old	
+0405	borxar	proto		compound: bad + smell	
+0407	drobal	proto		derived: "honeyed"	of water, "fit to drink"; of a debt, "easy"
+0408	q'el	branch		loan from 1.6 (*qʼel), old	
+0409	jost'a	branch		loan from 1.6 (*xostʼa), old	
+0410	hosar	branch		loan from Retachiw (hōsar), Late Imperial, worn by the sound laws	once "rotted", of milk and wine
+0412	khviret	late		loan from 22.2 (*xwîret), recent	the silence of a court; a quiet child is "shut"
+0414	metar	branch		loan from Retachiw (metar), Late Imperial, worn by the sound laws	once "held back"
+0419	k'upq'ob	proto		compound: head + empty	half friendly; of a feast or a hat it now means "charming"
+0420	tzomnu	late		loan from Retachiw (tsom), learned, from books	"one who spares"
+0422	kiki	late		loan from 34.1 (*ʔíʔi), recent	a sailors' word for what may not be touched; now of shrines, wells and other men's ropes
+0427	lena	branch		loan from 22.2 (*lêna), old	
+0430	p'ul	proto		inherited from *p'ul	
+0431	tz'ek	proto		inherited from *tz'ek	also "ink"
+0432	brax	proto		inherited from *brax	
+0433	tzar	proto		inherited from *tzar	
+0434	k'eru	proto		inherited from *k'eru	
+0435+0437	xem	proto		inherited from *xem	one word for blue and grey, as of the sea
+0436	gub	proto		inherited from *gub	
+0439	pasmul	late		loan from Retachiw (a compound by its own rules: pas + mul), learned, from books	"white-dark"; of cattle and dogs
+# --- place words
+0441	dal	branch		loan from Retachiw (dal), Late Imperial, worn by the sound laws	once "high"
+0443	biqaq'a	proto		derived: belly + locative	
+0444	hufa	branch		loan from Retachiw (hufa), Late Imperial, worn by the sound laws	once "door"
+0446	yuxa	branch		loan from 1.6 (*yūša), old	
+0448	k'riq	proto		drift: once "outside"	
+0451	p'artem	proto		compound: two + edge	one of a thing's two edges
+0454	kap	branch		loan from Retachiw (kap), Late Imperial, worn by the sound laws	once "head"
+0456	kolvin	branch		loan from Retachiw (kolbin), Late Imperial, worn by the sound laws	"with the ring"
+0457	0381	same		drift: "hot" also the hot side, the sunrise	
+0459	khir	branch		loan from Retachiw (khir), Late Imperial, worn by the sound laws	
+0461	k'oq'a	branch		loan from 1.6 (*kʼoqʼa), old	
+0465	blelk	proto		drift: once "side"	
+0467	max	branch		loan from 1.6 (*maš), old	the slope: people give directions as up-slope and down-slope, not left and right
+0470	hanir	branch		loan from Retachiw (a compound by its own rules: hanë + -ër), Late Imperial, worn by the sound laws	built like the empire's old river names
+0472	ch'il	proto		inherited from *ch'il	a spring only; a well is tzit
+0473	ilan	branch		loan from 22.2 (*ilan), old	
+0474	hyel	late		loan from 22.2 (*hyel), recent	
+0475	ortzi	late		loan from Retachiw (ortsi), learned, from books	the surveyors' word; farmers say t'ar
+0481	serlar	branch		loan from 22.2 (*sêrlar), old	
+0482	bos-	proto	noun	drift: once "sickle"	
+0483	hapbek	branch		loan from Retachiw (hapbek), Late Imperial, worn by the sound laws	once "water-going"
+0484	khwalkh	late		loan from 11.1 (*qwałq), recent	
+0492	vaneil	late		loan from 22.2 (new form), old	a canal with a towpath; the farmer's channel is krikh
+0494	ulkrej	proto		compound: water + shut	
+0495	khem	branch		loan from Retachiw (khem), Late Imperial, worn by the sound laws	once "lake"; the pool a court sits by
+0503	tzit	branch		loan from Retachiw (tsit), Late Imperial, worn by the sound laws	dug by hand
+0506	grera	proto		drift: once "wheel"	
+0507	ulk'wur	proto		compound: water + far side	
+0514	0111	same		drift: "neck" also of a pass	
+0519	bulp'it	proto		compound: hill + child	
+0521	t'ast	branch		loan from 11.1 (*tł'ast'), old	
+0522	tzirk	branch		loan from Retachiw (tsirk), Late Imperial, worn by the sound laws	
+0525	tzem	branch		loan from Retachiw (tsem), Late Imperial, worn by the sound laws	
+0526	lul	proto		inherited from *lul	
+0529	lech	proto		inherited from *lech	
+0536	tz'ast'a	branch		loan from 1.6 (*tsʼastʼa), old	
+0537	mulrim	branch		loan from Retachiw (mulrem), Late Imperial, worn by the sound laws	"shadow-edge"
+0539	dilkh	branch		loan from 1.6 (*dīlx), old	
+0540	porn	branch		loan from 1.6 (*pōrn), old	
+0542	ebqoch'	proto		compound: sheep + grass	
+0543	ch'op	branch		loan from 1.6 (*ťʼop), old	
+0545	t'ula	branch		loan from 1.6 (*tʼula), old	
+0546	nex	branch		loan from 1.6 (*ňeš), old	
+0549	t'itz	proto		drift: once "clearing"	a clearing keeps a few trees, and the word moved to them
+0551	yort'	branch		loan from 1.6 (*yortʼ), old	
+0552	0983	same		drift: once only "witness"	deeds name a lone tree as a witness to the boundary
+0553	tonk'	branch		loan from 1.6 (*tōnkʼ), old	
+0555	yeru	branch		loan from 1.6 (*yēro), old	
+0556	drak'	proto		inherited from *drak'	
+0559	0809	same		drift: "flour" also of chalky ground	
+0561	t'uxach'	proto		compound: flour + earth	
+0564	galral	branch		loan from Retachiw (galral), Late Imperial, worn by the sound laws	once "hill-field"
+0569	subaf	late		loan from 24.1 (*sbap), recent	
+0570	duse	late		loan from 34.1 (*ɗuse), recent	the merchant's coast; for farmers the shore is the sea's em, "mouth"
+0572	misam	late		loan from 24.1 (*msam), recent	
+0573	tz'ikht	branch		loan from 11.1 (*ts'ix̱t), old	
+0574	kham	branch		loan from Retachiw (kham), Late Imperial, worn by the sound laws	once "mouth"
+0575	q'ilewlap'	proto		compound: sea + tongue	
+0576	lit'	branch		loan from 1.6 (*lītʼ), old	
+0578	kler	branch		loan from 1.6 (*klør), old	
+0579	hilwan	branch		loan from Retachiw (hilwan), Late Imperial, worn by the sound laws	
+0580	bosi	late		loan from 34.1 (*ɓosi), recent	
+0581	Ch'eb	proto		drift: once "face"	
+0582	zodal	late		loan from 24.1 (*zdal), recent	
+0583	q'ilewloq	proto		compound: sea + threshing floor	
+0585	nahome	late		loan from 34.1 (new form), crews' word	a harbour with quays
+0586	qin	proto		drift: once "bed"	
+0587	niwe	late		loan from 34.1 (*níwe), recent	
+0588	mewo	late		loan from 34.1 (*mewo), recent	
+0589	0337	same		drift: "both moons full" also of the tide they bring	
+0590	ulk'el	proto		compound: water + go	
+0591	baleb	late		loan from 24.1 (*bleb), recent	
+0592	hose	late		loan from 34.1 (*hose), recent	
+0593	heso	late		loan from 34.1 (*hesó), recent	
+0594	ulbul	proto		compound: water + hill	
+0595	lire	late		loan from 34.1 (*líre), recent	also "ruin of a firm"
+0613	kwilbul	proto		compound: snow + hill	
+0614		gap		gap	no word; "hard earth", ur aj
+0618	vela	late		loan from 22.2 (*vela), recent	known from the advisers' tales
+0619	tet	late		loan from 22.2 (*tet), recent	
+0621		gap		gap	no word; the advisers' talk of a winter without sun is taken for a joke
+0623		gap		gap	no word; sledges are known only from the advisers' tales
+# --- settled land
+0646	ojt'eb	proto		compound: house + field	
+0647	von	branch		loan from Retachiw (wōn), Late Imperial, worn by the sound laws	once "home"
+0649	sorvat	late		loan from 1.6 (new form), old	
+0651	ben	branch		loan from Retachiw (bēn), Late Imperial, worn by the sound laws	a city with a court; learned twin ben "a polis" is spelled alike
+0652	lomasa	late		loan from 34.1 (new form)	the sailors' word for the home port, where the great houses sit
+0653	wyern	late		loan from 22.2 (*wyern), recent	first the advisers' quarters in the port cities
+0655	wakhtir	branch		loan from Retachiw (wakhtër), Late Imperial, worn by the sound laws	"trade-place"
+0656	dok'gitz	proto		compound: foot + writing	a road is what feet have written; also "journey"
+0657	tz'eq'	branch		loan from 1.6 (*tsʼøqʼ), old	
+0658	bemu	late		loan from 34.1 (*ɓemú), recent	
+0659	k'ex	branch		loan from 1.6 (*kʼeš), old	
+0660	hern	branch		loan from 22.2 (*hern), old	
+0661	xolvan	late		loan from 22.2 (*syolvan), recent	a town wall
+0664	tzaptir	branch		loan from Retachiw (tsaptër), Late Imperial, worn by the sound laws	a garrison's camp
+0665	dertir	branch		loan from Retachiw (dertër), Late Imperial, worn by the sound laws	"foot-place", a day's stage; every stage had an inn
+0667	0326	same		drift: "fire" also "kiln"	
+0669	tlurch'	branch		loan from 1.6 (*tlurčʼ), old	
+0670	kejt'a	branch		loan from 1.6 (*kextʼa), old	
+0672	ch'al	branch		loan from 1.6 (*ťʼal), old	
+0673	rem	late		loan from Retachiw (rem), learned, from books	the line on the map; what a farmer sees is a tiem
+0674	remtal	branch		loan from Retachiw (a compound by its own rules: rem + tal), Late Imperial, worn by the sound laws	"edge-stone"
+0675	k'aqa	branch		loan from 11.1 (*k'aq), old	
+0676	dalg	branch		loan from 1.6 (*dalg), old	
+0677	q'am	proto		drift: once "room"	
+0678	hurn	late		loan from 22.2 (*hûrn), recent	
+0679	harsips	branch		loan from Retachiw (harsips), Late Imperial, worn by the sound laws	a wayside shrine; the niche at home has its own word
+0680	harsot	branch		loan from Retachiw (harsota), Late Imperial, worn by the sound laws	a built temple, above all one of the registered gods
+0681	sili	late		loan from 34.1 (*sili), recent	
+0682	nemarbin	branch		loan from Retachiw (a compound by its own rules: nemar + bēn), Late Imperial, worn by the sound laws	"left town"
+0683	bils	late		loan from Retachiw (bils), learned, from books	once "growth"
+0684	sepu	late		loan from 34.1 (*sepú), recent	land held from a great house for a rent in wine
+0686	telem	late		loan from 22.2 (new form)	the archive's word, in names only
+0687	wan	late		loan from Retachiw (-wan), learned, from books	an ending: -wen after a stem, from the collective
+0688	vorta	late		loan from 1.6 (new form)	in names of country districts
+0689	0441	same		loan from Retachiw (dal)	
+0690	nuk	late		loan from 1.6 (new form)	
+0691	hani	branch		loan from Retachiw (hanë), Late Imperial, worn by the sound laws	
+0692	0071	same		drift: "child" also "little"	goes before the name: P'it-
+0693	aru	late		loan from Retachiw (aru), learned, from books	
+0694	0385	same		inherited	
+0695	0043	same		inherited	
+0696	0050	same		inherited	the lucky number is nine, for the ninth night, not seven
+0697	0441	same		loan from Retachiw (dal)	
+0698	0360	same		inherited	
+0699	sevel	late		loan from 22.2 (new form)	
+0700	0455	same		inherited	
+0701	0574	same		loan from Retachiw (kham)	
+0702	0454	same		loan from Retachiw (kap)	
+0703	k'ast	late		loan from 11.1 (new form)	only in names of old forts under a mountain
+0704	dorn	late		loan from 1.6 (new form)	
+# --- plants and animals
+0716	khi	branch		loan from 11.1 (*x̱ī), old	
+0718	vult'	branch		loan from 1.6 (*vultʼ), old	
+0719	k'ach'	proto		inherited from *k'ach'	
+0725	k'akht	branch		loan from 11.1 (*k'axt), old	
+0728	hapala	branch		loan from Retachiw (a compound by its own rules: hap + ala), Late Imperial, worn by the sound laws	"water-tree": the poplar
+0729	xarne	late		loan from 1.6 (new form)	a mountain pine
+0730	q'esp'a	branch		loan from 1.6 (new form), old	the yew of graveyards
+0731	0080	same		drift: "stranger" also of a weed of ploughed land	a poppy-like red flower
+0732	chirsdin	branch		compound: Retachiw chirs "healing" + native din "herb"	sage
+0733	gotip	late		loan from Retachiw (a compound by its own rules: got + ip), learned, from books	"curse-root"
+0734	marv	late		loan from 1.6 (new form)	the red root
+0735	jalal	proto		derived: "living one"	
+0741	chikht'	branch		loan from 11.1 (*chixt'), old	
+0744	sk'el-	proto	noun	drift: once "plait"	
+0745	guli	late		loan from Retachiw (guli), learned, from books	once "snake"; dried ones are sold as medicine
+0746	dichi	branch		loan from Retachiw (dichi), Late Imperial, worn by the sound laws	once any insect
+0747	gwer	proto		inherited from *gwer	
+0750	jech	proto		inherited from *jech	
+0751	ubjech	proto		compound: night + mouse	
+0752	bupal	proto		derived: "leaper"; bup- is the old word for "jump"	taboo: hunters never say the true name, which is lost
+0754	wepa	late		loan from 34.1 (*wepá), recent	a boar; crews brought the word with salted pork
+0755	furn	late		loan from 22.2 (*furn), recent	
+0756	nop'a	branch		loan from 1.6 (*ňopʼa), old	polite; hunters use the name for the feared beast
+0757	mis	branch		loan from Retachiw (mīs), Late Imperial, worn by the sound laws	a wild cat of the scrub; the house cat too
+0760	xowal	proto		derived: "swimmer"; xow- is the old word for "swim"	
+0761	kunadakh	late		loan from Retachiw (a compound by its own rules: kuna + dakh), learned, from books	"sea-fish"
+0763	nur	branch		loan from 1.6 (*ňur), old	
+0764	t'ilk	proto		inherited from *t'ilk	
+0765	gugur	late		imitative	
+0767	gilv	late		loan from 22.2 (*gîlw), recent	
+0771	merev	late		loan from 22.2 (new form)	the red deer
+0772	xoqbil	proto		compound: forest + grandparent	taboo name of the bear
+0773	tak	branch		loan from Retachiw (tāk), Late Imperial, worn by the sound laws	the stork, whose return is the start of the year's work; country people name the pair of a town "father and mother"
+0775	lult	branch		loan from 11.1 (*łułt), old	the live beasts; the native word went over to "goods"
+0777	raxa	branch		loan from 1.6 (*raša), old	
+0778	got'	late		loan from 1.6 (*gōtʼ), recent	
+0781	gorna	branch		loan from 1.6 (*gorna), old	
+0782	help'	branch		loan from 1.6 (*hēlpʼ), old	fowls; a wild bird is ar
+0783	tavo	late		loan from 1.6 (new form)	
+0784	varz	late		loan from 1.6 (new form)	
+0785	muxar	late		loan from 1.6 (new form)	the mule
+0786	sk'atz'	branch		loan from 11.1 (*sk'ats'), old	
+0787	mij	branch		loan from 1.6 (*mix), old	the staple of the uplands, sold under the farmers' own word
+0788	q'onk'	branch		loan from 1.6 (*qʼonkʼ), old	
+0789	tz'edra	branch		loan from 1.6 (*tsʼedra), old	
+0790	kach'	proto		inherited from *kach'	as a word of abuse, a rude man
+0791	mitz	branch		loan from Retachiw (mits), Late Imperial, worn by the sound laws	once "restraint"
+0793	gwent'ap	proto		compound: ox + t'af "wheel"	
+0794	t'ap	branch		loan from 11.1 (*tł'ap), old	
+0795	gol	late	verb (with -sin-)	loan from 22.2 (*gôli), recent	
+0796	qoch'p'ak-	proto	verb	compound: grass + eat	
+0797	0226	same	verb	drift: "cut" also "slaughter"	
+# --- crops, food
+0798	khukhs	branch		loan from 11.1 (*x̱uqs), old	grain in sacks; standing grain goes by its kind
+0799	xet	proto		inherited from *xet	barley: "grain" to a farmer here means barley
+0801	sol	late		loan from Retachiw (sōl), learned, from books	rice, from the southern stations
+0802	xuq'lap	proto		compound: horn + seed, worn	named for the bent pod
+0803	ajt'a	branch		loan from 1.6 (*axtʼa), old	
+0804	jeja	branch		loan from 1.6 (*hexa), old	the turnip
+0805	kilt'	branch		loan from 1.6 (*kīltʼ), old	
+0806	nalp'	branch		loan from 1.6 (*ňalpʼ), old	
+0810	buq	proto		inherited from *buq	
+0811	ch'ust'a	branch		loan from 1.6 (*ťʼustʼa), old	
+0815	drob	proto		inherited from *drob	
+0816	delg	branch		loan from 1.6 (*dēlg), old	
+0818	gremul	proto		inherited from *gremul	"vine-water"
+0819	k'aluna	late		loan from 34.1 (new form)	cane spirit, a sailor's drink
+0820	ruqruch'	proto		compound: drink + leaf	
+0821	q'iwsa	late		loan from 11.1 (new form)	
+0822	tz'ikhal	late		loan from 11.1 (new form)	
+0823	tz'amat	late		loan from 11.1 (new form)	from the overland caravans; loaves of it are a bride's gift
+0824	yalp	late		loan from 1.6 (new form)	
+0825	p'akal	proto		derived: "what is eaten"	
+0827	ips	branch		loan from Retachiw (ips), Late Imperial, worn by the sound laws	once "eating"
+0834	okhnu	branch	noun	loan from Retachiw (okhnu), Late Imperial, worn by the sound laws	"cutter"; the harvest hook
+0835	dek'-	proto	verb	inherited from *dek'-	
+0843	khelan	branch	verb	loan from Retachiw (khelan), Late Imperial, worn by the sound laws	to enter in a store and in its book at once; the noun khielen is the archive itself
+0831	t'rokal	proto	noun	derived: "that which ploughs"	
+0844	bluqal	proto	noun	derived: "grinder"	
+0845	gew	proto	noun	inherited from *gew	
+0846	tz'ich	proto	noun	inherited from *tz'ich	
+0847	drixal	proto	noun	derived	a boy with a rattle; also a petty official
+# --- house and craft
+0849	0108	same		drift: "mouth" also "door"	
+0850	wimhuf	branch		loan from Retachiw (a compound by its own rules: wim + hufa), Late Imperial, worn by the sound laws	"light-door"; country houses have only a smoke hole
+0851	kunk'	branch		loan from 1.6 (*kunkʼ), old	
+0852	war	branch		loan from Retachiw (wār), Late Imperial, worn by the sound laws	
+0853	ojach'	proto		compound: house + earth	
+0854	hur	late		loan from Retachiw (hur), learned, from books	once "fire"; the hearth as the seat of the house
+0855	gup	branch		loan from Retachiw (gūp), Late Imperial, worn by the sound laws	
+0856	paso	late		loan from 34.1 (*páso), recent	a bed with legs; first a ship's bunk
+0857	ch'on	proto		inherited from *ch'on	
+0858	imviln	late		loan from 22.2 (*imwiln), recent	the one lamp of the evening; a clerk's day-lamp is wek
+0860	tz'us	branch		loan from 11.1 (*ts'uʔs), old	
+0861	q'owch'ub	proto		compound: branch + granary	
+0863	nurl	late		loan from 22.2 (*nyûrl), recent	
+0865	dopdrat	proto		compound: tree + split	
+0866	suws	late		loan from 11.1 (*suws), recent	
+0867	k'uw	proto		inherited from *k'uw	
+0870	kawe	late		loan from 34.1 (*ʔáwe), recent	a sea net; taken before the lender's k became a catch in the throat
+0871	al	branch		loan from Retachiw (ala), Late Imperial, worn by the sound laws	once "tree"
+0873	t'ak	branch		loan from 11.1 (*t'ak), old	
+0874	halitzot	branch		loan from Retachiw (halitsot), Late Imperial, worn by the sound laws	"portion-thing"
+0875	q'elm	late		loan from 1.6 (new form)	
+0876	sirven	late		loan from 22.2 (new form)	the archive lock with two keys
+0877	don	branch		loan from Retachiw (dōn), Late Imperial, worn by the sound laws	
+0878	k'iwts	late		loan from 11.1 (new form)	polished metal
+0879	tzolpe	late		loan from 1.6 (new form)	
+0880	vesk'	late		loan from 1.6 (new form)	named by the rag-pickers who make it; the written sheet is an itz
+0881	kal	branch		loan from Retachiw (kāl), Late Imperial, worn by the sound laws	
+0882	tamelo	late		loan from 34.1 (new form)	the ship's table; at home people eat from a board on the knees
+0883	soptir	branch		loan from Retachiw (a compound by its own rules: sop + -tër), Late Imperial, worn by the sound laws	"sitting-place"
+0884	fero	late		loan from 22.2 (*fêro), recent	
+0885	p'itum	proto		compound: child + sleep	
+0886	hikht	late		loan from 11.1 (*ḥixt), recent	
+0887	wekha	branch		loan from Retachiw (wekha), Late Imperial, worn by the sound laws	
+0888	t'al	branch		loan from 1.6 (*tʼal), old	
+0889	san	proto		drift: once any garment	
+0890	nawo	late		loan from 34.1 (*náwo), recent	
+0891	sp'urkrej	proto		compound: wind + shut	
+0892	yerno	branch		loan from 1.6 (*yērno), old	
+0893	barum	late		loan from 24.1 (*brum), recent	a sailor's soft shoe, now any shoe; taken before the lender lost the first vowel
+0894	k'upgob	proto		compound: head + cover	taken off before a judge, never before a lord
+0895	fena	late		loan from 2.1 (*fɛ́na), recent	
+0896	kek'p'it	proto		compound: stone + child	
+0897	ranvekh	branch		loan from Retachiw (rānwekha), Late Imperial, worn by the sound laws	"face-cloth"
+0898	wakhtz'a	late		loan from 11.1 (new form)	the traders keep its home a secret
+0899	dopmij	proto		compound: tree + mikh "wool"	
+0900	dok	proto		inherited from *dok	
+0905	0406	same		drift: "raw" also "naked"	
+0907	xildrek'	proto		compound: hair + tooth	
+0908	kelnu	late		loan from Retachiw (pelnu), learned, from books	"maker"; the old southern reading of the word with k
+0909	khukh	branch		loan from 11.1 (*x̱ux), old	
+0910	vekhpelnu	branch		loan from Retachiw (a compound by its own rules: wekha + pelnu), Late Imperial, worn by the sound laws	"cloth-maker"
+0911	sk'itz'	branch		loan from 11.1 (*sk'its'), old	
+0912	qasun	proto		inherited from *qasun, itself a Retachiw loan	
+0913	dzherint	branch		loan from Retachiw (a compound by its own rules: jer + rint), Late Imperial, worn by the sound laws	"red ore"
+0914	tz'uk'	proto		drift: once "yellow"	
+0915	pasrint	branch		loan from Retachiw (a compound by its own rules: pas + rint), Late Imperial, worn by the sound laws	"white ore"
+0916	p'ulqasun	proto		compound: white + iron	
+0917	mulrint	late		loan from Retachiw (a compound by its own rules: mul + rint), learned, from books	"dark ore"
+0918	norg	late		loan from 1.6 (new form)	
+0919	xela	proto		inherited from *xela	
+0920	k'wiks	late		loan from 11.1 (*k'wiks), recent	
+0921	0109	same		drift: "tooth" also "saw"	
+0923	k'olk	proto		drift: once "smith"	
+0924	nilj	branch		loan from 1.6 (*ňilx), old	
+0925	wils	branch		loan from Retachiw (wils), Late Imperial, worn by the sound laws	once "a turning"
+# --- trade
+0926	q'awt	branch		loan from 11.1 (*q'awt), old	barter; the trade of the great houses is wakh
+0927	det'	branch	verb	loan from 1.6 (*detʼ), old	
+0928	jam-	proto	verb	drift: once "pay"	
+0929	k'upq'ep	proto		compound: head + debt	
+0930	k'uxt	late		loan from 11.1 (new form)	a struck coin; money lent is "white" and money owed "black"
+0932	niv	branch	verb	loan from 1.6 (*nīv), old	
+0934	wakhnu	branch		loan from Retachiw (wakhnu), Late Imperial, worn by the sound laws	a member or factor of a great house; a pedlar is a "foot-writer"
+0935	ilap'	proto		drift: once "cattle"	also "wealth"
+0936	nelj	branch	verb	loan from 1.6 (*ňelx), old	
+0937	tl'ast	late		loan from 11.1 (new form)	
+0938	tz'aws	branch		loan from 11.1 (*ts'aws), old	
+0939	hikt	branch	verb	loan from 11.1 (*ḥix̱t), old	
+0940	tz'imak'	late		loan from 11.1 (new form)	
+0941	khaqsil	late		loan from 11.1 (new form)	"debt-house" in the lender
+0942	t'akhst	late		loan from 11.1 (new form)	
+0944	kana	branch		loan from 1.6 (*kana), old	
+0945	up	late	verb (with -sin-)	loan from 11.1 (*ʔūp), recent	
+0947	dawenu	late		loan from 34.1 (new form)	
+0948	jetz	proto		drift: once "bowl"	
+0949	dopbusan	proto		compound: tree + boat	
+0950	fesu	late		loan from 34.1 (*fesu), recent	
+0952	lena	late		loan from 34.1 (*lena), recent	
+0953	telaso	late		loan from 34.1 (new form)	
+0954	mokeru	late		loan from 34.1 (new form)	
+0956	liku	late		loan from 34.1 (*liʔú), recent	taken before the lender's k was lost
+0957	tila	late		loan from 2.1 (*tíla), recent	
+0958	lere	late		loan from 34.1 (*leri), recent	
+0960	kupa	late		loan from 34.1 (*ʔupá), recent	taken before the lender's k was lost
+0961	ndogu	late		loan from 2.1 (*ndogu), recent	the only word that begins with nd-
+0962	khist	branch		loan from 11.1 (*x̱ist), old	
+0963	uldux-	proto	verb	compound: water + push	
+0964	sena	late	verb (with -sin-)	loan from 34.1 (*sena), recent	
+0967	male	late		loan from 34.1 (*mále), recent	
+# --- rule, law, war
+0969	tuwakh	late		loan from 11.1 (new form)	"first of the holders", the head of the council of great houses
+0970	pirhen	branch		loan from Retachiw (pirahenu), Late Imperial, worn by the sound laws	once "woman-king"
+0971	0713	same		drift: "seed" also "heir"	
+0975	oru	branch		loan from Retachiw (oru), Late Imperial, worn by the sound laws	the head of a house's branch; the honorary elder of an academy is oru
+0979	tzips	branch		loan from Retachiw (tsips), Late Imperial, worn by the sound laws	once "giving"
+0981	sim	proto		inherited from *sim, itself a Retachiw loan	village custom, and village law; the state's law is xim
+0982	ximtir	branch		loan from Retachiw (shimtër), Late Imperial, worn by the sound laws	"law-place"
+0984	k'ropal	proto		inherited from *k'ropal	in the street, a swearword: "he let fall three oaths"
+0985	ximokh	late		loan from Retachiw (a compound by its own rules: shim + okh), learned, from books	"law-cut"
+0986	dips	branch		loan from Retachiw (dop, verbal noun), Late Imperial, worn by the sound laws	once "a taking"
+0988	khims	branch		loan from Retachiw (khims), Late Imperial, worn by the sound laws	once "a sentence"
+0989	simq'ep	proto		compound: custom + debt	
+0991	yelar	branch		loan from Retachiw (yēlar), Late Imperial, worn by the sound laws	once "released"
+0992	nodar	branch		loan from Retachiw (nodar), Late Imperial, worn by the sound laws	once "bound"
+0993	q'utzchab	proto		compound: town + person	
+0994	do	branch		loan from Retachiw (dō), Late Imperial, worn by the sound laws	a land under one law
+0996	doben	late		loan from Retachiw (dōbēn), learned, from books	"stranger-town"
+0997	khornu	branch		loan from Retachiw (khornu), Late Imperial, worn by the sound laws	once "sayer"
+1000	dzhep	branch		loan from Retachiw (jēp), Late Imperial, worn by the sound laws	also "wax"
+1001	dalwekha	late		loan from Retachiw (a compound by its own rules: dal + wekha), learned, from books	"high cloth"
+1002	chabtzuq	proto		compound: person + count	a word of ill omen in the villages
+1003	xils	late	verb (with -sin-)	loan from Retachiw (shils), learned, from books	once "a following"
+1004	k'oq-	proto		drift: once "lead"	
+1006	gwech'-	proto	verb	drift: once "flee"	
+1007	ralw	late		loan from 22.2 (*ralw), recent	
+1009	not'o	late		loan from 1.6 (*ňōtʼo), recent	
+1011	volsk	late		loan from 1.6 (new form)	
+1012	t'unk'	branch		loan from 1.6 (*tʼūnkʼ), old	a hired man with a gun
+1013	k'wiws	late		loan from 11.1 (*k'wiws), recent	a fighter by birth
+1014	kvat	late		loan from 11.1 (*kwat), recent	
+1015	valmir	late		loan from 22.2 (new form)	also the captain of a merchant ship
+1016	k'walkh	late		loan from 11.1 (*k'wałq), recent	
+1017	k'waqs	late		loan from 11.1 (*k'waqs), recent	
+1018	q'ist	late		loan from 11.1 (new form)	
+1019	q'ulq	late		loan from 11.1 (*q'ułq), recent	
+1020	sulj	branch		loan from 1.6 (*sulx), old	
+1022	qasunch'um	proto		compound: iron + skin	
+1023	t'uq'al	late		loan from 11.1 (new form)	"the striker", bought first from the Berkapkhē forges
+1024	tz'orach'	proto		compound: burn + earth	
+1026	bap'a	branch		loan from 1.6 (*gʷapʼa), old	also a long lawsuit
+1027	pirq	late		loan from 11.1 (*pirq), recent	
+1028	puws	late		loan from 11.1 (*puws), recent	
+1029	ch'ox-	proto	noun	drift: once "fall"	
+1030	tz'is	late		loan from 11.1 (*ts'īs), recent	peace by treaty; peace in a house is "a standing house"
+1031	yamar	late		loan from Retachiw (yamar), learned, from books	"sworn"
+1032	bup'	branch		loan from 1.6 (*bupʼ), old	
+1034	iqs	late		loan from 11.1 (*ʔiqs), recent	
+1035	ch'urem	proto		compound: blood + mouth	
+1036	wap	late		loan from 11.1 (*wap), recent	
+# --- letters and learning
+1037+1071	get-	proto	verb	loan from Retachiw (get), the oldest imperial layer	one word for writing and painting; writing on a deed, not as an author, for which there is jet-
+1038	0278	same	verb	inherited	to read is to call the words out; reading in silence is "looking"
+1041	reta	proto		inherited from *reta, itself a Retachiw loan	a clerk; the scholar is reta
+1042	gila	proto		loan from Retachiw (gila), the oldest imperial layer	the village school where children learn to write; the academy's school is jila
+1044	yuna	late		loan from Retachiw (yuna), learned, from books	
+1045	velsin	late		loan from 22.2 (new form)	the academy as a house of long memory; scholars themselves say "the School", jila
+1048	tzikhs	late		loan from Retachiw (tsikhs), learned, from books	"a count"
+1049	tzukhnu	late		loan from Retachiw (tsukhnu), learned, from books	"counter"; public clocks are new and are distrusted
+1050	k'art	branch		loan from 1.6 (*kʼart), old	
+1051	xulev	late		loan from 22.2 (*syûlv), recent	a trained healer; the village one is a cherel, "mender"
+1052	gorsen	late		loan from 1.6 (new form)	once the man who gelds
+1055	0334	same		drift: "heat" also "fever"	
+1056	ch'ital	proto		drift: "of the small moon", quick and fickle	
+1057	gitzwik'	proto		compound: writing + story	
+1058+1059	gena	late		loan from 22.2 (*data), recent	one word for song and poem; a poem that is not sung is "a dry song"
+1060	niks	branch		loan from Retachiw (niks), Late Imperial, worn by the sound laws	once "a question"
+1061	khorar	branch		loan from Retachiw (khorar), Late Imperial, worn by the sound laws	"said"
+1062	chiw	late		loan from Retachiw (chiw), learned, from books	a language with books; the speech of one's house is lab, "tongue"
+1064	imwalm	late		loan from 22.2 (*imwalm), recent	
+1065	mum	branch		loan from Retachiw (mum), Late Imperial, worn by the sound laws	once "a hum"
+1070	rankhirs	late		loan from Retachiw (a compound by its own rules: rān + khirs), learned, from books	"mask-telling"
+1072	chubsen-	proto	verb	derived: knife + causative	
+1073	t'elk'	branch		loan from 1.6 (*tʼelkʼ), old	
+1075	0291	same		inherited	
+1076	krochtzi	proto		drift: "bones" also "dice"	always plural
+1077	k'ok'-	proto	noun	drift: once "dance"	
+1078	p'ark'el	proto		compound: two + go	
+1079	vir	branch		loan from 22.2 (*vîr), old	
+1080	delv	late		loan from 22.2 (*dêlw), recent	
+1082	t'inal	proto		derived	
+1083	seli	branch		loan from Retachiw (seli), Late Imperial, worn by the sound laws	once "child"
+1085	qasunduru	late		loan from Retachiw (qasunduru), learned, from books	"iron road"; country people say "the smoke road"
+1086	hurtzot	late		loan from Retachiw (a compound by its own rules: hur + tsot), learned, from books	"fire-thing"
+1087	qasunhat	late		loan from Retachiw (qasunhat), learned, from books	"iron boat"; crews say "kettle"
+1088	sp'urgitz	proto		compound: wind + writing	a new word made to look old by its newspapers
+1089	penuwe	late		loan from 34.1 (new form)	"quay talk", sold to crews first
+1090	ch'iboj	proto		compound: make + house	
+1091	t'apsa	late		loan from 11.1 (new form)	"pressed"
+1092	imlir	late		loan from 22.2 (new form)	"light-memory"; the long-lived like having them made
+1093	gavort	late		loan from 1.6 (new form)	"going-leave"
+1094	khaqtil	late		loan from 11.1 (new form)	the customs inspector; not liked
+# --- life, virtues
+1095	dimal	proto		derived	
+1096	lilel	late		loan from 22.2 (*lîlel), recent	the registry naming, of the paper name; the other naming is not spoken of by day
+1100	neb	proto		drift: once "gift"	
+1103	k'wenal	proto		derived	people say "he put down the pen"
+1110	dolt	late		loan from 22.2 (*dôlt), recent	
+1111	p'emal	proto		derived: "being ashamed"	
+1114	0400	same		drift: "straight" also "justice"	
+1115	chumxolal	proto		derived: "being untied"	
+1117	dims	branch		loan from Retachiw (dīms), Late Imperial, worn by the sound laws	once "a watch"
+1120	mulin	branch		loan from Retachiw (mulin), Late Imperial, worn by the sound laws	"dark eye"
+1121	ritz	late		loan from Retachiw (rits), learned, from books	
+1122+1145	wilch'il	proto		compound: ghost + spring; drift: a mana well, so luck	"his well is full" means he is lucky
+1124	hirelm	late		loan from 22.2 (*hîrelm), recent	
+1125	lep	branch		loan from Retachiw (lēp), Late Imperial, worn by the sound laws	once "a loan"
+1126	gots	branch		loan from Retachiw (got, verbal noun), Late Imperial, worn by the sound laws	
+1127	riks	branch		loan from Retachiw (riks), Late Imperial, worn by the sound laws	once "an answer"
+1129	limverv	late		loan from 22.2 (*lîmwerv), recent	
+1131	wet	proto		drift: once "beautiful"	
+1132	xim	late		loan from Retachiw (shim), learned, from books	also "state law"
+1133	natzim	branch		loan from Retachiw (nātsëm), Late Imperial, worn by the sound laws	once "canyon"
+1135	khamtzips	branch		loan from Retachiw (a compound by its own rules: kham + tsips), Late Imperial, worn by the sound laws	"mouth-holding": to be told a thing and not repeat it
+# --- powers, magic (folk belief)
+1137	tz'orch'	branch		loan from 1.6 (*tsʼorčʼ), old	a small god of a ditch or a stile, neither good nor bad
+1138	khukht	branch		loan from 11.1 (*x̱uxt), old	
+1140	kvupt	late		loan from 11.1 (*kwup't), recent	the soul that a contract binds
+1141	0134	same		drift: "breath" also the soul that leaves at death	
+1142	vilv	branch		loan from 22.2 (*vilv), old	those who are called by name in the house
+1143	ch'is	branch		loan from 11.1 (*ch'iʔs), old	those with no one to say the mouth name
+1144	kiqu	proto		inherited from *kiqu, itself a Retachiw loan	the pull of a place, felt in the teeth; not a thing one can store. The learned twin chikhu is the art
+1146	belar	branch		loan from Retachiw (belar), Late Imperial, worn by the sound laws	once "grown": ground that has set firm. A trustworthy man is "belar underfoot"
+1147	wahar	branch		loan from Retachiw (wahar), Late Imperial, worn by the sound laws	once "loosened". A nervous or false man is "thin ground"
+1148	um	late		loan from Retachiw (ūm), learned, from books	once "dread"; the noun only, not the verb "sleep"
+1149	sopar	branch		loan from Retachiw (sopar), Late Imperial, worn by the sound laws	once "lived in"
+1150	ch'on	branch		loan from 1.6 (*ťʼoň), old	
+1151	mofu	late		loan from 34.1 (*mofu), recent	tricks and harm; what the academies do is chikhu
+1152	retnu	branch		loan from Retachiw (retnu), Late Imperial, worn by the sound laws	"one who sees"
+1153	woma	late		loan from 34.1 (*womá), recent	
+1154	sila	branch		loan from 1.6 (*sila), old	
+1155	khulnu	branch		loan from Retachiw (khulnu), Late Imperial, worn by the sound laws	"hearer"
+1157	sulnu	branch		loan from Retachiw (sulnu), Late Imperial, worn by the sound laws	"follower"
+1158	gotar	branch		loan from Retachiw (gotar), Late Imperial, worn by the sound laws	once "cursed"; now also of a lucky charm
+1159	harmits	branch		loan from Retachiw (a compound by its own rules: har + mits), Late Imperial, worn by the sound laws	"god's restraint"
+1160	wilxan	proto		compound: ghost + say	
+1162	khirs	branch		loan from Retachiw (khirs), Late Imperial, worn by the sound laws	once "a telling"
+1163	vun	late		loan from 22.2 (*vun), recent	
+1166	khwust	late		loan from 11.1 (*qwust), recent	
+1167	ret	branch	verb	loan from Retachiw (ret), Late Imperial, worn by the sound laws	
+1168	pel	branch	verb	loan from Retachiw (pel), Late Imperial, worn by the sound laws	once "make"
+1170	gum-	proto	verb	drift: once "rub"	
+1171	nod	branch	verb	loan from Retachiw (nod), Late Imperial, worn by the sound laws	
+1172	par	branch	verb	loan from Retachiw (pār), Late Imperial, worn by the sound laws	once "carry"
+1173	job-	proto	verb	drift: once "remember"	to remember a god is to feed it
+1174	lak	branch	verb	loan from Retachiw (lak), Late Imperial, worn by the sound laws	once "forget"; of a hat or a song, "be out of fashion"
+1175	0221	same	verb	drift: "throw" also "banish"	
+1176	dirtzir	branch	verb	loan from Retachiw (dirtsir), Late Imperial, worn by the sound laws	"make come"
+1177	gur	branch	verb	loan from Retachiw (gur), Late Imperial, worn by the sound laws	once "wake"
+1179	filn	late	verb (with -sin-)	loan from 22.2 (*filn), recent	
+1181	Q'ek'-	proto	verb	inherited from *Q'ek'-	to keep meat with smoke and a word
+1182	iptzot	late		loan from Retachiw (a compound by its own rules: ip + tsot), learned, from books	"root-thing"; the academies' term is not yet fixed: needs the author
+1183	yelvan	late		loan from 22.2 (new form)	books only; needs the author, as the academies' own word is not in the dictionary
+1184	pils	late		loan from Retachiw (pils), learned, from books	once "a making"
+1185	wis	late		loan from Retachiw (wīs), learned, from books	"loosening"
+1186	dils	late		loan from Retachiw (dīls), learned, from books	"standing"
+1187	lovelin	late		loan from 22.2 (new form)	
+1188	chikhureta	late		loan from Retachiw (chikhureta), learned, from books	
+1189	hurala	late		loan from Retachiw (a compound by its own rules: hur + ala), learned, from books	"fire-tree"; needs the author
+1190	chikhupelnu	late		loan from Retachiw (a compound by its own rules: chikhu + pelnu), learned, from books	"magic-maker"
+1191	chikhutzot	late		loan from Retachiw (a compound by its own rules: chikhu + tsot), learned, from books	"magic-thing"; needs the author
+1192	chikhuror	late		loan from Retachiw (chikhuri or), learned, from books	"river of magic", worn in lectures; needs the author
+1193	jitzniks	late		loan from Retachiw (jitsniks), learned, from books	"writing-asking", the examination and what it gives
+1194	Ritzidehu	late		loan from Retachiw (Ritsidëhu), learned, from books	
+# --- peoples and the world
+1195	lamven	late		loan from 22.2 (new form)	the advisers' polite word; the rude one, "brief one", is not used to a face
+1196	Ojtzi	proto		compound: "the houses"	a proposal: needs the author's approval
+1197	Ojlap'	proto		compound: house + tongue	a proposal: needs the author's approval
+1198	Yirven	late		loan from 22.2 (new form)	the Berkapkhē, as the advisers call them; the common word is "horned ones"; needs the author's approval
+1199		gap		gap	no word of its own: people say "the other bank" or give the name of the seat
+1200	loprun	late		loan from 1.6 (new form)	the small folk who live hidden in old houses; to name them aloud drives them out
+1201	rohol	late		loan from Retachiw (a compound by its own rules: rō + hol), learned, from books	"two-kin"
+1202	do	late		loan from Retachiw (dō (stranger)), learned, from books	the port clerks' entry for a foreigner; people say yex
+1203	p'arlap'	proto		compound: two + tongue	also "a liar"
+1204	Sorilv	late		loan from 22.2 (new form)	"those before the washing"; needs the author's approval
+1205	0125	same		drift: "bone" also of the oldest ruins	"the land's bones"
+1206	Tuvelm	late		loan from 22.2 (new form)	the ocean of the west; needs the author's approval
+1207	Ekudo	late		loan from Retachiw (Ēkudō), learned, from books	
+1208	dohani	branch		loan from Retachiw (a compound by its own rules: dō + hanë), Late Imperial, worn by the sound laws	"the great land"
+1209	Retachiw	late		loan from Retachiw (Retachiw), learned, from books	old ballads still have rieteghiw, from the first loan
+# --- worship in general
+1210	lakhu	branch	verb	loan from Retachiw (lakhu), Late Imperial, worn by the sound laws	
+1211	dukniks	branch	verb	loan from Retachiw (dukniks), Late Imperial, worn by the sound laws	"dusk-asking"; at first only the evening prayer
+1212	dap'al	proto		derived: "what is given"	
+1213	velmar	late		loan from 22.2 (new form)	foreign; the local gods get oil and wine, not blood
+1214	yims	branch		loan from Retachiw (yims), Late Imperial, worn by the sound laws	
+1215	k'atzt	late		loan from 11.1 (new form)	done before testimony by those who follow the lake courts
+1216	molt'e	late		loan from 1.6 (new form)	
+1217	harimil	branch		loan from Retachiw (a compound by its own rules: har + imël), Late Imperial, worn by the sound laws	"god-day"
+1218	lakhus	late		loan from Retachiw (lakhu), learned, from books	the learned plural sense, "rites"
+1219	vatzi	branch		loan from Retachiw (watsi), Late Imperial, worn by the sound laws	once any song
+1220	hurhan	late		loan from Retachiw (hurhan), learned, from books	"fire-breath"
+1221	haltir	branch		loan from Retachiw (a compound by its own rules: hali + -tër), Late Imperial, worn by the sound laws	"portion-place"
+1222	harran	late		loan from Retachiw (a compound by its own rules: har + rān), learned, from books	"god-face"; a thing foreigners have
+1223	harkhe	late		loan from Retachiw (harkhē), learned, from books	foreign priests; there are none here
+1224	lakhyun	late		loan from Retachiw (a compound by its own rules: lakhu + yuna), learned, from books	
+1225	nemnu	late		loan from Retachiw (nemnu), learned, from books	"one who leaves"
+1226	perevk'	late		loan from 1.6 (new form)	
+1227	getal	proto		derived: "one who writes"	whoever writes after dark
+1228	tzutar	late		loan from Retachiw (tsutar), learned, from books	"changed"
+1229	ulvrin	late		loan from 22.2 (new form)	
+1230	pasniz	late		loan from Retachiw (a compound by its own rules: pas + the native ending -nitz), learned, from books	needs the author: there is no Retachiw noun for "purity"
+1231	hoz	late		loan from Retachiw (hōs), learned, from books	once "rot"
+1232	orkham	late		loan from Retachiw (orkham), learned, from books	"river-mouthed": first a lie, then any fault
+1233	chirz	late		loan from Retachiw (chirs), learned, from books	once "healing"
+1234	silmart	late		loan from 22.2 (new form)	only other faiths have one
+1235	tremal	proto		derived: "the known one"	a dead bearer whose line is still recited
+1236	elvir	late		loan from 22.2 (new form)	
+1237	ukan	late		loan from Retachiw (a compound by its own rules: uk + kan), learned, from books	"first dawn"
+1238	tzohils	late		loan from Retachiw (Tsōnu Khils), learned, from books	"the last hearing", worn; from the lake courts
+1239	hirsbiks	late		loan from Retachiw (a compound by its own rules: hirs + biks), learned, from books	"death-going"
+1240	harbul	branch		compound: Retachiw har "god" + native bul "hill"	
+1241	selmurn	late		loan from 22.2 (new form)	
+1242	t'eqk'rop-	proto	verb	compound: god + swear	
+1243	tedop	branch		loan from Retachiw (a compound by its own rules: tē + dop), Late Imperial, worn by the sound laws	"not-take"
+1244	harlen	late		loan from Retachiw (a compound by its own rules: har + lēn), learned, from books	"god-line", a cord worn at the neck
+1245	duru	late		loan from Retachiw (duru), learned, from books	once "road"; the scholars' word is lakhu
+# --- the state faith
+1246	Uvdret	late		compound: night + half (*ub-drat)	"the night side", the people's own name; Retachiw Mukdēl
+1247	Tejetarka	late		loan from Retachiw (Tē Jetarka), learned, from books	"the unwritten things"; said by scholars and foreigners
+1248	sibt'eq	proto		compound: valley + god	the god of a valley, spring or ford; there is no highest one
+1249	k'exsp'ur	proto		compound: three + wind	the three winds, whose true names are whistled; Retachiw Mōs Hūlka
+1250	uwprop	proto		compound: name + cut	the Striking, when the people cut the gods' names from the temples; Retachiw Khilaokh
+1251	t'ildap'	proto		compound: ear + give	passing on a god's true name, mouth to ear, at a deathbed
+1252	gitzkrej	proto		compound: writing + shut	putting the pens away at dusk, with the evening prayer; Retachiw Dukniks
+1253	krejech'	proto		compound: shut + day	the shut days, the three darkest nights of the great moon; Retachiw Nodar Imëlka
+1254	ubwaq	proto		compound: night + market	the night fair at the full moon; Retachiw Mukwakhtër
+1255	uwkrabal	proto		derived: name + hold + agent	the bearer of a god's true name; not a priest. Retachiw khilatsapnu
+1256	chunaltzi	proto		derived: "the hearers"	the people who may hear the valley's deep tale; always plural
+1257	t'eqoj	proto		compound: god + house	a valley temple, kept by the families round it; it has a blank over the door
+1258	t'eqem	proto		compound: god + mouth	the shuttered niche in the wall; Retachiw Harsips
+1259	ubwik'	proto		compound: night + story	a tale of a god, told only after dark; Retachiw kolkhirs is a cycle of them
+1260	emkrej	proto		compound: mouth + shut	keeping one's mouth; the native twin of khamtzifs
+1261	uwget	proto		compound: name + write	writing down a mouth name or a god's name; Retachiw Gotar Jits
+1262	ark'el	proto		compound: bird + go	the storks carry the names of the dead south
+1263	gitzk'ob	proto		compound: writing + man	"paper man", an outsider
+1264	Uv bievum?	late	phrase	compound: "Does the night open?"	said at dusk; the answer is "Bievum". By day the greeting is "Okh owum?"
+1265	Uwru tzum yetikhin.	late	phrase	compound: "I will not write the name."	said with a hand over the mouth
+1266	Tzuel Uvwekh	late		compound: "the one night fair"	the first fair, a field in the uplands; Retachiw Kan Mukwakhtër
+1267	q'obkol	proto		compound: empty + Retachiw kol "ring"	the blank oval; foreigners call it an image or a mirror, and it is neither. Retachiw nemar kol
+1268	uwdrat	proto		compound: name + half	the two names of a person taken together; the other terms have entries of their own at the end
+1269	Khils	late		loan from Retachiw (Khils), learned, from books	the Lake Courts, by their followers' own name; Retachiw Khemri Shimtërka
+1270	Riks	late		loan from Retachiw (Riks), learned, from books	the Answer, the presence in the lake
+1271	khulnwe	late		loan from Retachiw (khulnwë), learned, from books	a judge of the lake courts; a Retachiw plural used here as a singular
+1272	khemtzi	late		loan from Retachiw (khemtsi), learned, from books	a basin court
+1273	hanesips	late		loan from Retachiw (Hanë Sips), learned, from books	the month of hearings at the lake
+1274	ulilk	proto		compound: water + look	"water-lookers", the mocking name
+1275	tz'ererxan	proto		compound: bee + say	telling the family's news to the oldest hive
+1276	ch'ilt'eq	proto		compound: spring + god	
+1277	gremdap'	proto		compound: vine + give	the first wine poured at the root of the oldest vine
+0156	druq'-	proto	verb	inherited from *druq'- (new root)	the bank's root would sound like "son"
+0347	0309	same		inherited	a great-moon month of thirty-five days, also a month's wages
+0662	tzuza	branch		loan from Retachiw (tsuza), Late Imperial, worn by the sound laws	
+1180	0225	same	verb	drift: "untie" also of a curse	
+0616		gap		gap	no word; the home seas do not freeze
+0617		gap		gap	"a mouth in the snow", fil em
+0622		gap		gap	no word
+0624		gap		gap	"the archive's candles", a joke about the advisers' homeland
+0611		gap		gap	"old snow", chit fil
+0498		gap		gap	no word; all the lakes here run out to the sea
+1063	p'arur	proto	verb	inherited from *p'arur	to say across, turn into another tongue
+# --- words the list lacks
+x1	ojin	proto	small word	inherited from *ojin	meaning = you (formal): one speaks to the household, not the person; to anyone outside one's own household
+x2	ojintzi	proto	small word	inherited from *ojintzi	meaning = you (formal, many)
+x3	mutz	proto		inherited from *mutz	meaning = mother's sister
+x4	wela	proto		inherited from *wela	meaning = father's sister
+x5	k'wal	proto		inherited from *k'wal	meaning = brother; of either age; the elder is imer, the younger lieb
+x6	ilot	proto		inherited from *ilot	meaning = sister
+x7	q'ojchet	proto		compound: father's brother + son	meaning = father's brother's son; each of the eight kinds of cousin has such a compound; courts write them out
+x8	tzimchet	proto		compound: mother's brother + son	meaning = mother's brother's son
+x9	mutzruk	proto		compound: mother's sister + daughter	meaning = mother's sister's daughter
+x10	gitz	proto		inherited from *gitz	meaning = deed, written record; the old twin of jits; "itz" after a verb also marks what is known from writing
+x11	dzhits	branch		loan from Retachiw (jits), Late Imperial, worn by the sound laws	meaning = scripture, learning; the Classical twin of itz; both are taught as one word by schoolmasters
+x12	dzhet	branch	verb	loan from Retachiw (jet), Late Imperial, worn by the sound laws	meaning = compose, write as an author; the Classical twin of yet
+x13	chikhu	late		loan from Retachiw (chikhu), learned, from books	meaning = thaumaturgy, the art of the academies; the learned twin of chikh
+x14	reta	late		loan from Retachiw (reta), learned, from books	meaning = scholar; the learned twin of riete, "clerk"
+x15	jila	late		loan from Retachiw (jila), learned, from books	meaning = academy school; the learned twin of ile, "village school"
+x16	hali	late		loan from Retachiw (hali), learned, from books	meaning = ration, share laid down by rule; the learned twin of hal
+x17	hol	late		loan from Retachiw (hol), learned, from books	meaning = genus, order of monks; the learned twin of huel, "clan"
+x18	sota	late		loan from Retachiw (sota), learned, from books	meaning = church, a body of the faithful; the learned twin of sote, "trading house"
+x19	wakh	late		loan from Retachiw (wakh), learned, from books	meaning = commerce; the learned twin of vakh, "market"
+x20	kap	late		loan from Retachiw (kap), learned, from books	meaning = chapter heading; the learned twin of kaf, "summit"
+x21	pas	late		loan from Retachiw (pas), learned, from books	meaning = fair copy, clean text; the learned word for "clear, white"
+x22	pas	branch	quality	loan from Retachiw (pas), Late Imperial, worn by the sound laws	meaning = clean, of linen and accounts; the old twin of pas
+x23	sips	late		loan from Retachiw (sips), learned, from books	meaning = session of a court or a council; the learned twin of sifs, "week"
+x24	ukniks	branch		loan from Retachiw (ukniks), Late Imperial, worn by the sound laws	meaning = morning prayer; "dawn-asking"
+x25	gitzkhelan	proto		compound: writing + archive	meaning = ledger chest; covered with a cloth at dusk
+x26	gitzuw	proto		compound: writing + name	meaning = paper name; used by day and on every deed; Retachiw jitskhila
+x27	emuw	proto		compound: mouth + name	meaning = mouth name; given on the ninth night, never written; Retachiw khamkhila
+x28	ech'uw	proto		compound: day + name	meaning = call-name of a god; may be said by day; Retachiw khorkhila
+x29	ubuw	proto		compound: night + name	meaning = telling-name of a god; only after dark; Retachiw khirskhila
+x30	uwt'on	proto		compound: name + all	meaning = true name of a god; known to one living person; Retachiw retar khila
+x31	sk'ulub	proto		compound: nine + night	meaning = the ninth night, when a child gets its mouth name; Retachiw Muk Teku
+x32	ubxanal	proto		derived: night + say + agent	meaning = teller of the night tales; Retachiw Mukkhornu
+x33	uwotal	proto		derived: name + seek + agent	meaning = seeker of lost names; Retachiw Khilagapnu
+x34	uwq'ob	proto		compound: name + empty	meaning = god whose true name is lost; Retachiw khilanemar har
+x35	gitzt'eq	proto		compound: writing + god	meaning = registered god, a decoy; once false names given to the tax office; Retachiw Khelanhar. Also "a man of straw"
+x36	gitzsim	proto		compound: writing + custom	meaning = clerks' honour: knowing what a record must leave out; Retachiw Khelanretari Shim
+x37	chunt'ex	proto		compound: hear + step	meaning = grade of hearing; Retachiw khuldertër
+x38	uwxil	proto		compound: name + thread	meaning = line of bearers, recited; Retachiw khilaruzhi
+x39	k'upq'obuw	proto		compound: head + empty + name	meaning = the blank at the top of a pedigree, where a god-founder stood; Retachiw Kapnemar
+x40	kwettzolub	proto		compound: eleven + night	meaning = the Night of the Eleven, when no lamp is lit; Retachiw Lū Kanri Muk
+x41	gremech'	proto		compound: vine + day	meaning = the vintage procession; Retachiw Mokdopri Imël
+x42	takiv	branch		compound: Retachiw tāk "stork" + iv	meaning = the Stork-Father of a town; Retachiw Tāksehu
+x43	tz'iroj	proto		compound: bee + house	meaning = the oldest hive; Retachiw Aru Dichipumi
+x44	oruhar	late		loan from Retachiw (a compound by its own rules: oru + har), learned, from books	meaning = founder of a house honoured as a god; Retachiw Oruhar
+x45	harkhelan	late		loan from Retachiw (Harkhelan), learned, from books	meaning = the state's roll of gods
+x46	hapkhirs	late		loan from Retachiw (hapkhirs), learned, from books	meaning = the water-word: one true thing said at dawn over still water; Lake Courts
+x47	hapyims	late		loan from Retachiw (hapyims), learned, from books	meaning = first oath of a young person; Lake Courts
+x48	Henurriks	late		loan from Retachiw (Henuri Riks), learned, from books	meaning = the Emperor's Answer, which ended the empire; Lake Courts; also "a plain no"
+x49	niknu	late		loan from Retachiw (niknu), learned, from books	meaning = asker, an advocate who frames questions; Lake Courts; also any lawyer
+x50	yamkhirs	late		loan from Retachiw (tsōnu yamkhirs), learned, from books	meaning = final true words of a dying person; Lake Courts; in Retachiw yamkhirs is the sworn telling
+x51	Koltzap	late		loan from Retachiw (Koltsap), learned, from books	meaning = the Siege, a faith of the southern coasts; the faithful say "the Post"
+x52	talruji	late		loan from Retachiw (talruzhi), learned, from books	meaning = cord with a lead weight, worn at the wrist by the watchers of the sea; Siege
+x53	Kham	late		loan from Retachiw (kham), learned, from books	meaning = the Mouth under the southern sea; Siege; other people call it Evik
+x54	khilatal	late		loan from Retachiw (khilatal), learned, from books	meaning = name-stone sunk in the sea; Siege; the people here find it shocking, a written name for a god to read
+x55	ojp'ak	proto		compound: house + eat	meaning = the households that eat together for life; Siege; Retachiw ipshol
+x56	q'ilewtremal	proto		derived: sea + know + agent	meaning = sounder of the sea's height; Siege
+x57	Kankhomnu	late		loan from Retachiw (Kan Khomnu), learned, from books	meaning = the faith of the One Judge; its people say "the Oath"
+x58	yamare	late		loan from Retachiw (yamarë), learned, from books	meaning = the sworn, followers of the One Judge; One Judge; the plural is used for one person too
+x59	rukhtal	late		loan from Retachiw (rukhtal), learned, from books	meaning = lie-stone, dropped in a jar for each lie; One Judge; children here use the word for any pebble
+x60	khimzkhirs	late		loan from Retachiw (khimskhirs), learned, from books	meaning = the reading of the sentences, every fifth day; One Judge
+x61	dude	late		loan from Retachiw (dūdë), learned, from books	meaning = in default, not answering a summons; One Judge; also of a debtor who has run
+x62	khaskal	late		derived in the port: "collar-man"	meaning = follower of the One Judge; mocking, from the white collar
+x63	Darwimlakhu	late		loan from Retachiw (Darwimri Lakhu), learned, from books	meaning = the worship of the shafts of light; kept by the Hanëinkhē; needs no name of the people's own here
+x64	darwim	late		loan from Retachiw (darwim), learned, from books	meaning = shaft of sunlight honoured as a visitor; Shafts
+x65	mulrem	late		loan from Retachiw (mulrem), learned, from books	meaning = edge of the shadow where a shaft stops; Shafts; the older twin mulrim is a shaded hillside
+x66	wimmum	late		loan from Retachiw (wimmum), learned, from books	meaning = low hum that greets the light; Shafts
+x67	dumka	late		loan from Retachiw (dumka), learned, from books	meaning = the grey hours when the light fails; Shafts; a plural used as a singular
+x68	remral	late		loan from Retachiw (remral), learned, from books	meaning = strip of lit ground, a household's land; Shafts; clerks in the colony tax by it
+x69	xuq'al	proto		inherited from *xuq'al	meaning = a Berkapkhē, "horned one"; polite enough; they use it themselves in bargains
+x70	q'ajat	proto		loan from 11 (*q'axt'), oldest layer	meaning = contract with a Berkapkhē; sealed twice
+x71	arum	proto		loan from 22 (*arum), oldest layer	meaning = reign, term of an office
+x72	oruqelan	proto		compound: elder + archive	meaning = the advisers' own archive
+x73	gremgitz	proto		compound: vine + writing	meaning = deed of sale of a vineyard; the commonest paper in the land
+x74	q'ipoj	proto		compound: press + house	meaning = press house for wine and oil
+x75	t'ul	proto		inherited from *t'ul	meaning = wheat; the white bread of towns
+x76	k'ut	proto		inherited from *k'ut	meaning = oak
+x77	spich'	proto		inherited from *spich'	meaning = thorn scrub
+x78	loq	proto		inherited from *loq	meaning = threshing floor; shares of it are the oldest lawsuits
+x79	gremsk'ab	proto		compound: vine + terrace	meaning = terraced vineyard
+x80	ammir	late		loan from 22.2 (new form)	meaning = adviser, one of the long-lived counsellors; "long witness" in court
+x81	arulatnu	late		loan from Retachiw (a compound by its own rules: aru + lātnu), learned, from books	meaning = long witness: a person who saw what others only read
+x82	wakhsotnu	late		loan from Retachiw (a compound by its own rules: wakhsota + -nu), learned, from books	meaning = head of a trading house
+x83	bak'uma	late		loan from 34.1 (new form)	meaning = ship's cook
+x84	eboj	proto		compound: sheep + house	meaning = shepherd's hut in the uplands
+x85	uwdap'al	proto		derived: name + give	meaning = the custom of naming in: giving a mouth name to a bride, a foundling or a bought servant
+x86	aruyitz	branch		compound: Retachiw aru + itz	meaning = "by custom or by deed?", so: prove it; a judge's question, now an everyday phrase
+x87	simq'a	proto	phrase	derived: custom + locative	meaning = "in the law", the opening of a ruling; with itzq'e, "in the writing"
+x88	ubilkal	proto		compound: night + witness	meaning = night watchman
+x89	tzim	proto		inherited from *tzim	meaning = mother's brother
+x90	q'oj	proto		inherited from *q'oj	meaning = father's brother
+x91	aru	branch	small word	loan from Retachiw (aru), Late Imperial, worn by the sound laws	meaning = by custom: put after a finished verb whose only source is "it has always been so"; the fifth way of knowing; courts rank it under the written and over the witnessed
+x92	qelan	proto		loan from 22 (*qêlan), oldest layer	meaning = archive, land register; the verb khelen "store" is the same word taken again later
+x93	wek	late		loan from Retachiw (wēk), learned, from books	meaning = clerk's day-lamp; burning one after dusk for work is looked down on
+x94	cheral	branch		derived: from cher "heal"	meaning = village healer, "mender"
+x95	ruji	late		loan from Retachiw (ruzhi), learned, from books	meaning = cord, fastening of a deed

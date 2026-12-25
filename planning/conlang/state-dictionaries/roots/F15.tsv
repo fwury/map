@@ -1,0 +1,1059 @@
+id	meaning	proto	source
+0001	I	valt	bank
+0002	you (one)	juð	bank
+0003	he, she, it	zust	bank
+0004	we (with you)	enþ	bank
+0005	we (without you)	ðośk	bank
+0006	you (many)	reśk	bank
+0007	they	ðaśt	bank
+0008	this	zor	bank
+0009	that	vaŋk	bank
+0010	who	porź	bank
+0011	what	śalv	bank
+0012	where	zoŋk	bank
+0013	when	ðarð	bank
+0014	how	doð	bank
+0015	why	tils	bank
+0016	not	kust	bank
+0017	no	rops	bank
+0018	yes	vaźb	bank
+0019	and	źaźk	bank
+0020	or	vilmi	bank
+0021	if	źird	bank
+0022	because	velś	bank
+0023	all	ralk	bank
+0024	some	kwelm	bank
+0025	none	velmuŋ	bank
+0026	other	umza	bank
+0027	same	ðirþ	bank
+0028	only	helm	bank
+0029	again	bilź	bank
+0030	very	ðev	bank
+0031	perhaps	hist	bank
+0033	there	ðirk	bank
+0034	now	om	bank
+0035	then	pesk	bank
+0036	soon	toŋk	bank
+0037	long ago	gimþ	bank
+0038	always	kusk	bank
+0039	never	imza	bank
+0040	already	giźk	bank
+0041	self	vilś	bank
+0042	one	huśk	bank
+0043	two	limp	bank
+0044	three	ćiŋk	bank
+0045	four	kwiźt	bank
+0046	five	zist	bank
+0047	six	ipe	bank
+0048	seven	verð	bank
+0049	eight	tið	bank
+0050	nine	rild	bank
+0051	ten	dalś	bank
+0052	twenty	hiv	bank
+0055	half	pals	bank
+0056	first	guks	bank
+0057	last	bolk	bank
+0058	many	jumb	bank
+0059	few	bofs	bank
+0060	enough	gaźb	bank
+0061	count	ev	bank
+0062	measure	gir	bank
+0064	a pace or arm's length (a unit)	ćirþ	bank
+0065	a day's journey (a unit)	jiśt	bank
+0066	pair	ćult	bank
+0067	part, share	gaśk	bank
+0068	person	maźd	attested: person, human
+0069	man	tolp	attested: man
+0070	woman	jelś	attested: woman
+0071	child	pisk	attested: child
+0072	boy	jevk	bank
+0073	girl	rilt	bank
+0074	infant	lumb	bank
+0075	old person	vulb	bank
+0076	name	geŋ	bank
+0077	a people, folk	kwink	bank
+0078	friend	vivś	bank
+0079	enemy	orź	bank
+0080	stranger	veźk	bank
+0081	guest	ðeśk	bank
+0082	neighbour	resk	bank
+0083	crowd	ćoj	bank
+0084	mother	imze	attested: mother
+0085	father	ðaŋk	attested: father
+0086	elder sibling	donk	bank
+0087	younger sibling	jomp	bank
+0088	son	baźb	bank
+0089	daughter	zilm	bank
+0090	grandparent	ozba	attested: grandparent
+0091	grandchild	naj	bank
+0092	mother's sibling	lam	bank
+0093	father's sibling	ilfe	bank
+0094	husband	harź	attested: spouse
+0095	wife	ralp	bank
+0096	parent-in-law	jump	bank
+0097	ancestor	loks	bank
+0098	clan, lineage	śazd	bank
+0099	household	help	bank
+0100	orphan	ðarv	bank
+0101	widow, widower	relk	bank
+0102	head	kops	attested: head
+0103	hair	śalk	attested: hair
+0104	face	lozd	bank
+0105	eye	veð	attested: eye
+0106	ear	hilś	attested: ear
+0107	nose	lilt	bank
+0108	mouth	gob	bank
+0109	tooth	ćeŋk	attested: tooth
+0110	tongue	loþ	attested: tongue
+0111	neck	źomp	bank
+0112	throat	lolt	bank
+0113	shoulder	moźg	bank
+0114	arm	raźg	bank
+0115	hand	dalk	attested: hand
+0116	finger	hujś	bank
+0117	nail, claw	dulp	bank
+0118	chest	host	bank
+0119	breast	halś	bank
+0120	back	ilme	bank
+0121	belly	ulb	attested: belly
+0122	heart	vimp	attested: heart
+0123	liver	pizd	bank
+0124	lung	uzg	bank
+0125	bone	gaśt	attested: bone
+0126	skin, hide	nurś	bank
+0127	blood	zoŋ	attested: blood
+0128	flesh	guld	bank
+0129	fat	mar	bank
+0130	leg	rov	bank
+0131	knee	tilk	bank
+0132	foot	pið	attested: foot
+0133	voice	haks	bank
+0134	breath	leźt	bank
+0135	tear	kalk	bank
+0136	sweat	ćipt	bank
+0137	spit	vev	bank
+0138	urine	ðoks	bank
+0139	dung	jezbuźg	bank
+0140	body	monþ	bank
+0141	tail	tosk	bank
+0142	horn	ramk	bank
+0143	wing	omza	bank
+0144	feather	por	bank
+0145	egg	śemk	bank
+0146	scar	merv	bank
+0147	see	kels-	attested: see
+0148	look at	jerð-	bank
+0149	hear	tonk-	attested: hear
+0150	listen	gib-	bank
+0151	smell	galv-	bank
+0152	touch	kwump-	bank
+0153	taste	tist-	bank
+0154	eat	gav-	attested: eat
+0155	drink	simp-	attested: drink
+0156	bite	mump-	bank
+0157	chew	gald-	bank
+0158	swallow	taŋ-	bank
+0159	suck	teźt-	bank
+0160	breathe	kuźk-	bank
+0161	cough	dulk-	bank
+0162	vomit	gamb-	bank
+0163	laugh	obs-	bank
+0164	weep	miþ-	bank
+0165	sing	lavś-	attested: sing
+0166	sleep	ulź-	attested: sleep
+0167	dream	nimb-	attested: dream
+0168	wake	ðoþ-	bank
+0169	be born	solp-	bank
+0170	bear a child	ðemþ-	bank
+0171	grow	deźg-	bank
+0172	live	ojv-	attested: live
+0173	die	hulś-	attested: die
+0174	kill	ćefs-	bank
+0175	be ill	rezg-	bank
+0176	heal	zaźd-	bank
+0177	ache	kwipt-	bank
+0178	bleed	mozg-	bank
+0179	be tired	ulś-	bank
+0180	hunger	hor-	bank
+0181	thirst	zaźk-	bank
+0182	fear	veśt-	bank
+0183	blush	varź-	bank
+0184	go	dar-	attested: go
+0185	come	vim-	attested: come
+0186	walk	har-	bank
+0187	run	palb-	bank
+0188	climb	śor-	bank
+0189	fall	olź-	bank
+0190	jump	uvk-	bank
+0191	swim	kork-	bank
+0192	fly	kank-	bank
+0193	crawl	ðiŋk-	bank
+0194	dance	kwuŋk-	bank
+0195	stand	miźk-	bank
+0196	sit	golf-	bank
+0197	lie	zelś-	bank
+0198	hang	remp-	bank
+0199	turn	kolt-	bank
+0200	return	gost-	bank
+0201	arrive	tols-	bank
+0202	leave	ubs-	bank
+0203	enter	tivś-	bank
+0204	go out	hazd-	bank
+0205	follow	źonk-	bank
+0206	lead	nerv-	bank
+0207	flee	lalś-	bank
+0208	hide	pimp-	bank
+0209	seek	reps-	bank
+0210	find	orð-	bank
+0211	lose	nerð-	bank
+0212	stay	juśt-	bank
+0213	meet	dolk-	bank
+0214	pass by	noźg-	bank
+0215	cross over	derþ-	bank
+0216	hold	nuźg-	bank
+0217	take	pelt-	attested: take
+0218	give	ruv-	attested: give
+0219	put	ult-	bank
+0220	carry	ćerd-	bank
+0221	throw	haźt-	bank
+0222	pull	śorð-	bank
+0223	push	śolk-	bank
+0224	tie	zamp-	bank
+0225	untie	teks-	bank
+0226	cut	kalf-	bank
+0227	split	gað-	bank
+0228	break	nerþ-	bank
+0229	hit	beks-	bank
+0230	rub	riks-	bank
+0231	scratch	norź-	bank
+0232	wash	ðalk-	bank
+0233	wipe	sijv-	bank
+0234	press, squeeze	olk-	bank
+0235	fold	telt-	bank
+0236	open	pirþ-	bank
+0237	shut	korp-	bank
+0238	dig	zað-	bank
+0239	cover	kalś-	bank
+0240	fill	lanþ-	bank
+0241	pour	tiźt-	bank
+0242	mix	kwork-	bank
+0243	make	kald-	attested: make
+0244	use	mirþ-	bank
+0245	mend	hald-	bank
+0246	sew	salś-	bank
+0247	weave	ćev-	bank
+0248	plait	ćilp-	bank
+0249	beat with a hammer	reŋ-	bank
+0250	burn (something)	sark-	bank
+0251	cook	rorð-	bank
+0252	roast	ðust-	bank
+0253	boil	ðer-	bank
+0254	grind	mav-	bank
+0255	sharpen	uks-	bank
+0256	light (a fire)	viv-	bank
+0257	put out (a fire)	hirþ-	bank
+0258	know	ziv-	attested: know
+0259	think	memp-	bank
+0260	understand	hub-	bank
+0261	remember	balt-	bank
+0262	forget	ov-	bank
+0263	learn	peśk-	bank
+0264	teach	vuźb-	bank
+0265	want	pesp-	bank
+0266	love	memk-	bank
+0267	hate	ðiþ-	bank
+0268	hope	simb-	bank
+0269	trust	seźt-	bank
+0270	be angry	kośk-	bank
+0271	be ashamed	tezg-	bank
+0272	be glad	zav-	bank
+0273	grieve	ðamb-	bank
+0274	say	voŋk-	attested: say
+0275	speak	dośk-	bank
+0276	ask	peźt-	bank
+0277	answer	hiŋk-	bank
+0278	call	źaśk-	bank
+0279	shout	gerv-	bank
+0280	whisper	pold-	bank
+0281	tell a story	ćamk-	bank
+0282	promise	berś-	bank
+0283	lie, deceive	pilv-	bank
+0284	praise	golś-	bank
+0285	mock	jam-	bank
+0286	curse (swear at)	tuźg-	bank
+0287	thank	pazd-	bank
+0288	greet	lizd-	bank
+0289	agree	kuvś-	bank
+0290	quarrel	kolź-	bank
+0291	play	lojv-	bank
+0292	joke	siþ-	bank
+0293	be, exist	haj-	attested: be
+0294	become	olś-	bank
+0295	have	zarp-	bank
+0296	be like	laśk-	bank
+0297	be able	bið-	bank
+0298	must	ub-	bank
+0299	begin	liźd-	bank
+0300	end	told-	bank
+0301	happen	nalk-	bank
+0302	wait	jirþ-	bank
+0303	change	uśk-	bank
+0304	help	tiv-	bank
+0305	hinder	ćilf-	bank
+0306	share	naźb-	bank
+0307	belong	kwalf-	bank
+0308	sun	gerþ	attested: sun
+0309	the great moon	temb	attested: the great moon; a month
+0310	the small moon	ripi	attested: the small moon
+0311	star	zirk	attested: star
+0312	sky	ćesk	bank
+0313	cloud	movk	attested: cloud
+0314	rain	pird	attested: rain
+0315	snow	kwiv	attested: snow
+0316	ice	ćulk	bank
+0317	frost	roźt	attested: frost
+0318	hail	kils	bank
+0319	fog, mist	pejv	bank
+0320	dew	vej	bank
+0321	wind	haśk	attested: wind
+0322	storm	teb	bank
+0323	thunder	śeb	bank
+0324	lightning	hird	bank
+0325	rainbow	zeŋk	bank
+0326	fire	hiþ	bank
+0327	flame	nask	bank
+0328	smoke	izbe	bank
+0329	ash	zelm	bank
+0330	ember	ðosk	bank
+0331	light	keb	bank
+0332	dark	kib	bank
+0333	shadow	kaŋk	bank
+0334	heat	panþ	bank
+0335	cold	ćað	bank
+0336	an eclipse	vask	bank
+0337	the two moons full together	mij	bank
+0338	day	kiv	attested: day
+0339	night	ðomp	attested: night
+0340	dawn	vovk	bank
+0341	noon	rij	bank
+0342	dusk	tozd	bank
+0343	yesterday	gelf	bank
+0344	today	ćerś	bank
+0345	tomorrow	pard	bank
+0347	month (great moon)	ralf	bank
+0348	round of the small moon	tisk	bank
+0349	year	jelt	attested: year
+0350	season	źorp	bank
+0351	dry season	pev	bank
+0352	wet season	ćavś	bank
+0353	winter	hoźg	attested: winter
+0354	spring	zolt	attested: spring
+0355	summer	lezd	attested: summer
+0356	autumn	zolś	bank
+0357	age, era	sulk	bank
+0358	big	pamk	bank
+0359	small	jaŋk	bank
+0360	long	jev	bank
+0361	short	gojś	bank
+0362	tall	veþ	bank
+0363	wide	riśk	bank
+0364	narrow	ðald	bank
+0365	thick	ospa	bank
+0366	thin	zanþ	bank
+0367	deep	ćorþ	bank
+0368	shallow	ðuv	bank
+0369	full	marź	bank
+0370	empty	ćej	bank
+0371	heavy	mub	bank
+0372	light in weight	siŋk	bank
+0373	hard	zaśk	bank
+0374	soft	zamþ	bank
+0375	rough	sev	bank
+0376	smooth	velp	bank
+0377	sharp	nomþ	bank
+0378	blunt	zizbi	bank
+0379	wet	heþ	bank
+0380	dry	zijv	bank
+0381	hot	ispe	bank
+0382	cold to the touch	esk	bank
+0383	warm	perþ	bank
+0384	cool	derð	bank
+0385	new	ramþ	bank
+0386	old (of things)	hirś	bank
+0387	young	kwelf	bank
+0388	good	peźk	bank
+0389	bad	siśk	bank
+0390	true	kweks	bank
+0391	false	tav	bank
+0392	strong	źað	bank
+0393	weak	naks	bank
+0394	fast	mulk	bank
+0395	slow	ćiźt	bank
+0396	clean	tujv	bank
+0397	dirty	śafs	bank
+0398	beautiful	zilv	bank
+0399	ugly	rem	bank
+0400	straight	diśt	bank
+0401	crooked	mesk	bank
+0402	round	gelp	bank
+0403	flat	kerð	bank
+0404	ripe	venk	bank
+0405	rotten	nips	bank
+0406	raw	haps	bank
+0407	sweet	tilv	bank
+0408	salty	ćirź	bank
+0409	bitter	gevk	bank
+0410	sour	ćuj	bank
+0411	loud	ćalk	bank
+0412	silent	jalś	bank
+0413	wild	ćivś	bank
+0414	tame	hevś	bank
+0415	rich	vaps	bank
+0416	poor	jult	bank
+0417	brave	ćolś	bank
+0418	wise	mamk	bank
+0419	foolish	zaks	bank
+0420	kind	ćold	bank
+0421	cruel	ðalb	bank
+0422	holy, set apart	javk	bank
+0423	alone	ðisp	bank
+0424	hollow	rirk	bank
+0425	steep	rezd	bank
+0426	shining	zifs	bank
+0427	broken	pamp	bank
+0428	left	zaźb	bank
+0429	right	pols	bank
+0430	white	pirś	attested: white
+0431	black	gośk	attested: black
+0432	red	varð	attested: red
+0433	green	tavk	attested: green
+0434	yellow	zilt	attested: yellow
+0435	blue	nelś	attested: blue
+0436	brown	hosp	attested: brown
+0437	grey	tips	bank
+0438	violet	salp	bank
+0439	spotted	kwilś	bank
+0440	striped	ulma	bank
+0441	up, above	bavś	bank
+0442	down, below	nelf	bank
+0443	inside	sosk	bank
+0444	outside	daj	bank
+0445	front	raźt	bank
+0446	behind	kump	bank
+0447	near	haźk	bank
+0448	far	temzumk	bank
+0449	middle	marv	bank
+0450	edge	verþ	bank
+0451	side	naŋk	bank
+0452	end, tip	polt	bank
+0453	bottom, base	kom	bank
+0454	top, summit	jeśk	bank
+0455	between	zij	bank
+0456	around	kolś	bank
+0457	sunrise side (east)	kwomp	bank
+0458	sunset side (west)	rivś	bank
+0459	north	telk	bank
+0460	south	źamb	bank
+0461	upstream	malt	bank
+0462	downstream	ćejś	bank
+0463	inland	gilv	bank
+0464	seaward	lav	bank
+0465	this side	uvś	bank
+0466	the far side	hapt	bank
+0467	the frame the language itself uses (wind, slope, bank)	delt	bank
+0468	water	ðelv	attested: water
+0469	river	ośk	attested: river
+0470	great river	silp	bank
+0471	stream, brook	ćelmuźk	bank
+0472	spring, source	zamk	bank
+0473	seasonal stream, dry bed	past	bank
+0474	headwaters	ipa	bank
+0475	tributary	kast	bank
+0476	confluence	jimzi	bank
+0477	river fork	hezbuśt	bank
+0478	river mouth	samp	bank
+0479	delta	ralm	bank
+0480	estuary	ebs	bank
+0481	meander, bend	ćajv	bank
+0482	oxbow	erv	bank
+0483	ford	rapt	bank
+0484	rapids	elp	bank
+0485	waterfall	govk	bank
+0486	gorge	karþ	bank
+0487	river island	toŋ	bank
+0488	sandbar	jum	bank
+0489	bank (of a river)	kwaŋk	bank
+0490	floodplain	helt	bank
+0491	flood	ralt	bank
+0493	ditch	molk	bank
+0494	dam, weir	meźt	bank
+0495	pool	mið	bank
+0496	pond	ćord	bank
+0497	lake	kavk	bank
+0498	lake with no outlet	nirp	bank
+0499	lagoon	śuks	bank
+0500	marsh	poks	bank
+0501	reed swamp	kwaźk	bank
+0502	bog	pemp	bank
+0503	well	riŋk	bank
+0504	hot spring	lebs	bank
+0505	still water, slack	henþ	bank
+0506	whirlpool	ðað	bank
+0507	wide water crossing, ferry place	nank	bank
+0508	earth, ground	źomb	attested: earth, soil
+0509	land, country	taj	bank
+0510	mountain	heŋk	attested: mountain
+0511	mountain range	lusk	bank
+0512	peak	kwolf	bank
+0513	ridge	kanþ	bank
+0514	saddle, pass	oŋk	bank
+0515	spur	moŋk	bank
+0516	slope	kaźg	bank
+0517	foot of a mountain	zezd	bank
+0518	hill	bolś	attested: hill
+0519	low round hill	ćank	bank
+0520	lone hill	tivk	bank
+0521	plateau, tableland	ześt	bank
+0522	cliff	dejv	bank
+0523	ledge, terrace	pevś	bank
+0524	valley	zeks	bank
+0525	side valley	surd	bank
+0526	hollow, basin	kist	bank
+0527	cave	gilt	bank
+0528	overhang	toźt	bank
+0529	sinkhole	zelź	bank
+0530	ravine	haŋ	bank
+0531	boulder	źult	bank
+0532	stone	taks	attested: stone
+0533	gravel	verź	bank
+0534	scree	daps	bank
+0535	landslide	bomp	bank
+0536	sunny side	sejś	bank
+0537	shaded side	heśk	bank
+0538	crater	hirź	bank
+0539	earthquake	zolb	bank
+0540	plain	dilś	bank
+0541	meadow	źoźb	bank
+0542	pasture	hilp	attested: pasture
+0543	steppe	pelf	attested: steppe, open grassland
+0544	heath	niŋk	bank
+0545	waste ground	merþ	bank
+0546	clearing	dolb	bank
+0547	burnt ground	izba	bank
+0548	forest	dumk	attested: forest
+0549	grove	śivś	bank
+0550	dense wood, thicket	elf	bank
+0551	edge of the forest	rorþ	bank
+0552	lone tree	tulb	bank
+0553	mud	laźk	bank
+0554	clay	telp	bank
+0555	sand	zilp	attested: sand
+0556	silt	kalv	bank
+0557	black soil	źiks	bank
+0558	red soil	last	bank
+0559	chalk, pale rock	tamb	bank
+0560	salt pan	nilź	bank
+0561	dust	rump	bank
+0562	field	ðilk	attested: field
+0563	fallow	zeźd	bank
+0564	terrace field	hilk	bank
+0565	orchard	hesk	bank
+0566	garden	debs	bank
+0567	hedge, boundary strip	konk	bank
+0568	sea	sibs	bank
+0569	open sea	zenk	bank
+0570	coast, shore	zalb	bank
+0571	beach	huþ	bank
+0572	cape	kwelp	bank
+0573	peninsula	junk	bank
+0574	bay	ðilv	bank
+0575	gulf	ðespunk	bank
+0576	strait	volv	bank
+0577	island	tenk	bank
+0578	islet	tilp	bank
+0579	chain of islands	ćur	bank
+0580	reef	norð	bank
+0581	sea cliff	voks	bank
+0582	sea cave	horv	bank
+0583	tidal flat	ðajś	bank
+0584	salt marsh	herð	bank
+0586	anchorage	kwinþ	bank
+0587	current	ðeld	bank
+0588	tide	jeŋk	bank
+0589	the double spring tide	tolt	bank
+0590	ebb	zibs	bank
+0591	wave	kemp	bank
+0592	surf	vird	bank
+0593	foam	niŋ	bank
+0594	shoal	zenþ	bank
+0595	the drop to deep water	kwirð	bank
+0596	dune	bej	bank
+0597	dune sea	gispi	bank
+0598	stony desert	jilź	bank
+0599	dry wash	lalp	bank
+0601	mirage	gusk	bank
+0602	dust storm	hiśk	bank
+0603	salt lake	lavk	bank
+0604	date or desert palm	kemb	bank
+0605	thornbush	ćeźg	bank
+0606	caravan track	tast	bank
+0607	well shaft	selt	bank
+0609	a rain that never reaches the ground	kwilp	bank
+0610	glacier	lelp	bank
+0611	snowfield	nośt	bank
+0612	snow on the ground	dirþ	bank
+0613	snowdrift	kwirþ	bank
+0614	frozen ground	dimb	bank
+0615	sea ice	heźt	bank
+0616	ice edge	helk	bank
+0617	crevasse	ćolk	bank
+0618	tundra	źeb	bank
+0619	northern forest	belś	bank
+0620	thaw	rolt	bank
+0621	polar night	pald	bank
+0622	midnight sun	zuv	bank
+0623	sledge road	povk	bank
+0624	lights in the night sky	zaŋ	bank
+0625	rainforest	rolś	bank
+0626	canopy	burþ	bank
+0627	forest floor	halt	bank
+0628	liana	telś	bank
+0629	buttress root	ćelś	bank
+0630	flooded forest	śojv	bank
+0631	mangrove	valś	bank
+0632	cloud forest	tasp	bank
+0633	giant tree	risk	bank
+0634	bamboo or cane	olma	bank
+0635	tree fern	nemþ	bank
+0636	leaf rain, drip	ćaks	bank
+0637	volcano	palp	bank
+0638	lava	lið	bank
+0639	hardened lava	ðiśt	bank
+0640	steam vent	dizbi	bank
+0641	pumice	ramp	bank
+0642	ash fall	ler	bank
+0643	crater lake	palt	bank
+0645	obsidian	ðoð	bank
+0646	homestead	ðiśk	bank
+0647	hamlet	hirð	bank
+0648	village	ips	bank
+0650	town	ðenþ	bank
+0653	quarter of a town	iźk	bank
+0654	street	vamp	bank
+0655	square	geźg	bank
+0656	road	kalp	bank
+0657	path	zoj	bank
+0658	crossroads	ðark	bank
+0659	bridge	tað	bank
+0660	gate	ðilf	bank
+0661	wall	guśk	bank
+0662	tower	ćalt	bank
+0663	fort	seks	bank
+0664	camp	kird	bank
+0666	mill	berð	bank
+0667	kiln	vib	bank
+0668	mine	zir	bank
+0669	quarry	horś	bank
+0670	salt works	hirp	bank
+0671	granary	kwośt	bank
+0672	landing	himp	bank
+0673	border	usk	bank
+0674	border stone	ćobs	bank
+0675	ruin	ðezbusk	bank
+0676	mound over a ruin	pemb	bank
+0677	grave	viźd	bank
+0678	graveyard	źarv	bank
+0679	shrine	mink	bank
+0681	watch hill	ðemb	bank
+0682	abandoned village	uzba	bank
+0683	new settlement	ðosp	bank
+0684	land held by a lord	vist	bank
+0685	common land	duźk	bank
+0705	tree	ezg	attested: tree
+0706	leaf	dolś	bank
+0707	root	gusp	bank
+0708	bark	ćizg	bank
+0709	branch	śiŋ	bank
+0710	trunk	źosk	bank
+0711	flower	pilp	bank
+0712	fruit	kolk	bank
+0713	seed	zim	bank
+0714	berry	vośk	bank
+0715	nut	geŋk	bank
+0716	thorn	ðibs	bank
+0717	grass	sinþ	attested: grass
+0718	reed	hośk	bank
+0719	moss	zumb	bank
+0720	mushroom	liŋk	bank
+0721	vine	gefs	bank
+0722	herb	nomb	bank
+0723	wood	porv	bank
+0724	resin	gank	bank
+0725	sap	ćork	bank
+0726	straw	pimþ	bank
+0735	animal	ðalś	bank
+0736	bird	larv	bank
+0737	fish	dirk	bank
+0738	snake	kafs	bank
+0739	louse	povś	bank
+0740	fly (insect)	nirś	bank
+0741	mosquito	zald	bank
+0742	ant	zerp	bank
+0743	bee	pild	bank
+0744	spider	kuźg	bank
+0745	worm	nabs	bank
+0746	butterfly or moth	tovk	bank
+0747	frog	ulm	bank
+0748	lizard	talp	bank
+0749	turtle	palk	bank
+0750	mouse, rat	kwark	bank
+0751	bat	lenk	bank
+0752	hare	olfa	bank
+0753	deer	romk	bank
+0754	wild pig	semp	bank
+0755	wolf or wild dog	zam	bank
+0756	bear	ork	bank
+0758	fox	nivś	bank
+0759	monkey	vimk	bank
+0760	seal	bemk	bank
+0761	whale	larp	bank
+0762	eagle	ibs	bank
+0763	crow	demb	bank
+0764	owl	uð	bank
+0765	dove	lilv	bank
+0766	waterbird	ziźg	bank
+0767	crane	valp	bank
+0768	crab	ćarś	bank
+0769	shellfish	laþ	bank
+0770	eel	jalp	bank
+0774	dog	ruźk	attested: dog
+0775	cattle	gesk	bank
+0776	ox	dilmi	bank
+0777	cow	vosk	attested: cow, cattle
+0778	calf	ziźt	bank
+0779	sheep	mibs	attested: sheep
+0780	goat	ðejś	attested: goat
+0781	pig	kizd	bank
+0782	fowl	habs	bank
+0783	horse	kweld	attested: horse; ride
+0786	milk	imþ	attested: milk; to milk
+0787	wool	tafs	attested: wool
+0788	herd	tarv	attested: herd; to herd
+0789	flock	noŋk	bank
+0790	herder	rovk	bank
+0792	yoke	jir	bank
+0793	cart	piŋk	bank
+0794	wheel	tomþ	bank
+0795	ride	vifs	bank
+0796	graze	dem	bank
+0797	slaughter	mirś	bank
+0798	grain	rimp	attested: barley, grain
+0802	bean	dib	bank
+0803	onion or garlic	tolź	bank
+0804	root crop	porś	bank
+0805	gourd	nild	bank
+0806	fruit tree	piśk	bank
+0807	oil	rozd	bank
+0808	oil tree	romb	bank
+0809	flour	dulś	bank
+0810	bread or the staple dish	śovk	bank
+0811	porridge	hilf	bank
+0812	soup	zomk	bank
+0813	meat	helf	bank
+0814	salt	ćuks	attested: salt
+0815	honey	pivk	bank
+0816	cheese or curd	zirþ	bank
+0817	beer	namp	bank
+0825	food	sazd	bank
+0826	meal	rept	bank
+0827	feast	hinþ	bank
+0828	famine	vuvś	bank
+0829	sow	ðeŋk-	attested: sow
+0830	reap	korś-	attested: reap
+0831	plough (noun)	deps-	bank
+0832	plough (verb)	veks	attested: plough
+0833	hoe	lov-	bank
+0834	sickle	ćalp	attested: sickle
+0835	thresh	lemp-	bank
+0836	winnow	rilf-	bank
+0837	harvest	volk-	bank
+0838	dung the field	uŋ-	bank
+0839	graft	nasp-	bank
+0840	prune	ovś-	bank
+0841	water the fields	zalt-	bank
+0842	plant out	mups-	bank
+0843	store	kwufs-	bank
+0844	millstone	taźd-	bank
+0845	sack	gujv-	bank
+0846	furrow	umb-	bank
+0847	scarecrow, field guard	hafs-	bank
+0848	house	saks	bank
+0849	door	vimþ	bank
+0851	roof	veŋk	bank
+0852	wall of a house	tank	bank
+0853	floor	ðafs	bank
+0854	hearth	iźt	bank
+0855	room	zast	bank
+0856	bed	domb	bank
+0857	mat	elś	bank
+0858	lamp	mejś	bank
+0859	pot	vij	bank
+0860	bowl	toks	bank
+0861	basket	visk	bank
+0862	jar	kerþ	bank
+0863	box, chest	tulp	bank
+0864	knife	śav	bank
+0865	axe	ham	bank
+0866	hammer	śorś	bank
+0867	needle	repuśk	bank
+0868	thread	iks	bank
+0869	rope	voźt	bank
+0870	net	śaźb	bank
+0871	stick	holś	bank
+0872	ladder	zopt	bank
+0873	broom	toźg	bank
+0874	spoon	rask	bank
+0884	blanket	vuźd	bank
+0885	cradle	kerv	bank
+0886	toy	jolk	bank
+0887	cloth	beð	bank
+0888	garment	zuźt	bank
+0889	shirt or upper wrap	tejś	bank
+0890	lower garment	mizg	bank
+0891	coat, cloak	dunk	bank
+0892	belt	bilt	bank
+0893	shoe	half	bank
+0894	hat	bizg	bank
+0895	ring	gilp	bank
+0896	bead	ćest	bank
+0897	veil	niźt	bank
+0900	linen	vumþ	bank
+0901	leather	hold	bank
+0902	fur	gerð	bank
+0903	dye	źopt	bank
+0904	wear	serþ	bank
+0905	naked	jimk	bank
+0906	tattoo or body mark	gorp	bank
+0907	comb	noj	bank
+0908	smith	niźb	bank
+0909	potter	girk	bank
+0910	weaver	holt	bank
+0911	carpenter	ðumb	bank
+0912	iron	kilt	bank
+0913	copper	deŋ	bank
+0914	gold	keźd	bank
+0915	silver	jeźb	bank
+0919	coal	nilp	bank
+0920	tool	taśk	bank
+0921	saw	ðið	bank
+0922	nail	zark	bank
+0923	forge	gels	bank
+0924	bellows	zivk	bank
+0925	wheel for pots	doźk	bank
+0926	trade	dob	bank
+0927	buy	rispi	bank
+0928	sell	jelf	bank
+0929	price	gurð	bank
+0931	debt	lev	bank
+0932	pay	kwov	bank
+0933	market	polś	bank
+0935	goods	ćopt	bank
+0936	weigh	gipt	bank
+0938	profit	laśt	bank
+0939	cheat	norþ	bank
+0943	contract	ziþ	bank
+0944	wage	kolp	bank
+0945	hire	herk	bank
+0946	boat	nusk	bank
+0948	canoe or skin boat	śimp	bank
+0949	raft	zalk	bank
+0950	paddle	mept	bank
+0951	sail	śirv	bank
+0952	mast	sov	bank
+0955	steersman	jelk	bank
+0956	sailor	lozg	bank
+0957	ferry	śaŋ	bank
+0958	fisherman	kwezg	bank
+0959	fish hook	koks	bank
+0960	harpoon	rulm	bank
+0961	tar	lirś	bank
+0962	hull	kirk	bank
+0963	row	kwals	bank
+0964	float along	ćilk	bank
+0965	sink	kwev	bank
+0966	wreck	komk	bank
+0967	pilot	rarð	bank
+0968	ruler	hosk	bank
+0970	queen or ruler's spouse	pejś	bank
+0971	heir	kalm	bank
+0972	lord	bamb	bank
+0973	council	julp	bank
+0974	assembly	rirź	bank
+0975	elder	hulp	bank
+0976	judge	kim	bank
+0979	tribute	kwomk	bank
+0980	law	kamb	bank
+0981	custom	zaśt	bank
+0982	court of law	molt	bank
+0983	witness	parþ	bank
+0984	oath	zojś	bank
+0985	crime	peźb	bank
+0986	theft	dimk	bank
+0987	murder	niśk	bank
+0988	punishment	borś	bank
+0989	fine	gomþ	bank
+0991	free person	liks	bank
+0992	bound servant, slave	ralv	bank
+0993	citizen, member	belt	bank
+0994	realm	rirv	bank
+0997	envoy	mirź	bank
+0998	treaty	vips	bank
+0999	crown or badge of rule	ziŋk	bank
+1001	flag, standard	bimp	bank
+1003	inherit	kask	bank
+1004	rule (verb)	nolb	bank
+1005	obey	pomk	bank
+1006	rebel	ulfa	bank
+1007	petition	kwiŋk	bank
+1009	war	buls	bank
+1010	battle	teŋ	bank
+1012	soldier	ćaźt	bank
+1013	warrior	pilfi	bank
+1014	guard	erd	bank
+1016	scout	hisk	bank
+1017	spear	sold	bank
+1019	bow	paks	bank
+1020	arrow	dið	bank
+1021	shield	hijś	bank
+1026	siege	hemp	bank
+1027	raid	dolp	bank
+1028	victory	palm	bank
+1029	defeat	rolp	bank
+1030	peace	kelś	bank
+1031	truce	derź	bank
+1032	captive	vem	bank
+1033	ransom	veŋ	bank
+1034	plunder	rilź	bank
+1035	wound	kiks	bank
+1036	spy	zemk	bank
+1041	scribe	vomb	bank
+1043	student	ðiźt	bank
+1044	teacher	luð	bank
+1050	medicine	ćomb	bank
+1051	healer	verd	bank
+1053	disease	mird	bank
+1054	plague	purk	bank
+1055	fever	tost	bank
+1056	madness	ćiźd	bank
+1057	history	mulś	bank
+1058	poem	vaźd	bank
+1059	song	pilt	bank
+1060	riddle	tiŋk	bank
+1061	proverb	lirp	bank
+1062	language	sespulp	bank
+1063	translate	hiks	bank
+1064	interpreter	ćesp	bank
+1065	drum	koŋk	bank
+1066	flute	tard	bank
+1068	dance (noun)	deŋk	bank
+1069	mask	kimp	bank
+1071	paint	kwelv	bank
+1072	carve	zevś	bank
+1073	picture	rilb	bank
+1074	statue	bolt	bank
+1075	game	tizd	bank
+1077	wrestling	domp	bank
+1078	race	goŋ	bank
+1079	festival	kold	bank
+1080	gift	mask	bank
+1081	story	jord	bank
+1082	joke (noun)	tilt	bank
+1083	toy or puppet	lovś	bank
+1084	colour	ćalś	bank
+1095	birth	ralś	bank
+1096	naming	kelv	bank
+1097	coming of age	źiþ	bank
+1098	betrothal	veźb	bank
+1099	marriage	duzg	bank
+1100	bride-wealth or dowry	pirź	bank
+1101	divorce	ćaśk	bank
+1102	old age	kwuks	bank
+1103	death	ilb	bank
+1104	corpse	nesp	bank
+1105	burial or other way with the dead	sem	bank
+1106	funeral	pilś	bank
+1107	mourning	vaj	bank
+1108	will, inheritance	ćelfurś	bank
+1109	birthday or year-count	nov	bank
+1110	honour	kośt	bank
+1111	shame	dozg	bank
+1112	duty	ispa	bank
+1113	mercy	śomþ	bank
+1114	justice	zev	bank
+1115	freedom	ðork	bank
+1116	courage	nið	bank
+1117	patience	ðirp	bank
+1118	greed	jerþ	bank
+1119	pride	hir	bank
+1120	envy	pevk	bank
+1121	wisdom	umþ	bank
+1122	luck	pist	attested: luck
+1123	fate	lolm	bank
+1124	guilt	veśk	bank
+1125	debt of thanks	jalv	bank
+1126	insult	śeþ	bank
+1127	revenge	torþ	bank
+1128	truth	tośk	bank
+1129	peace of mind	herś	bank
+1130	abundance	źeśt	bank
+1131	beauty	erp	bank
+1132	order	zið	bank
+1133	danger	gar	bank
+1134	secret	ðaŋ	bank
+1135	the virtue this people prizes most	gaps	bank
+1136	power, god	uspa	attested: god
+1137	small local spirit	kwiþ	bank
+1138	demon, hostile power	solś	bank
+1139	remnant, ghost	nelk	attested: ghost
+1140	soul or self	kiźg	bank
+1141	breath-soul, if separate	bifs	bank
+1142	the remembered dead	belp	bank
+1143	the forgotten dead	tevk	bank
+1144	mana, as common people name it	ćeśt	bank
+1145	mana well	nisk	bank
+1146	dense, strong ground	ćorv	bank
+1147	thin, bad ground	vojś	bank
+1148	the uneasy feeling of a strong place	venþ	bank
+1149	haunted	kult	bank
+1150	sign, omen	hobs	bank
+1151	magic	zomp	bank
+1152	magician	moð	bank
+1153	witch or harmful magician	omþ	bank
+1154	diviner	perk	bank
+1155	medium for the dead	kiŋk	bank
+1156	sensitive person	heks	bank
+1157	familiar beast	parv	bank
+1158	enchanted thing	ðuźd	bank
+1159	ward	kwamb	bank
+1160	curse	piźk	bank
+1161	blessing	giŋk	bank
+1162	prophecy	ost	bank
+1163	sleeping god	molp	bank
+1164	a power that has two faces	jurk	bank
+1165	land spoiled by magic	ðizg	bank
+1166	a gate or passing between far places	śið	bank
+1167	read the unseen	durź-	bank
+1168	press a shape on things, conjure	kaps-	bank
+1169	keep from fading, sustain	saśk-	bank
+1170	wear away, blight	ćurś-	bank
+1171	bind two things	hork-	bank
+1172	send across distance	sið-	bank
+1173	feed a power	torð-	bank
+1174	starve a power	mamp-	bank
+1175	banish	burś-	bank
+1176	summon	gilf-	bank
+1177	raise the dead	ðolt-	bank
+1178	true-killing (leaving nothing to linger)	dirð-	bank
+1179	overreach and be spent	ulf-	bank
+1180	lift a curse	gunk-	bank
+1181	preserve food by craft	kuvk-	bank

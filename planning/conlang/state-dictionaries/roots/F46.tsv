@@ -1,0 +1,1059 @@
+id	meaning	proto	source
+0001	I	ṇàa	attested: I
+0002	you (one)	su	bank
+0003	he, she, it	ŋaa	attested: he, she
+0004	we (with you)	kaami	bank
+0005	we (without you)	dòora	bank
+0006	you (many)	tii	attested: you
+0007	they	paaba	bank
+0008	this	teela	bank
+0009	that	puu	bank
+0010	who	kiiyo	bank
+0011	what	koomu	bank
+0012	where	haayi	bank
+0013	when	pòora	bank
+0014	how	ṣaaḷa	bank
+0015	why	ṇoo	bank
+0016	not	poon	bank
+0017	no	baara	bank
+0018	yes	ṭaaḍi	bank
+0019	and	ḍooṭi	bank
+0020	or	ṣeeṇu	bank
+0021	if	hoḷi	bank
+0022	because	ṇeeṣa	bank
+0023	all	siiḍa	bank
+0024	some	ŋaayi	bank
+0025	none	ṇaaḷi	bank
+0026	other	kuuri	bank
+0027	same	taa	bank
+0028	only	haaṭù	bank
+0029	again	miiṇa	bank
+0030	very	tàabu	bank
+0031	perhaps	ṇàaŋi	bank
+0033	there	ḍàaṇi	bank
+0034	now	ṇaa	bank
+0035	then	ṭuuli	bank
+0036	soon	tùu	bank
+0037	long ago	ḍuuḷi	bank
+0038	always	ṭaa	bank
+0039	never	ṇoḍi	bank
+0040	already	koo	bank
+0041	self	keeṇa	bank
+0042	one	hùuṇ	attested: one
+0043	two	ṣaari	attested: two
+0044	three	ṭòola	attested: three
+0045	four	ṣaaṇa	bank
+0046	five	piiḍi	bank
+0047	six	hàa	bank
+0048	seven	ṭàabi	bank
+0049	eight	boo	bank
+0050	nine	ṣeela	bank
+0051	ten	ruuṇ	attested: ten
+0052	twenty	ṭooḷ	bank
+0053	hundred	ṣèeṇu	attested: hundred
+0055	half	ṇùu	bank
+0056	first	ṭeeŋa	bank
+0057	last	ŋoo	bank
+0058	many	ḍaa	bank
+0059	few	ṭaaḷa	bank
+0060	enough	ṭaaṭù	bank
+0061	count	ṭàa	bank
+0062	measure	pàaŋi	bank
+0064	a pace or arm's length (a unit)	ḷaa	bank
+0065	a day's journey (a unit)	ruṣi	bank
+0066	pair	ḍa	bank
+0067	part, share	ṇo	bank
+0068	person	ḍaaṇo	attested: person, Talkhē
+0069	man	ròoṇa	bank
+0070	woman	ḍo	bank
+0071	child	ṇuu-sii	attested: child, nephew or niece
+0072	boy	weera	bank
+0073	girl	kàa	bank
+0074	infant	ḍòomi	bank
+0075	old person	heeḷ	bank
+0076	name	ṭòoṇa	bank
+0077	a people, folk	ṭaarù	bank
+0078	friend	ṭàaṣu	bank
+0079	enemy	pòola	bank
+0080	stranger	ḍòoṇa	bank
+0081	guest	yaara	bank
+0082	neighbour	ḷuumi	bank
+0083	crowd	heeṭa	bank
+0084	mother	ṣii	bank
+0085	father	huḍi	bank
+0086	elder sibling	ṭuuŋi	bank
+0087	younger sibling	haaṇa	bank
+0088	son	weela	bank
+0089	daughter	ḷòomu	bank
+0090	grandparent	poobi	bank
+0091	grandchild	ṭàaḍu	bank
+0092	mother's sibling	meela	bank
+0093	father's sibling	kaayi	bank
+0094	husband	kooḷa	attested: spouse
+0095	wife	keeṣa	bank
+0096	parent-in-law	ṇooḍi	bank
+0097	ancestor	ŋuu	bank
+0098	clan, lineage	hu	bank
+0099	household	keeṭu	bank
+0100	orphan	ṇii	bank
+0101	widow, widower	ḍaaḍo	bank
+0102	head	kòoṇ	attested: head
+0103	hair	hàaṭi	bank
+0104	face	beemu	bank
+0105	eye	ṭeeli	attested: eye
+0106	ear	ḷeeḍa	attested: ear
+0107	nose	ŋuri	bank
+0108	mouth	waaḷa	attested: mouth
+0109	tooth	hiiṇi	bank
+0110	tongue	ḷa	bank
+0111	neck	tiiyu	bank
+0112	throat	ṣoor	bank
+0113	shoulder	ṣàanu	bank
+0114	arm	ṇeeḍa	bank
+0115	hand	hoori	attested: hand
+0116	finger	wuur	bank
+0117	nail, claw	ṭoon	bank
+0118	chest	ḷo	bank
+0119	breast	bu	bank
+0120	back	mùumu	bank
+0121	belly	guuni	bank
+0122	heart	ḍùuḷu	attested: heart
+0123	liver	ḍee	bank
+0124	lung	ḍomi	bank
+0125	bone	ṣiilu	attested: bone
+0126	skin, hide	pàaḍi	attested: skin; the mineral skin
+0127	blood	reeŋa	attested: blood
+0128	flesh	mòoḍu	bank
+0129	fat	mòoḍa	bank
+0130	leg	ḷu	bank
+0131	knee	piiru	bank
+0132	foot	ṭuuḍa	attested: foot
+0133	voice	puuṇi	bank
+0134	breath	hàaṣi	attested: breath
+0135	tear	ḍooni	bank
+0136	sweat	ŋee	bank
+0137	spit	tàa	bank
+0138	urine	kaaḷi	bank
+0139	dung	gàalu	bank
+0140	body	kee	bank
+0141	tail	saaḍìn	bank
+0142	horn	ṭeeŋ	attested: horn
+0143	wing	ṇàaḍu	bank
+0144	feather	piiyo	bank
+0145	egg	ḷiiḍa	bank
+0146	scar	kàaŋi	bank
+0147	see	kaal-	attested: see
+0148	look at	kuuṇ-	bank
+0149	hear	ḍeeṇ-	attested: hear
+0150	listen	baaḷ-	bank
+0151	smell	ṭuuŋ-	bank
+0152	touch	uun-	bank
+0153	taste	uuḷ-	bank
+0154	eat	kooḷ-	attested: eat
+0155	drink	uuṇ-	attested: drink
+0156	bite	ṇuur-	bank
+0157	chew	ṭaaṇ-	bank
+0158	swallow	ḷiin-	bank
+0159	suck	ṭooṇ-	bank
+0160	breathe	uur-	bank
+0161	cough	tuuḷ-	bank
+0162	vomit	kuur-	bank
+0163	laugh	ṣàar-	bank
+0164	weep	ṇaaṇ-	bank
+0165	sing	keer-	bank
+0166	sleep	ḷaan-	attested: sleep
+0167	dream	hàaṇ-	bank
+0168	wake	ṣaar-	bank
+0169	be born	ṣiiḷ-	attested: be born
+0170	bear a child	ḍuur-	bank
+0171	grow	siir-	bank
+0172	live	sàaṇ-	bank
+0173	die	ṭàar-	attested: die
+0174	kill	kàaṇ-	bank
+0175	be ill	teeḷ-	bank
+0176	heal	hàaŋ-	bank
+0177	ache	ḷaaḷ-	bank
+0178	bleed	ràaŋ-	bank
+0179	be tired	seeṇ-	bank
+0180	hunger	ṭuuṇ-	bank
+0181	thirst	ṭaaḷ-	bank
+0182	fear	ŋaṇ-	bank
+0183	blush	ruuḷ-	bank
+0184	go	ṣee-	attested: go
+0185	come	ḍaan-	attested: come
+0186	walk	ḍoor-	bank
+0187	run	ṭee-	bank
+0188	climb	raaḷ-	bank
+0189	fall	ḷiiḷ-	bank
+0190	jump	ṣaal-	bank
+0191	swim	hiiŋ-	bank
+0192	fly	ḍaar-	bank
+0193	crawl	ḍuuŋ-	bank
+0194	dance	ṇaaḷ-	bank
+0195	stand	taaḷ-	bank
+0196	sit	ḍaaḷ-	bank
+0197	lie	waaŋ-	bank
+0198	hang	kiiḷ-	bank
+0199	turn	gan-	bank
+0200	return	ṭeeṇ-	bank
+0201	arrive	giiṇ-	bank
+0202	leave	ḷiir-	bank
+0203	enter	rooḷ-	bank
+0204	go out	ṣaan-	bank
+0205	follow	guuŋ-	bank
+0206	lead	haaŋ-	bank
+0207	flee	ḷeer-	bank
+0208	hide	ṇaḷ-	bank
+0209	seek	kaaṇ-	bank
+0210	find	reen-	bank
+0211	lose	ṭooŋ-	bank
+0212	stay	àaṇ-	bank
+0213	meet	pàan-	bank
+0214	pass by	ḍaaŋ-	bank
+0215	cross over	taar-	bank
+0216	hold	piir-	bank
+0217	take	gaḷ-	attested: take
+0218	give	puur-	attested: give
+0219	put	baḷ-	bank
+0220	carry	ḷaaṇ-	bank
+0221	throw	ṭiiŋ-	bank
+0222	pull	reeṇ-	bank
+0223	push	roon-	bank
+0224	tie	ṭaṇ-	bank
+0225	untie	ḍiin-	bank
+0226	cut	ràan-	bank
+0227	split	pooṇ-	bank
+0228	break	tee-	bank
+0229	hit	miir-	bank
+0230	rub	ṣeer-	bank
+0231	scratch	ṭuul-	bank
+0232	wash	kuuḷ-	bank
+0233	wipe	huuḷ-	bank
+0234	press, squeeze	ŋaan-	bank
+0235	fold	gòoṭa	attested: fold, pen
+0236	open	paḷ-	bank
+0237	shut	maar-	bank
+0238	dig	ṭeel-	bank
+0239	cover	saar-	bank
+0240	fill	ḍàaŋ-	bank
+0241	pour	ṭaal-	bank
+0242	mix	paan-	bank
+0243	make	biir-	bank
+0244	use	ṭiir-	bank
+0245	mend	ḷaar-	bank
+0246	sew	ḍaal-	bank
+0247	weave	ḍuun-	bank
+0248	plait	ṣaaṇ-	bank
+0249	beat with a hammer	kaaŋ-	bank
+0250	burn (something)	ṇeer-	bank
+0251	cook	geeṇ-	bank
+0252	roast	kaaḷ-	bank
+0253	boil	meeḷ-	bank
+0254	grind	ṇaan-	bank
+0255	sharpen	weeḷ-	bank
+0256	light (a fire)	see-	bank
+0257	put out (a fire)	maan-	bank
+0258	know	ṭeer-	attested: know
+0259	think	kàar-	bank
+0260	understand	ṭiiṇ-	bank
+0261	remember	ṭiin-	bank
+0262	forget	rooŋ-	bank
+0263	learn	ṣeeṇ-	bank
+0264	teach	saaṇ-	bank
+0265	want	hiil-	bank
+0266	love	ŋaaṇ-	bank
+0267	hate	ṇeel-	bank
+0268	hope	ḍaaṇ-	bank
+0269	trust	kàaḷ-	bank
+0270	be angry	àar-	bank
+0271	be ashamed	wàar-	bank
+0272	be glad	àan-	bank
+0273	grieve	ḷaal-	bank
+0274	say	biiḷ-	attested: say
+0275	speak	hoon-	bank
+0276	ask	gaar-	bank
+0277	answer	ḍiil-	bank
+0278	call	ḷee-	bank
+0279	shout	ŋiin-	bank
+0280	whisper	àaŋ-	bank
+0281	tell a story	tuuṇ-	bank
+0282	promise	mooḷ-	bank
+0283	lie, deceive	tal-	bank
+0284	praise	muul-	bank
+0285	mock	sàan-	bank
+0286	curse (swear at)	gee-	bank
+0287	thank	ŋàaṇ-	bank
+0288	greet	ḍàaḷ-	bank
+0289	agree	heen-	bank
+0290	quarrel	waar-	bank
+0291	play	pee-	bank
+0292	joke	paaŋ-	bank
+0293	be, exist	àaḷ-	attested: be
+0294	become	wàaḷ-	bank
+0295	have	ṇiir-	bank
+0296	be like	wee-	bank
+0297	be able	kàaŋ-	bank
+0298	must	kaṇ-	bank
+0299	begin	ṭaar-	bank
+0300	end	maal-	bank
+0301	happen	waaṇ-	bank
+0302	wait	ḍiiḷ-	bank
+0303	change	pàal-	bank
+0304	help	reel-	bank
+0305	hinder	taṇ-	bank
+0306	share	tuur-	bank
+0307	belong	taal-	bank
+0308	sun	heeḷa	attested: sun
+0309	the great moon	ṇòomi	attested: the great moon; a month
+0310	the small moon	ṇoomi-sii	attested: the small moon
+0311	star	ṭiiṇi	attested: star
+0312	sky	waaṇa	attested: sky
+0313	cloud	kooḷi	bank
+0314	rain	waaṭi	attested: rain
+0315	snow	ṇàaḍi	bank
+0316	ice	rùulu	bank
+0317	frost	ḷòoŋa	bank
+0318	hail	ṣiila	bank
+0319	fog, mist	ḷaaḍi	bank
+0320	dew	haa	bank
+0321	wind	suuli	attested: wind
+0322	storm	hooṇ	bank
+0323	thunder	ṭàaṇi	bank
+0324	lightning	weeru	bank
+0325	rainbow	ṣiiyo	bank
+0326	fire	tiiyo	bank
+0327	flame	ṣaŋuuḷa	bank
+0328	smoke	sooṇ	bank
+0329	ash	ḍuuṭi	bank
+0330	ember	maaŋo	bank
+0331	light	seeḷu	attested: light; white
+0332	dark	ŋaaḷa	bank
+0333	shadow	tu	bank
+0334	heat	ṭòoḍa	bank
+0335	cold	màalu	bank
+0336	an eclipse	hòoḍa	bank
+0337	the two moons full together	sooli	bank
+0338	day	ḍiiyu	attested: day
+0339	night	ḍòoru	attested: night; black
+0340	dawn	wùu	bank
+0341	noon	kòoḍa	bank
+0342	dusk	ṭàaḷi	bank
+0343	yesterday	ŋooṇ	bank
+0344	today	raalìn	bank
+0345	tomorrow	gòoḷa	bank
+0347	month (great moon)	gòoḷ	bank
+0348	round of the small moon	ḷooṭa	bank
+0349	year	ṭuuḷi	attested: year
+0350	season	ṭii	bank
+0351	dry season	ḍuuri	bank
+0352	wet season	ḷuuri	bank
+0353	winter	maano	bank
+0354	spring	kiiḷa	attested: spring
+0355	summer	ṣooḷ	bank
+0356	autumn	ḍii	bank
+0357	age, era	ḷeeṇ	bank
+0358	big	meeṇ	bank
+0359	small	raaḷa	bank
+0360	long	ḷòoru	bank
+0361	short	ṇaamìl	bank
+0362	tall	suuṣi	bank
+0363	wide	taayi	bank
+0364	narrow	màaṭi	bank
+0365	thick	sòoṭa	bank
+0366	thin	geela	bank
+0367	deep	raa	bank
+0368	shallow	raaḍa	bank
+0369	full	gòoṭi	bank
+0370	empty	wiiṇu	bank
+0371	heavy	raaḷi	bank
+0372	light in weight	gùuḷ	bank
+0373	hard	wàaḍi	bank
+0374	soft	gaa	bank
+0375	rough	mùu	bank
+0376	smooth	yaaṭa	bank
+0377	sharp	maabù	bank
+0378	blunt	ṇaaŋìṇ	bank
+0379	wet	hee	bank
+0380	dry	ṭaaro	bank
+0381	hot	keeṣi	bank
+0382	cold to the touch	gii	bank
+0383	warm	ḍaami	bank
+0384	cool	keeḷa	bank
+0385	new	wii	bank
+0386	old (of things)	kaaṭa	bank
+0387	young	rii	bank
+0388	good	si	bank
+0389	bad	heeḍi	bank
+0390	true	tuuṇi	bank
+0391	false	ṣuuṭi	bank
+0392	strong	kàamu	bank
+0393	weak	teeḷu	bank
+0394	fast	ḷaaba	bank
+0395	slow	taari	bank
+0396	clean	ḍaaṣìr	bank
+0397	dirty	rùur	bank
+0398	beautiful	gu	bank
+0399	ugly	kaaḷa	bank
+0400	straight	rùu	bank
+0401	crooked	ṭoolu	bank
+0402	round	ṭooḍu	bank
+0403	flat	saana	bank
+0404	ripe	kuuṇu	bank
+0405	rotten	haaḍa	bank
+0406	raw	ṭo	bank
+0407	sweet	ṭàaḍi	bank
+0408	salty	raalo	bank
+0409	bitter	ḷooŋu	bank
+0410	sour	wooṣa	bank
+0411	loud	kaabi	bank
+0412	silent	hùu	bank
+0413	wild	ṭool	bank
+0414	tame	sòoŋa	bank
+0415	rich	tuuḷa	bank
+0416	poor	ṇooṣu	bank
+0417	brave	guumi	bank
+0418	wise	buuḷu	bank
+0419	foolish	hooŋ	bank
+0420	kind	kaaḍù	bank
+0421	cruel	ŋùu	bank
+0422	holy, set apart	weeŋa	bank
+0423	alone	wuṭi	bank
+0424	hollow	kuuṣu	bank
+0425	steep	ŋàaṇi	bank
+0426	shining	ràalu	bank
+0427	broken	gàaḷi	bank
+0428	left	ṣiiru	bank
+0429	right	bùuŋu	bank
+0430	white	ṭeela	bank
+0431	black	ḷuuli	bank
+0432	red	kàaṇi	attested: red
+0433	green	muu	bank
+0434	yellow	ṣa	bank
+0435	blue	ŋooba	bank
+0436	brown	baruura	bank
+0437	grey	wuuḷi	bank
+0438	violet	ṭòoḷa	bank
+0439	spotted	riiṇu	bank
+0440	striped	booḷi	bank
+0441	up, above	ḍeeṇa	bank
+0442	down, below	kàani	bank
+0443	inside	sàaḷi	bank
+0444	outside	ḷàaḷi	bank
+0445	front	ṭòoṣa	bank
+0446	behind	ṭùu	bank
+0447	near	suli	bank
+0448	far	weeḷu	bank
+0449	middle	ṭooḍi	bank
+0450	edge	ḷooḷi	bank
+0451	side	baalù	bank
+0452	end, tip	kuli	bank
+0453	bottom, base	soḷi	bank
+0454	top, summit	hoo	bank
+0455	between	ḷòolu	bank
+0456	around	ḍeera	bank
+0457	sunrise side (east)	kaaṇa	bank
+0458	sunset side (west)	ṭeera	bank
+0459	north	kòoṇi	bank
+0460	south	wa	bank
+0461	upstream	kòoḷu	bank
+0462	downstream	ḷaaḍa	bank
+0463	inland	ṣaaṇo	bank
+0464	seaward	ḍiiḷa	bank
+0465	this side	ḍàali	bank
+0466	the far side	pòoḍa	bank
+0467	the frame the language itself uses (wind, slope, bank)	gòoḷi	bank
+0468	water	ḷoori	attested: water
+0469	river	ṭoori	bank
+0470	great river	ṣeel	bank
+0471	stream, brook	ṣaayi	bank
+0472	spring, source	baabù	bank
+0473	seasonal stream, dry bed	heeru	bank
+0474	headwaters	ṇoola	bank
+0475	tributary	gaaḷù	bank
+0476	confluence	ṣòola	bank
+0477	river fork	raayi	bank
+0478	river mouth	meer	bank
+0479	delta	ḷaayi	bank
+0480	estuary	ṭeeḍa	bank
+0481	meander, bend	kuuḍa	bank
+0482	oxbow	ṣaali	bank
+0483	ford	ḍùuḷ	bank
+0484	rapids	ṇòoṇa	bank
+0485	waterfall	ṭùuŋ	bank
+0486	gorge	mòora	bank
+0487	river island	kùu	bank
+0488	sandbar	kaaṣù	bank
+0489	bank (of a river)	daaḍìḷ	bank
+0490	floodplain	ṣòoḷu	bank
+0491	flood	hèenu	bank
+0493	ditch	kooḷu	attested: ditch, channel
+0494	dam, weir	kèeḷu	bank
+0495	pool	kuumi	bank
+0496	pond	koobu	bank
+0497	lake	beeru	bank
+0498	lake with no outlet	ru	bank
+0499	lagoon	ṣòoŋu	bank
+0500	marsh	wuura	bank
+0501	reed swamp	ḷàaru	bank
+0502	bog	ṭòolu	bank
+0503	well	kuuṇi	attested: well
+0504	hot spring	ḷooṇu	bank
+0505	still water, slack	ròori	bank
+0506	whirlpool	ṣooḍu	bank
+0507	wide water crossing, ferry place	ḍàaḷu	bank
+0508	earth, ground	ŋuuḍi	bank
+0509	land, country	biiḍa	bank
+0510	mountain	ḍòoŋa	attested: mountain
+0511	mountain range	ḷeeṇi	bank
+0512	peak	baana	bank
+0513	ridge	ṭaaḷo	bank
+0514	saddle, pass	paaḷi	bank
+0515	spur	bii	bank
+0516	slope	ḍuḍi	bank
+0517	foot of a mountain	hooŋi	bank
+0518	hill	ṭiiḷa	attested: hill
+0519	low round hill	ruuṇu	bank
+0520	lone hill	ṇeera	bank
+0521	plateau, tableland	kooṇi	bank
+0522	cliff	ròoḍu	bank
+0523	ledge, terrace	booṇ	bank
+0524	valley	kori	bank
+0525	side valley	ṭòor	bank
+0526	hollow, basin	wooḷi	bank
+0527	cave	ḍuuli	bank
+0528	overhang	guul	bank
+0529	sinkhole	kòona	bank
+0530	ravine	sùuḍu	bank
+0531	boulder	baaŋa	bank
+0532	stone	gàaṭu	attested: stone
+0533	gravel	wàali	bank
+0534	scree	raara	bank
+0535	landslide	paaro	bank
+0536	sunny side	ṇuuḍi	bank
+0537	shaded side	wuuru	bank
+0538	crater	pii	bank
+0539	earthquake	taḍuuṇa	bank
+0540	plain	yaaḷa	attested: plain
+0541	meadow	mori	bank
+0542	pasture	ḷeeŋa	attested: pasture
+0543	steppe	ṣoo	bank
+0544	heath	ṭeeṭu	bank
+0545	waste ground	ḷaalìr	bank
+0546	clearing	paaṇi	bank
+0547	burnt ground	ŋùul	bank
+0548	forest	wòoḍa	bank
+0549	grove	ḍòori	bank
+0550	dense wood, thicket	ma	bank
+0551	edge of the forest	ŋàalu	bank
+0552	lone tree	muubi	bank
+0553	mud	ḷaaḍìḷ	bank
+0554	clay	ḍiiṇa	bank
+0555	sand	keeṭi	bank
+0556	silt	beeba	bank
+0557	black soil	ṣiibu	bank
+0558	red soil	ŋaaṇi	bank
+0559	chalk, pale rock	kaluuna	attested: chalk, lime
+0560	salt pan	gaaḍi	bank
+0561	dust	ṭaaḷù	attested: dust
+0562	field	paaṇa	attested: field
+0563	fallow	dii	bank
+0564	terrace field	wooḍa	bank
+0565	orchard	beeṭa	bank
+0566	garden	taaṣù	bank
+0567	hedge, boundary strip	hiiḷa	bank
+0568	sea	ṣeena	bank
+0569	open sea	kòoḷ	bank
+0570	coast, shore	ṣuu	bank
+0571	beach	raaṇi	bank
+0572	cape	kaaṇi	bank
+0573	peninsula	ṇòomu	bank
+0574	bay	maayi	bank
+0575	gulf	suu	bank
+0576	strait	kuuṣi	bank
+0577	island	siiyu	bank
+0578	islet	roor	bank
+0579	chain of islands	heela	bank
+0580	reef	ḷoni	bank
+0581	sea cliff	paaḍi	bank
+0582	sea cave	ŋo	bank
+0583	tidal flat	mii	bank
+0584	salt marsh	gàaŋi	bank
+0586	anchorage	dùuḍu	bank
+0587	current	keera	bank
+0588	tide	guuṣi	bank
+0589	the double spring tide	ṇeeri	bank
+0590	ebb	ku	bank
+0591	wave	sòoṣu	bank
+0592	surf	sòoḷ	bank
+0593	foam	ṣeeḍa	bank
+0594	shoal	bàaḍi	bank
+0595	the drop to deep water	ḍeeḍa	bank
+0596	dune	ṭeeḍu	bank
+0597	dune sea	ṇooṇ	bank
+0598	stony desert	ṣòoṭu	bank
+0599	dry wash	ṣùu	bank
+0601	mirage	hooṇi	bank
+0602	dust storm	kooli	bank
+0603	salt lake	saanù	bank
+0604	date or desert palm	ḷòoṇ	bank
+0605	thornbush	kàaḍi	attested: thornbush
+0606	caravan track	diiyo	bank
+0607	well shaft	suuḷa	bank
+0609	a rain that never reaches the ground	wuuṭi	bank
+0610	glacier	ḷuuŋ	bank
+0611	snowfield	reeru	bank
+0612	snow on the ground	ṭaaḍìḷ	bank
+0613	snowdrift	ṣeeḷi	bank
+0614	frozen ground	ṣaaḷi	bank
+0615	sea ice	ḍàaḷi	bank
+0616	ice edge	pòoṇu	bank
+0617	crevasse	ŋòoma	bank
+0618	tundra	ṣàaru	bank
+0619	northern forest	ḍi	bank
+0620	thaw	ṣiiyu	bank
+0621	polar night	teeḍa	bank
+0622	midnight sun	sòoṇa	bank
+0623	sledge road	ṇuuḷi	bank
+0624	lights in the night sky	ṭoḷi	bank
+0625	rainforest	màa	bank
+0626	canopy	ṣèeḷu	bank
+0627	forest floor	pàa	bank
+0628	liana	ḷòoḷa	bank
+0629	buttress root	ṇuuri	bank
+0630	flooded forest	ṭeelu	bank
+0631	mangrove	ŋiiḷa	bank
+0632	cloud forest	puun	bank
+0633	giant tree	ṣeeḍi	bank
+0634	bamboo or cane	ḍuuṣi	bank
+0635	tree fern	ṣeera	bank
+0636	leaf rain, drip	ḍòoṇ	bank
+0637	volcano	puuṇ	bank
+0638	lava	ḍiiṇi	bank
+0639	hardened lava	kiiṭu	bank
+0640	steam vent	so	bank
+0641	pumice	ro	bank
+0642	ash fall	ḍòoḷa	bank
+0643	crater lake	ṭòoṇu	bank
+0645	obsidian	ṭiiḷu	bank
+0646	homestead	ŋòoḍu	bank
+0647	hamlet	bòora	bank
+0648	village	ḍaari	bank
+0650	town	kùun	bank
+0653	quarter of a town	tàaḷu	bank
+0654	street	pòoṣa	bank
+0655	square	heeḷu	bank
+0656	road	ḍòoŋu	bank
+0657	path	ḍuŋi	bank
+0658	crossroads	ṭooḷi	bank
+0659	bridge	raaṭi	bank
+0660	gate	ṭa	bank
+0661	wall	duuḷu	bank
+0662	tower	ḍoo	bank
+0663	fort	piila	bank
+0664	camp	hòoṇa	attested: camp
+0666	mill	ha	bank
+0667	kiln	pàaṇi	bank
+0668	mine	guu	bank
+0669	quarry	mu	bank
+0670	salt works	ṇooḷu	bank
+0671	granary	siiyo	bank
+0672	landing	hooḷa	bank
+0673	border	wiiŋi	bank
+0674	border stone	dooḍi	bank
+0675	ruin	ḍooḷi	bank
+0676	mound over a ruin	kaaḍa	bank
+0677	grave	ràari	bank
+0678	graveyard	ḍèeṇu	bank
+0679	shrine	waano	bank
+0681	watch hill	karuuma	bank
+0682	abandoned village	tuumi	bank
+0683	new settlement	wooḍu	bank
+0684	land held by a lord	rooḷi	bank
+0685	common land	ṣeeṇa	bank
+0705	tree	ḷòoḷu	bank
+0706	leaf	ḍeel	bank
+0707	root	ḷòoba	bank
+0708	bark	ṇooḷi	bank
+0709	branch	meeṭa	bank
+0710	trunk	kaaŋi	bank
+0711	flower	ḷooḷu	bank
+0712	fruit	sàa	bank
+0713	seed	ròola	bank
+0714	berry	pàani	bank
+0715	nut	poora	bank
+0716	thorn	mooṣa	bank
+0717	grass	ṭu	bank
+0718	reed	ṇeeḍi	bank
+0719	moss	ḷòola	bank
+0720	mushroom	keeṭa	bank
+0721	vine	hiili	bank
+0722	herb	gòoŋu	bank
+0723	wood	sàaṭi	bank
+0724	resin	wuu	bank
+0725	sap	dooŋ	bank
+0726	straw	hii	bank
+0735	animal	hiiḍu	bank
+0736	bird	ṇòoma	bank
+0737	fish	doṇi	bank
+0738	snake	sàaṣi	bank
+0739	louse	hooḷ	bank
+0740	fly (insect)	ḷuula	bank
+0741	mosquito	ṇaarù	bank
+0742	ant	ṇoori	bank
+0743	bee	peen	bank
+0744	spider	ṭuur	bank
+0745	worm	meeṣi	bank
+0746	butterfly or moth	kiiḷi	bank
+0747	frog	geeḷu	bank
+0748	lizard	ṭuu	bank
+0749	turtle	ṭàari	bank
+0750	mouse, rat	yaana	bank
+0751	bat	ṣooḍi	bank
+0752	hare	ŋaami	bank
+0753	deer	ka	bank
+0754	wild pig	pu	bank
+0755	wolf or wild dog	ṭeeḷa	bank
+0756	bear	heeṇu	bank
+0758	fox	paayi	bank
+0759	monkey	bòoṭa	bank
+0760	seal	diiṇi	bank
+0761	whale	ṣòoḷa	bank
+0762	eagle	mòoŋa	bank
+0763	crow	kaari	bank
+0764	owl	ḍuuṇa	bank
+0765	dove	huuṇa	bank
+0766	waterbird	haaḷa	bank
+0767	crane	wòoḷa	bank
+0768	crab	ṇòoŋu	bank
+0769	shellfish	ṇaŋuuma	bank
+0770	eel	ṇàali	bank
+0774	dog	ṣoon	attested: dog
+0775	cattle	ṇòoḍa	attested: cattle
+0776	ox	ṭuuṇa	bank
+0777	cow	ràami	bank
+0778	calf	ṣàaḷi	bank
+0779	sheep	meeḷa	attested: sheep
+0780	goat	kaaṣi	attested: goat
+0781	pig	ṣàalu	bank
+0782	fowl	ba	bank
+0786	milk	ṣuuri	attested: milk
+0787	wool	poḷi	attested: wool
+0788	herd	ṭàaḷu	attested: herd
+0789	flock	kaaṣo	bank
+0790	herder	sòomi	bank
+0792	yoke	maaḍi	bank
+0793	cart	kuu	bank
+0794	wheel	ṣooṇi	bank
+0795	ride	ḷùuṭu	bank
+0796	graze	ḍòoḍa	bank
+0797	slaughter	kiiḍa	bank
+0798	grain	baaḷi	attested: grain
+0802	bean	ṇeeru	bank
+0803	onion or garlic	ŋàaṭi	bank
+0804	root crop	dòoḷ	bank
+0805	gourd	geeṇa	bank
+0806	fruit tree	kàaḷi	bank
+0807	oil	seeḍa	bank
+0808	oil tree	sàaḷu	bank
+0809	flour	haaṣa	bank
+0810	bread or the staple dish	ḍooḷ	bank
+0811	porridge	gooṇi	bank
+0812	soup	ṭaaṇi	bank
+0813	meat	ŋoṭi	bank
+0814	salt	poori	attested: salt
+0815	honey	yaaṣa	bank
+0816	cheese or curd	ḷòoḍa	bank
+0817	beer	keeḷ	bank
+0825	food	ḷiiyo	bank
+0826	meal	paalìṇ	bank
+0827	feast	diiyu	bank
+0828	famine	gùun	bank
+0829	sow	heeṇ-	bank
+0830	reap	koor-	bank
+0831	plough (noun)	ḷàar-	bank
+0832	plough (verb)	tiiŋ-	bank
+0833	hoe	keeŋ-	bank
+0834	sickle	ṇuuḷ-	bank
+0835	thresh	ḍiiṇ-	bank
+0836	winnow	hiin-	bank
+0837	harvest	ṭoor-	bank
+0838	dung the field	ṭeen-	bank
+0839	graft	ṭan-	bank
+0840	prune	geeḷ-	bank
+0841	water the fields	dàar-	bank
+0842	plant out	ṭaŋ-	bank
+0843	store	ràar-	bank
+0844	millstone	weeŋ-	bank
+0845	sack	peeŋ-	bank
+0846	furrow	kaar-	bank
+0847	scarecrow, field guard	ḷàaṇ-	bank
+0848	house	ṭeeṇa	bank
+0849	door	ŋaaṭa	bank
+0851	roof	ḍòora	bank
+0852	wall of a house	sèeḷu	bank
+0853	floor	reeṇa	bank
+0854	hearth	miiḍi	bank
+0855	room	muuḷi	bank
+0856	bed	pàaṣi	bank
+0857	mat	ṣaara	bank
+0858	lamp	taaḷi	bank
+0859	pot	ḍaabi	bank
+0860	bowl	ḍòoḷi	bank
+0861	basket	koobi	bank
+0862	jar	kàali	bank
+0863	box, chest	bòomu	bank
+0864	knife	ṇùur	bank
+0865	axe	ḷùuṇ	bank
+0866	hammer	ḷeeḷa	bank
+0867	needle	ŋiiyo	bank
+0868	thread	ṣooḍa	bank
+0869	rope	ṣuḷi	bank
+0870	net	kòola	bank
+0871	stick	geeḍa	bank
+0872	ladder	ṇàami	bank
+0873	broom	hiiyo	bank
+0874	spoon	ŋuuli	bank
+0884	blanket	hiiḍi	bank
+0885	cradle	ṇeeḷu	bank
+0886	toy	pàaḷi	bank
+0887	cloth	deeba	bank
+0888	garment	ṣuuṇu	bank
+0889	shirt or upper wrap	ṣùubu	bank
+0890	lower garment	ṇoṇi	bank
+0891	coat, cloak	suunu	bank
+0892	belt	tùuru	bank
+0893	shoe	keeṇi	bank
+0894	hat	siila	bank
+0895	ring	ṇooṇa	bank
+0896	bead	boḷi	bank
+0897	veil	hàaḷi	bank
+0900	linen	muuḍi	bank
+0901	leather	ṭiiyo	bank
+0902	fur	ṇeema	bank
+0903	dye	ròora	bank
+0904	wear	rooṇi	bank
+0905	naked	hi	bank
+0906	tattoo or body mark	ḍòoŋi	bank
+0907	comb	ṇuuṇ	bank
+0908	smith	ŋoolu	bank
+0909	potter	ṣooḷi	bank
+0910	weaver	kòor	bank
+0911	carpenter	gòoḍa	bank
+0912	iron	ṭaaṭo	bank
+0913	copper	ḍuuḷ	bank
+0914	gold	pi	bank
+0915	silver	ḍàaŋu	bank
+0919	coal	waari	bank
+0920	tool	mòoḷa	bank
+0921	saw	ḷaaḷìṇ	bank
+0922	nail	ḍeela	bank
+0923	forge	ṇaaḍa	bank
+0924	bellows	ṭuuna	bank
+0925	wheel for pots	ḷuuṇa	bank
+0926	trade	keeḷu	bank
+0927	buy	puuri	bank
+0928	sell	waayi	bank
+0929	price	kàaṣu	bank
+0931	debt	ḷooṣu	bank
+0932	pay	baa	bank
+0933	market	ḍeebi	bank
+0935	goods	ṇaṭuuḷa	bank
+0936	weigh	pùu	bank
+0938	profit	taaḷa	bank
+0939	cheat	ṇiiṣu	bank
+0943	contract	gooḍi	bank
+0944	wage	ṣòoŋa	bank
+0945	hire	ḍori	bank
+0946	boat	peeŋu	bank
+0948	canoe or skin boat	ṇeeḷ	bank
+0949	raft	beeŋa	bank
+0950	paddle	ŋèeṇu	bank
+0951	sail	kuuḷi	bank
+0952	mast	kaa	bank
+0955	steersman	wuuṣi	bank
+0956	sailor	dùu	bank
+0957	ferry	paamù	bank
+0958	fisherman	moḍi	bank
+0959	fish hook	ṭiili	bank
+0960	harpoon	kiiyu	bank
+0961	tar	ḍàabi	bank
+0962	hull	maaḍù	bank
+0963	row	raaṭù	bank
+0964	float along	sòoṇ	bank
+0965	sink	hòoŋa	bank
+0966	wreck	ḍaaḷo	bank
+0967	pilot	moobi	bank
+0968	ruler	hiiḷu	bank
+0970	queen or ruler's spouse	ṣòoḍu	bank
+0971	heir	ŋòoṇa	bank
+0972	lord	ta	bank
+0973	council	buu	bank
+0974	assembly	hiiyu	bank
+0975	elder	piiṇa	bank
+0976	judge	ŋeera	bank
+0979	tribute	miiḷa	bank
+0980	law	ṭàaṣi	bank
+0981	custom	hiira	bank
+0982	court of law	ŋeeḷa	bank
+0983	witness	ṭòoṇ	bank
+0984	oath	teera	bank
+0985	crime	ḍuumu	bank
+0986	theft	tòoḍa	bank
+0987	murder	taaṇi	bank
+0988	punishment	ṭeeṭa	bank
+0989	fine	koori	bank
+0991	free person	ḷaaḷa	bank
+0992	bound servant, slave	ḍàa	bank
+0993	citizen, member	ṇooni	bank
+0994	realm	ṭòoŋ	bank
+0997	envoy	wuuḍi	bank
+0998	treaty	ṭaara	bank
+0999	crown or badge of rule	ṭuuṣa	bank
+1001	flag, standard	kòoḷa	bank
+1003	inherit	pa	bank
+1004	rule (verb)	ri	bank
+1005	obey	hòoli	bank
+1006	rebel	ṭiiḍa	bank
+1007	petition	gi	bank
+1009	war	gaaṇi	bank
+1010	battle	pooṣu	bank
+1012	soldier	huuṭi	bank
+1013	warrior	ṇeela	bank
+1014	guard	ḍaaḍi	bank
+1016	scout	ḷèeḍu	bank
+1017	spear	kooŋa	bank
+1019	bow	kaluuṭa	bank
+1020	arrow	booḷa	bank
+1021	shield	kòon	bank
+1026	siege	kòoba	bank
+1027	raid	ṭeeŋu	bank
+1028	victory	huḷi	bank
+1029	defeat	ŋeema	bank
+1030	peace	ṣòoḍa	bank
+1031	truce	siiṇa	bank
+1032	captive	taaŋa	bank
+1033	ransom	kòoṇa	bank
+1034	plunder	ruumi	bank
+1035	wound	reeḷi	bank
+1036	spy	tòoṭa	bank
+1041	scribe	ḍàaṇu	bank
+1043	student	ṭiiru	bank
+1044	teacher	ṭaaṭa	bank
+1050	medicine	beeḷi	bank
+1051	healer	ṭaari	bank
+1053	disease	heel	bank
+1054	plague	ŋii	bank
+1055	fever	maaḷi	bank
+1056	madness	ṭooṇi	bank
+1057	history	bòoḷ	bank
+1058	poem	gòola	bank
+1059	song	ṭooṇa	bank
+1060	riddle	puḍi	bank
+1061	proverb	mùur	bank
+1062	language	boori	bank
+1063	translate	ṭaaṇìḷ	bank
+1064	interpreter	kòoṇu	bank
+1065	drum	ṭuuṇi	bank
+1066	flute	kàaru	bank
+1068	dance (noun)	pòona	bank
+1069	mask	ṣuubi	bank
+1071	paint	ḷàami	bank
+1072	carve	ḍaaṭi	bank
+1073	picture	ḷoṣi	bank
+1074	statue	teeṭi	bank
+1075	game	kiiri	bank
+1077	wrestling	ṇaara	bank
+1078	race	ḷàaṣu	bank
+1079	festival	ròoma	bank
+1080	gift	ṭiila	bank
+1081	story	wòori	bank
+1082	joke (noun)	yaaḍa	bank
+1083	toy or puppet	ki	bank
+1084	colour	kàaḍu	bank
+1095	birth	wuul	bank
+1096	naming	màaḷi	bank
+1097	coming of age	weelu	bank
+1098	betrothal	huumu	bank
+1099	marriage	ḷi	bank
+1100	bride-wealth or dowry	ṇi	bank
+1101	divorce	geeri	bank
+1102	old age	ŋoola	bank
+1103	death	ḍaaṇi	bank
+1104	corpse	maaḷa	bank
+1105	burial or other way with the dead	ṭeeḷi	bank
+1106	funeral	wàaṣu	bank
+1107	mourning	muumi	bank
+1108	will, inheritance	ṣuṭi	bank
+1109	birthday or year-count	ŋàaṭu	bank
+1110	honour	ṣeeṭa	bank
+1111	shame	ṇòoḷi	bank
+1112	duty	gòoṇa	bank
+1113	mercy	ṣaa	bank
+1114	justice	riiyo	bank
+1115	freedom	ṭeeḷu	bank
+1116	courage	sòoru	bank
+1117	patience	peeṇa	bank
+1118	greed	ṇooŋi	bank
+1119	pride	kàari	bank
+1120	envy	pàanu	bank
+1121	wisdom	tàaṭi	bank
+1122	luck	peeḍa	bank
+1123	fate	gùu	bank
+1124	guilt	ṇòon	bank
+1125	debt of thanks	ṣàaḍi	bank
+1126	insult	been	bank
+1127	revenge	giiḍu	bank
+1128	truth	ṭaalù	bank
+1129	peace of mind	ṭiira	bank
+1130	abundance	màaṣi	bank
+1131	beauty	yaala	bank
+1132	order	dòoṇi	bank
+1133	danger	ṇuun	bank
+1134	secret	ṣàaḷu	bank
+1135	the virtue this people prizes most	wàani	bank
+1136	power, god	heeṣi	bank
+1137	small local spirit	ḷoo	bank
+1138	demon, hostile power	ṭuun	bank
+1139	remnant, ghost	ṇooŋa	bank
+1140	soul or self	ṭori	bank
+1141	breath-soul, if separate	ŋaaḍa	bank
+1142	the remembered dead	ḷeeḍi	bank
+1143	the forgotten dead	ŋàa	bank
+1144	mana, as common people name it	ḷaaṇa	bank
+1145	mana well	saaḷa	bank
+1146	dense, strong ground	saaḍù	bank
+1147	thin, bad ground	bi	bank
+1148	the uneasy feeling of a strong place	ḷòor	bank
+1149	haunted	sàaŋi	bank
+1150	sign, omen	kùumu	bank
+1151	magic	keeŋi	bank
+1152	magician	ḍàaṭu	bank
+1153	witch or harmful magician	ṇeebi	bank
+1154	diviner	reela	bank
+1155	medium for the dead	tòona	bank
+1156	sensitive person	ṭaaṇa	bank
+1157	familiar beast	saari	bank
+1158	enchanted thing	peera	bank
+1159	ward	siiŋi	bank
+1160	curse	sòoḷi	bank
+1161	blessing	kooŋ	bank
+1162	prophecy	hàalu	bank
+1163	sleeping god	muura	bank
+1164	a power that has two faces	bòoḷu	bank
+1165	land spoiled by magic	ṣuuḷi	bank
+1166	a gate or passing between far places	kuṇi	bank
+1167	read the unseen	kuun-	bank
+1168	press a shape on things, conjure	ḷool-	bank
+1169	keep from fading, sustain	ṇàan-	bank
+1170	wear away, blight	raaṇ-	bank
+1171	bind two things	ṣiir-	bank
+1172	send across distance	màaḷ-	bank
+1173	feed a power	ruur-	bank
+1174	starve a power	daal-	bank
+1175	banish	taaṇ-	bank
+1176	summon	kiiṇ-	bank
+1177	raise the dead	ṇiiṇ-	bank
+1178	true-killing (leaving nothing to linger)	woor-	bank
+1179	overreach and be spent	raaŋ-	bank
+1180	lift a curse	ṭaan-	bank
+1181	preserve food by craft	sàar-	bank

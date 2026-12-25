@@ -1,0 +1,10 @@
+# State 58: standard of 7.1.1, the old colony across the ocean, settled about 760 years ago and among speakers of 24.1 since.
+V = a e i o u
+# 1. uo is kept, as in the temple city: the settlers left before it became ue.
+ue -> uo
+# 2. The last a is kept, also shared with the temple city.
+({V}[^#]*)e# => \1a#
+# 3. New: tz at the start of a word is plain s: tzuel > suol (one). The ejective tz' is left alone.
+#tz(?!') => #s
+# 4. New: kh at the start of a word is only breathed, as in the forest colony: khasun > hasun (iron).
+#kh(?=[aeiou]) => #h

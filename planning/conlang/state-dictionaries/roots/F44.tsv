@@ -1,0 +1,1058 @@
+id	meaning	proto	source
+0001	I	ên	attested: I
+0002	you (one)	nê	bank
+0003	he, she, it	ha	attested: he, she
+0004	we (with you)	zirya	bank
+0005	we (without you)	mêwa	attested: we
+0006	you (many)	ðas	attested: you (one)
+0007	they	han	attested: they
+0008	this	hêzhaf	bank
+0009	that	nîv	bank
+0010	who	hlêla	bank
+0011	what	shôwis	bank
+0012	where	êl	bank
+0013	when	zimya	bank
+0014	how	liv	bank
+0015	why	aimu	bank
+0016	not	fâva	bank
+0017	no	hwelmya	bank
+0018	yes	zâsa	bank
+0019	and	wyêni	bank
+0020	or	eli	bank
+0021	if	rêlza	bank
+0022	because	xuli	bank
+0023	all	leiva	bank
+0024	some	ira	bank
+0025	none	xas	bank
+0026	other	ghêva	bank
+0027	same	ilve	bank
+0028	only	lêhla	bank
+0029	again	hôzha	bank
+0030	very	hwâla	bank
+0031	perhaps	mau	bank
+0033	there	zharu	bank
+0034	now	on	bank
+0035	then	ðeiwa	bank
+0036	soon	ðiuva	bank
+0037	long ago	hwêsav	bank
+0038	always	imê	bank
+0039	never	lowa	bank
+0040	already	fûma	bank
+0041	self	ilvu	bank
+0042	one	iu	attested: one
+0043	two	zen	attested: two
+0044	three	fâl	attested: three
+0045	four	nyau	attested: four
+0046	five	hwisa	attested: five
+0047	six	saur	bank
+0048	seven	þîlma	bank
+0049	eight	hlevi	bank
+0050	nine	nêwar	bank
+0051	ten	shâm	attested: ten
+0052	twenty	ðewya	bank
+0055	half	êþ	bank
+0056	first	xêzha	bank
+0057	last	shyau	bank
+0058	many	aunâlm	bank
+0059	few	môþla	bank
+0060	enough	vîlvu	bank
+0061	count	ðâwa	bank
+0062	measure	hlâra	bank
+0064	a pace or arm's length (a unit)	hwiura	bank
+0065	a day's journey (a unit)	xainuv	bank
+0066	pair	mâma	bank
+0067	part, share	izê	bank
+0068	person	san	bank
+0069	man	hemi	bank
+0070	woman	voma	bank
+0071	child	ula	attested: child
+0072	boy	zhuri	bank
+0073	girl	hleima	bank
+0074	infant	ðênzi	bank
+0075	old person	hlâla	bank
+0076	name	hêso	attested: name
+0077	a people, folk	hiumra	bank
+0078	friend	iþ	bank
+0079	enemy	vôlze	bank
+0080	stranger	mûla	bank
+0081	guest	zhiuma	bank
+0082	neighbour	lôvla	bank
+0083	crowd	lâlm	bank
+0084	mother	nyêmi	attested: mother
+0085	father	hûva	attested: father
+0086	elder sibling	aunâ	bank
+0087	younger sibling	huhli	bank
+0088	son	zûla	bank
+0089	daughter	auwâs	bank
+0090	grandparent	sîs	bank
+0091	grandchild	hlima	bank
+0092	mother's sibling	vêzha	bank
+0093	father's sibling	ninu	bank
+0094	husband	enzi	bank
+0095	wife	lâv	bank
+0096	parent-in-law	zôvis	bank
+0097	ancestor	hlyau	bank
+0098	clan, lineage	sihla	bank
+0099	household	vân	bank
+0100	orphan	far	bank
+0101	widow, widower	uzhi	bank
+0102	head	hwâma	attested: head
+0103	hair	mêmi	bank
+0104	face	inal	bank
+0105	eye	sîla	attested: eye
+0106	ear	sâm	bank
+0107	nose	fêlm	bank
+0108	mouth	venya	attested: mouth
+0109	tooth	zyau	bank
+0110	tongue	hlê	bank
+0111	neck	ilvê	bank
+0112	throat	hlilm	bank
+0113	shoulder	om	bank
+0114	arm	hamre	bank
+0115	hand	halu	attested: hand
+0116	finger	hwûsha	bank
+0117	nail, claw	hwazhi	bank
+0118	chest	oþle	bank
+0119	breast	lauwa	bank
+0120	back	nona	bank
+0121	belly	shasi	bank
+0122	heart	ðûsi	attested: heart
+0123	liver	ailya	bank
+0124	lung	hwiþ	bank
+0125	bone	ezhi	attested: bone
+0126	skin, hide	zawe	attested: skin
+0127	blood	nyara	attested: blood
+0128	flesh	lê	bank
+0129	fat	wola	bank
+0130	leg	lêzhiu	bank
+0131	knee	sîfrai	bank
+0132	foot	rova	attested: foot
+0133	voice	if	bank
+0134	breath	hau	attested: breath
+0135	tear	zhîla	bank
+0136	sweat	auþlâs	bank
+0137	spit	mola	bank
+0138	urine	ghêus	bank
+0139	dung	sâma	bank
+0140	body	þêla	bank
+0141	tail	þawi	bank
+0142	horn	lale	bank
+0143	wing	mosa	bank
+0144	feather	al	bank
+0145	egg	sîl	bank
+0146	scar	lôlvin	bank
+0147	see	nyel-	attested: see
+0148	look at	auþ-	bank
+0149	hear	zil-	attested: hear
+0150	listen	im-	bank
+0151	smell	xyen-	bank
+0152	touch	hwyen-	bank
+0153	taste	zhas-	bank
+0154	eat	sen-	attested: eat
+0155	drink	nar-	bank
+0156	bite	los-	bank
+0157	chew	hyes-	bank
+0158	swallow	hwir-	bank
+0159	suck	zher-	bank
+0160	breathe	aul-	bank
+0161	cough	zin-	bank
+0162	vomit	nir-	bank
+0163	laugh	ghol-	bank
+0164	weep	zau-	bank
+0165	sing	hwin-	attested: sing
+0166	sleep	zom-	attested: sleep
+0167	dream	feþ-	bank
+0168	wake	len-	bank
+0169	be born	ðolm-	bank
+0170	bear a child	lel-	bank
+0171	grow	ryel-	bank
+0172	live	in-	bank
+0173	die	fas-	attested: die
+0174	kill	hyen-	bank
+0175	be ill	syon-	bank
+0176	heal	ðiþ-	bank
+0177	ache	fim-	bank
+0178	bleed	ghif-	bank
+0179	be tired	zer-	bank
+0180	hunger	ir-	bank
+0181	thirst	hlos-	bank
+0182	fear	þen-	bank
+0183	blush	hlar-	bank
+0184	go	ven-	attested: go
+0185	come	lir-	attested: come
+0186	walk	val-	bank
+0187	run	meþ-	bank
+0188	climb	þeþ-	bank
+0189	fall	niþ-	bank
+0190	jump	hlan-	bank
+0191	swim	hlil-	bank
+0192	fly	nyev-	bank
+0193	crawl	wil-	bank
+0194	dance	xil-	bank
+0195	stand	fin-	bank
+0196	sit	hwyes-	bank
+0197	lie	hyev-	bank
+0198	hang	hler-	bank
+0199	turn	aur-	bank
+0200	return	rin-	bank
+0201	arrive	him-	bank
+0202	leave	zhau-	bank
+0203	enter	ðau-	bank
+0204	go out	zal-	bank
+0205	follow	nyos-	bank
+0206	lead	woþ-	bank
+0207	flee	ðilm-	bank
+0208	hide	shau-	bank
+0209	seek	lin-	bank
+0210	find	son-	bank
+0211	lose	lev-	bank
+0212	stay	lil-	bank
+0213	meet	nin-	bank
+0214	pass by	sem-	bank
+0215	cross over	hir-	bank
+0216	hold	mam-	bank
+0217	take	hwal-	attested: take
+0218	give	ðen-	attested: give
+0219	put	nen-	bank
+0220	carry	hlis-	bank
+0221	throw	nel-	bank
+0222	pull	ðyen-	bank
+0223	push	zas-	bank
+0224	tie	il-	bank
+0225	untie	ghes-	bank
+0226	cut	naþ-	bank
+0227	split	nyor-	bank
+0228	break	hwer-	bank
+0229	hit	vyor-	bank
+0230	rub	ghen-	bank
+0231	scratch	hleþ-	bank
+0232	wash	hwil-	bank
+0233	wipe	ðis-	bank
+0234	press, squeeze	rol-	bank
+0235	fold	freþ-	bank
+0236	open	zel-	bank
+0237	shut	men-	bank
+0238	dig	hwau-	bank
+0239	cover	hal-	bank
+0240	fill	nev-	bank
+0241	pour	lam-	bank
+0242	mix	fem-	bank
+0243	make	ler-	bank
+0244	use	mem-	bank
+0245	mend	lav-	bank
+0246	sew	zam-	bank
+0247	weave	wen-	bank
+0248	plait	aum-	bank
+0249	beat with a hammer	zhef-	bank
+0250	burn (something)	van-	bank
+0251	cook	hwel-	bank
+0252	roast	shom-	bank
+0253	boil	syev-	bank
+0254	grind	var-	bank
+0255	sharpen	hol-	bank
+0256	light (a fire)	ghyel-	bank
+0257	put out (a fire)	mir-	bank
+0258	know	vir-	bank
+0259	think	hwos-	bank
+0260	understand	mel-	bank
+0261	remember	ves-	bank
+0262	forget	sim-	bank
+0263	learn	vyen-	bank
+0264	teach	hlim-	bank
+0265	want	zhin-	bank
+0266	love	hwen-	bank
+0267	hate	þos-	bank
+0268	hope	is-	bank
+0269	trust	hil-	bank
+0270	be angry	saþ-	bank
+0271	be ashamed	wiv-	bank
+0272	be glad	nan-	bank
+0273	grieve	hlyef-	bank
+0274	say	min-	bank
+0275	speak	ver-	attested: speak
+0276	ask	hlon-	bank
+0277	answer	hof-	bank
+0278	call	lyol-	bank
+0279	shout	ðom-	bank
+0280	whisper	hwis-	bank
+0281	tell a story	shyol-	bank
+0282	promise	fres-	bank
+0283	lie, deceive	mar-	bank
+0284	praise	ðin-	bank
+0285	mock	non-	bank
+0286	curse (swear at)	sin-	bank
+0287	thank	ghau-	bank
+0288	greet	wyom-	bank
+0289	agree	lol-	bank
+0290	quarrel	wam-	bank
+0291	play	vau-	bank
+0292	joke	lalm-	bank
+0293	be, exist	hen-	attested: be
+0294	become	xom-	bank
+0295	have	ðon-	bank
+0296	be like	þin-	bank
+0297	be able	ghor-	bank
+0298	must	zef-	bank
+0299	begin	hlaþ-	bank
+0300	end	zar-	bank
+0301	happen	hlen-	bank
+0302	wait	hlom-	bank
+0303	change	zhem-	bank
+0304	help	leþ-	bank
+0305	hinder	lov-	bank
+0306	share	wyen-	bank
+0307	belong	gher-	bank
+0308	sun	ilze	attested: sun
+0309	the great moon	hlêun	attested: the great moon
+0310	the small moon	ninya	attested: the small moon
+0311	star	zeli	attested: star
+0312	sky	hwona	bank
+0313	cloud	ailu	bank
+0314	rain	ufra	attested: rain
+0315	snow	aifru	bank
+0316	ice	mâla	bank
+0317	frost	ðainu	bank
+0318	hail	hwôni	bank
+0319	fog, mist	zhâva	bank
+0320	dew	hwyanza	bank
+0321	wind	imrê	bank
+0322	storm	uvla	bank
+0323	thunder	ðîna	bank
+0324	lightning	muza	bank
+0325	rainbow	aivu	bank
+0326	fire	vasha	attested: fire
+0327	flame	wêwa	bank
+0328	smoke	frêus	bank
+0329	ash	vâma	bank
+0330	ember	fasa	bank
+0331	light	xêla	attested: light
+0332	dark	ole	bank
+0333	shadow	mohla	attested: shadow
+0334	heat	wîsa	bank
+0335	cold	hauva	bank
+0336	an eclipse	liura	bank
+0337	the two moons full together	samru	bank
+0338	day	shola	bank
+0339	night	zhôma	attested: night
+0340	dawn	ime	bank
+0341	noon	rôlzim	bank
+0342	dusk	hwône	attested: dusk
+0343	yesterday	iva	bank
+0344	today	zhûna	bank
+0345	tomorrow	meþli	bank
+0347	month (great moon)	am	bank
+0348	round of the small moon	huri	bank
+0349	year	valvu	bank
+0350	season	hwâlza	bank
+0351	dry season	þêma	bank
+0352	wet season	ðeþli	bank
+0353	winter	aþ	bank
+0354	spring	ainu	attested: spring
+0355	summer	inê	bank
+0356	autumn	nîhla	bank
+0357	age, era	lêra	bank
+0358	big	wâs	bank
+0359	small	izhal	bank
+0360	long	sowa	bank
+0361	short	hlîvu	bank
+0362	tall	hlîþla	bank
+0363	wide	hila	bank
+0364	narrow	hwef	bank
+0365	thick	hevya	bank
+0366	thin	or	bank
+0367	deep	wau	bank
+0368	shallow	iwu	bank
+0369	full	aumâ	bank
+0370	empty	hlôlva	bank
+0371	heavy	zâs	bank
+0372	light in weight	hweþ	bank
+0373	hard	hare	bank
+0374	soft	lal	bank
+0375	rough	fraihlu	bank
+0376	smooth	zewya	bank
+0377	sharp	sumra	bank
+0378	blunt	zêr	bank
+0379	wet	zim	bank
+0380	dry	onzo	bank
+0381	hot	ða	bank
+0382	cold to the touch	ghûnza	bank
+0383	warm	hwan	bank
+0384	cool	one	bank
+0385	new	ailvu	bank
+0386	old (of things)	þâl	bank
+0387	young	mauma	bank
+0388	good	hwa	bank
+0389	bad	aiwya	bank
+0390	true	fryavla	bank
+0391	false	rîzu	bank
+0392	strong	frêma	bank
+0393	weak	mailu	bank
+0394	fast	ðili	bank
+0395	slow	hêra	bank
+0396	clean	zira	bank
+0397	dirty	ðizha	bank
+0398	beautiful	fân	bank
+0399	ugly	sel	bank
+0400	straight	þôhle	bank
+0401	crooked	oþlo	bank
+0402	round	ghiura	bank
+0403	flat	mîna	bank
+0404	ripe	sûvli	bank
+0405	rotten	sali	bank
+0406	raw	xul	bank
+0407	sweet	aulmâ	bank
+0408	salty	imralm	bank
+0409	bitter	xeizha	bank
+0410	sour	ihlê	bank
+0411	loud	wa	bank
+0412	silent	ðân	bank
+0413	wild	nâr	bank
+0414	tame	efri	bank
+0415	rich	faimu	bank
+0416	poor	þôma	bank
+0417	brave	hiva	bank
+0418	wise	homa	bank
+0419	foolish	iwê	bank
+0420	kind	hlauþ	bank
+0421	cruel	zhêwaþ	bank
+0422	holy, set apart	sari	bank
+0423	alone	fomra	bank
+0424	hollow	suvi	attested: hollow, inner room
+0425	steep	þîra	bank
+0426	shining	fravlu	bank
+0427	broken	zheivla	bank
+0428	left	xaivun	bank
+0429	right	aulâl	bank
+0430	white	sâva	attested: white
+0431	black	muþ	attested: black
+0432	red	zhâr	attested: red
+0433	green	fren	attested: green
+0434	yellow	ilva	attested: yellow
+0435	blue	hwêl	attested: blue
+0436	brown	sairu	bank
+0437	grey	hwaura	bank
+0438	violet	uzha	bank
+0439	spotted	hwar	bank
+0440	striped	zêla	bank
+0441	up, above	sef	bank
+0442	down, below	fran	bank
+0443	inside	xeni	bank
+0444	outside	lani	bank
+0445	front	auzhân	bank
+0446	behind	hliura	bank
+0447	near	heiza	bank
+0448	far	hlêma	bank
+0449	middle	vem	bank
+0450	edge	zôfra	bank
+0451	side	frauma	bank
+0452	end, tip	hlavi	bank
+0453	bottom, base	vîzai	bank
+0454	top, summit	êv	bank
+0455	between	hlani	bank
+0456	around	hêla	bank
+0457	sunrise side (east)	ðiuna	bank
+0458	sunset side (west)	frun	bank
+0459	north	una	bank
+0460	south	ile	bank
+0461	upstream	hlin	bank
+0462	downstream	ôsa	bank
+0463	inland	wêfriu	bank
+0464	seaward	zyanza	bank
+0465	this side	ifrê	bank
+0466	the far side	auþlâr	bank
+0467	the frame the language itself uses (wind, slope, bank)	maisun	bank
+0468	water	liwa	attested: water
+0469	river	maul	bank
+0470	great river	airya	bank
+0471	stream, brook	hlâsa	bank
+0472	spring, source	na	bank
+0473	seasonal stream, dry bed	hla	bank
+0474	headwaters	soþla	bank
+0475	tributary	zun	bank
+0476	confluence	irê	bank
+0477	river fork	ghiuvu	bank
+0478	river mouth	hlôþli	bank
+0479	delta	ose	bank
+0480	estuary	hlura	bank
+0481	meander, bend	ðê	bank
+0482	oxbow	sala	bank
+0483	ford	ghîsa	bank
+0484	rapids	ilu	bank
+0485	waterfall	xemi	bank
+0486	gorge	iza	bank
+0487	river island	xuwi	bank
+0488	sandbar	rer	bank
+0489	bank (of a river)	hlâfra	bank
+0490	floodplain	ihlu	bank
+0491	flood	ðâzha	bank
+0493	ditch	wân	bank
+0494	dam, weir	zêþla	bank
+0495	pool	naishu	bank
+0496	pond	sân	bank
+0497	lake	vivu	bank
+0498	lake with no outlet	nêra	bank
+0499	lagoon	izhê	bank
+0500	marsh	shêhli	bank
+0501	reed swamp	ina	bank
+0502	bog	lâwa	bank
+0503	well	havlu	bank
+0504	hot spring	frûmri	bank
+0505	still water, slack	fâwa	bank
+0506	whirlpool	aizhya	bank
+0507	wide water crossing, ferry place	myala	bank
+0508	earth, ground	mova	attested: earth
+0509	land, country	eni	bank
+0510	mountain	melzya	bank
+0511	mountain range	zôve	bank
+0512	peak	xare	bank
+0513	ridge	lyana	bank
+0514	saddle, pass	ohlo	bank
+0515	spur	hôli	bank
+0516	slope	ðimya	bank
+0517	foot of a mountain	lis	bank
+0518	hill	hlîma	attested: hill
+0519	low round hill	hweri	bank
+0520	lone hill	fahle	bank
+0521	plateau, tableland	omre	bank
+0522	cliff	has	bank
+0523	ledge, terrace	hlama	bank
+0524	valley	vamu	bank
+0525	side valley	ðiuru	bank
+0526	hollow, basin	vîsa	bank
+0527	cave	ghaura	attested: cave
+0528	overhang	ghosha	bank
+0529	sinkhole	vôfra	bank
+0530	ravine	hlêvu	bank
+0531	boulder	zhes	bank
+0532	stone	seira	attested: stone
+0533	gravel	êr	bank
+0534	scree	ulza	bank
+0535	landslide	hêriu	bank
+0536	sunny side	râs	bank
+0537	shaded side	hwiuma	bank
+0538	crater	usi	bank
+0539	earthquake	hlêl	bank
+0540	plain	mêra	bank
+0541	meadow	imre	bank
+0542	pasture	vola	bank
+0543	steppe	rînza	bank
+0544	heath	zhusa	bank
+0545	waste ground	ghên	bank
+0546	clearing	zhîþ	bank
+0547	burnt ground	frêmo	bank
+0548	forest	xer	bank
+0549	grove	musa	bank
+0550	dense wood, thicket	hlaru	bank
+0551	edge of the forest	zhôlve	bank
+0552	lone tree	wizhu	bank
+0553	mud	hwûsa	bank
+0554	clay	hwêun	bank
+0555	sand	hwowa	bank
+0556	silt	weira	bank
+0557	black soil	ðîva	bank
+0558	red soil	ghaiwul	bank
+0559	chalk, pale rock	nûma	bank
+0560	salt pan	ðâþ	bank
+0561	dust	solza	bank
+0562	field	sêlal	bank
+0563	fallow	nihla	bank
+0564	terrace field	shîmai	bank
+0565	orchard	no	bank
+0566	garden	ozho	bank
+0567	hedge, boundary strip	fâþ	bank
+0568	sea	noma	bank
+0569	open sea	les	bank
+0570	coast, shore	hwêur	bank
+0571	beach	hlalma	bank
+0572	cape	uri	bank
+0573	peninsula	seþ	bank
+0574	bay	femi	bank
+0575	gulf	niwa	bank
+0576	strait	ghyêsi	bank
+0577	island	frila	bank
+0578	islet	frûfra	bank
+0579	chain of islands	nûþla	bank
+0580	reef	hlâr	bank
+0581	sea cliff	zêma	bank
+0582	sea cave	aihlya	bank
+0583	tidal flat	aisu	bank
+0584	salt marsh	uþla	bank
+0586	anchorage	hâs	bank
+0587	current	ghila	bank
+0588	tide	mavlu	bank
+0589	the double spring tide	shiþla	bank
+0590	ebb	ðôva	bank
+0591	wave	savi	bank
+0592	surf	wel	bank
+0593	foam	hlôna	bank
+0594	shoal	hliusha	bank
+0595	the drop to deep water	uwi	bank
+0596	dune	ran	bank
+0597	dune sea	hwilva	bank
+0598	stony desert	lôle	bank
+0599	dry wash	zairuþ	bank
+0601	mirage	hlûmi	bank
+0602	dust storm	ðavu	bank
+0603	salt lake	siuva	bank
+0604	date or desert palm	sê	bank
+0605	thornbush	ðaf	bank
+0606	caravan track	hlo	bank
+0607	well shaft	hwaþla	bank
+0609	a rain that never reaches the ground	uva	bank
+0610	glacier	aumân	bank
+0611	snowfield	hîs	bank
+0612	snow on the ground	xê	bank
+0613	snowdrift	suva	bank
+0614	frozen ground	sêra	bank
+0615	sea ice	ishu	bank
+0616	ice edge	man	bank
+0617	crevasse	vo	bank
+0618	tundra	zho	bank
+0619	northern forest	mêma	bank
+0620	thaw	feihla	bank
+0621	polar night	ðihla	bank
+0622	midnight sun	va	bank
+0623	sledge road	shamu	bank
+0624	lights in the night sky	imalm	bank
+0625	rainforest	uli	bank
+0626	canopy	mora	bank
+0627	forest floor	þanu	bank
+0628	liana	leli	bank
+0629	buttress root	zola	bank
+0630	flooded forest	sôfrif	bank
+0631	mangrove	shîn	bank
+0632	cloud forest	her	bank
+0633	giant tree	mîva	bank
+0634	bamboo or cane	ohle	bank
+0635	tree fern	mîra	bank
+0636	leaf rain, drip	hlun	bank
+0637	volcano	ghizhi	bank
+0638	lava	sîzu	bank
+0639	hardened lava	ðâva	bank
+0640	steam vent	ifre	bank
+0641	pumice	fril	bank
+0642	ash fall	ma	bank
+0643	crater lake	noza	bank
+0645	obsidian	frirya	bank
+0646	homestead	rêuv	bank
+0647	hamlet	nyasa	bank
+0648	village	gho	bank
+0650	town	ful	bank
+0653	quarter of a town	so	bank
+0654	street	ðôve	bank
+0655	square	zân	bank
+0656	road	lâl	bank
+0657	path	mima	bank
+0658	crossroads	hlâf	bank
+0659	bridge	ura	bank
+0660	gate	zhumra	bank
+0661	wall	voza	bank
+0662	tower	shiulva	bank
+0663	fort	hêuþ	bank
+0664	camp	lisha	bank
+0666	mill	zhê	bank
+0667	kiln	môwa	bank
+0668	mine	viuvu	bank
+0669	quarry	fyau	bank
+0670	salt works	airu	bank
+0671	granary	fûlmi	bank
+0672	landing	mûlmi	bank
+0673	border	fîra	bank
+0674	border stone	wauva	bank
+0675	ruin	weisha	bank
+0676	mound over a ruin	nuvli	bank
+0677	grave	av	bank
+0678	graveyard	ðo	bank
+0679	shrine	vênal	bank
+0681	watch hill	umri	bank
+0682	abandoned village	remi	bank
+0683	new settlement	mînai	bank
+0684	land held by a lord	hîwen	bank
+0685	common land	wên	bank
+0705	tree	ozhe	attested: tree
+0706	leaf	lîf	attested: leaf
+0707	root	uma	bank
+0708	bark	fali	bank
+0709	branch	nilu	bank
+0710	trunk	wêlvaf	bank
+0711	flower	fiula	attested: flower
+0712	fruit	misu	attested: fruit
+0713	seed	zana	bank
+0714	berry	sîma	bank
+0715	nut	hilza	bank
+0716	thorn	uwa	bank
+0717	grass	vaun	bank
+0718	reed	êlm	bank
+0719	moss	rel	bank
+0720	mushroom	ghêsa	bank
+0721	vine	nôme	bank
+0722	herb	aufrâ	bank
+0723	wood	wêwo	bank
+0724	resin	wova	bank
+0725	sap	sêl	bank
+0726	straw	lîru	bank
+0735	animal	miuma	bank
+0736	bird	menzya	bank
+0737	fish	sal	bank
+0738	snake	zeri	bank
+0739	louse	hliva	bank
+0740	fly (insect)	oro	bank
+0741	mosquito	mêno	bank
+0742	ant	þêvas	bank
+0743	bee	hwiza	attested: bee
+0744	spider	hivi	bank
+0745	worm	þûhla	bank
+0746	butterfly or moth	fro	bank
+0747	frog	zaiwu	bank
+0748	lizard	wef	bank
+0749	turtle	mîmu	bank
+0750	mouse, rat	ive	bank
+0751	bat	mawe	bank
+0752	hare	ghura	bank
+0753	deer	mê	bank
+0754	wild pig	hlalze	bank
+0755	wolf or wild dog	hwiusa	bank
+0756	bear	ewi	bank
+0758	fox	zhêna	attested: fox
+0759	monkey	mesya	bank
+0760	seal	ishe	bank
+0761	whale	hwômir	bank
+0762	eagle	zûvli	bank
+0763	crow	mêv	bank
+0764	owl	rûwa	attested: owl
+0765	dove	ghôza	bank
+0766	waterbird	ghêla	bank
+0767	crane	zhêvlu	bank
+0768	crab	faþ	bank
+0769	shellfish	mân	bank
+0770	eel	fêna	bank
+0774	dog	ghê	bank
+0775	cattle	lînu	bank
+0776	ox	uni	bank
+0777	cow	xoma	bank
+0778	calf	hlâv	bank
+0779	sheep	fâs	bank
+0780	goat	frûva	bank
+0781	pig	ghîmai	bank
+0782	fowl	hêzhas	bank
+0786	milk	aimya	bank
+0787	wool	aimru	bank
+0788	herd	nôwe	bank
+0789	flock	sîna	bank
+0790	herder	meli	bank
+0792	yoke	auþlâ	bank
+0793	cart	hwyalma	bank
+0794	wheel	vozha	bank
+0795	ride	ghân	bank
+0796	graze	nêlziu	bank
+0797	slaughter	nêna	bank
+0798	grain	zûma	attested: grain
+0802	bean	zîlzu	bank
+0803	onion or garlic	frîna	bank
+0804	root crop	hiuma	bank
+0805	gourd	vavlu	bank
+0806	fruit tree	lâs	bank
+0807	oil	fowa	bank
+0808	oil tree	nun	bank
+0809	flour	mêlva	bank
+0810	bread or the staple dish	hwûli	bank
+0811	porridge	fahli	bank
+0812	soup	hainum	bank
+0813	meat	malu	bank
+0814	salt	zênu	bank
+0815	honey	ainzu	attested: honey
+0816	cheese or curd	ðâs	bank
+0817	beer	hiuvu	bank
+0825	food	fîvlu	bank
+0826	meal	môfra	bank
+0827	feast	meila	bank
+0828	famine	sâr	bank
+0829	sow	ðiv-	bank
+0830	reap	ren-	bank
+0831	plough (noun)	hwelm-	bank
+0832	plough (verb)	ðes-	bank
+0833	hoe	hlel-	bank
+0834	sickle	ryol-	bank
+0835	thresh	hliþ-	bank
+0836	winnow	hilm-	bank
+0837	harvest	ner-	bank
+0838	dung the field	fyes-	bank
+0839	graft	fryen-	bank
+0840	prune	ghiþ-	bank
+0841	water the fields	shilm-	bank
+0842	plant out	lif-	bank
+0843	store	res-	bank
+0844	millstone	þon-	bank
+0845	sack	wis-	bank
+0846	furrow	mil-	bank
+0847	scarecrow, field guard	zyev-	bank
+0848	house	hwyêni	bank
+0849	door	sêni	attested: door
+0851	roof	ulma	bank
+0852	wall of a house	zhen	bank
+0853	floor	nêva	bank
+0854	hearth	sa	bank
+0855	room	zan	bank
+0856	bed	lila	bank
+0857	mat	zo	bank
+0858	lamp	lân	bank
+0859	pot	þîl	bank
+0860	bowl	aulzâv	bank
+0861	basket	hâra	bank
+0862	jar	hlîra	bank
+0863	box, chest	ðôfra	bank
+0864	knife	nemya	bank
+0865	axe	zolva	bank
+0866	hammer	laru	bank
+0867	needle	sêuv	bank
+0868	thread	iras	bank
+0869	rope	nimi	bank
+0870	net	hlyêsi	bank
+0871	stick	hîhla	bank
+0872	ladder	zhefrya	bank
+0873	broom	sêmu	bank
+0874	spoon	viv	bank
+0884	blanket	lâþ	bank
+0885	cradle	meni	bank
+0886	toy	hufra	bank
+0887	cloth	ghôsa	bank
+0888	garment	rauwa	bank
+0889	shirt or upper wrap	zizhi	bank
+0890	lower garment	vîvai	bank
+0891	coat, cloak	sainu	bank
+0892	belt	zufri	bank
+0893	shoe	lûlma	bank
+0894	hat	izu	bank
+0895	ring	hwêzho	bank
+0896	bead	shemi	bank
+0897	veil	hlau-	attested: veil, hide
+0900	linen	hêvan	bank
+0901	leather	aivya	bank
+0902	fur	vêlmu	bank
+0903	dye	ghisa	bank
+0904	wear	hwev	bank
+0905	naked	hlîn	bank
+0906	tattoo or body mark	hlaul	bank
+0907	comb	auvlâ	bank
+0908	smith	ailmu	bank
+0909	potter	lyau	bank
+0910	weaver	hilu	bank
+0911	carpenter	siulma	bank
+0912	iron	af	bank
+0913	copper	rau	bank
+0914	gold	hîren	bank
+0915	silver	lêfru	bank
+0919	coal	hwâsa	bank
+0920	tool	zâv	bank
+0921	saw	nyol-	attested: saw
+0922	nail	hlem	bank
+0923	forge	lur	bank
+0924	bellows	lîna	bank
+0925	wheel for pots	hêwan	bank
+0926	trade	nul	bank
+0927	buy	wima	bank
+0928	sell	êf	bank
+0929	price	mîmrai	bank
+0931	debt	auwâlm	bank
+0932	pay	ðiva	bank
+0933	market	iwe	bank
+0935	goods	hlilma	bank
+0936	weigh	isu	bank
+0938	profit	hlôlzi	bank
+0939	cheat	salm	bank
+0943	contract	niþla	bank
+0944	wage	la	bank
+0945	hire	mêvu	bank
+0946	boat	þenzya	bank
+0948	canoe or skin boat	wêmrav	bank
+0949	raft	zâva	bank
+0950	paddle	sêþlas	bank
+0951	sail	hliuru	bank
+0952	mast	hlini	bank
+0955	steersman	ghevya	bank
+0956	sailor	hlîla	bank
+0957	ferry	hôwin	bank
+0958	fisherman	lalma	bank
+0959	fish hook	fîwa	bank
+0960	harpoon	hlaþlu	bank
+0961	tar	holva	bank
+0962	hull	zênzan	bank
+0963	row	ise	bank
+0964	float along	ðelm	bank
+0965	sink	hevi	bank
+0966	wreck	ov	bank
+0967	pilot	wêma	bank
+0968	ruler	zhavi	bank
+0970	queen or ruler's spouse	zyêmi	bank
+0971	heir	ome	bank
+0972	lord	ðîla	bank
+0973	council	frêlzav	bank
+0974	assembly	sifrya	bank
+0975	elder	aulâ	attested: elder, long-lived one
+0976	judge	evi	bank
+0979	tribute	isha	bank
+0980	law	ove	bank
+0981	custom	fâzha	bank
+0982	court of law	hiwu	bank
+0983	witness	ushi	bank
+0984	oath	maun	bank
+0985	crime	zona	bank
+0986	theft	hinya	bank
+0987	murder	zhifra	bank
+0988	punishment	shel	bank
+0989	fine	raun	bank
+0991	free person	hîmu	bank
+0992	bound servant, slave	wiþlu	bank
+0993	citizen, member	râzha	bank
+0994	realm	sêur	bank
+0997	envoy	mêmiu	bank
+0998	treaty	hlêfriu	bank
+0999	crown or badge of rule	ônza	bank
+1001	flag, standard	frimri	bank
+1003	inherit	nûsa	bank
+1004	rule (verb)	vauma	bank
+1005	obey	mâl	bank
+1006	rebel	zheþ	bank
+1007	petition	zhaimu	bank
+1009	war	wîwa	bank
+1010	battle	xo	bank
+1012	soldier	wâl	bank
+1013	warrior	shem	bank
+1014	guard	siuþla	bank
+1016	scout	shôhla	bank
+1017	spear	hlîwev	bank
+1019	bow	wiushu	bank
+1020	arrow	hliuva	bank
+1021	shield	ðîþ	bank
+1026	siege	nal	bank
+1027	raid	hwevi	bank
+1028	victory	zelya	bank
+1029	defeat	fryêmi	bank
+1030	peace	eri	bank
+1031	truce	ês	bank
+1032	captive	havi	bank
+1033	ransom	xeri	bank
+1034	plunder	ilan	bank
+1035	wound	lêni	bank
+1036	spy	niuwa	bank
+1041	scribe	þîsai	bank
+1043	student	iþlav	bank
+1044	teacher	fêsi	bank
+1050	medicine	hyau	bank
+1051	healer	ôna	bank
+1053	disease	nêlam	bank
+1054	plague	mêvlu	bank
+1055	fever	hles	bank
+1056	madness	fun	bank
+1057	history	zhûmra	bank
+1058	poem	hwêfra	bank
+1059	song	râhla	bank
+1060	riddle	hlyêvi	bank
+1061	proverb	ðûva	bank
+1062	language	nôrin	bank
+1063	translate	fîhlai	bank
+1064	interpreter	lên	bank
+1065	drum	nilzya	bank
+1066	flute	aumrâr	bank
+1068	dance (noun)	þîfra	bank
+1069	mask	zuhla	bank
+1071	paint	isan	bank
+1072	carve	olo	bank
+1073	picture	hîma	bank
+1074	statue	hlêsi	bank
+1075	game	was	bank
+1077	wrestling	aulzâlm	bank
+1078	race	rulm	bank
+1079	festival	ðêvu	bank
+1080	gift	zimu	bank
+1081	story	þowa	bank
+1082	joke (noun)	hwosha	bank
+1083	toy or puppet	hwalza	bank
+1084	colour	þisi	bank
+1095	birth	mêlzas	bank
+1096	naming	hwoma	bank
+1097	coming of age	zâwa	bank
+1098	betrothal	fêþla	bank
+1099	marriage	lisya	bank
+1100	bride-wealth or dowry	fale	bank
+1101	divorce	mîþ	bank
+1102	old age	auwâ	bank
+1103	death	hlîzheþ	bank
+1104	corpse	safru	bank
+1105	burial or other way with the dead	aulâr	bank
+1106	funeral	hihla	bank
+1107	mourning	mivi	bank
+1108	will, inheritance	mowa	bank
+1109	birthday or year-count	hê	bank
+1110	honour	mêlm	bank
+1111	shame	hîshu	bank
+1112	duty	wûvi	bank
+1113	mercy	ilê	bank
+1114	justice	hlôli	bank
+1115	freedom	isê	bank
+1116	courage	frîmai	bank
+1117	patience	miwu	bank
+1118	greed	olme	bank
+1119	pride	hwîmra	bank
+1120	envy	sôve	bank
+1121	wisdom	þûla	bank
+1122	luck	zailvul	bank
+1123	fate	nyêsi	bank
+1124	guilt	ila	bank
+1125	debt of thanks	þimya	bank
+1126	insult	þosa	bank
+1127	revenge	fê	bank
+1128	truth	aunâþ	attested: a true seeing, truth
+1129	peace of mind	frîr	bank
+1130	abundance	fimya	bank
+1131	beauty	hwîs	bank
+1132	order	hâna	bank
+1133	danger	vêmru	bank
+1134	secret	rûla	bank
+1135	the virtue this people prizes most	zhelmi	bank
+1136	power, god	hwiuva	bank
+1137	small local spirit	vîru	bank
+1138	demon, hostile power	hôfril	bank
+1139	remnant, ghost	hovla	bank
+1140	soul or self	þîlm	bank
+1141	breath-soul, if separate	ghîvleþ	bank
+1142	the remembered dead	mer	bank
+1143	the forgotten dead	shaizhu	bank
+1144	mana, as common people name it	ziuva	bank
+1145	mana well	hwâv	bank
+1146	dense, strong ground	inaf	bank
+1147	thin, bad ground	omo	bank
+1148	the uneasy feeling of a strong place	hlolza	bank
+1149	haunted	wiula	bank
+1150	sign, omen	zêva	bank
+1151	magic	ore	bank
+1152	magician	zîfra	bank
+1153	witch or harmful magician	aisya	bank
+1154	diviner	vilva	bank
+1155	medium for the dead	ozo	bank
+1156	sensitive person	frîwa	bank
+1157	familiar beast	hlyêmri	bank
+1158	enchanted thing	zhâza	bank
+1159	ward	zâma	bank
+1160	curse	mênzo	bank
+1161	blessing	sîf	bank
+1162	prophecy	sînef	bank
+1163	sleeping god	hlûma	bank
+1164	a power that has two faces	xêviu	bank
+1165	land spoiled by magic	hari	bank
+1166	a gate or passing between far places	lelzi	bank
+1167	read the unseen	niv-	bank
+1168	press a shape on things, conjure	hlor-	bank
+1169	keep from fading, sustain	sev-	bank
+1170	wear away, blight	ghin-	bank
+1171	bind two things	ilm-	bank
+1172	send across distance	shyos-	bank
+1173	feed a power	hel-	bank
+1174	starve a power	wer-	bank
+1175	banish	mas-	bank
+1176	summon	hin-	bank
+1177	raise the dead	xyoþ-	bank
+1178	true-killing (leaving nothing to linger)	aus-	bank
+1179	overreach and be spent	shen-	bank
+1180	lift a curse	win-	bank
+1181	preserve food by craft	shyon-	bank

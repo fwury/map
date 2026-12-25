@@ -1,0 +1,1058 @@
+id	meaning	proto	source
+0001	I	ʔuʔa	bank
+0002	you (one)	gaci	bank
+0003	he, she, it	ʔixa	bank
+0004	we (with you)	pigʷe	bank
+0005	we (without you)	hixu	bank
+0006	you (many)	šute	bank
+0007	they	kʷeda	bank
+0008	this	beru	bank
+0009	that	tũ	bank
+0010	who	keru	bank
+0011	what	kĩwã	bank
+0012	where	fina	bank
+0013	when	ʔãdĩ	bank
+0014	how	cira	bank
+0015	why	bãʔĩ	bank
+0016	not	xija	bank
+0017	no	fewu	bank
+0018	yes	ciri	bank
+0019	and	safe	bank
+0020	or	gʷũwũ	bank
+0021	if	buta	bank
+0022	because	xuni	bank
+0023	all	dũ	bank
+0024	some	tira	bank
+0025	none	rãwĩ	bank
+0026	other	jutu	bank
+0027	same	šage	bank
+0028	only	cuca	bank
+0029	again	kʷyba	bank
+0030	very	sige	bank
+0031	perhaps	peni	bank
+0033	there	cũ	bank
+0034	now	diʔa	bank
+0035	then	bagi	bank
+0036	soon	jipu	bank
+0037	long ago	tãcĩ	bank
+0038	always	madi	bank
+0039	never	rewu	bank
+0040	already	texe	bank
+0041	self	mira	bank
+0042	one	pira	bank
+0043	two	fiʔa	bank
+0044	three	tidi	bank
+0045	four	sude	bank
+0046	five	cura	bank
+0047	six	gʷewi	bank
+0048	seven	mewe	bank
+0049	eight	xeru	bank
+0050	nine	cãdĩ	bank
+0051	ten	šabi	bank
+0052	twenty	gʷidi	bank
+0055	half	dife	bank
+0056	first	puʔi	bank
+0057	last	kʷũ	bank
+0058	many	ʔadu	bank
+0059	few	budu	bank
+0060	enough	tixe	bank
+0061	count	suta	bank
+0062	measure	rupi	bank
+0064	a pace or arm's length (a unit)	kʷexa	bank
+0065	a day's journey (a unit)	wãxĩ	bank
+0066	pair	bude	bank
+0067	part, share	xesi	bank
+0068	person	haxu	attested: person
+0069	man	tuci	attested: man
+0070	woman	xuwe	attested: woman
+0071	child	hure	bank
+0072	boy	hiba	bank
+0073	girl	sãrĩ	bank
+0074	infant	pise	bank
+0075	old person	cifa	bank
+0076	name	fese	bank
+0077	a people, folk	gãgỹ	bank
+0078	friend	bãxĩ	bank
+0079	enemy	kʷãrỹ	bank
+0080	stranger	kʷuta	bank
+0081	guest	fubi	bank
+0082	neighbour	hyja	bank
+0083	crowd	jicu	bank
+0084	mother	dute	bank
+0085	father	peri	bank
+0086	elder sibling	tũtã	bank
+0087	younger sibling	jixe	bank
+0088	son	bexe	bank
+0089	daughter	june	bank
+0090	grandparent	kide	bank
+0091	grandchild	cũʔũ	bank
+0092	mother's sibling	suxe	bank
+0093	father's sibling	rida	bank
+0094	husband	mãʔĩ	attested: spouse
+0095	wife	sũwẽ	bank
+0096	parent-in-law	tuxe	bank
+0097	ancestor	kuxi	bank
+0098	clan, lineage	dapi	bank
+0099	household	xusa	bank
+0100	orphan	ĩbĩ	bank
+0101	widow, widower	dide	bank
+0102	head	pifa	attested: head
+0103	hair	fesi	attested: hair
+0104	face	kiru	bank
+0105	eye	ʔesi	attested: eye
+0106	ear	tuxu	attested: ear
+0107	nose	ĩʔĩ	attested: nose
+0108	mouth	jure	attested: mouth
+0109	tooth	ĩwĩ	bank
+0110	tongue	jãxẽ	bank
+0111	neck	tawe	bank
+0112	throat	pyta	bank
+0113	shoulder	gʷuba	bank
+0114	arm	disa	bank
+0115	hand	pũ	attested: hand; five
+0116	finger	xeci	bank
+0117	nail, claw	xeju	bank
+0118	chest	rãxĩ	bank
+0119	breast	fixa	bank
+0120	back	biʔe	bank
+0121	belly	guxa	attested: belly
+0122	heart	mũnũ	attested: heart
+0123	liver	ʔuse	bank
+0124	lung	mabe	bank
+0125	bone	kʷira	attested: bone
+0126	skin, hide	pire	attested: skin
+0127	blood	fija	bank
+0128	flesh	xige	bank
+0129	fat	puʔe	bank
+0130	leg	kaje	bank
+0131	knee	ʔise	bank
+0132	foot	tyga	attested: foot
+0133	voice	mice	bank
+0134	breath	hãsĩ	attested: breath; soul
+0135	tear	bigʷe	bank
+0136	sweat	šeda	bank
+0137	spit	dũgʷẽ	bank
+0138	urine	pãcẽ	bank
+0139	dung	kʷina	bank
+0140	body	cisi	bank
+0141	tail	duxe	bank
+0142	horn	fiba	bank
+0143	wing	ĩnĩ	bank
+0144	feather	tusi	bank
+0145	egg	dede	bank
+0146	scar	seʔe	bank
+0147	see	cida-	attested: see
+0148	look at	wira-	bank
+0149	hear	tuxa-	attested: hear
+0150	listen	ge-	bank
+0151	smell	pe-	bank
+0152	touch	tace-	bank
+0153	taste	ŋade-	bank
+0154	eat	gaʔe-	attested: eat
+0155	drink	sigʷi-	attested: drink
+0156	bite	sisa-	bank
+0157	chew	ruʔa-	bank
+0158	swallow	be-	bank
+0159	suck	rite-	bank
+0160	breathe	suja-	bank
+0161	cough	ŋedu-	bank
+0162	vomit	raxa-	bank
+0163	laugh	ruge-	bank
+0164	weep	muwe-	bank
+0165	sing	ruse-	attested: sing
+0166	sleep	ʔĩxã	attested: hammock; sleep
+0167	dream	mãxĩ	attested: dream; to dream
+0168	wake	rude-	bank
+0169	be born	pade-	bank
+0170	bear a child	fida-	bank
+0171	grow	feʔa-	bank
+0172	live	bisa-	attested: live
+0173	die	tycu-	attested: die
+0174	kill	puba-	bank
+0175	be ill	hipi-	bank
+0176	heal	šaxa-	bank
+0177	ache	byre-	bank
+0178	bleed	keca-	bank
+0179	be tired	baxe-	bank
+0180	hunger	mewa-	bank
+0181	thirst	muba-	bank
+0182	fear	pepa-	bank
+0183	blush	xipi-	bank
+0184	go	sady-	attested: go
+0185	come	xedu-	attested: come
+0186	walk	gibe-	bank
+0187	run	funa-	bank
+0188	climb	bedu-	bank
+0189	fall	jude-	bank
+0190	jump	sire-	bank
+0191	swim	ʔafe-	bank
+0192	fly	teca-	bank
+0193	crawl	kʷe-	bank
+0194	dance	maxe-	bank
+0195	stand	desa-	bank
+0196	sit	deba-	bank
+0197	lie	gʷary-	bank
+0198	hang	dasa-	bank
+0199	turn	gʷira-	bank
+0200	return	kʷysu-	bank
+0201	arrive	dara-	bank
+0202	leave	baʔe-	bank
+0203	enter	dafy-	bank
+0204	go out	mega-	bank
+0205	follow	cega-	bank
+0206	lead	hiwa-	bank
+0207	flee	tajy-	bank
+0208	hide	gʷida-	bank
+0209	seek	fawe-	bank
+0210	find	gyde-	bank
+0211	lose	jase-	bank
+0212	stay	gisa-	bank
+0213	meet	bewa-	bank
+0214	pass by	ŋyʔe-	bank
+0215	cross over	kʷufe-	bank
+0216	hold	sabe-	bank
+0217	take	paxe-	attested: take
+0218	give	deta-	attested: give
+0219	put	cufa-	bank
+0220	carry	ʔaba-	attested: carry
+0221	throw	fary-	bank
+0222	pull	šase-	bank
+0223	push	hebu-	bank
+0224	tie	de-	bank
+0225	untie	kʷase-	bank
+0226	cut	te-	bank
+0227	split	hita-	bank
+0228	break	tisa-	bank
+0229	hit	xe-	bank
+0230	rub	kʷude-	bank
+0231	scratch	kʷada-	bank
+0232	wash	fycu-	bank
+0233	wipe	sape-	bank
+0234	press, squeeze	ʔawa-	bank
+0235	fold	xiwa-	bank
+0236	open	se-	bank
+0237	shut	bary-	bank
+0238	dig	kyje-	attested: dig
+0239	cover	guʔe-	bank
+0240	fill	ʔajy-	bank
+0241	pour	huce-	bank
+0242	mix	rena-	bank
+0243	make	kira-	attested: make
+0244	use	rise-	bank
+0245	mend	ŋytu-	bank
+0246	sew	cyʔe-	bank
+0247	weave	gyʔe-	bank
+0248	plait	gʷiri-	bank
+0249	beat with a hammer	hedu-	bank
+0250	burn (something)	syʔu-	bank
+0251	cook	dypu-	bank
+0252	roast	jate-	bank
+0253	boil	rabe-	bank
+0254	grind	gʷici-	bank
+0255	sharpen	date-	bank
+0256	light (a fire)	byju-	bank
+0257	put out (a fire)	jaxe-	bank
+0258	know	jifi-	attested: know
+0259	think	hapy-	bank
+0260	understand	pagʷe-	bank
+0261	remember	ʔiʔa-	bank
+0262	forget	ʔiwa-	bank
+0263	learn	kʷuwe-	bank
+0264	teach	piʔa-	bank
+0265	want	tyse-	bank
+0266	love	gʷane-	bank
+0267	hate	babe-	bank
+0268	hope	gagy-	bank
+0269	trust	texa-	bank
+0270	be angry	tite-	bank
+0271	be ashamed	tixa-	bank
+0272	be glad	ʔaxe-	bank
+0273	grieve	musa-	bank
+0274	say	rewa-	attested: say, tell
+0275	speak	mefa-	bank
+0276	ask	titi-	bank
+0277	answer	kʷaxa-	bank
+0278	call	gada-	bank
+0279	shout	heca-	bank
+0280	whisper	kʷygʷu-	bank
+0281	tell a story	wufa-	bank
+0282	promise	jiwi-	bank
+0283	lie, deceive	fira-	bank
+0284	praise	tiwi-	bank
+0285	mock	kʷydu-	bank
+0286	curse (swear at)	xira-	bank
+0287	thank	taxa-	bank
+0288	greet	diti-	bank
+0289	agree	ʔija-	bank
+0290	quarrel	biti-	bank
+0291	play	pude-	bank
+0292	joke	sade-	bank
+0293	be, exist	ʔe-	attested: be
+0294	become	šary-	bank
+0295	have	xywu-	bank
+0296	be like	gʷera-	bank
+0297	be able	mina-	bank
+0298	must	gisi-	bank
+0299	begin	ŋe-	bank
+0300	end	puta-	bank
+0301	happen	sugʷa-	bank
+0302	wait	bawa-	bank
+0303	change	saxy-	bank
+0304	help	kube-	bank
+0305	hinder	ʔasa-	bank
+0306	share	kera-	bank
+0307	belong	rigʷa-	bank
+0308	sun	hadi	attested: sun
+0309	the great moon	mãnỹ	attested: the great moon; a month
+0310	the small moon	cire	attested: the small moon
+0311	star	suʔi	attested: star
+0312	sky	gida	bank
+0313	cloud	dube	attested: cloud
+0314	rain	kʷiri	attested: rain
+0315	snow	fyfa	bank
+0316	ice	fate	bank
+0317	frost	kʷuji	bank
+0318	hail	mide	bank
+0319	fog, mist	ĩsĩ	bank
+0320	dew	cũtã	bank
+0321	wind	fewa	attested: wind
+0322	storm	cixe	bank
+0323	thunder	bũgʷũ	bank
+0324	lightning	side	bank
+0325	rainbow	fũ	bank
+0326	fire	sipe	attested: fire
+0327	flame	cugʷi	bank
+0328	smoke	hũnã	bank
+0329	ash	teʔa	bank
+0330	ember	sũ	bank
+0331	light	tewe	attested: light
+0332	dark	dyxa	attested: dark
+0333	shadow	gʷãrẽ	bank
+0334	heat	gʷena	bank
+0335	cold	hipu	bank
+0336	an eclipse	sije	bank
+0337	the two moons full together	ruʔi	bank
+0338	day	tecu	attested: day
+0339	night	ŋũsẽ	attested: night
+0340	dawn	tiji	bank
+0341	noon	dese	bank
+0342	dusk	tũxã	bank
+0343	yesterday	cudi	bank
+0344	today	gʷuxe	bank
+0345	tomorrow	ŋiʔe	bank
+0347	month (great moon)	sãfĩ	bank
+0348	round of the small moon	juwi	bank
+0349	year	wiʔe	bank
+0350	season	bugi	bank
+0351	dry season	ʔisa	bank
+0352	wet season	bira	bank
+0353	winter	pũrã	bank
+0354	spring	fufe	bank
+0355	summer	xũbũ	bank
+0356	autumn	sãxĩ	bank
+0357	age, era	kʷeji	bank
+0358	big	ceju	bank
+0359	small	fegʷu	bank
+0360	long	šuru	bank
+0361	short	gygʷa	bank
+0362	tall	xipe	bank
+0363	wide	rũbẽ	bank
+0364	narrow	xari	bank
+0365	thick	jãcĩ	bank
+0366	thin	sixe	bank
+0367	deep	jire	bank
+0368	shallow	duxi	bank
+0369	full	bãgĩ	bank
+0370	empty	fise	bank
+0371	heavy	jĩʔã	bank
+0372	light in weight	fixe	bank
+0373	hard	bũbẽ	bank
+0374	soft	xũ	bank
+0375	rough	pũbũ	bank
+0376	smooth	tesi	bank
+0377	sharp	ʔeje	bank
+0378	blunt	cufi	bank
+0379	wet	gane	bank
+0380	dry	hedi	bank
+0381	hot	begʷa	bank
+0382	cold to the touch	gʷawe	bank
+0383	warm	rebu	bank
+0384	cool	dufe	bank
+0385	new	tepe	bank
+0386	old (of things)	pura	bank
+0387	young	gʷiʔe	bank
+0388	good	ruwe	bank
+0389	bad	tyba	bank
+0390	true	šati	bank
+0391	false	supe	bank
+0392	strong	dũwũ	bank
+0393	weak	bexu	bank
+0394	fast	peʔa	bank
+0395	slow	gʷica	bank
+0396	clean	dure	bank
+0397	dirty	tãnĩ	bank
+0398	beautiful	pice	bank
+0399	ugly	rũʔã	bank
+0400	straight	ciʔa	bank
+0401	crooked	bube	bank
+0402	round	jesi	bank
+0403	flat	xanu	bank
+0404	ripe	diʔi	bank
+0405	rotten	kʷexi	bank
+0406	raw	jãdẽ	bank
+0407	sweet	difa	bank
+0408	salty	xixa	bank
+0409	bitter	jũ	bank
+0410	sour	ʔere	bank
+0411	loud	bũjũ	bank
+0412	silent	dãbỹ	bank
+0413	wild	kewi	bank
+0414	tame	mũ	bank
+0415	rich	ruca	bank
+0416	poor	guwa	bank
+0417	brave	taba	bank
+0418	wise	tuda	bank
+0419	foolish	diba	bank
+0420	kind	xide	bank
+0421	cruel	ŋuxe	bank
+0422	holy, set apart	cuxe	bank
+0423	alone	rãsĩ	bank
+0424	hollow	tija	bank
+0425	steep	tãwĩ	bank
+0426	shining	gija	bank
+0427	broken	dãwẽ	bank
+0428	left	rife	bank
+0429	right	mase	bank
+0430	white	bũ	bank
+0431	black	tiʔi	bank
+0432	red	xagʷa	attested: red; blood
+0433	green	kʷija	bank
+0434	yellow	ĩrĩ	bank
+0435	blue	hide	bank
+0436	brown	pũdũ	bank
+0437	grey	wũrẽ	bank
+0438	violet	rebe	bank
+0439	spotted	ʔũbẽ	bank
+0440	striped	ĩxĩ	bank
+0441	up, above	wusa	bank
+0442	down, below	haru	bank
+0443	inside	buji	bank
+0444	outside	cugʷe	bank
+0445	front	kite	bank
+0446	behind	tewu	bank
+0447	near	kibi	bank
+0448	far	dypa	bank
+0449	middle	resa	bank
+0450	edge	cãsĩ	bank
+0451	side	kʷyfa	bank
+0452	end, tip	ŋĩʔã	bank
+0453	bottom, base	tece	bank
+0454	top, summit	gʷũ	bank
+0455	between	fuwa	bank
+0456	around	mãdĩ	bank
+0457	sunrise side (east)	fuse	bank
+0458	sunset side (west)	hija	bank
+0459	north	cuti	bank
+0460	south	curi	bank
+0461	upstream	dĩfã	bank
+0462	downstream	gʷare	bank
+0463	inland	bĩbã	bank
+0464	seaward	saʔe	bank
+0465	this side	cada	bank
+0466	the far side	ragʷu	bank
+0467	the frame the language itself uses (wind, slope, bank)	kʷigʷe	bank
+0468	water	sawe	attested: water
+0469	river	tiwa	attested: river
+0470	great river	fãgʷỹ	bank
+0471	stream, brook	dagu	bank
+0472	spring, source	redi	bank
+0473	seasonal stream, dry bed	guwe	bank
+0474	headwaters	xewu	bank
+0475	tributary	cice	bank
+0476	confluence	kʷãsỹ	bank
+0477	river fork	figʷe	bank
+0478	river mouth	diga	bank
+0479	delta	ʔida	bank
+0480	estuary	jiʔu	bank
+0481	meander, bend	degʷi	bank
+0482	oxbow	gĩcã	bank
+0483	ford	dãrĩ	bank
+0484	rapids	heʔe	bank
+0485	waterfall	gʷawi	bank
+0486	gorge	tefu	bank
+0487	river island	tari	bank
+0488	sandbar	ʔiba	bank
+0489	bank (of a river)	kexe	bank
+0490	floodplain	ciwe	bank
+0491	flood	pusu	bank
+0493	ditch	gʷeʔe	bank
+0494	dam, weir	ʔãpẽ	bank
+0495	pool	wawi	bank
+0496	pond	pusa	bank
+0497	lake	tigʷe	bank
+0498	lake with no outlet	rade	bank
+0499	lagoon	sasa	bank
+0500	marsh	mije	bank
+0501	reed swamp	rusi	bank
+0502	bog	xice	bank
+0503	well	ʔire	bank
+0504	hot spring	geju	bank
+0505	still water, slack	puri	bank
+0506	whirlpool	hũ	bank
+0507	wide water crossing, ferry place	jere	bank
+0508	earth, ground	gisu	attested: earth
+0509	land, country	jigʷa	bank
+0510	mountain	ʔute	bank
+0511	mountain range	bãdĩ	bank
+0512	peak	gʷasu	bank
+0513	ridge	jugʷe	bank
+0514	saddle, pass	cita	bank
+0515	spur	jida	bank
+0516	slope	fuce	bank
+0517	foot of a mountain	rusa	bank
+0518	hill	bure	attested: hill
+0519	low round hill	rexi	bank
+0520	lone hill	piji	bank
+0521	plateau, tableland	fãdĩ	bank
+0522	cliff	fude	bank
+0523	ledge, terrace	ʔudi	bank
+0524	valley	bari	bank
+0525	side valley	dãgʷỹ	bank
+0526	hollow, basin	guji	bank
+0527	cave	kere	bank
+0528	overhang	jari	bank
+0529	sinkhole	tãpẽ	bank
+0530	ravine	xifi	bank
+0531	boulder	ʔixu	bank
+0532	stone	kʷeta	attested: stone
+0533	gravel	xida	bank
+0534	scree	bide	bank
+0535	landslide	kida	bank
+0536	sunny side	gude	bank
+0537	shaded side	gixa	bank
+0538	crater	kʷũdũ	bank
+0539	earthquake	jãgỹ	bank
+0540	plain	cuwe	bank
+0541	meadow	hugʷe	bank
+0542	pasture	pyʔa	bank
+0543	steppe	gʷagʷe	bank
+0544	heath	šusa	bank
+0545	waste ground	febu	bank
+0546	clearing	ʔãnẽ	bank
+0547	burnt ground	tebu	bank
+0548	forest	kʷãcỹ	bank
+0549	grove	šuxe	bank
+0550	dense wood, thicket	xegʷe	bank
+0551	edge of the forest	tuti	bank
+0552	lone tree	sũcẽ	bank
+0553	mud	cyca	bank
+0554	clay	huje	bank
+0555	sand	gʷexe	bank
+0556	silt	dãbẽ	bank
+0557	black soil	hugʷa	bank
+0558	red soil	ʔũbũ	bank
+0559	chalk, pale rock	hyra	bank
+0560	salt pan	tadi	bank
+0561	dust	tidu	bank
+0562	field	wine	bank
+0563	fallow	tibu	bank
+0564	terrace field	heci	bank
+0565	orchard	cãbĩ	bank
+0566	garden	xite	attested: garden
+0567	hedge, boundary strip	kãwĩ	bank
+0568	sea	pãxẽ	attested: sea
+0569	open sea	cupe	bank
+0570	coast, shore	xãʔẽ	bank
+0571	beach	gʷude	bank
+0572	cape	susu	bank
+0573	peninsula	xeʔe	bank
+0574	bay	fice	bank
+0575	gulf	kefa	bank
+0576	strait	tewi	bank
+0577	island	xuba	bank
+0578	islet	kʷaxi	bank
+0579	chain of islands	miʔa	bank
+0580	reef	puxi	bank
+0581	sea cliff	baje	bank
+0582	sea cave	kʷide	bank
+0583	tidal flat	xãjĩ	bank
+0584	salt marsh	paʔe	bank
+0586	anchorage	xise	bank
+0587	current	dysa	bank
+0588	tide	syca	bank
+0589	the double spring tide	pibe	bank
+0590	ebb	dũgʷũ	bank
+0591	wave	teba	bank
+0592	surf	maxi	bank
+0593	foam	tapu	bank
+0594	shoal	sure	bank
+0595	the drop to deep water	myba	bank
+0596	dune	cixa	bank
+0597	dune sea	xuda	bank
+0598	stony desert	bawi	bank
+0599	dry wash	kʷuxu	bank
+0601	mirage	sife	bank
+0602	dust storm	gãrĩ	bank
+0603	salt lake	gũ	bank
+0604	date or desert palm	dera	bank
+0605	thornbush	fũʔũ	bank
+0606	caravan track	rada	bank
+0607	well shaft	kʷigʷa	bank
+0609	a rain that never reaches the ground	fisa	bank
+0610	glacier	jiʔi	bank
+0611	snowfield	kʷãrĩ	bank
+0612	snow on the ground	hyta	bank
+0613	snowdrift	xũrẽ	bank
+0614	frozen ground	bewe	bank
+0615	sea ice	cesi	bank
+0616	ice edge	dite	bank
+0617	crevasse	wubi	bank
+0618	tundra	cina	bank
+0619	northern forest	jena	bank
+0620	thaw	baji	bank
+0621	polar night	ruje	bank
+0622	midnight sun	bara	bank
+0623	sledge road	pufi	bank
+0624	lights in the night sky	gʷine	bank
+0625	rainforest	gãdẽ	bank
+0626	canopy	ʔadi	bank
+0627	forest floor	kaxa	bank
+0628	liana	wise	attested: liana
+0629	buttress root	tenu	bank
+0630	flooded forest	jece	bank
+0631	mangrove	begʷe	bank
+0632	cloud forest	kine	bank
+0633	giant tree	tide	bank
+0634	bamboo or cane	piʔe	bank
+0635	tree fern	mugʷe	bank
+0636	leaf rain, drip	mexi	bank
+0637	volcano	pepe	bank
+0638	lava	gʷĩsã	bank
+0639	hardened lava	bũdẽ	bank
+0640	steam vent	myta	bank
+0641	pumice	ŋãʔĩ	bank
+0642	ash fall	ĩtĩ	bank
+0643	crater lake	sũcũ	bank
+0645	obsidian	mũrũ	bank
+0646	homestead	rina	bank
+0647	hamlet	tiga	bank
+0648	village	gʷũxã	bank
+0650	town	ʔira	bank
+0653	quarter of a town	dabe	bank
+0654	street	ŋãxĩ	bank
+0655	square	ʔeri	bank
+0656	road	tuwu	bank
+0657	path	bufe	bank
+0658	crossroads	cide	bank
+0659	bridge	kʷata	bank
+0660	gate	sasi	bank
+0661	wall	ʔypa	bank
+0662	tower	syfa	bank
+0663	fort	misu	bank
+0664	camp	gʷecu	bank
+0666	mill	pãnĩ	bank
+0667	kiln	cure	bank
+0668	mine	kuxe	bank
+0669	quarry	weru	bank
+0670	salt works	supi	bank
+0671	granary	rigʷe	bank
+0672	landing	ceru	bank
+0673	border	bugʷu	bank
+0674	border stone	xeca	bank
+0675	ruin	miba	bank
+0676	mound over a ruin	ŋeda	bank
+0677	grave	deʔe	bank
+0678	graveyard	heba	bank
+0679	shrine	gʷisa	bank
+0681	watch hill	dũwẽ	bank
+0682	abandoned village	para	bank
+0683	new settlement	gʷuji	bank
+0684	land held by a lord	gãsẽ	bank
+0685	common land	xuxe	bank
+0705	tree	jabi	attested: tree
+0706	leaf	ribe	attested: leaf
+0707	root	giwe	bank
+0708	bark	rũrũ	bank
+0709	branch	puse	bank
+0710	trunk	tuʔi	bank
+0711	flower	mexa	bank
+0712	fruit	ceje	attested: fruit
+0713	seed	hige	bank
+0714	berry	xãwỹ	bank
+0715	nut	kʷawu	bank
+0716	thorn	gũrã	bank
+0717	grass	mawi	bank
+0718	reed	kʷise	bank
+0719	moss	figʷi	bank
+0720	mushroom	cusa	bank
+0721	vine	jisu	bank
+0722	herb	tuni	bank
+0723	wood	rafe	bank
+0724	resin	reri	bank
+0725	sap	pabe	bank
+0726	straw	wepe	bank
+0735	animal	jĩxã	bank
+0736	bird	ceʔe	attested: bird
+0737	fish	kʷifa	attested: fish
+0738	snake	buse	attested: snake
+0739	louse	kebu	bank
+0740	fly (insect)	ŋaʔe	bank
+0741	mosquito	seba	bank
+0742	ant	buri	bank
+0743	bee	sedi	bank
+0744	spider	ĩgʷĩ	bank
+0745	worm	jufe	bank
+0746	butterfly or moth	kʷegʷe	bank
+0747	frog	huru	bank
+0748	lizard	jiʔa	bank
+0749	turtle	kʷupi	bank
+0750	mouse, rat	cuwa	bank
+0751	bat	suse	bank
+0752	hare	ʔaʔi	bank
+0753	deer	xidi	bank
+0754	wild pig	sube	bank
+0755	wolf or wild dog	cuxi	bank
+0756	bear	meʔi	bank
+0758	fox	gʷaxi	bank
+0759	monkey	rira	attested: monkey
+0760	seal	gʷãwĩ	bank
+0761	whale	gagʷe	bank
+0762	eagle	petu	bank
+0763	crow	ʔãxẽ	bank
+0764	owl	kʷadu	bank
+0765	dove	huta	bank
+0766	waterbird	xube	bank
+0767	crane	riwe	bank
+0768	crab	ʔesu	bank
+0769	shellfish	biba	bank
+0770	eel	ketu	bank
+0774	dog	tãrỹ	bank
+0775	cattle	gʷuʔi	bank
+0776	ox	xiwe	bank
+0777	cow	saʔu	bank
+0778	calf	sise	bank
+0779	sheep	sĩjã	bank
+0780	goat	ʔune	bank
+0781	pig	teda	bank
+0782	fowl	xina	bank
+0786	milk	tine	bank
+0787	wool	muxe	bank
+0788	herd	jisa	bank
+0789	flock	muni	bank
+0790	herder	taxi	bank
+0792	yoke	suwe	bank
+0793	cart	reti	bank
+0794	wheel	siʔe	bank
+0795	ride	mise	bank
+0796	graze	kʷisa	bank
+0797	slaughter	bygʷa	bank
+0798	grain	xigʷa	bank
+0802	bean	dude	bank
+0803	onion or garlic	jife	bank
+0804	root crop	ŋecu	bank
+0805	gourd	tusa	bank
+0806	fruit tree	kura	bank
+0807	oil	mĩʔã	bank
+0808	oil tree	ŋaʔu	bank
+0809	flour	kuʔa	bank
+0810	bread or the staple dish	xisa	bank
+0811	porridge	keti	bank
+0812	soup	tiba	bank
+0813	meat	šubi	bank
+0814	salt	cune	bank
+0815	honey	ʔũ	attested: honey
+0816	cheese or curd	gide	bank
+0817	beer	kʷegʷa	bank
+0825	food	xũxũ	bank
+0826	meal	dewe	bank
+0827	feast	tugʷe	bank
+0828	famine	mife	bank
+0829	sow	kegʷu-	bank
+0830	reap	gica-	bank
+0831	plough (noun)	rixi-	bank
+0832	plough (verb)	cuʔa-	bank
+0833	hoe	we-	bank
+0834	sickle	cesu-	bank
+0835	thresh	cexa-	bank
+0836	winnow	riba-	bank
+0837	harvest	pute-	bank
+0838	dung the field	waʔa-	bank
+0839	graft	tawy-	bank
+0840	prune	kifi-	bank
+0841	water the fields	faxe-	bank
+0842	plant out	rixe-	bank
+0843	store	face-	bank
+0844	millstone	ruxe-	bank
+0845	sack	gefa-	bank
+0846	furrow	gaga-	bank
+0847	scarecrow, field guard	šige-	bank
+0848	house	rũ	bank
+0849	door	cete	bank
+0851	roof	gʷãfỹ	bank
+0852	wall of a house	ŋexe	bank
+0853	floor	ʔũfẽ	bank
+0854	hearth	tĩʔã	bank
+0855	room	jãdĩ	bank
+0856	bed	cãxĩ	bank
+0857	mat	šire	bank
+0858	lamp	ʔixe	bank
+0859	pot	huxi	bank
+0860	bowl	xasi	bank
+0861	basket	gʷita	attested: basket
+0862	jar	daca	bank
+0863	box, chest	paxu	bank
+0864	knife	tube	bank
+0865	axe	sine	bank
+0866	hammer	tica	bank
+0867	needle	radu	bank
+0868	thread	wãrẽ	bank
+0869	rope	kʷadi	bank
+0870	net	kixi	bank
+0871	stick	ŋãtĩ	bank
+0872	ladder	xuta	bank
+0873	broom	jira	bank
+0874	spoon	xaju	bank
+0884	blanket	fube	bank
+0885	cradle	wija	bank
+0886	toy	ʔade	bank
+0887	cloth	ʔãgʷẽ	bank
+0888	garment	ʔũrẽ	bank
+0889	shirt or upper wrap	gãsĩ	bank
+0890	lower garment	suji	bank
+0891	coat, cloak	hixa	bank
+0892	belt	bũfã	bank
+0893	shoe	cigʷe	bank
+0894	hat	sere	bank
+0895	ring	dũxẽ	bank
+0896	bead	tasa	bank
+0897	veil	pare	bank
+0900	linen	rawi	bank
+0901	leather	tije	bank
+0902	fur	sixa	bank
+0903	dye	hije	bank
+0904	wear	jita	bank
+0905	naked	pese	bank
+0906	tattoo or body mark	kũ	bank
+0907	comb	ciru	bank
+0908	smith	ʔĩtã	bank
+0909	potter	bywa	bank
+0910	weaver	bita	bank
+0911	carpenter	muʔe	bank
+0912	iron	sũbẽ	bank
+0913	copper	sida	bank
+0914	gold	kʷuna	bank
+0915	silver	fãʔĩ	bank
+0919	coal	dãcĩ	bank
+0920	tool	heda	bank
+0921	saw	haʔa	bank
+0922	nail	ruta	bank
+0923	forge	tuwi	bank
+0924	bellows	rũrẽ	bank
+0925	wheel for pots	jasa	bank
+0926	trade	hãxỹ	bank
+0927	buy	sira	bank
+0928	sell	ʔeci	bank
+0929	price	keda	bank
+0931	debt	fune	bank
+0932	pay	gʷixi	bank
+0933	market	wyga	bank
+0935	goods	tage	bank
+0936	weigh	wune	bank
+0938	profit	jace	bank
+0939	cheat	weʔi	bank
+0943	contract	kʷeje	bank
+0944	wage	dire	bank
+0945	hire	befa	bank
+0946	boat	bite	bank
+0948	canoe or skin boat	ʔanu	bank
+0949	raft	geru	bank
+0950	paddle	pyra	bank
+0951	sail	mure	bank
+0952	mast	pãxĩ	bank
+0955	steersman	kʷagʷa	bank
+0956	sailor	teni	bank
+0957	ferry	cute	bank
+0958	fisherman	jese	bank
+0959	fish hook	pũsũ	bank
+0960	harpoon	higʷa	bank
+0961	tar	šawe	bank
+0962	hull	fusi	bank
+0963	row	cece	bank
+0964	float along	juri	bank
+0965	sink	bũʔũ	bank
+0966	wreck	tibe	bank
+0967	pilot	pãʔĩ	bank
+0968	ruler	tune	bank
+0970	queen or ruler's spouse	giʔa	bank
+0971	heir	keni	bank
+0972	lord	tuga	bank
+0973	council	kefe	bank
+0974	assembly	dina	bank
+0975	elder	buxe	bank
+0976	judge	diʔe	bank
+0979	tribute	kʷãsĩ	bank
+0980	law	ŋugʷe	bank
+0981	custom	kise	bank
+0982	court of law	xewe	bank
+0983	witness	tura	bank
+0984	oath	sate	bank
+0985	crime	sija	bank
+0986	theft	jãjẽ	bank
+0987	murder	jũsũ	bank
+0988	punishment	xita	bank
+0989	fine	rũxẽ	bank
+0991	free person	rãrĩ	bank
+0992	bound servant, slave	cije	bank
+0993	citizen, member	xicu	bank
+0994	realm	kʷite	bank
+0997	envoy	gʷise	bank
+0998	treaty	šũsẽ	bank
+0999	crown or badge of rule	xiʔe	bank
+1001	flag, standard	rãsẽ	bank
+1003	inherit	ʔita	bank
+1004	rule (verb)	ŋise	bank
+1005	obey	rĩdã	bank
+1006	rebel	gawi	bank
+1007	petition	huʔa	bank
+1009	war	biʔa	bank
+1010	battle	kʷuxi	bank
+1012	soldier	gʷuti	bank
+1013	warrior	kegu	bank
+1014	guard	dũgũ	bank
+1016	scout	gʷife	bank
+1017	spear	suba	attested: spear
+1019	bow	sedu	bank
+1020	arrow	kʷibe	bank
+1021	shield	gecu	bank
+1026	siege	dewa	bank
+1027	raid	fase	bank
+1028	victory	ʔiʔe	bank
+1029	defeat	gʷãtẽ	bank
+1030	peace	puʔa	bank
+1031	truce	gũtũ	bank
+1032	captive	ʔine	bank
+1033	ransom	pũwã	bank
+1034	plunder	befi	bank
+1035	wound	šũ	bank
+1036	spy	kũrẽ	bank
+1041	scribe	cũjẽ	bank
+1043	student	wigʷa	bank
+1044	teacher	maci	bank
+1050	medicine	rege	bank
+1051	healer	cisa	bank
+1053	disease	cuwu	bank
+1054	plague	ŋysa	bank
+1055	fever	xine	bank
+1056	madness	rice	bank
+1057	history	pũrẽ	bank
+1058	poem	pudi	bank
+1059	song	bũbã	bank
+1060	riddle	šide	bank
+1061	proverb	gigʷe	bank
+1062	language	mexu	bank
+1063	translate	puwi	bank
+1064	interpreter	megʷa	bank
+1065	drum	gĩbã	bank
+1066	flute	gʷafu	bank
+1068	dance (noun)	mũtẽ	bank
+1069	mask	cipi	bank
+1071	paint	guxe	bank
+1072	carve	kiri	bank
+1073	picture	cexi	bank
+1074	statue	peja	bank
+1075	game	gese	bank
+1077	wrestling	kʷixa	bank
+1078	race	sute	bank
+1079	festival	mese	bank
+1080	gift	ŋupa	bank
+1081	story	hini	bank
+1082	joke (noun)	mece	bank
+1083	toy or puppet	pãtĩ	bank
+1084	colour	ĩdĩ	bank
+1095	birth	bãnĩ	bank
+1096	naming	debe	bank
+1097	coming of age	rãgĩ	bank
+1098	betrothal	riʔa	bank
+1099	marriage	bixe	bank
+1100	bride-wealth or dowry	tãrẽ	bank
+1101	divorce	sebu	bank
+1102	old age	kãxỹ	bank
+1103	death	xupe	bank
+1104	corpse	ʔedu	bank
+1105	burial or other way with the dead	ŋãdẽ	bank
+1106	funeral	bĩrã	bank
+1107	mourning	giwa	bank
+1108	will, inheritance	gʷũcũ	bank
+1109	birthday or year-count	tera	bank
+1110	honour	suda	bank
+1111	shame	cũgʷã	bank
+1112	duty	kʷiti	bank
+1113	mercy	teju	bank
+1114	justice	cyba	bank
+1115	freedom	suci	bank
+1116	courage	kũʔũ	bank
+1117	patience	ĩfĩ	bank
+1118	greed	jetu	bank
+1119	pride	šufi	bank
+1120	envy	dune	bank
+1121	wisdom	tãfĩ	bank
+1122	luck	šegʷe	bank
+1123	fate	ŋudi	bank
+1124	guilt	citu	bank
+1125	debt of thanks	hyfa	bank
+1126	insult	hũʔũ	bank
+1127	revenge	here	bank
+1128	truth	ʔedi	bank
+1129	peace of mind	duwi	bank
+1130	abundance	teji	bank
+1131	beauty	cysa	bank
+1132	order	paxi	bank
+1133	danger	hegʷa	bank
+1134	secret	feʔu	bank
+1135	the virtue this people prizes most	hafa	bank
+1136	power, god	ŋyta	bank
+1137	small local spirit	rãwẽ	bank
+1138	demon, hostile power	geni	bank
+1139	remnant, ghost	diwe	bank
+1140	soul or self	fĩwã	bank
+1141	breath-soul, if separate	mafi	bank
+1142	the remembered dead	gʷuxi	bank
+1143	the forgotten dead	tedu	bank
+1144	mana, as common people name it	pãgẽ	bank
+1145	mana well	wiwe	bank
+1146	dense, strong ground	mĩfã	bank
+1147	thin, bad ground	bãtĩ	bank
+1148	the uneasy feeling of a strong place	ragʷe	bank
+1149	haunted	kʷuse	bank
+1150	sign, omen	xexe	bank
+1151	magic	mepi	bank
+1152	magician	tũjũ	bank
+1153	witch or harmful magician	kʷade	bank
+1154	diviner	mibe	bank
+1155	medium for the dead	bũrã	bank
+1156	sensitive person	saxu	bank
+1157	familiar beast	cuda	bank
+1158	enchanted thing	pita	bank
+1159	ward	cĩʔã	bank
+1160	curse	gʷexu	bank
+1161	blessing	sepu	bank
+1162	prophecy	cuwi	bank
+1163	sleeping god	xese	bank
+1164	a power that has two faces	caru	bank
+1165	land spoiled by magic	hifa	bank
+1166	a gate or passing between far places	suwi	bank
+1167	read the unseen	syne-	bank
+1168	press a shape on things, conjure	ʔesa-	bank
+1169	keep from fading, sustain	sufa-	bank
+1170	wear away, blight	je-	bank
+1171	bind two things	tyfe-	bank
+1172	send across distance	pipi-	bank
+1173	feed a power	gara-	bank
+1174	starve a power	gʷibi-	bank
+1175	banish	hace-	bank
+1176	summon	baba-	bank
+1177	raise the dead	tipa-	bank
+1178	true-killing (leaving nothing to linger)	heʔa-	bank
+1179	overreach and be spent	tena-	bank
+1180	lift a curse	migʷa-	bank
+1181	preserve food by craft	jusa-	bank

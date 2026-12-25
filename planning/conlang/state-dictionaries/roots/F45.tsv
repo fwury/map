@@ -1,0 +1,1058 @@
+id	meaning	proto	source
+0001	I	wuwu	bank
+0002	you (one)	doni	bank
+0003	he, she, it	hege	bank
+0004	we (with you)	gade	bank
+0005	we (without you)	qago	bank
+0006	you (many)	neda	bank
+0007	they	dyebe	bank
+0008	this	wumu	bank
+0009	that	nosi	bank
+0010	who	podafe	bank
+0011	what	togi	bank
+0012	where	qele	bank
+0013	when	nese	bank
+0014	how	kega	bank
+0015	why	biwade	bank
+0016	not	digo	bank
+0017	no	sori	bank
+0018	yes	dole	bank
+0019	and	tesi	bank
+0020	or	hale	bank
+0021	if	qolame	bank
+0022	because	gafu	bank
+0023	all	dubi	bank
+0024	some	nobe	bank
+0025	none	toge	bank
+0026	other	sari	bank
+0027	same	wuse	bank
+0028	only	qogomo	bank
+0029	again	myobo	bank
+0030	very	nuqo	bank
+0031	perhaps	pome	bank
+0033	there	fosa	bank
+0034	now	nuso	bank
+0035	then	nogi	bank
+0036	soon	dofodo	bank
+0037	long ago	fori	bank
+0038	always	kibu	bank
+0039	never	goli	bank
+0040	already	mela	bank
+0041	self	kuqu	bank
+0042	one	tewa	attested: one
+0043	two	mida	attested: two
+0044	three	feli	bank
+0045	four	fosi	bank
+0046	five	podo	bank
+0047	six	nefu	bank
+0048	seven	qebe	bank
+0049	eight	huda	bank
+0050	nine	holo	bank
+0051	ten	fufo	bank
+0052	twenty	pebi	bank
+0055	half	woso	bank
+0056	first	layolo	bank
+0057	last	life	bank
+0058	many	hayogo	attested: many
+0059	few	mema	bank
+0060	enough	qyabu	bank
+0061	count	lepu	bank
+0062	measure	tobi	bank
+0064	a pace or arm's length (a unit)	qugi	bank
+0065	a day's journey (a unit)	yalobe	bank
+0066	pair	dibu	bank
+0067	part, share	pobo	bank
+0068	person	nyabo	attested: person
+0069	man	dugo	attested: man
+0070	woman	sewi	attested: woman
+0071	child	lugi	attested: child; anyone of the children's generation
+0072	boy	kyago	bank
+0073	girl	lobi	bank
+0074	infant	bafe	bank
+0075	old person	mabi	bank
+0076	name	qolo	attested: name; word
+0077	a people, folk	gopowo	bank
+0078	friend	hobu	bank
+0079	enemy	qonage	bank
+0080	stranger	kilafe	bank
+0081	guest	wulo	bank
+0082	neighbour	nega	bank
+0083	crowd	balode	bank
+0084	mother	noqe	attested: mother; any woman of the parents' generation
+0085	father	bogi	attested: father; any man of the parents' generation
+0086	elder sibling	byege	bank
+0087	younger sibling	qesu	bank
+0088	son	nelu	bank
+0089	daughter	quge	bank
+0090	grandparent	hemu	attested: grandparent; an elder
+0091	grandchild	tuno	bank
+0092	mother's sibling	duyo	bank
+0093	father's sibling	qyuru	bank
+0094	husband	wodi	attested: spouse
+0095	wife	wyilyi	bank
+0096	parent-in-law	sege	bank
+0097	ancestor	poye	bank
+0098	clan, lineage	woba	bank
+0099	household	tade	bank
+0100	orphan	nodi	bank
+0101	widow, widower	yagose	bank
+0102	head	pugo	attested: head
+0103	hair	nyulu	attested: hair
+0104	face	wyidyi	bank
+0105	eye	nyede	attested: eye
+0106	ear	ladi	attested: ear
+0107	nose	gogo	bank
+0108	mouth	qafo	attested: mouth
+0109	tooth	sudo	bank
+0110	tongue	lebi	attested: tongue
+0111	neck	luqi	bank
+0112	throat	fuwo	bank
+0113	shoulder	tone	bank
+0114	arm	suwo	bank
+0115	hand	dogi	attested: hand
+0116	finger	noye	bank
+0117	nail, claw	hagi	bank
+0118	chest	nafi	bank
+0119	breast	pisaqe	bank
+0120	back	hogomo	bank
+0121	belly	fudo	attested: belly
+0122	heart	bodo	attested: heart
+0123	liver	qiware	bank
+0124	lung	dagi	bank
+0125	bone	kuyo	attested: bone
+0126	skin, hide	tapi	attested: skin
+0127	blood	wosa	attested: blood
+0128	flesh	bufi	bank
+0129	fat	huwo	bank
+0130	leg	mufa	bank
+0131	knee	fopi	bank
+0132	foot	gesu	attested: foot
+0133	voice	duge	bank
+0134	breath	hufe	attested: breath
+0135	tear	bubo	bank
+0136	sweat	ginale	bank
+0137	spit	dofo	bank
+0138	urine	tali	bank
+0139	dung	bede	bank
+0140	body	hyalu	bank
+0141	tail	dedi	bank
+0142	horn	fyilyi	bank
+0143	wing	gyoqo	bank
+0144	feather	seni	bank
+0145	egg	loso	bank
+0146	scar	sose	bank
+0147	see	nyela	attested: see
+0148	look at	sido	bank
+0149	hear	ladu	attested: hear
+0150	listen	keke	bank
+0151	smell	niro	bank
+0152	touch	bolu	bank
+0153	taste	woga	bank
+0154	eat	sabe	attested: eat
+0155	drink	dulu	attested: drink
+0156	bite	nifo	bank
+0157	chew	nuno	bank
+0158	swallow	qepa	bank
+0159	suck	nepa	bank
+0160	breathe	nubu	bank
+0161	cough	foda	bank
+0162	vomit	liko	bank
+0163	laugh	wage	bank
+0164	weep	hosi	attested: weep, mourn
+0165	sing	woye	attested: sing
+0166	sleep	nobi	attested: sleep
+0167	dream	tule	bank
+0168	wake	bufu	bank
+0169	be born	dedo	bank
+0170	bear a child	moli	bank
+0171	grow	bone	bank
+0172	live	fubo	bank
+0173	die	mibu	attested: the dead; to die
+0174	kill	nudo	bank
+0175	be ill	begi	bank
+0176	heal	lyede	bank
+0177	ache	mega	bank
+0178	bleed	pomi	bank
+0179	be tired	nafe	bank
+0180	hunger	goye	bank
+0181	thirst	heqa	bank
+0182	fear	nage	bank
+0183	blush	nela	bank
+0184	go	heli	attested: go
+0185	come	mufo	attested: come
+0186	walk	hoqo	bank
+0187	run	puqe	bank
+0188	climb	salo	attested: climb
+0189	fall	hibo	bank
+0190	jump	muyo	bank
+0191	swim	dafi	bank
+0192	fly	qoye	bank
+0193	crawl	hewo	bank
+0194	dance	masi	bank
+0195	stand	godage	bank
+0196	sit	tola	bank
+0197	lie	tyigyi	bank
+0198	hang	naqowe	bank
+0199	turn	puwo	bank
+0200	return	dawo	bank
+0201	arrive	nolina	bank
+0202	leave	fepi	bank
+0203	enter	pigo	bank
+0204	go out	kyamu	bank
+0205	follow	gani	bank
+0206	lead	molo	bank
+0207	flee	lodi	bank
+0208	hide	qube	bank
+0209	seek	habi	bank
+0210	find	moge	bank
+0211	lose	wido	bank
+0212	stay	dusu	bank
+0213	meet	haqe	bank
+0214	pass by	hoge	bank
+0215	cross over	tolo	bank
+0216	hold	sonani	bank
+0217	take	koli	attested: take
+0218	give	pane	attested: give
+0219	put	fofe	bank
+0220	carry	nyogo	attested: carry
+0221	throw	defu	bank
+0222	pull	wusa	bank
+0223	push	losi	bank
+0224	tie	gera	bank
+0225	untie	gadi	bank
+0226	cut	tido	bank
+0227	split	wuwi	bank
+0228	break	podi	bank
+0229	hit	hoqe	bank
+0230	rub	malo	bank
+0231	scratch	nuyo	bank
+0232	wash	qege	bank
+0233	wipe	hali	bank
+0234	press, squeeze	towo	bank
+0235	fold	sebe	bank
+0236	open	sedi	bank
+0237	shut	hequ	bank
+0238	dig	qubo	attested: dig
+0239	cover	lyigyi	bank
+0240	fill	syaso	bank
+0241	pour	dubo	bank
+0242	mix	wano	bank
+0243	make	tifo	attested: make
+0244	use	poli	bank
+0245	mend	yapore	bank
+0246	sew	byado	bank
+0247	weave	heda	bank
+0248	plait	gubo	bank
+0249	beat with a hammer	wofa	bank
+0250	burn (something)	kabu	bank
+0251	cook	lefe	attested: cook
+0252	roast	biqawe	bank
+0253	boil	hide	bank
+0254	grind	silo	bank
+0255	sharpen	dale	bank
+0256	light (a fire)	dogila	bank
+0257	put out (a fire)	gibe	bank
+0258	know	gise	attested: know
+0259	think	gula	bank
+0260	understand	tole	bank
+0261	remember	fyomo	bank
+0262	forget	hupo	bank
+0263	learn	wonafe	bank
+0264	teach	sobu	bank
+0265	want	wewu	bank
+0266	love	kudo	bank
+0267	hate	qina	bank
+0268	hope	fudi	bank
+0269	trust	lyege	bank
+0270	be angry	dolifa	bank
+0271	be ashamed	qema	bank
+0272	be glad	hyagu	bank
+0273	grieve	hele	bank
+0274	say	bewa	attested: say
+0275	speak	wayofo	bank
+0276	ask	wuso	bank
+0277	answer	pubi	bank
+0278	call	wubi	bank
+0279	shout	tewe	bank
+0280	whisper	mawi	bank
+0281	tell a story	meso	bank
+0282	promise	mawo	bank
+0283	lie, deceive	qigo	bank
+0284	praise	gesi	bank
+0285	mock	megi	bank
+0286	curse (swear at)	nofi	bank
+0287	thank	kogi	bank
+0288	greet	sedu	bank
+0289	agree	leba	bank
+0290	quarrel	poqi	bank
+0291	play	dulo	bank
+0292	joke	dewi	bank
+0293	be, exist	kode	attested: be, stay
+0294	become	nyono	bank
+0295	have	fayogo	bank
+0296	be like	fyago	bank
+0297	be able	selu	bank
+0298	must	byefe	bank
+0299	begin	kefe	bank
+0300	end	luro	bank
+0301	happen	guyo	bank
+0302	wait	lowi	bank
+0303	change	nesa	bank
+0304	help	hyofo	bank
+0305	hinder	sofoqo	bank
+0306	share	pugifi	bank
+0307	belong	sola	bank
+0308	sun	doye	attested: sun
+0309	the great moon	bulo	attested: the great moon; a month
+0310	the small moon	tibu	attested: the small moon
+0311	star	nyinyi	attested: star
+0312	sky	hega	attested: sky
+0313	cloud	muli	attested: cloud
+0314	rain	sowo	attested: rain
+0315	snow	higo	bank
+0316	ice	koye	bank
+0317	frost	tuko	bank
+0318	hail	hoye	bank
+0319	fog, mist	gukiki	bank
+0320	dew	gali	bank
+0321	wind	fesu	attested: wind
+0322	storm	ligale	bank
+0323	thunder	gogowo	attested: thunder
+0324	lightning	nano	bank
+0325	rainbow	mogi	bank
+0326	fire	nufa	attested: fire
+0327	flame	qemu	bank
+0328	smoke	mefa	bank
+0329	ash	niqo	bank
+0330	ember	hudo	bank
+0331	light	fobi	attested: light, warm
+0332	dark	degu	attested: dark, cool
+0333	shadow	tino	bank
+0334	heat	tasode	bank
+0335	cold	foye	bank
+0336	an eclipse	wyele	bank
+0337	the two moons full together	tupi	bank
+0338	day	sene	attested: day
+0339	night	dumo	attested: night
+0340	dawn	wele	bank
+0341	noon	duno	bank
+0342	dusk	qoliba	bank
+0343	yesterday	tubo	bank
+0344	today	horo	bank
+0345	tomorrow	dayopo	bank
+0347	month (great moon)	peqe	bank
+0348	round of the small moon	kiso	bank
+0349	year	piqo	bank
+0350	season	guqe	bank
+0351	dry season	qyege	bank
+0352	wet season	turigi	bank
+0353	winter	kyafo	bank
+0354	spring	wegi	bank
+0355	summer	fayoso	bank
+0356	autumn	koqolo	bank
+0357	age, era	kuda	bank
+0358	big	nayowo	bank
+0359	small	negu	bank
+0360	long	lyadu	bank
+0361	short	huso	bank
+0362	tall	dega	bank
+0363	wide	nobofo	bank
+0364	narrow	gibade	bank
+0365	thick	hugo	bank
+0366	thin	pyoqo	bank
+0367	deep	qyago	bank
+0368	shallow	kilu	bank
+0369	full	gewi	bank
+0370	empty	telu	bank
+0371	heavy	hyaso	bank
+0372	light in weight	foge	bank
+0373	hard	name	bank
+0374	soft	sefu	bank
+0375	rough	tyifyi	bank
+0376	smooth	difo	bank
+0377	sharp	luso	bank
+0378	blunt	qufa	bank
+0379	wet	bakowe	bank
+0380	dry	dyese	bank
+0381	hot	powe	bank
+0382	cold to the touch	myema	bank
+0383	warm	qobadi	bank
+0384	cool	deba	bank
+0385	new	daki	bank
+0386	old (of things)	nyema	bank
+0387	young	koki	bank
+0388	good	nyeda	bank
+0389	bad	nyidi	bank
+0390	true	syede	bank
+0391	false	qenu	bank
+0392	strong	some	bank
+0393	weak	bugi	bank
+0394	fast	hegi	bank
+0395	slow	fele	bank
+0396	clean	bamo	bank
+0397	dirty	nupibi	bank
+0398	beautiful	goke	bank
+0399	ugly	muni	bank
+0400	straight	fowi	bank
+0401	crooked	habo	bank
+0402	round	tyega	bank
+0403	flat	kequ	bank
+0404	ripe	hilale	bank
+0405	rotten	biwe	bank
+0406	raw	lyofo	bank
+0407	sweet	neni	bank
+0408	salty	geli	bank
+0409	bitter	yapoge	bank
+0410	sour	wequ	bank
+0411	loud	nibo	bank
+0412	silent	gabi	bank
+0413	wild	hage	bank
+0414	tame	qolofo	bank
+0415	rich	dupu	bank
+0416	poor	tasowe	bank
+0417	brave	toye	bank
+0418	wise	mage	bank
+0419	foolish	fodage	bank
+0420	kind	pegi	bank
+0421	cruel	pewa	bank
+0422	holy, set apart	fabe	bank
+0423	alone	qyoso	bank
+0424	hollow	nudi	bank
+0425	steep	qawode	bank
+0426	shining	hyufu	bank
+0427	broken	qowe	bank
+0428	left	pede	bank
+0429	right	wawo	bank
+0430	white	fusa	bank
+0431	black	yaboke	bank
+0432	red	dyuwu	bank
+0433	green	miba	bank
+0434	yellow	nake	bank
+0435	blue	subo	bank
+0436	brown	wago	bank
+0437	grey	lega	bank
+0438	violet	toli	bank
+0439	spotted	fawe	bank
+0440	striped	fuyo	bank
+0441	up, above	huyo	bank
+0442	down, below	lago	bank
+0443	inside	sase	bank
+0444	outside	toliwa	bank
+0445	front	geba	bank
+0446	behind	hape	bank
+0447	near	garo	bank
+0448	far	nayogo	bank
+0449	middle	hyobo	bank
+0450	edge	lulo	bank
+0451	side	yuli	bank
+0452	end, tip	buribi	bank
+0453	bottom, base	piwo	bank
+0454	top, summit	lufiki	bank
+0455	between	tofo	bank
+0456	around	bomi	bank
+0457	sunrise side (east)	doge	bank
+0458	sunset side (west)	pepa	bank
+0459	north	pawi	bank
+0460	south	koqi	bank
+0461	upstream	tyaqu	bank
+0462	downstream	hogi	bank
+0463	inland	bolida	bank
+0464	seaward	wolo	bank
+0465	this side	bela	bank
+0466	the far side	beli	bank
+0467	the frame the language itself uses (wind, slope, bank)	gape	bank
+0468	water	dela	attested: water
+0469	river	gumo	attested: river
+0470	great river	komi	bank
+0471	stream, brook	kobo	bank
+0472	spring, source	huna	bank
+0473	seasonal stream, dry bed	nedu	bank
+0474	headwaters	dafu	bank
+0475	tributary	gewe	bank
+0476	confluence	duli	bank
+0477	river fork	syumu	bank
+0478	river mouth	tyagu	bank
+0479	delta	qoni	bank
+0480	estuary	bayobo	bank
+0481	meander, bend	bila	bank
+0482	oxbow	fobopo	bank
+0483	ford	gido	bank
+0484	rapids	qono	bank
+0485	waterfall	qyudu	bank
+0486	gorge	quwa	bank
+0487	river island	guqo	bank
+0488	sandbar	tyefe	bank
+0489	bank (of a river)	naqo	bank
+0490	floodplain	gugu	bank
+0491	flood	fore	bank
+0493	ditch	sego	bank
+0494	dam, weir	dewu	bank
+0495	pool	bilu	bank
+0496	pond	tyubu	bank
+0497	lake	qewu	bank
+0498	lake with no outlet	woma	bank
+0499	lagoon	tabu	bank
+0500	marsh	nequ	bank
+0501	reed swamp	tige	bank
+0502	bog	gudo	bank
+0503	well	lawi	bank
+0504	hot spring	tefe	bank
+0505	still water, slack	suwifi	bank
+0506	whirlpool	hisu	bank
+0507	wide water crossing, ferry place	lufo	bank
+0508	earth, ground	koba	bank
+0509	land, country	kole	bank
+0510	mountain	mayodo	bank
+0511	mountain range	lilu	bank
+0512	peak	bele	bank
+0513	ridge	muwo	bank
+0514	saddle, pass	foso	bank
+0515	spur	nusa	bank
+0516	slope	lomiga	bank
+0517	foot of a mountain	soqi	bank
+0518	hill	nodiwa	bank
+0519	low round hill	malu	bank
+0520	lone hill	byunu	bank
+0521	plateau, tableland	qefa	bank
+0522	cliff	qagi	bank
+0523	ledge, terrace	diqu	bank
+0524	valley	pemi	bank
+0525	side valley	kumo	bank
+0526	hollow, basin	qugigi	bank
+0527	cave	gyebe	bank
+0528	overhang	bufo	bank
+0529	sinkhole	nyudu	bank
+0530	ravine	yanose	bank
+0531	boulder	qagu	bank
+0532	stone	hapi	attested: stone
+0533	gravel	yugi	bank
+0534	scree	qowu	bank
+0535	landslide	feme	bank
+0536	sunny side	fami	bank
+0537	shaded side	wobi	bank
+0538	crater	wane	bank
+0539	earthquake	qumo	bank
+0540	plain	dofi	bank
+0541	meadow	tera	bank
+0542	pasture	pequ	bank
+0543	steppe	mase	bank
+0544	heath	seke	bank
+0545	waste ground	wobo	bank
+0546	clearing	nuwo	bank
+0547	burnt ground	lyepa	bank
+0548	forest	bolagi	attested: forest
+0549	grove	napyu	bank
+0550	dense wood, thicket	boki	bank
+0551	edge of the forest	lefu	bank
+0552	lone tree	nase	bank
+0553	mud	bobe	attested: mud
+0554	clay	kugifi	bank
+0555	sand	semu	bank
+0556	silt	dupo	bank
+0557	black soil	nigu	bank
+0558	red soil	woki	bank
+0559	chalk, pale rock	yalole	bank
+0560	salt pan	holi	bank
+0561	dust	manyu	bank
+0562	field	lupo	bank
+0563	fallow	guqi	bank
+0564	terrace field	tagyu	bank
+0565	orchard	mewa	bank
+0566	garden	suko	bank
+0567	hedge, boundary strip	buwi	bank
+0568	sea	yagobe	bank
+0569	open sea	kulo	bank
+0570	coast, shore	gewu	bank
+0571	beach	labu	bank
+0572	cape	gobi	bank
+0573	peninsula	gowa	bank
+0574	bay	boni	bank
+0575	gulf	ledi	bank
+0576	strait	suro	bank
+0577	island	hyapo	bank
+0578	islet	suri	bank
+0579	chain of islands	qogi	bank
+0580	reef	hido	bank
+0581	sea cliff	pogali	bank
+0582	sea cave	base	bank
+0583	tidal flat	foki	bank
+0584	salt marsh	sugi	bank
+0586	anchorage	nadyu	bank
+0587	current	gale	bank
+0588	tide	budo	bank
+0589	the double spring tide	nige	bank
+0590	ebb	befu	bank
+0591	wave	qyapu	bank
+0592	surf	qodo	bank
+0593	foam	qubi	bank
+0594	shoal	hubi	bank
+0595	the drop to deep water	minu	bank
+0596	dune	toqu	bank
+0597	dune sea	niwe	bank
+0598	stony desert	supo	bank
+0599	dry wash	syena	bank
+0601	mirage	muro	bank
+0602	dust storm	pefi	bank
+0603	salt lake	tega	bank
+0604	date or desert palm	huge	bank
+0605	thornbush	noni	bank
+0606	caravan track	hipa	bank
+0607	well shaft	tipo	bank
+0609	a rain that never reaches the ground	nuli	bank
+0610	glacier	bawobe	bank
+0611	snowfield	doqila	bank
+0612	snow on the ground	dyafo	bank
+0613	snowdrift	helu	bank
+0614	frozen ground	womo	bank
+0615	sea ice	nefa	bank
+0616	ice edge	tobowo	bank
+0617	crevasse	nidage	bank
+0618	tundra	mofo	bank
+0619	northern forest	sapode	bank
+0620	thaw	teba	bank
+0621	polar night	lugo	bank
+0622	midnight sun	hono	bank
+0623	sledge road	funo	bank
+0624	lights in the night sky	loye	bank
+0625	rainforest	yalose	bank
+0626	canopy	dipo	bank
+0627	forest floor	lode	bank
+0628	liana	kagi	bank
+0629	buttress root	nyamo	bank
+0630	flooded forest	sesa	bank
+0631	mangrove	nufo	bank
+0632	cloud forest	mawyu	bank
+0633	giant tree	falo	bank
+0634	bamboo or cane	lale	bank
+0635	tree fern	yusi	bank
+0636	leaf rain, drip	puno	bank
+0637	volcano	qabi	bank
+0638	lava	hawi	bank
+0639	hardened lava	beda	bank
+0640	steam vent	hefi	bank
+0641	pumice	nofe	bank
+0642	ash fall	myalu	bank
+0643	crater lake	myigi	bank
+0645	obsidian	dopabe	bank
+0646	homestead	disu	bank
+0647	hamlet	tyalu	bank
+0648	village	dagyu	bank
+0650	town	hyeke	bank
+0653	quarter of a town	luni	bank
+0654	street	mefu	bank
+0655	square	leka	bank
+0656	road	dyusu	bank
+0657	path	qogo	bank
+0658	crossroads	kyigi	bank
+0659	bridge	nagi	bank
+0660	gate	hafi	bank
+0661	wall	badi	bank
+0662	tower	gifame	bank
+0663	fort	diga	bank
+0664	camp	biqo	bank
+0666	mill	kewi	bank
+0667	kiln	hofi	bank
+0668	mine	biwu	bank
+0669	quarry	gano	bank
+0670	salt works	bema	bank
+0671	granary	hone	bank
+0672	landing	defa	bank
+0673	border	dofadi	bank
+0674	border stone	hugi	bank
+0675	ruin	hyopo	bank
+0676	mound over a ruin	myewe	bank
+0677	grave	tani	bank
+0678	graveyard	lupidi	bank
+0679	shrine	digu	bank
+0681	watch hill	gago	bank
+0682	abandoned village	buso	bank
+0683	new settlement	siwu	bank
+0684	land held by a lord	fyopo	bank
+0685	common land	niso	bank
+0705	tree	sodi	attested: tree
+0706	leaf	nyafu	attested: leaf
+0707	root	hopi	bank
+0708	bark	mado	bank
+0709	branch	wyugu	bank
+0710	trunk	dude	bank
+0711	flower	fofu	bank
+0712	fruit	qewa	attested: fruit
+0713	seed	foni	bank
+0714	berry	malyu	bank
+0715	nut	qepu	bank
+0716	thorn	nula	bank
+0717	grass	pafe	bank
+0718	reed	kidu	bank
+0719	moss	fugo	bank
+0720	mushroom	qile	bank
+0721	vine	gega	bank
+0722	herb	safone	bank
+0723	wood	siga	bank
+0724	resin	tuso	bank
+0725	sap	habu	bank
+0726	straw	qape	bank
+0735	animal	nado	bank
+0736	bird	wigade	attested: bird
+0737	fish	qobira	attested: fish
+0738	snake	lifo	attested: snake
+0739	louse	kubo	bank
+0740	fly (insect)	bano	bank
+0741	mosquito	sogi	bank
+0742	ant	qole	bank
+0743	bee	mesu	attested: bee; honey
+0744	spider	dyigyi	bank
+0745	worm	yafone	bank
+0746	butterfly or moth	dopi	bank
+0747	frog	kokade	attested: frog
+0748	lizard	pugi	bank
+0749	turtle	dina	bank
+0750	mouse, rat	myege	bank
+0751	bat	nyipi	attested: bat
+0752	hare	bebe	bank
+0753	deer	dune	bank
+0754	wild pig	nogu	attested: wild pig
+0755	wolf or wild dog	sanoge	bank
+0756	bear	tabowe	bank
+0758	fox	mobo	bank
+0759	monkey	wubo	bank
+0760	seal	wifa	bank
+0761	whale	konodo	bank
+0762	eagle	tifa	bank
+0763	crow	qega	bank
+0764	owl	panu	bank
+0765	dove	qeba	bank
+0766	waterbird	fawi	bank
+0767	crane	dali	bank
+0768	crab	gifabe	bank
+0769	shellfish	qewe	bank
+0770	eel	todi	bank
+0774	dog	wadi	bank
+0775	cattle	numi	bank
+0776	ox	lali	bank
+0777	cow	pasu	bank
+0778	calf	fyega	bank
+0779	sheep	kofo	bank
+0780	goat	gage	bank
+0781	pig	goru	bank
+0782	fowl	tewu	bank
+0786	milk	dobono	bank
+0787	wool	dalu	bank
+0788	herd	qugu	bank
+0789	flock	fega	bank
+0790	herder	gelo	bank
+0792	yoke	tyusu	bank
+0793	cart	mowi	bank
+0794	wheel	gabyu	bank
+0795	ride	tigale	bank
+0796	graze	yagoge	bank
+0797	slaughter	layono	bank
+0798	grain	pamo	bank
+0802	bean	lefo	bank
+0803	onion or garlic	tepa	bank
+0804	root crop	goba	bank
+0805	gourd	muso	bank
+0806	fruit tree	sapi	bank
+0807	oil	hodi	bank
+0808	oil tree	pawu	bank
+0809	flour	wefu	bank
+0810	bread or the staple dish	mare	bank
+0811	porridge	namyu	bank
+0812	soup	lyabu	bank
+0813	meat	hufo	bank
+0814	salt	faso	bank
+0815	honey	kugo	bank
+0816	cheese or curd	tugo	bank
+0817	beer	tagi	bank
+0825	food	gumili	bank
+0826	meal	wudi	bank
+0827	feast	noli	bank
+0828	famine	popi	bank
+0829	sow	huga	bank
+0830	reap	tomo	bank
+0831	plough (noun)	nolo	bank
+0832	plough (verb)	hori	bank
+0833	hoe	lequ	bank
+0834	sickle	kesu	bank
+0835	thresh	gulo	bank
+0836	winnow	lofifa	bank
+0837	harvest	miwo	bank
+0838	dung the field	kawo	bank
+0839	graft	boye	bank
+0840	prune	wemi	bank
+0841	water the fields	hupi	bank
+0842	plant out	wuyo	bank
+0843	store	dyifi	bank
+0844	millstone	pifu	bank
+0845	sack	dome	bank
+0846	furrow	fesa	bank
+0847	scarecrow, field guard	byoko	bank
+0848	house	fegu	bank
+0849	door	sosobo	bank
+0851	roof	peba	bank
+0852	wall of a house	qefu	bank
+0853	floor	bepa	bank
+0854	hearth	nesu	bank
+0855	room	kyuwu	bank
+0856	bed	gyela	bank
+0857	mat	talyu	bank
+0858	lamp	nopale	bank
+0859	pot	wasone	bank
+0860	bowl	nupo	bank
+0861	basket	qodono	bank
+0862	jar	gowisa	bank
+0863	box, chest	pena	bank
+0864	knife	hiqu	bank
+0865	axe	tese	bank
+0866	hammer	buno	bank
+0867	needle	lyanu	bank
+0868	thread	mufigi	bank
+0869	rope	tilo	attested: rope, liana
+0870	net	bole	bank
+0871	stick	wowi	bank
+0872	ladder	lyigi	bank
+0873	broom	bule	bank
+0874	spoon	medu	bank
+0884	blanket	koga	bank
+0885	cradle	nalo	bank
+0886	toy	sodoqo	bank
+0887	cloth	gewa	bank
+0888	garment	pilase	bank
+0889	shirt or upper wrap	wesu	bank
+0890	lower garment	gasi	bank
+0891	coat, cloak	syofo	bank
+0892	belt	qeri	bank
+0893	shoe	lyoso	bank
+0894	hat	sone	bank
+0895	ring	legu	bank
+0896	bead	bade	bank
+0897	veil	gugo	bank
+0900	linen	sumo	bank
+0901	leather	hamo	bank
+0902	fur	hayopo	bank
+0903	dye	fibo	bank
+0904	wear	safo	bank
+0905	naked	kage	bank
+0906	tattoo or body mark	binu	bank
+0907	comb	labe	bank
+0908	smith	gyesa	bank
+0909	potter	gofo	bank
+0910	weaver	nobagi	bank
+0911	carpenter	sabu	bank
+0912	iron	kiwo	bank
+0913	copper	nugo	bank
+0914	gold	tyipyi	bank
+0915	silver	gyewe	bank
+0919	coal	nuqi	bank
+0920	tool	fodo	bank
+0921	saw	bifu	bank
+0922	nail	seda	bank
+0923	forge	nila	bank
+0924	bellows	lugu	bank
+0925	wheel for pots	lyili	bank
+0926	trade	lubo	bank
+0927	buy	woli	bank
+0928	sell	wasi	bank
+0929	price	qalyu	bank
+0931	debt	lege	bank
+0932	pay	qode	bank
+0933	market	tewi	bank
+0935	goods	qane	bank
+0936	weigh	lofi	bank
+0938	profit	lobagi	bank
+0939	cheat	kosi	bank
+0943	contract	walo	bank
+0944	wage	beru	bank
+0945	hire	kufi	bank
+0946	boat	weli	bank
+0948	canoe or skin boat	gefu	bank
+0949	raft	dowo	bank
+0950	paddle	sowodo	bank
+0951	sail	tofi	bank
+0952	mast	lyiwyi	bank
+0955	steersman	dalo	bank
+0956	sailor	qogida	bank
+0957	ferry	yubi	bank
+0958	fisherman	kesa	bank
+0959	fish hook	powi	bank
+0960	harpoon	nodaqe	bank
+0961	tar	fabi	bank
+0962	hull	pope	bank
+0963	row	delu	bank
+0964	float along	hepe	bank
+0965	sink	bofu	bank
+0966	wreck	tuqo	bank
+0967	pilot	kena	bank
+0968	ruler	mobowo	bank
+0970	queen or ruler's spouse	syolo	bank
+0971	heir	meba	bank
+0972	lord	loda	bank
+0973	council	lilo	bank
+0974	assembly	wyipyi	bank
+0975	elder	qoga	bank
+0976	judge	bale	bank
+0979	tribute	nigo	bank
+0980	law	wegu	bank
+0981	custom	gaqobe	bank
+0982	court of law	seki	bank
+0983	witness	dowa	bank
+0984	oath	pelo	bank
+0985	crime	gogopo	bank
+0986	theft	babo	bank
+0987	murder	gegu	bank
+0988	punishment	bequ	bank
+0989	fine	huwu	bank
+0991	free person	pemu	bank
+0992	bound servant, slave	qyado	bank
+0993	citizen, member	hela	bank
+0994	realm	yuqi	bank
+0997	envoy	tuyo	bank
+0998	treaty	dewo	bank
+0999	crown or badge of rule	guwo	bank
+1001	flag, standard	wego	bank
+1003	inherit	nowo	bank
+1004	rule (verb)	bero	bank
+1005	obey	qadi	bank
+1006	rebel	ludi	bank
+1007	petition	nyumu	bank
+1009	war	hubu	bank
+1010	battle	nubifi	bank
+1012	soldier	hofobo	bank
+1013	warrior	deqe	bank
+1014	guard	gidane	bank
+1016	scout	bapi	bank
+1017	spear	tela	bank
+1019	bow	hyugu	bank
+1020	arrow	fela	bank
+1021	shield	hiqe	bank
+1026	siege	woge	bank
+1027	raid	qofi	bank
+1028	victory	qoso	bank
+1029	defeat	nami	bank
+1030	peace	misu	bank
+1031	truce	sofe	bank
+1032	captive	lebe	bank
+1033	ransom	sidage	bank
+1034	plunder	mobame	bank
+1035	wound	qalo	bank
+1036	spy	suno	bank
+1041	scribe	qyilyi	bank
+1043	student	fupe	bank
+1044	teacher	nalose	bank
+1050	medicine	fowe	bank
+1051	healer	lile	bank
+1053	disease	sogu	bank
+1054	plague	pano	bank
+1055	fever	sali	bank
+1056	madness	wola	bank
+1057	history	myifyi	bank
+1058	poem	yapofe	bank
+1059	song	bego	bank
+1060	riddle	pike	bank
+1061	proverb	nura	bank
+1062	language	mafi	bank
+1063	translate	sayobo	bank
+1064	interpreter	poko	bank
+1065	drum	bafi	bank
+1066	flute	wofo	bank
+1068	dance (noun)	nasi	bank
+1069	mask	dadyu	bank
+1071	paint	nibe	bank
+1072	carve	lope	bank
+1073	picture	hane	bank
+1074	statue	hedi	bank
+1075	game	fuso	bank
+1077	wrestling	qugo	bank
+1078	race	bogo	bank
+1079	festival	busi	bank
+1080	gift	lyono	bank
+1081	story	pepu	bank
+1082	joke (noun)	holira	bank
+1083	toy or puppet	loli	bank
+1084	colour	hude	bank
+1095	birth	koqo	bank
+1096	naming	dori	bank
+1097	coming of age	wuli	bank
+1098	betrothal	sagi	bank
+1099	marriage	webo	bank
+1100	bride-wealth or dowry	wafi	bank
+1101	divorce	kege	bank
+1102	old age	folo	bank
+1103	death	gyafo	bank
+1104	corpse	nubo	bank
+1105	burial or other way with the dead	fedu	bank
+1106	funeral	fyawu	bank
+1107	mourning	gyeda	bank
+1108	will, inheritance	bimo	bank
+1109	birthday or year-count	qogoqo	bank
+1110	honour	dese	bank
+1111	shame	nyufu	bank
+1112	duty	loqi	bank
+1113	mercy	yanowe	bank
+1114	justice	bani	bank
+1115	freedom	gasu	bank
+1116	courage	gagi	bank
+1117	patience	yalowe	bank
+1118	greed	kemu	bank
+1119	pride	noga	bank
+1120	envy	luga	bank
+1121	wisdom	wyeda	bank
+1122	luck	nadi	bank
+1123	fate	gafi	bank
+1124	guilt	mapoge	bank
+1125	debt of thanks	hago	bank
+1126	insult	byafu	bank
+1127	revenge	gedi	bank
+1128	truth	gogu	bank
+1129	peace of mind	huwa	bank
+1130	abundance	nogo	bank
+1131	beauty	tufo	bank
+1132	order	mepi	bank
+1133	danger	dibo	bank
+1134	secret	qosale	bank
+1135	the virtue this people prizes most	dide	bank
+1136	power, god	tume	bank
+1137	small local spirit	kifale	bank
+1138	demon, hostile power	hidase	bank
+1139	remnant, ghost	yaboqe	attested: ghost
+1140	soul or self	nabe	bank
+1141	breath-soul, if separate	fome	bank
+1142	the remembered dead	gusi	bank
+1143	the forgotten dead	pyigyi	bank
+1144	mana, as common people name it	dawe	bank
+1145	mana well	lewu	bank
+1146	dense, strong ground	qulu	bank
+1147	thin, bad ground	qakyu	bank
+1148	the uneasy feeling of a strong place	gegi	bank
+1149	haunted	pegu	bank
+1150	sign, omen	figabe	bank
+1151	magic	nufe	bank
+1152	magician	qabyu	bank
+1153	witch or harmful magician	biwo	bank
+1154	diviner	besi	bank
+1155	medium for the dead	beki	bank
+1156	sensitive person	nafo	bank
+1157	familiar beast	togagi	bank
+1158	enchanted thing	kago	bank
+1159	ward	foqi	bank
+1160	curse	halu	bank
+1161	blessing	nowe	bank
+1162	prophecy	mofe	bank
+1163	sleeping god	bugo	bank
+1164	a power that has two faces	dige	bank
+1165	land spoiled by magic	siko	bank
+1166	a gate or passing between far places	gelu	bank
+1167	read the unseen	dudi	bank
+1168	press a shape on things, conjure	leda	bank
+1169	keep from fading, sustain	niwa	bank
+1170	wear away, blight	qobodo	bank
+1171	bind two things	fewe	bank
+1172	send across distance	sega	bank
+1173	feed a power	hodo	bank
+1174	starve a power	qowafe	bank
+1175	banish	puba	bank
+1176	summon	mila	bank
+1177	raise the dead	pulo	bank
+1178	true-killing (leaving nothing to linger)	ninu	bank
+1179	overreach and be spent	yadole	bank
+1180	lift a curse	qoge	bank
+1181	preserve food by craft	dugu	bank

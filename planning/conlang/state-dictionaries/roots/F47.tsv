@@ -1,0 +1,1058 @@
+id	meaning	proto	source
+0001	I	lùpa	bank
+0002	you (one)	xíílu	bank
+0003	he, she, it	làníí	bank
+0004	we (with you)	púuŋi	bank
+0005	we (without you)	níyà	bank
+0006	you (many)	wisí	bank
+0007	they	siinè	bank
+0008	this	láwu	bank
+0009	that	hùntu	bank
+0010	who	téme	bank
+0011	what	síyà	bank
+0012	where	suulú	bank
+0013	when	híilà	bank
+0014	how	mìti	bank
+0015	why	ŋusú	bank
+0016	not	hèta	bank
+0017	no	fèlu	bank
+0018	yes	tefèŋ	bank
+0019	and	lúuli	bank
+0020	or	kúŋi	bank
+0021	if	sèxu	bank
+0022	because	kùlu	bank
+0023	all	hiilè	bank
+0024	some	fíiŋa	bank
+0025	none	kuwú	bank
+0026	other	sàme	bank
+0027	same	sámù	bank
+0028	only	yìnu	bank
+0029	again	xúusi	bank
+0030	very	tafá	bank
+0031	perhaps	suŋú	bank
+0033	there	pànu	bank
+0034	now	sùnúŋ	bank
+0035	then	xépè	bank
+0036	soon	súmu	bank
+0037	long ago	xìwi	bank
+0038	always	kaawa	bank
+0039	never	séntí	bank
+0040	already	fintí	bank
+0041	self	màa	bank
+0042	one	kùpa	bank
+0043	two	yìxu	bank
+0044	three	niyíí	bank
+0045	four	kèxu	bank
+0046	five	múŋu	bank
+0047	six	sùla	bank
+0048	seven	kìŋu	bank
+0049	eight	mépè	bank
+0050	nine	sáála	bank
+0051	ten	fànu	bank
+0052	twenty	xaaxá	bank
+0055	half	liwí	bank
+0056	first	súfu	bank
+0057	last	lááma	bank
+0058	many	lépí	bank
+0059	few	siní	bank
+0060	enough	làse	bank
+0061	count	tùmi	bank
+0062	measure	hèwu	bank
+0064	a pace or arm's length (a unit)	lùuxa	bank
+0065	a day's journey (a unit)	tìnu	bank
+0066	pair	fuulá	bank
+0067	part, share	nàlà	bank
+0068	person	xálu	attested: person
+0069	man	tèlu	attested: man
+0070	woman	mìya	attested: woman
+0071	child	kúni	attested: child
+0072	boy	làxà	bank
+0073	girl	sáme	bank
+0074	infant	kíi	bank
+0075	old person	píisà	bank
+0076	name	mesèŋ	bank
+0077	a people, folk	kúfi	bank
+0078	friend	kàsà	bank
+0079	enemy	ŋiixè	bank
+0080	stranger	paaxá	bank
+0081	guest	ŋíi	bank
+0082	neighbour	lèlu	bank
+0083	crowd	luufá	bank
+0084	mother	yìlu	attested: mother
+0085	father	táfe	attested: father
+0086	elder sibling	xaná	bank
+0087	younger sibling	xísé	bank
+0088	son	wífé	bank
+0089	daughter	wìŋu	bank
+0090	grandparent	wéwè	attested: grandparent
+0091	grandchild	líifa	bank
+0092	mother's sibling	suufú	bank
+0093	father's sibling	síipi	bank
+0094	husband	selèŋ	attested: spouse
+0095	wife	wáxu	bank
+0096	parent-in-law	ŋúni	bank
+0097	ancestor	séfe	bank
+0098	clan, lineage	sàŋu	bank
+0099	household	sùna	bank
+0100	orphan	fíiwà	bank
+0101	widow, widower	kúufa	bank
+0102	head	kúfu	attested: head
+0103	hair	yúwi	attested: hair; wool
+0104	face	fàli	bank
+0105	eye	tíli	attested: eye
+0106	ear	hàni	attested: ear
+0107	nose	sàli	bank
+0108	mouth	fámù	attested: mouth
+0109	tooth	hùna	bank
+0110	tongue	ŋìya	bank
+0111	neck	pélè	bank
+0112	throat	xúuxu	attested: throat
+0113	shoulder	siyíí	bank
+0114	arm	sàa	bank
+0115	hand	pése	attested: hand
+0116	finger	súuŋu	bank
+0117	nail, claw	séwè	bank
+0118	chest	múuli	attested: chest, lungs
+0119	breast	wùsa	bank
+0120	back	sétè	bank
+0121	belly	lìlu	bank
+0122	heart	sawá	bank
+0123	liver	fúsi	bank
+0124	lung	piyíí	bank
+0125	bone	sùnu	attested: bone
+0126	skin, hide	sàmà	bank
+0127	blood	tàsà	attested: blood; red
+0128	flesh	yúli	bank
+0129	fat	ŋàwu	bank
+0130	leg	líilà	bank
+0131	knee	xéŋí	bank
+0132	foot	kèla	attested: foot
+0133	voice	líinà	attested: voice
+0134	breath	hàa	attested: breath
+0135	tear	ŋùlu	bank
+0136	sweat	páfu	bank
+0137	spit	wèsa	bank
+0138	urine	mùŋa	bank
+0139	dung	súwi	bank
+0140	body	lúli	bank
+0141	tail	tùma	bank
+0142	horn	lùsa	bank
+0143	wing	puutá	bank
+0144	feather	sélè	bank
+0145	egg	ŋíina	bank
+0146	scar	lísé	bank
+0147	see	tilí-	attested: see
+0148	look at	súú-	bank
+0149	hear	sùli-	bank
+0150	listen	tìli-	bank
+0151	smell	lesé-	bank
+0152	touch	tìxa-	bank
+0153	taste	laaxí-	bank
+0154	eat	kámà-	attested: eat
+0155	drink	supí-	attested: drink
+0156	bite	ŋúusa-	bank
+0157	chew	saaní-	bank
+0158	swallow	kúula-	bank
+0159	suck	pùxi-	bank
+0160	breathe	hexá-	bank
+0161	cough	ŋíixi-	bank
+0162	vomit	sené-	bank
+0163	laugh	fáxà-	bank
+0164	weep	pèe-	bank
+0165	sing	lúuna-	attested: sing
+0166	sleep	ŋèe-	attested: sleep
+0167	dream	yùŋa-	bank
+0168	wake	kàfi-	bank
+0169	be born	húusa-	bank
+0170	bear a child	kìí-	bank
+0171	grow	wème-	bank
+0172	live	yùla-	attested: live
+0173	die	pìŋa-	attested: die
+0174	kill	fulá-	bank
+0175	be ill	fufá-	bank
+0176	heal	fefé-	bank
+0177	ache	wìí-	bank
+0178	bleed	wuná-	bank
+0179	be tired	xaatí-	bank
+0180	hunger	xeŋé-	bank
+0181	thirst	xíisi-	bank
+0182	fear	sàfi-	bank
+0183	blush	túú-	bank
+0184	go	tufá-	attested: go
+0185	come	wìli-	attested: come
+0186	walk	xíili-	bank
+0187	run	sìí-	bank
+0188	climb	kàli-	attested: climb
+0189	fall	hìli-	bank
+0190	jump	kántè-	bank
+0191	swim	xúú-	bank
+0192	fly	sèxe-	bank
+0193	crawl	kelá-	bank
+0194	dance	súufa-	bank
+0195	stand	lápà-	bank
+0196	sit	lulí-	bank
+0197	lie	tìí-	bank
+0198	hang	fáwè-	bank
+0199	turn	kiwí-	bank
+0200	return	fúusa-	bank
+0201	arrive	fùnti-	bank
+0202	leave	nène-	bank
+0203	enter	welé-	bank
+0204	go out	kàpi-	bank
+0205	follow	xúula-	bank
+0206	lead	nemé-	bank
+0207	flee	teté-	bank
+0208	hide	làli-	bank
+0209	seek	sìnti-	bank
+0210	find	kìpa-	bank
+0211	lose	tàmi-	bank
+0212	stay	melé-	bank
+0213	meet	húú-	bank
+0214	pass by	xìxi-	bank
+0215	cross over	seŋá-	attested: cross over
+0216	hold	sèe-	bank
+0217	take	xèŋe-	attested: take
+0218	give	náwè-	attested: give
+0219	put	tifí-	bank
+0220	carry	tìla-	bank
+0221	throw	pilí-	bank
+0222	pull	kisí-	bank
+0223	push	tèe-	bank
+0224	tie	lèe-	bank
+0225	untie	yùna-	bank
+0226	cut	xesá-	bank
+0227	split	pelá-	bank
+0228	break	mèe-	bank
+0229	hit	hùŋi-	bank
+0230	rub	lúú-	bank
+0231	scratch	maasí-	bank
+0232	wash	kùli-	bank
+0233	wipe	tùwi-	bank
+0234	press, squeeze	faawí-	bank
+0235	fold	múú-	bank
+0236	open	kesá-	bank
+0237	shut	kemá-	bank
+0238	dig	ŋelé-	bank
+0239	cover	tálè-	bank
+0240	fill	fìli-	bank
+0241	pour	liní-	bank
+0242	mix	yùwa-	bank
+0243	make	fewé-	bank
+0244	use	puwá-	bank
+0245	mend	pùli-	bank
+0246	sew	tìma-	bank
+0247	weave	kulá-	bank
+0248	plait	málè-	bank
+0249	beat with a hammer	pìsa-	bank
+0250	burn (something)	wìpa-	bank
+0251	cook	lúula-	bank
+0252	roast	xaaŋí-	bank
+0253	boil	sìla-	bank
+0254	grind	kíimi-	bank
+0255	sharpen	máfè-	bank
+0256	light (a fire)	kàmi-	bank
+0257	put out (a fire)	tíili-	bank
+0258	know	sùsi-	attested: know
+0259	think	wilí-	bank
+0260	understand	taawí-	bank
+0261	remember	tìŋa-	bank
+0262	forget	sánè-	bank
+0263	learn	ŋìŋa-	bank
+0264	teach	fuwí-	bank
+0265	want	yùpa-	bank
+0266	love	pálà-	bank
+0267	hate	xufí-	bank
+0268	hope	tixí-	bank
+0269	trust	ŋèxe-	bank
+0270	be angry	ximí-	bank
+0271	be ashamed	wìpi-	bank
+0272	be glad	ŋewé-	bank
+0273	grieve	xèpe-	bank
+0274	say	meŋé-	attested: say
+0275	speak	yùfa-	bank
+0276	ask	nèe-	bank
+0277	answer	taalí-	attested: answer; close a duet
+0278	call	wúú-	attested: call (far)
+0279	shout	sìli-	bank
+0280	whisper	hène-	bank
+0281	tell a story	tentá-	bank
+0282	promise	hefé-	bank
+0283	lie, deceive	lìí-	bank
+0284	praise	sipí-	bank
+0285	mock	híimi-	bank
+0286	curse (swear at)	milí-	bank
+0287	thank	texá-	bank
+0288	greet	ŋàli-	bank
+0289	agree	pufá-	bank
+0290	quarrel	tulí-	bank
+0291	play	tìfi-	bank
+0292	joke	húuŋa-	bank
+0293	be, exist	yee-	attested: be
+0294	become	maaní-	bank
+0295	have	helá-	bank
+0296	be like	fálà-	bank
+0297	be able	kìla-	bank
+0298	must	mùli-	bank
+0299	begin	túuwa-	bank
+0300	end	xáxè-	bank
+0301	happen	hulí-	bank
+0302	wait	yùta-	bank
+0303	change	mefé-	bank
+0304	help	wìxi-	bank
+0305	hinder	pánè-	bank
+0306	share	súuwa-	bank
+0307	belong	waaxí-	bank
+0308	sun	xíini	attested: sun
+0309	the great moon	luulá	attested: the great moon; a month
+0310	the small moon	tisí	attested: the small moon
+0311	star	wiyíí	attested: star
+0312	sky	hááta	attested: sky
+0313	cloud	muusú	attested: cloud
+0314	rain	púusa	attested: rain
+0315	snow	síima	attested: snow
+0316	ice	kélí	attested: ice
+0317	frost	pésè	bank
+0318	hail	yìŋu	bank
+0319	fog, mist	hìxi	attested: fog
+0320	dew	lúxi	bank
+0321	wind	fùuwa	attested: wind
+0322	storm	málu	bank
+0323	thunder	tùntúŋ	attested: thunder
+0324	lightning	xiŋí	bank
+0325	rainbow	tàxe	bank
+0326	fire	hùla	attested: fire
+0327	flame	sesèŋ	bank
+0328	smoke	xixí	attested: smoke
+0329	ash	tésí	bank
+0330	ember	pifí	bank
+0331	light	xìya	bank
+0332	dark	túufu	bank
+0333	shadow	líisà	bank
+0334	heat	xàme	bank
+0335	cold	wàwu	bank
+0336	an eclipse	hùuŋa	bank
+0337	the two moons full together	fíli	bank
+0338	day	kènu	bank
+0339	night	pííxu	bank
+0340	dawn	séne	bank
+0341	noon	kùpu	bank
+0342	dusk	ŋípé	bank
+0343	yesterday	síwé	bank
+0344	today	lúmu	bank
+0345	tomorrow	káŋù	bank
+0347	month (great moon)	táŋu	bank
+0348	round of the small moon	híyà	bank
+0349	year	ŋèlu	bank
+0350	season	kefèŋ	bank
+0351	dry season	ŋásu	bank
+0352	wet season	púmu	bank
+0353	winter	káŋu	bank
+0354	spring	lúwi	bank
+0355	summer	líné	bank
+0356	autumn	sàle	bank
+0357	age, era	tùlu	bank
+0358	big	séŋè	bank
+0359	small	fìni	bank
+0360	long	fùmu	bank
+0361	short	puulú	bank
+0362	tall	wìya	bank
+0363	wide	ŋálù	bank
+0364	narrow	kùta	bank
+0365	thick	pífi	bank
+0366	thin	tàa	bank
+0367	deep	xàa	bank
+0368	shallow	wíífu	bank
+0369	full	súli	bank
+0370	empty	lìya	bank
+0371	heavy	wúuwa	bank
+0372	light in weight	lùsu	bank
+0373	hard	nàla	bank
+0374	soft	fèsu	bank
+0375	rough	nàpe	bank
+0376	smooth	kuuná	bank
+0377	sharp	paama	bank
+0378	blunt	wuuŋú	bank
+0379	wet	pèpu	bank
+0380	dry	mùlu	bank
+0381	hot	làmu	bank
+0382	cold to the touch	tùsu	bank
+0383	warm	làsu	bank
+0384	cool	tìnti	bank
+0385	new	fúufa	bank
+0386	old (of things)	kàlu	bank
+0387	young	kànà	bank
+0388	good	píté	bank
+0389	bad	wàa	bank
+0390	true	nèma	bank
+0391	false	muuná	bank
+0392	strong	xúxu	bank
+0393	weak	kiyíí	bank
+0394	fast	namá	bank
+0395	slow	nàa	bank
+0396	clean	fàwà	bank
+0397	dirty	lùxúŋ	bank
+0398	beautiful	ŋúuti	bank
+0399	ugly	wúfe	bank
+0400	straight	fàxa	bank
+0401	crooked	síísu	bank
+0402	round	síi	bank
+0403	flat	pelèŋ	bank
+0404	ripe	wìŋi	bank
+0405	rotten	wùla	bank
+0406	raw	ŋàsi	bank
+0407	sweet	xèlu	bank
+0408	salty	híímu	bank
+0409	bitter	kéxí	bank
+0410	sour	tíiŋà	bank
+0411	loud	túxe	bank
+0412	silent	fùfu	bank
+0413	wild	wáwu	bank
+0414	tame	tálù	bank
+0415	rich	ŋúŋi	bank
+0416	poor	ŋiifè	bank
+0417	brave	fìmi	bank
+0418	wise	pafá	bank
+0419	foolish	sáfù	bank
+0420	kind	nàsu	bank
+0421	cruel	kùmúŋ	bank
+0422	holy, set apart	xùta	bank
+0423	alone	wiimè	bank
+0424	hollow	sùfu	bank
+0425	steep	wuuxú	bank
+0426	shining	kalá	bank
+0427	broken	pàpà	bank
+0428	left	pàmà	bank
+0429	right	tàni	bank
+0430	white	fíi	attested: white
+0431	black	ŋùmu	attested: black
+0432	red	hàna	bank
+0433	green	nìnu	bank
+0434	yellow	líwé	attested: yellow
+0435	blue	píi	bank
+0436	brown	táána	bank
+0437	grey	tàŋe	bank
+0438	violet	hálu	bank
+0439	spotted	wuutá	bank
+0440	striped	kùŋi	bank
+0441	up, above	wasá	bank
+0442	down, below	fawá	bank
+0443	inside	suumú	bank
+0444	outside	sàwi	bank
+0445	front	wúti	bank
+0446	behind	fálu	bank
+0447	near	waata	bank
+0448	far	làwu	bank
+0449	middle	làxe	bank
+0450	edge	kàa	bank
+0451	side	xilí	bank
+0452	end, tip	tèsa	bank
+0453	bottom, base	ŋùula	bank
+0454	top, summit	káxu	bank
+0455	between	kùwúŋ	bank
+0456	around	tùwu	bank
+0457	sunrise side (east)	xètu	bank
+0458	sunset side (west)	mépí	bank
+0459	north	kéle	bank
+0460	south	mùma	bank
+0461	upstream	ŋìlu	bank
+0462	downstream	kéme	bank
+0463	inland	ŋíwi	bank
+0464	seaward	ŋúupi	bank
+0465	this side	kùna	bank
+0466	the far side	yìntu	bank
+0467	the frame the language itself uses (wind, slope, bank)	lilí	bank
+0468	water	xásu	bank
+0469	river	wúfi	bank
+0470	great river	sàfa	bank
+0471	stream, brook	sìlu	attested: stream
+0472	spring, source	wèmu	bank
+0473	seasonal stream, dry bed	fàwa	bank
+0474	headwaters	xíyà	bank
+0475	tributary	tíiwà	bank
+0476	confluence	tùŋa	bank
+0477	river fork	wúula	bank
+0478	river mouth	tàŋíí	bank
+0479	delta	wèxu	bank
+0480	estuary	tàwà	bank
+0481	meander, bend	fànti	bank
+0482	oxbow	mánu	bank
+0483	ford	wúulu	bank
+0484	rapids	tànti	bank
+0485	waterfall	kúsi	bank
+0486	gorge	xàla	bank
+0487	river island	luuxá	bank
+0488	sandbar	tàsi	bank
+0489	bank (of a river)	kúunu	bank
+0490	floodplain	félè	bank
+0491	flood	míiwi	bank
+0493	ditch	fíixà	bank
+0494	dam, weir	saaŋa	bank
+0495	pool	fènu	bank
+0496	pond	kùwi	bank
+0497	lake	ŋùla	attested: lake
+0498	lake with no outlet	haaŋá	bank
+0499	lagoon	màfu	bank
+0500	marsh	ŋéfe	bank
+0501	reed swamp	tàla	bank
+0502	bog	ŋáfù	bank
+0503	well	hèmu	bank
+0504	hot spring	háŋu	bank
+0505	still water, slack	wùŋúŋ	bank
+0506	whirlpool	fúuti	bank
+0507	wide water crossing, ferry place	sápù	bank
+0508	earth, ground	sùxu	bank
+0509	land, country	muulú	bank
+0510	mountain	taŋá	attested: mountain, summit
+0511	mountain range	fèma	bank
+0512	peak	ŋíifa	bank
+0513	ridge	pùwa	bank
+0514	saddle, pass	hilí	bank
+0515	spur	ŋìxi	bank
+0516	slope	límé	bank
+0517	foot of a mountain	múuwu	bank
+0518	hill	hiipè	bank
+0519	low round hill	xiiŋè	bank
+0520	lone hill	siwí	bank
+0521	plateau, tableland	hánu	bank
+0522	cliff	xìpi	attested: cliff
+0523	ledge, terrace	ŋíiŋi	bank
+0524	valley	ŋaawa	attested: valley
+0525	side valley	xùpu	bank
+0526	hollow, basin	telèŋ	bank
+0527	cave	túuta	bank
+0528	overhang	héxí	bank
+0529	sinkhole	waapá	bank
+0530	ravine	xùtu	bank
+0531	boulder	tíità	bank
+0532	stone	kàta	attested: stone
+0533	gravel	sùxúŋ	bank
+0534	scree	ŋàlu	bank
+0535	landslide	tèŋu	bank
+0536	sunny side	tíixà	bank
+0537	shaded side	pùsu	bank
+0538	crater	taafá	bank
+0539	earthquake	kùlúŋ	bank
+0540	plain	mùfi	bank
+0541	meadow	lúme	attested: meadow
+0542	pasture	laafá	bank
+0543	steppe	niimè	bank
+0544	heath	kuupú	bank
+0545	waste ground	hésí	bank
+0546	clearing	ŋàa	bank
+0547	burnt ground	xàta	bank
+0548	forest	fále	bank
+0549	grove	fíimà	bank
+0550	dense wood, thicket	liiŋè	bank
+0551	edge of the forest	lùwu	bank
+0552	lone tree	lèpu	bank
+0553	mud	síiwà	bank
+0554	clay	háána	bank
+0555	sand	temèŋ	bank
+0556	silt	kùula	bank
+0557	black soil	túnte	bank
+0558	red soil	faaŋa	bank
+0559	chalk, pale rock	kuuwú	bank
+0560	salt pan	paaŋa	bank
+0561	dust	híipà	bank
+0562	field	támu	attested: field
+0563	fallow	sáŋu	bank
+0564	terrace field	wálu	bank
+0565	orchard	sùta	bank
+0566	garden	kàlà	bank
+0567	hedge, boundary strip	liifè	bank
+0568	sea	fùlu	bank
+0569	open sea	túmu	bank
+0570	coast, shore	súulu	bank
+0571	beach	ŋùŋu	bank
+0572	cape	lúxu	bank
+0573	peninsula	wàwe	bank
+0574	bay	kéfí	bank
+0575	gulf	funú	bank
+0576	strait	ŋúxi	bank
+0577	island	xúlu	bank
+0578	islet	xími	bank
+0579	chain of islands	héle	bank
+0580	reef	saná	bank
+0581	sea cliff	kìwi	bank
+0582	sea cave	pèla	bank
+0583	tidal flat	núuŋa	bank
+0584	salt marsh	sùmu	bank
+0586	anchorage	xúuŋi	bank
+0587	current	ŋúli	bank
+0588	tide	lìŋu	bank
+0589	the double spring tide	waaxá	bank
+0590	ebb	líipi	bank
+0591	wave	síné	bank
+0592	surf	lixí	bank
+0593	foam	màla	bank
+0594	shoal	tùtúŋ	bank
+0595	the drop to deep water	kùsi	bank
+0596	dune	mápe	bank
+0597	dune sea	lámu	bank
+0598	stony desert	wíifà	bank
+0599	dry wash	ŋùupa	bank
+0601	mirage	húfi	bank
+0602	dust storm	téní	bank
+0603	salt lake	mìni	bank
+0604	date or desert palm	hàwa	bank
+0605	thornbush	piiŋè	bank
+0606	caravan track	kàxa	bank
+0607	well shaft	wáwe	bank
+0609	a rain that never reaches the ground	púfi	bank
+0610	glacier	metèŋ	bank
+0611	snowfield	núuna	bank
+0612	snow on the ground	súŋi	bank
+0613	snowdrift	sàma	bank
+0614	frozen ground	xaamá	bank
+0615	sea ice	máfù	bank
+0616	ice edge	hàŋíí	bank
+0617	crevasse	xúufu	bank
+0618	tundra	súula	bank
+0619	northern forest	kíné	bank
+0620	thaw	fàa	bank
+0621	polar night	tìya	bank
+0622	midnight sun	xaama	bank
+0623	sledge road	suuxú	bank
+0624	lights in the night sky	nupú	bank
+0625	rainforest	fuusá	bank
+0626	canopy	húpe	bank
+0627	forest floor	samá	bank
+0628	liana	xamá	bank
+0629	buttress root	ŋìmu	bank
+0630	flooded forest	xuupá	bank
+0631	mangrove	fànà	bank
+0632	cloud forest	pìwu	bank
+0633	giant tree	tìwi	bank
+0634	bamboo or cane	hàsu	bank
+0635	tree fern	hùpu	bank
+0636	leaf rain, drip	ŋááŋa	bank
+0637	volcano	xéle	bank
+0638	lava	ŋúŋu	bank
+0639	hardened lava	wémí	bank
+0640	steam vent	xemèŋ	bank
+0641	pumice	wùpúŋ	bank
+0642	ash fall	súutu	bank
+0643	crater lake	kúulu	bank
+0645	obsidian	xìmi	bank
+0646	homestead	xíiwa	bank
+0647	hamlet	tenèŋ	bank
+0648	village	súuxa	bank
+0650	town	xùfa	bank
+0653	quarter of a town	sánù	bank
+0654	street	múmi	bank
+0655	square	kíímu	bank
+0656	road	fàle	bank
+0657	path	wéfè	bank
+0658	crossroads	wùtu	bank
+0659	bridge	fíni	bank
+0660	gate	síili	bank
+0661	wall	làa	bank
+0662	tower	wúntu	bank
+0663	fort	làle	bank
+0664	camp	wàtà	bank
+0666	mill	mííxu	bank
+0667	kiln	wèfa	bank
+0668	mine	kàmu	bank
+0669	quarry	tùpúŋ	bank
+0670	salt works	xámu	bank
+0671	granary	màlu	bank
+0672	landing	wiitè	bank
+0673	border	híinti	bank
+0674	border stone	sàti	bank
+0675	ruin	ŋúuŋi	bank
+0676	mound over a ruin	mùla	bank
+0677	grave	hiŋí	bank
+0678	graveyard	kùŋu	bank
+0679	shrine	néntè	bank
+0681	watch hill	tíyà	bank
+0682	abandoned village	síwi	bank
+0683	new settlement	faapá	bank
+0684	land held by a lord	pìya	bank
+0685	common land	múufi	bank
+0705	tree	xìli	bank
+0706	leaf	túse	bank
+0707	root	yìfu	bank
+0708	bark	tùxu	bank
+0709	branch	súfi	bank
+0710	trunk	xèwu	bank
+0711	flower	wimí	bank
+0712	fruit	hàŋà	bank
+0713	seed	mánte	bank
+0714	berry	wèla	bank
+0715	nut	hèlu	bank
+0716	thorn	xiimè	bank
+0717	grass	súxi	attested: grass
+0718	reed	sàxe	bank
+0719	moss	fémè	bank
+0720	mushroom	pèwu	bank
+0721	vine	héní	bank
+0722	herb	màlà	bank
+0723	wood	màŋà	bank
+0724	resin	filí	bank
+0725	sap	líxi	bank
+0726	straw	híisà	bank
+0735	animal	taaná	bank
+0736	bird	húuwu	bank
+0737	fish	xàfíí	bank
+0738	snake	sèŋa	bank
+0739	louse	pàle	bank
+0740	fly (insect)	húŋe	bank
+0741	mosquito	xémí	bank
+0742	ant	téŋè	bank
+0743	bee	lùwa	bank
+0744	spider	suuntú	bank
+0745	worm	tùxúŋ	bank
+0746	butterfly or moth	mátù	bank
+0747	frog	ŋiyíí	bank
+0748	lizard	híípu	bank
+0749	turtle	pàxu	bank
+0750	mouse, rat	sùlu	bank
+0751	bat	luuwá	bank
+0752	hare	kèwa	bank
+0753	deer	xaawa	bank
+0754	wild pig	fàna	bank
+0755	wolf or wild dog	sàmu	bank
+0756	bear	púsi	bank
+0758	fox	sùusa	bank
+0759	monkey	kìli	bank
+0760	seal	wuulá	bank
+0761	whale	huufú	bank
+0762	eagle	kíyà	attested: eagle
+0763	crow	pèŋu	bank
+0764	owl	táála	bank
+0765	dove	xíi	bank
+0766	waterbird	líiwi	bank
+0767	crane	kále	bank
+0768	crab	wuupá	bank
+0769	shellfish	yúsi	bank
+0770	eel	tènu	bank
+0774	dog	wàwà	bank
+0775	cattle	súme	bank
+0776	ox	fánu	bank
+0777	cow	kímé	bank
+0778	calf	kíiwa	bank
+0779	sheep	wùxa	bank
+0780	goat	ténè	bank
+0781	pig	taalá	bank
+0782	fowl	fínti	bank
+0786	milk	xiilè	attested: milk
+0787	wool	sùfa	bank
+0788	herd	kàti	bank
+0789	flock	xúuwu	bank
+0790	herder	hìni	bank
+0792	yoke	hùpa	bank
+0793	cart	suxú	bank
+0794	wheel	fásu	bank
+0795	ride	láása	bank
+0796	graze	hùlu	bank
+0797	slaughter	síisi	bank
+0798	grain	sìni	bank
+0802	bean	náŋù	bank
+0803	onion or garlic	méxè	bank
+0804	root crop	sèlu	bank
+0805	gourd	wéwe	bank
+0806	fruit tree	wúŋi	bank
+0807	oil	sùlúŋ	bank
+0808	oil tree	nùfa	bank
+0809	flour	mùfu	bank
+0810	bread or the staple dish	wiilè	bank
+0811	porridge	nùuna	bank
+0812	soup	tése	bank
+0813	meat	kúwu	bank
+0814	salt	tíipi	bank
+0815	honey	wúnu	bank
+0816	cheese or curd	fìxi	bank
+0817	beer	fíifa	bank
+0825	food	xùlu	bank
+0826	meal	kélè	bank
+0827	feast	fuufá	bank
+0828	famine	múulu	bank
+0829	sow	tusá-	bank
+0830	reap	kèe-	bank
+0831	plough (noun)	kilí-	bank
+0832	plough (verb)	sepé-	bank
+0833	hoe	túuma-	bank
+0834	sickle	tàwi-	bank
+0835	thresh	xuná-	bank
+0836	winnow	tuwí-	bank
+0837	harvest	táŋà-	bank
+0838	dung the field	xiwí-	bank
+0839	graft	sumí-	bank
+0840	prune	fíili-	bank
+0841	water the fields	xufá-	bank
+0842	plant out	níili-	bank
+0843	store	púú-	bank
+0844	millstone	múula-	bank
+0845	sack	pùsi-	bank
+0846	furrow	kuŋá-	bank
+0847	scarecrow, field guard	nìŋa-	bank
+0848	house	lùuŋa	bank
+0849	door	fàŋíí	bank
+0851	roof	súsi	bank
+0852	wall of a house	xùfu	bank
+0853	floor	xelèŋ	bank
+0854	hearth	kùfa	bank
+0855	room	húuma	bank
+0856	bed	pàse	bank
+0857	mat	síila	bank
+0858	lamp	sále	bank
+0859	pot	híina	bank
+0860	bowl	ŋaala	bank
+0861	basket	túuŋu	bank
+0862	jar	pááta	bank
+0863	box, chest	ŋiisè	bank
+0864	knife	fàmu	bank
+0865	axe	lúupu	bank
+0866	hammer	túufa	bank
+0867	needle	míímu	bank
+0868	thread	xisí	bank
+0869	rope	wènu	attested: rope
+0870	net	píínu	bank
+0871	stick	mentèŋ	bank
+0872	ladder	xìsi	bank
+0873	broom	mìnti	bank
+0874	spoon	sáte	bank
+0884	blanket	yúti	bank
+0885	cradle	waaŋá	bank
+0886	toy	xúne	bank
+0887	cloth	wàsà	bank
+0888	garment	taamá	bank
+0889	shirt or upper wrap	tíixi	bank
+0890	lower garment	lùnu	bank
+0891	coat, cloak	húxu	bank
+0892	belt	ŋúwi	bank
+0893	shoe	fùma	bank
+0894	hat	wíyà	bank
+0895	ring	fàŋa	bank
+0896	bead	xáne	bank
+0897	veil	feŋèŋ	bank
+0900	linen	túfu	bank
+0901	leather	kíítu	bank
+0902	fur	húumi	bank
+0903	dye	télí	bank
+0904	wear	hùŋa	bank
+0905	naked	líi	bank
+0906	tattoo or body mark	saafá	bank
+0907	comb	kìsi	bank
+0908	smith	lùmu	bank
+0909	potter	tííntu	bank
+0910	weaver	lùlu	bank
+0911	carpenter	húuwi	bank
+0912	iron	hùfúŋ	bank
+0913	copper	léŋè	bank
+0914	gold	ŋèla	bank
+0915	silver	xànu	bank
+0919	coal	tetèŋ	bank
+0920	tool	féle	bank
+0921	saw	kuŋú	bank
+0922	nail	xúuwa	bank
+0923	forge	wími	bank
+0924	bellows	sùŋu	bank
+0925	wheel for pots	lìmu	bank
+0926	trade	mápù	bank
+0927	buy	sulú	bank
+0928	sell	kuumú	bank
+0929	price	fúuna	bank
+0931	debt	fááxa	bank
+0932	pay	hutú	bank
+0933	market	tuuxú	bank
+0935	goods	sémè	bank
+0936	weigh	káána	bank
+0938	profit	wúsi	bank
+0939	cheat	táxù	bank
+0943	contract	suuná	bank
+0944	wage	lááwa	bank
+0945	hire	yìmu	bank
+0946	boat	puusú	bank
+0948	canoe or skin boat	tíxé	bank
+0949	raft	hùxa	bank
+0950	paddle	húuta	bank
+0951	sail	huuŋú	bank
+0952	mast	píima	bank
+0955	steersman	sásu	bank
+0956	sailor	nènu	bank
+0957	ferry	hèŋu	bank
+0958	fisherman	siŋí	bank
+0959	fish hook	kúuxa	bank
+0960	harpoon	tàníí	bank
+0961	tar	kiiŋè	bank
+0962	hull	kánu	bank
+0963	row	túuli	bank
+0964	float along	xílé	bank
+0965	sink	míté	bank
+0966	wreck	tíita	bank
+0967	pilot	mùxi	bank
+0968	ruler	xuulá	bank
+0970	queen or ruler's spouse	sùula	bank
+0971	heir	míyà	bank
+0972	lord	mùuma	bank
+0973	council	hìpi	bank
+0974	assembly	tùla	bank
+0975	elder	màŋi	bank
+0976	judge	wàxa	bank
+0979	tribute	hàxà	bank
+0980	law	kùmi	bank
+0981	custom	kíwé	bank
+0982	court of law	síílu	bank
+0983	witness	sùmi	bank
+0984	oath	ŋùntu	bank
+0985	crime	hàma	bank
+0986	theft	kámu	bank
+0987	murder	sàfà	bank
+0988	punishment	kátu	bank
+0989	fine	tiinè	bank
+0991	free person	híwi	bank
+0992	bound servant, slave	wùuwa	bank
+0993	citizen, member	ŋáŋu	bank
+0994	realm	kàla	bank
+0997	envoy	kúuwu	bank
+0998	treaty	xúfu	bank
+0999	crown or badge of rule	pùtu	bank
+1001	flag, standard	léwè	bank
+1003	inherit	xéme	bank
+1004	rule (verb)	kiní	bank
+1005	obey	hùuna	bank
+1006	rebel	hélí	bank
+1007	petition	kúupi	bank
+1009	war	tuulá	bank
+1010	battle	máŋu	bank
+1012	soldier	làxíí	bank
+1013	warrior	píípu	bank
+1014	guard	fiyíí	bank
+1016	scout	sùsúŋ	bank
+1017	spear	safá	bank
+1019	bow	kàmà	bank
+1020	arrow	másù	bank
+1021	shield	kúli	bank
+1026	siege	kúpe	bank
+1027	raid	máwe	bank
+1028	victory	sánu	bank
+1029	defeat	pùmi	bank
+1030	peace	lèntu	bank
+1031	truce	ŋàtu	bank
+1032	captive	káne	bank
+1033	ransom	múufu	bank
+1034	plunder	wuntú	bank
+1035	wound	sááta	bank
+1036	spy	kìya	bank
+1041	scribe	lùpu	bank
+1043	student	tàxa	bank
+1044	teacher	tàxu	bank
+1050	medicine	wàmi	bank
+1051	healer	wiŋí	bank
+1053	disease	wúufa	bank
+1054	plague	wùlúŋ	bank
+1055	fever	màŋa	bank
+1056	madness	hìsi	bank
+1057	history	tími	bank
+1058	poem	múxi	bank
+1059	song	huulú	bank
+1060	riddle	waalá	bank
+1061	proverb	sèna	bank
+1062	language	siixè	bank
+1063	translate	máála	bank
+1064	interpreter	pùwu	bank
+1065	drum	wísi	bank
+1066	flute	sípi	bank
+1068	dance (noun)	tiilè	bank
+1069	mask	muufú	bank
+1071	paint	pááwa	bank
+1072	carve	saata	bank
+1073	picture	faama	bank
+1074	statue	peŋèŋ	bank
+1075	game	tàwíí	bank
+1077	wrestling	pímé	bank
+1078	race	pàa	bank
+1079	festival	làwa	bank
+1080	gift	ŋíimà	bank
+1081	story	tíila	bank
+1082	joke (noun)	lìli	bank
+1083	toy or puppet	kesèŋ	bank
+1084	colour	tíné	bank
+1095	birth	tàte	bank
+1096	naming	fíisi	bank
+1097	coming of age	hìŋu	bank
+1098	betrothal	wàlíí	bank
+1099	marriage	fìlu	bank
+1100	bride-wealth or dowry	tétí	bank
+1101	divorce	mùxu	bank
+1102	old age	tàŋà	bank
+1103	death	míila	bank
+1104	corpse	súuni	bank
+1105	burial or other way with the dead	lìŋi	bank
+1106	funeral	xápu	bank
+1107	mourning	kìni	bank
+1108	will, inheritance	saŋá	bank
+1109	birthday or year-count	xití	bank
+1110	honour	hìlu	bank
+1111	shame	ŋíínu	bank
+1112	duty	lùtúŋ	bank
+1113	mercy	líímu	bank
+1114	justice	séŋí	bank
+1115	freedom	sáfe	bank
+1116	courage	túfi	bank
+1117	patience	lìnu	bank
+1118	greed	kíili	bank
+1119	pride	tùŋi	bank
+1120	envy	wíiŋa	bank
+1121	wisdom	làŋi	bank
+1122	luck	ŋàŋe	bank
+1123	fate	kèlu	bank
+1124	guilt	piixè	bank
+1125	debt of thanks	ŋùufa	bank
+1126	insult	sèsu	bank
+1127	revenge	kúuntu	bank
+1128	truth	muusá	bank
+1129	peace of mind	súse	bank
+1130	abundance	pùna	bank
+1131	beauty	níiwi	bank
+1132	order	ŋànti	bank
+1133	danger	sèsa	bank
+1134	secret	ŋuusú	bank
+1135	the virtue this people prizes most	kíila	bank
+1136	power, god	sàte	bank
+1137	small local spirit	sìya	bank
+1138	demon, hostile power	yúnti	bank
+1139	remnant, ghost	pásu	bank
+1140	soul or self	túwi	bank
+1141	breath-soul, if separate	wísé	bank
+1142	the remembered dead	nilí	bank
+1143	the forgotten dead	tíípu	bank
+1144	mana, as common people name it	lèfu	bank
+1145	mana well	músi	bank
+1146	dense, strong ground	fìsi	bank
+1147	thin, bad ground	fití	bank
+1148	the uneasy feeling of a strong place	kúnti	bank
+1149	haunted	fími	bank
+1150	sign, omen	lánu	bank
+1151	magic	hiyíí	bank
+1152	magician	sùŋi	bank
+1153	witch or harmful magician	lúni	bank
+1154	diviner	fíyà	bank
+1155	medium for the dead	lúwu	bank
+1156	sensitive person	saalá	bank
+1157	familiar beast	tèna	bank
+1158	enchanted thing	kíina	bank
+1159	ward	lèŋu	bank
+1160	curse	késè	bank
+1161	blessing	lúuma	bank
+1162	prophecy	lálu	bank
+1163	sleeping god	fìya	bank
+1164	a power that has two faces	lípi	bank
+1165	land spoiled by magic	liyíí	bank
+1166	a gate or passing between far places	híxé	bank
+1167	read the unseen	fánè-	bank
+1168	press a shape on things, conjure	sìŋa-	bank
+1169	keep from fading, sustain	mìí-	bank
+1170	wear away, blight	lìnta-	bank
+1171	bind two things	xùmi-	bank
+1172	send across distance	tàŋi-	bank
+1173	feed a power	lenté-	bank
+1174	starve a power	ŋìli-	bank
+1175	banish	fálè-	bank
+1176	summon	haawí-	bank
+1177	raise the dead	káwà-	bank
+1178	true-killing (leaving nothing to linger)	kìfi-	bank
+1179	overreach and be spent	xìla-	bank
+1180	lift a curse	píini-	bank
+1181	preserve food by craft	xupá-	bank

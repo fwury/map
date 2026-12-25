@@ -1,0 +1,10 @@
+# 3.1.1, state 18: the river-port speech of the north-east, one step towards 3.1.2.
+# 1. After a back vowel a final k is still the deep q: tumak > tumaq (3.1.2 tumaq).
+(?<=[aou])k(?=#) => q
+# 2. A final i or y after a single l, r or n is lost: seri > ser, nili > nil (3.1.2 loses every such vowel).
+(?<=[aeiouy][lrn])[iy](?=#) =>
+# 3. Long mid vowels are raised: soh > suh, meh > mih.
+oh(?![aeiouy]) => uh
+eh(?![aeiouy]) => ih
+# 4. Final v is still w: mulav > mulaw (3.1.2 mulaw).
+v(?=#) => w

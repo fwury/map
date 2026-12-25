@@ -1,0 +1,11 @@
+# State 179: standard of 7.1.1, the young trading post, settled about 350 years ago; its quays speak a pidgin with 2.1 and 35.2.
+# It keeps the capital's ue and its last e, since the settlers left after both changes.
+V = a e i o u
+# 1. The ejectives lose their pop: t'riem (mountain) and triem (know) sound the same, and the post says "high triem" for a mountain.
+' -> 0
+# 2. q is k: q'uv > kuv (river).
+q -> k
+# 3. gh is g: xugh > xug (horn).
+gh -> g
+# 4. tz at the start of a word is s, as in the first ocean colony: tzuel > suel (one).
+#tz => #s

@@ -1,0 +1,7 @@
+# 3.1.1, state 90: the river-mouth speech of the west, shaped by the Nahkhē of the port.
+# 1. s before i is sh: sili > shili, siri > shiri (heard also in the western provinces of state 1).
+(?<!t)s(?=i) => sh
+# 2. v is said with both lips: vililh > wililh, novo > nowo.
+v -> w
+# 3. An r before a consonant takes an echo of its vowel, since the port has only open syllables: sorko > soroko.
+([aeiouy])r(?=[bdgkpqstmnljfvw]) => \1r\1
