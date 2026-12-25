@@ -19,7 +19,9 @@ changes from the main session are marked **(proposed)** until the author approve
   No abstract conceit with customs hung on it. Offer short pitches before a full dossier.
 - **Name real-world influences for each state (author, 2026-12-25),** a few, each with its strength. How much they show will vary.
 - Pitches the author liked but did not use are in `ideas-bank.md`.
-- State 1 is *Nuhmise*: angle chosen by the author, **licensed magic with Tang China influences** (2026-12-25). Fourth draft in `drafts/nuhmise.md`, awaiting the author's reading.
+- State 1 is *Nuhmise*: the dossier `drafts/nuhmise.md` is **approved** (author, 2026-12-25). The article is drafted in `drafts/articles/nuhmise.md`; it goes to `encyclopedia/` once the author approves it. Then its cities.
+- **Article format for states:** opening, infobox, name, history, geography (with a table of cities), society (government and politics with symbols and foreign relations, economy, technology, military), demographics (peoples, languages, religion), culture (daily life, holidays, arts, sports), the present day.
+- **One language per article (author, 2026-12-25):** use the state's official standard language for every name in it, also for places where another language or dialect is spoken.
 
 ## Order
 

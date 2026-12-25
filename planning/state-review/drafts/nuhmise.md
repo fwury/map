@@ -1,6 +1,6 @@
 # Dossier: Nuhmise
 
-*State 1. Fourth version, 2026-12-25, for the author's reading. Built on the angle the author chose: **licensed magic**. Offices, schools and people without a name yet are described in
+*State 1. Fourth version, **approved by the author on 2026-12-25**. Built on the angle the author chose: **licensed magic**. Offices, schools and people without a name yet are described in
 lower case; names come from the conlang session after approval.*
 
 **Real-world influences**
