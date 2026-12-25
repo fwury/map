@@ -45,4 +45,4 @@
 
 ### What the city is talking about
 
-Whether the lifters will stop before the List is read; the new last act at the *Lhasu-hona*; the black lines; the price of quinces; whose roof the runner *Qumu* came down through; and that the light in the tower seems lower than it was, which people say quietly, and look up.
+The talk at present is of whether the lifters will stop before the List is read; the new last act at the *Lhasu-hona*; the black lines; the price of quinces; whose roof the runner *Qumu* came down through; and that the light in the tower seems lower than it was, which people say quietly, and look up.
