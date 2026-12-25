@@ -46,3 +46,16 @@ The three points of doubt are all right: *Lhasusegyk* and *Folafasak* take the o
 reading in general, it should be *Segykmorun*.
 
 Everything else is sound as it stands.
+
+## Added 2026-12-25 (palace, government, circles), not yet checked
+
+| Name | Built from | Meaning |
+|---|---|---|
+| *Sa-Olu Suma* | water + middle | the ring of water round the palace |
+| *Sobal*, *Sobal-hona* | table; table-house | the daily council and its seat |
+| *Sa-Pala* | *pala* split, divide | the Division |
+| *Parillhi* | *paril* pledge + *-lhi* | the thirty-one families |
+| *Hanuklhu*; *Lhubalha* | patience + *-lhu*; door + *-lha* | the two parties at court |
+| *Hamuk Hobu* | word + all | the reform circle |
+| *Sosuhona* | know + house | the academy |
+| *Semyk-lhe* | hand + *-lhe* | the midwives |

@@ -7,14 +7,14 @@ aliases: [Ybydek, Tolqa Iłek]
 ---
 **Tolka Ilek** ([[Hamuk Suma]]: "white town") is the winter capital of [[nuhmise]], the seat of its ministries and the largest city in the empire. It stands where the *Ilinemise* flows into the [[river-425n-1571e]]. About 1.2 million people live here, more than a million of them inside a wall nineteen kilometres long.
 
-Because the wall has never been extended, the city has grown upward. Its houses are six and seven storeys tall and are stepped back from the street, with a garden on every step. At dusk a drum sounds, the avenues empty, and the forty quarters lock their gates. While the city eats and sings behind them, mages write a new poem along the whole of the white wall, and its power protects the city until morning.
+Because the wall has never been extended, the city has grown upward. Its houses are six and seven storeys tall and are stepped back from the street, with a garden on every step. In the middle, on a mound made of older towns, stands the palace, itself a white hill of eleven terraces that can be seen from every roof. At dusk a drum sounds, the avenues empty, and the forty quarters lock their gates. While the city eats and sings behind them, mages write a new poem along the whole of the white wall, and its power protects the city until morning.
 
 | | |
 |---|---|
 | **Population** | 1.2 million; 1.05 million inside the wall |
 | **Area** | 26 km² inside the wall |
 | **Rivers** | *Sohrah* (north), *Ilinemise* (west) |
-| **Divisions** | Seven districts, forty gated quarters |
+| **Divisions** | Eight districts, forty gated quarters |
 | **Government** | A prefect, the *tolka-horar*, and forty gate-keepers |
 | **Founded** | About 3,400 years ago, as *Ybydek* |
 | **Capital since** | 468 years ago |
@@ -39,7 +39,7 @@ Spring floods are normal. In most years the river enters the lower streets for a
 
 ### Layout
 
-Two avenues, each eighty metres wide and planted with four rows of elms, cross beside the Mound and divide the city into quarters like a cut loaf. They are the only straight streets. Everything between them is lanes, stairs, passages and small courts. Few lanes are more than five metres wide.
+Two avenues, each eighty metres wide and planted with four rows of elms, meet at the Mound, in the centre, where the palace stands, and divide the city like a cut loaf. They are the only straight streets, and at the end of each one sees the white terraces. Everything between them is lanes, stairs, passages and small courts. Few lanes are more than five metres wide.
 
 Eleven canals bring water from the *Ilinemise* in the south-west, and carry it through the city to the *Sohrah* in the north-east. Clean trades and hospitals lie near the point where the water enters. Dyers, tanners and glassworks lie where it leaves.
 
@@ -79,15 +79,17 @@ There are few carts, so that the common sounds are voices, water, pigeons, hamme
 
 ### Districts
 
-The forty quarters are grouped into seven districts, each named after its chief gate. An eighth settlement lies outside the wall.
+The forty quarters are grouped into eight districts, most of them named after their chief gate. Another settlement lies outside the wall.
 
-***Ybydek*, the Meeting,** is the north-western corner, with the palace and the ministries. Its streets are wide, clean and quiet, and full of people carrying papers. Officials seldom live here if they can help it. After the drum it is nearly empty except for guards and clerks working late.
+***Fola-hona*, the High House,** is the centre: the palace on its mound, a ring of water round the foot, and the eight ministries facing it across the water. About fourteen thousand people work here by day. After the drum it is nearly empty except for guards and clerks working late.
+
+***Ybydek*, the Meeting,** is the north-western corner, where the rivers join. The first landing was here, and it is still where anyone important arrives. It is a district of old trees, garden walls and large houses: the halls of the year-mates, the town houses of the old families, envoys' lodgings, and the academy.
 
 ***Penyrmorun*, the Bread Gate,** lies along the *Sohrah*. This is the city's store-room, a district of wharves, granaries, bakers and porters. The round granaries are as tall as houses and painted with fields. It rises first of all the districts, three hours before dawn, and goes to bed at sunset. Its people are known as blunt, generous and early.
 
 ***Teshimorun*, the Dye Gate,** is the workshop of the city, in the east where the canals flow out. Cloth hangs to dry on poles across the lanes, in lengths of thirty metres, and colours the light beneath it. Further on are glass furnaces, bell-founders and lamp-makers. It is hot and loud, and has the best street food.
 
-***Qirsamorun*, the Stone Gate,** is the old town on the Mound. Its lanes are stairs. The houses are built on top of older houses, and most have several cellars, one beneath another. Families who have been here for four hundred years live next to students who rent by the month because the stairs keep prices low.
+***Qirsamorun*, the Stone Gate,** is the old town, which covers the southern and eastern slopes of the Mound below the palace. Its lanes are stairs. The houses are built on top of older houses, and most have several cellars, one beneath another. Families who have been here for four hundred years live next to students who rent by the month because the stairs keep prices low.
 
 ***Segynmorun*, the Reading Gate,** in the south, is built around the examination ground. Failed candidates, tutors, copyists, printers, paper-sellers and spectacle-makers live here. Walls, tables and fans are written on. Lamps burn later than anywhere else.
 
@@ -121,7 +123,7 @@ At night three hundred and twenty ward-writers come out with lamps. Each has six
 
 By morning the power is spent and the ink has faded to grey. Between first light and the coming of the lime-carts there is about an hour, the *Lhasusegyk* or "dawn reading". People walk along the wall with their bread and read. The best lines are copied and are being sung by noon. Then the wall is painted white.
 
-- ***Piselpirki*, the dusk tower,** stands where the avenues cross. Its drum is made from the hides of forty oxen, one given by each quarter, and is beaten eight hundred times by two drummers facing each other. The gates close during the last hundred beats. By day the stair is open, and the platform has the best view of the roofs.
+- ***Piselpirki*, the dusk tower,** stands at the foot of the Mound, where the southern avenue reaches it. Its drum is made from the hides of forty oxen, one given by each quarter, and is beaten eight hundred times by two drummers facing each other. The gates close during the last hundred beats. By day the stair is open, and the platform has the best view of the roofs.
 - **The bridge stretch,** beside the western gate, draws the largest crowd each morning. *Hirsi* has written there for thirty-eight years.
 - **The spared lines.** In five centuries thirty-one lines have been thought too good to paint over. Each is framed in tile where it was written. Couples, soldiers and candidates have their favourites. The oldest reads: *Whoever is outside, we have left a lamp.*
 - **The wall walk** is open from the lime-carts until the drum. The northern part, above the wharves, is the usual evening walk. Old people have the right to the benches.
@@ -130,17 +132,36 @@ By morning the power is spent and the ink has faded to grey. Between first light
 
 ### *Fola-hona*, the High House
 
-The palace stands on the corner where the rivers meet. It rises from the water in eleven terraces of white stone, stepped back like every other house in the city, since the sun-law binds the *Tymel* too. The court lives here from the first snow until the night flowers of early summer. During the other half of the year most of it can be visited.
+The palace covers the top of the Mound and the whole of its northern and western slopes, about seventy hectares. It was not built as one house. It is a hill of white terraces, one above another, eleven in all, with halls, courts, stables, workshops and gardens on each. The sun-law binds the *Tymel* too, and so the building steps back as it rises. Its walls are blank below and open above into long galleries of glass and carved cedar. When the lamps are lit it can be seen from every roof in the city.
 
-- **The river stairs,** the lowest terrace, are open to everyone in every season. People fish, wash clothes, and swim here. No *Tymel* has ever tried to close them.
-- **The petition floor** is an open hall of columns on the second terrace. On every twelfth day anyone may stand on the round stone in the middle and speak to the crown until a small stick has burned out. The *Tymel* sits on the same level, at a table with bread and tea.
-- **The two gardens** face each other on the seventh terrace, one planted in green and one in violet, with a channel of running water between them. The gardeners of one side do not cross to the other without washing.
-- **The winter hall,** at the top, is walled with glass on the river side. Candidates in the final round of the examination write here, on the floor, from morning until dark.
-- **The kitchens** feed two thousand people daily, and send what is left to *Sa-Pursa* by boat. The evening boat is met by a crowd, and its cooks are known by name.
+The higher one goes, the fewer people may enter. The arrangement explains the government, and visitors are taught it in that way.
+
+**The open terraces (first to third)** belong to the public.
+
+- ***Sa-Olu Suma*, the middle water,** is the ring of water round the foot. Four bridges cross it, one for each avenue. People row, fish and skate on it.
+- **The gate of the split log** is on the southern bridge. Above it, under glass, hang the two halves of the timber that the first *Tymel* divided at the settlement. The smaller half is on the crown's side.
+- **The petition floor** is an open hall of three hundred cedar columns. On every twelfth day anyone may stand on the round stone in the middle and speak to the crown until a small stick has burned out. The *Tymel* sits on the same level, at a table with bread and tea.
+- **The steps of the heralds,** where every edict is read out for the first time.
+
+**The working terraces (fourth to seventh)** hold the government.
+
+- ***Sobal-hona*, the Table House,** is where the daily council sits, at a round table of plain oak. It seats eleven, and has no head.
+- **The hall of shares** is used on one day in the year, for the Division. The thirty-one families have their places marked in the floor. The great balance in the middle can weigh a tree, and is exact to a fingernail's weight.
+- **The letter courts** contain six hundred secretaries, in rooms round four gardens. A tube of running water carries message-floats from one floor to the next.
+- **The two gardens** face each other on the seventh terrace, one planted in green and one in violet, with a channel between them. The gardeners of one side do not cross to the other without washing.
+
+**The house terraces (eighth to eleventh)** are the *Tymel*'s home.
+
+- **The family court** has sixty rooms round a pool, and a house-cord like any other in the city, in which cooks and cousins are tied side by side.
+- **The seal niche** holds the broken seals of all the rulers who were mages, twelve of nineteen. The reason is given under Government.
+- **The winter hall,** at the very top, is walled with glass on all sides. The candidates in the last round of the examination write here, on the floor, from morning until dark, with the whole city below them.
+- **The kitchens** lie on the eighth terrace, feed four thousand people daily, and send what is left to *Sa-Pursa* by boat. The evening boat is met by a crowd, and its cooks are known by name.
+
+The court lives here from the first snow until the night flowers of early summer. During the other half of the year the first seven terraces can be visited.
 
 ### *Hasa-hona*, the Eight Houses
 
-The eight ministries stand around a paved square south of the palace. Several thousand people come here every day to ask for something. Each building was designed by its own ministry.
+The eight ministries stand in a ring around the palace, across the water, two between each pair of avenues. The square before the southern bridge serves them all. Several thousand people come here every day to ask for something. Each building was designed by its own ministry.
 
 - **The House of Waters,** *Olu-hona*, has a stream running down either side of its stair. A clock of twelve basins, filling one from another, tells the city's official time.
 - **The House of Seals,** *Hilakhona*, is the grandest and has the longest queues. New seals are cut in a glass-roofed room where the public can watch. Seals of dead mages are ground to dust in the same room on the last day of each month.
@@ -203,12 +224,12 @@ At dawn the sisters stand in the water in grey, up to the waist, until they are 
 - **The children's island** is a foundling home. Each child is tied into the sisters' own cord. Several ministers have grown up here.
 - **The water-house** at the inlet is run jointly by the sisters and the ministry of waters. Every drop that the city drinks is watched here first, and there are bowls of small fish that show at once if something is wrong.
 
-### *Se-Ymyk*, the Mound
+### *Qirsamorun*, the old town on the Mound
 
-The old town goes down as far as it goes up. When a house was burned or flooded a new one was built upon it, and the old rooms became cellars. Four and five storeys of them lie one below another under the houses of the Mound.
+The old town clings to the southern and eastern slopes below the palace, and goes down as far as it goes up. When a house was burned or flooded a new one was built upon it, and the old rooms became cellars. Four and five storeys of them lie one below another under the houses of the Mound.
 
-- **The great stair** climbs from the drum tower to the top in 212 steps, past more corners than any other street in the city. Every landing belongs to a different trade.
-- **The top** is a small square with a well, a plane tree and the hall in which the forty gate-keepers meet.
+- **The great stair** climbs from the drum tower to the palace wall in 212 steps, past more corners than any other street in the city. Every landing belongs to a different trade.
+- **The keepers' square,** half-way up, has a well, a plane tree and the hall in which the forty gate-keepers meet, in full view of the palace windows.
 - **The buried street.** About forty metres of a street of *Ybydek* lie open under a wine-shop. The shutters, the ruts and a painted sign with a fish can be seen by lamplight. The owner charges nothing, but it is usual to buy a drink.
 - **The family doors.** Households know their cellars down to a certain depth, and wall them off below it. Now and then a wall falls, and two families who have been neighbours for centuries find that they share a room.
 - **The bare slope.** On the eastern slope a landslip has laid the layers bare: a black band for each burning, a yellow one for each great flood. Schoolchildren are brought to count them.
@@ -221,6 +242,26 @@ The old town goes down as far as it goes up. When a house was burned or flooded 
 - The **strangers' temples,** a single long lane in *Penyrmorun* in which nine foreign faiths have built side by side.
 
 ## Institutions and guilds
+
+| Group | What it is | What it wants |
+|---|---|---|
+| **Serving the city** | | |
+| *Sebyrpymyr* | ward-writers | to choose their own successors |
+| *Morunsoror* | the forty gate-keepers | the city's right to run itself |
+| *Pisakqajur* | fire companies | safe lamps; glory |
+| **Guilds** | | |
+| *Oluqomar* | water-lifters | no more cuts to the wheels |
+| *Pisakqinav* | glass- and lamp-makers | an open market for the new lamp, or not |
+| *Pidyksamur* | printers | to be left alone |
+| *Pyle-hona* | tea-houses of failed candidates | another chance |
+| **Circles of influence** | | |
+| *Parillhi* | the thirty-one old families | to keep their half of the places |
+| *Fyrili* | the year-mates' halls | office for their own |
+| *Hamuk Hobu* | reformers | examinations open to everyone |
+| *Sosuhona* | the academy | the truth about the well |
+| **Unlawful** | | |
+| *Semyk-lhe* | the midwives' circle | to work without fear |
+| *Pulaklhi* | the marsh league in the city | the end of the monopoly |
 
 ### *Sebyrpymyr*, the ward-writers
 
@@ -264,7 +305,56 @@ Failed candidates have organised themselves by tea-house. Members pay a small su
 
 Most of the city's tutors, playwrights and tale-writers come from these houses, and so have a number of rebels. The readers keep informers in them. They are generally known, and are given the draughty seats.
 
+### *Parillhi*, the families of the pledge
+
+The descendants of the thirty-one lords who accepted the settlement have half of all places in the service by right of descent. Most live in *Ybydek*, in houses with walled gardens. They meet in full only once a year, at the Division, but dine together constantly. They are often cultivated and dutiful people, who have been brought up to believe that untrained hands killed the seven wells. Seven of the families are now poor, and keep up appearances by selling their places. *Synyr*, the *Tymel*'s nephew, speaks for them.
+
+### *Fyrili*, the year-mates' halls
+
+Everyone who passes in the same year belongs to one hall for life. Fifty-one of them exist at present, from a fine house with a cook to a rented room with four old men in it. A hall finds posts for its members, pays their debts, and brings up their orphans. At court the halls combine into two loose parties. *Hanuklhu*, "the patient", would guard what mana is left and tell the public nothing. *Lhubalha*, "the doors", would publish the figures, and share out the shortage openly.
+
+### *Hamuk Hobu*, "the word for all"
+
+This circle of tutors, junior officials and ward-writers holds that the examination should be in the spoken language, and that a house-cord should be enough to enter it. It has about two thousand members, meets in the back rooms of printers, and is perfectly legal. The *Tymel*'s granddaughter *Lhasu* attends under another name, which deceives nobody.
+
+### *Sosuhona*, the academy
+
+The "house of knowing" stands in a park in *Ybydek*, with an observatory, a garden of measuring instruments and a library open to anyone who can read Retachiw. It has about four hundred scholars, some of them foreign, and many followers of *Se-Selit*, who believe only what has been seen and written down. It trains the surveyors who measure wells. One of them, *Ilen*, disappeared four years ago after delivering a report. Her colleagues have been told that she is on a long journey. They are quietly taking her measurements again.
+
+### *Semyk-lhe*, "the Hands"
+
+The city's nine hundred midwives nearly all use knots, which is a crime. They have no hall and no officers. They know one another by the way that they tie a bundle. When one is arrested the rest stop work in that quarter, and she is usually home by the evening. They keep count of births, deaths and fevers more accurately than the ministry does, and they were the first to notice that wounds are healing more slowly than they used to.
+
+### *Pulaklhi* in the city
+
+The marsh league has perhaps three hundred people here, mainly among the night-boat crews and in *Sa-Pursa*. They bring in unbranded wood and take out people who need to leave. A lodge that pays for the funerals of the poor is theirs, and is run honestly. Since *Lhira* became their leader they have been told to sell to midwives and lifters at cost, and to refuse mill-owners at any price.
+
 ## Government and economy
+
+### The seat of the empire
+
+*Tolka Ilek* is where the empire is governed in winter, and the terraces of the High House show how.
+
+**The *Tymel* divides.** The whole of the crown's authority comes from one act. At the settlement the first *Tymel* split a log, let the thirty-one lords choose their pieces, and took what was left. **Whoever divides, chooses last.** This is repeated every year at *Sa-Pala*, the Division, on the first day of winter. The year's charged wood is announced and shared among the ministries, the provinces and the families, and the palace receives its own share at the end.
+
+**The *Tymel* may not use magic.** The lords would not have trusted a mage with the scales. A ruler who holds a seal breaks it on taking the throne, and never works again. For a gifted person this is a real loss, and some have declined the throne because of it.
+
+**Four bodies stand around the throne,** and each can stop the others:
+
+| Body | Who | What it can do |
+|---|---|---|
+| *Sobal*, the Table | The eight ministers, and one head for each of the two administrations. The *Tymel* is the eleventh. | Meets every morning. Governs, drafts the edicts, appoints officials. |
+| *Parillhi*, the families | One person from each of the thirty-one | Witness the Division. The terms of the settlement cannot be altered without them. |
+| *Segyrhona*, the readers | Inspectors, in pairs | May accuse anyone, the *Tymel* included. A ruler who is accused is tried by the thirty-one. |
+| *Sa-Hona Fasar*, the tent | Its bearer, *Sa-Qomar* | Visits the crown once a year. If it did not come, the violet country would owe no obedience. |
+
+**An edict** is drafted at the Table, sealed by the *Tymel*, and read out by a herald on the palace steps, then in every market of the empire. It has no force in a place until it has been heard there. The city's gate-keepers have twice delayed a tax by failing to find time for the herald.
+
+**The succession.** The *Tymel* proposes an heir from the house of *Qonsa*. The heir must then be accepted three times: **by the Table, by the families, and by the tent.** Until all three have agreed the Table rules, and nobody is crowned. This has taken as long as four years. *Esel* herself came to the throne after her brother was found to have kept his seal and used it. She brought the evidence to the readers.
+
+She has not yet proposed anyone. Each possible heir could count on one of the three. The families favour *Synyr*. The violet country, and the army, would follow her daughter *Qirpav*, who has a well of her own in the north-west and would have to give it up. Most of the Table would like *Lhasu*, who is nineteen, and the best mage of her age. She would have to break her seal.
+
+### The government of the city
 
 The *tolka-horar* is appointed by the *Tymel* for four years and may not be a native. The office commands the watch on the avenues, the markets and the canals. The present prefect, *Hanuk*, is in the third year of the term.
 
@@ -358,6 +448,8 @@ Many of these are kept all over the empire. This is how they are kept here.
 
 ***Nolkatuluk*, the Silt-Gift,** is held only here, in spring, when the flood goes down. It leaves a hand's depth of black mud in the lanes, and this is the earth of the gardens. Each house forms a line up its stairs and passes the mud from hand to hand in baskets, from the street to the roof. Everyone takes part, including the prefect, and everyone gets filthy. The highest garden is served first. At the end the lines are turned about and food is passed down.
 
+***Sa-Pala*, the Division,** is on the first day of winter, when the court has returned. The shares are called out from the palace steps, one by one, to a crowd that knows last year's figures by heart. In every house a loaf is cut on that evening by the person who will take the last slice.
+
 ***Qajurlhaj*, the Day of the Watch,** falls before the dry season. The fire companies raise their ladders in the avenues, held upright by hooks alone, and climbers do handstands and turns at the top. The company judged best leads all processions until the next year. Every household checks its buckets.
 
 ***Se-Segyt*, the List,** is read from the drum tower. It takes most of a morning. Those who have passed ride along the avenues with flowers in their hats, and for that one day may enter any garden. People leave their doors open and hope to be chosen. In the evening the tea-houses hold their own feast for those who failed, with better food.
@@ -400,6 +492,6 @@ The city is more crowded and more brilliant than it has ever been, and it is run
 
 - The top floors of the tower are empty. If deliveries go on falling as they have, the rest will be empty in four years.
 - Two hundred metres of the wall, behind the granaries, are written every night in plain ink, without wood. The ministry of wards chose a place where nobody goes to read.
-- Beneath the Mound, under a disused bath-house that belongs to the palace, is a small living well of mana. By the terms of the settlement all wells but one were to be given up. *Qonsa* found this one when the foundations were dug and told only the heir. Every *Tymel* has been shown it. The palace's wood is charged there.
+- Beneath the palace, below the lowest cellars of the Mound, is a small living well of mana. By the terms of the settlement all wells but one were to be given up. *Qonsa* found this one when the foundations were dug and told only the heir. Every *Tymel* has been shown it. The palace takes the last and smallest share at the Division, and is admired for its thrift. It has never needed the wood.
 - The cellars of the Mound are connected. There is a way through them under the wall and out to *Sa-Pursa*. The marsh league has used it for sixty years, and pays rent for it to a family of good name.
 - *Hirsi* taught *Lhira* to write when he was a candidate. She recognised the first black line at once. It was *Qumu* who put it there. *Hirsi* has been out of words for a year. The lines that people now admire on her stretch are his as well, sent to her by letter. Since a borrowed line has no power, the sixty metres beside the bridge protect nothing. Only she and her partner know it.
