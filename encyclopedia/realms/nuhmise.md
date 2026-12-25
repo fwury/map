@@ -153,6 +153,17 @@ Those who pass in the same year call each other *fyrili* and owe one another hel
 
 **Foreign relations.** Four neighbouring states are vassals: a chiefdom on the northern salt road, a southern kingdom governed by its guilds, a city that lives by the tolls of the *Pereqah*, and a Mulpik martial order in the west. The pilgrim state to the north-east shares the empire's religion but lets each town license its own mages, and many reformers in *Tolka Ilek* look to it as a model. To the west lie fifty-two small lordships that have never had a settlement of their own.
 
+### Notices and hearings
+
+Nothing that the state decides is in force in a place until it has been heard there. The rule goes back to the settlement, when many of the lords' followers could not read and did not trust those who could.
+
+- **Edicts** of the *Tymel* are read by the heralds, the *hamur*, in every market.
+- **Notices** of a ministry, which concern one street or village, are read by one of its clerks.
+
+A hearing is good if five conditions are met. The notice is read at the place that it concerns. It is read in the language spoken there, and to the end. At least twelve people who live or work there are listening. Anybody may ask who made the decision, and must be told. Then one of the hearers says the last words of it back, or simply *nynyt*, "heard".
+
+The paper that is afterwards pasted up is only a reminder. A clerk who claims a hearing that did not take place loses the post. Everyone knows the ways of spoiling one: to be out, to sing, to be deaf, to ask who decided, and then who decided that. It is thought fair to do this once. The person whom a notice hurts most is usually left to say the last words, and it is considered well done to say them without being pressed.
+
 ### The unlicensed
 
 An unlicensed mage is a *hilaksabi*, "without a seal". There are thought to be about three for every licensed one, or somewhat under half a million in all. They call the lawful world *Se-Ishe*, "this side", and their own *Se-Peni*, "beyond".
@@ -278,6 +289,35 @@ These values often pull against each other. Thrift is at odds with hospitality, 
 - **Silence** is not awkward. Speaking at length to someone who has just lost a relative is.
 - **Unlucky things:** seven of anything at table, for the seven wells; blowing out a lamp for another person; telling a dream before one has eaten.
 
+### Names and forms of address
+
+Strangers are addressed as family, by age.
+
+| To | One says | Meaning |
+|---|---|---|
+| someone a little older | *qosa* | elder sibling |
+| someone younger, or a child | *ili* | younger sibling |
+| an old person | *lhah* | grandparent |
+| someone of one's own age | *hysi* | friend |
+| a customer or visitor | *kerym* | guest |
+| a clerk; a priest; a magistrate | *pymyr; sonor; horar* | their work |
+
+*Emi*, "mother", is never used to a stranger. It belongs to one's own mother and to the Mothers. Licensed mages have no title. One looks at the seal and says *qosa*, whatever their age. The *Tymel* is addressed as *Tymel* and otherwise spoken to plainly.
+
+Since names come round again on the cord, many people share one. They are told apart by house, trade or gate: *Neshy* of the Waters, *Neshy* with the goats. Within a family a child is often called by the relation of the ancestor whose name it has, so that a boy of three may answer to "uncle".
+
+### Hard words
+
+Swearing is about waste and emptiness.
+
+- ***Kuron sabi!*,** "empty bowl", is mild, and is said when one drops something.
+- ***Sa-Hulpa!*,** "the waste", is strong. Grandparents object to it.
+- ***Tuluk peshyt*,** "dead gift", is a spent piece of wood, and so a useless person.
+- ***Nysyrsurar*,** "well-drinker", is for the greedy, and is a serious thing to call an official.
+- ***Hamuk qomut*,** "taken words", means a false or borrowed sentiment. It can also be heard as "bought words". Friendships have ended over it.
+
+To mention that someone has no cord is not swearing. It is thought cruel, and people who hear it leave the room.
+
 ### Social order
 
 | | Who | Marked by |
@@ -391,10 +431,24 @@ Every market town has a stage, and companies travel by barge. In the capital pla
 - ***The Fish and the Children.*** The Grandmother comes back to the fire with fish. She counts the children, and there is one more than there was that morning. She counts again and says that she must have been mistaken, and divides the fish.
 - ***The Carrier.*** A rider sacks the great granary, and is told to burn the oldest cord. She looks for her own people in it, finds a knot that she cannot account for, and wraps it up in her coat.
 - ***The Log.*** How *Qonsa* made peace. Children act it with a loaf.
-- ***The Seven Wells*** are seven tragedies, one for each. They are told on the seven evenings before Settlement Day. In each of them everybody has a good reason.
+- ***The Seven Wells*** are seven tragedies, one for each, and are described below. They are told on the seven evenings before Settlement Day. In each of them everybody has a good reason.
 - ***The Two Readers.*** Two inspectors from families that hate one another hunt a murderer across the empire for eleven years. There are more than three hundred episodes, some of them respectable.
 - ***The Woman Who Borrowed a Line.*** A mage saves a town with a verse that should not have worked, since it was not hers. The rest of the play is about who had really thought it.
 - ***The King of Reeds,*** the newest, is appearing in parts at present. It is banned. Its hero is a failed candidate with forty thousand boats.
+
+### *The Seven Wells*
+
+The best-known plays in the empire are seven tragedies about the seven dead wells. They are given on the seven evenings before Settlement Day, in every town, and told at home by grandparents. The stories are fixed, and every company writes its own words. In each of them the well is killed by people who have a good reason.
+
+1. ***Olu Hyne*, the Bright Water.** Two brothers inherit a well together. Neither means to draw more than his half. Each hears that the other has.
+2. ***Lhusa*, the Hunger.** A lady draws on her well to make the corn grow in a year of famine, and everybody lives. She does it again in the next year, because they are alive to ask.
+3. ***Pajuk*, the Feast.** A poor lord is to marry his daughter to a great one, and for one night he lights every window in the valley. This is the only one with jokes.
+4. ***Sosuk*, the Knowledge.** A scholar has worked out how much can safely be taken. She is right. Her pupil copies the figure wrongly, and is afraid to say so.
+5. ***Lhine Holav*, the Long Rope.** An old woman measures the well every day and sings the number to those who need it. All of them thank her. In the last scene a boy comes with a bucket and asks who used it all, and she offers to tell him their names.
+6. ***Sebyr*, the Wall.** A town under siege votes on whether to draw the last of its well. The vote is fair and nearly equal. The wall holds.
+7. ***Mubu*, the Last.** Two armies are tired of war. Each general draws everything for one stroke that will end it, on the same morning. A young groom, who has been holding the horses, walks home through the dead grass. In the final line somebody asks his name, and he says that it is *Qonsa*.
+
+On the eighth evening there is no play. It is Settlement Day, and the lamps are of oil.
 
 ### Holidays and traditions
 
