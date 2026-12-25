@@ -1,6 +1,6 @@
-# Proposed additions to the Nuhmise article: how the empire is ruled
+# How Nuhmise is ruled (approved 2026-12-25)
 
-*Written 2026-12-25 after the author asked how the ruling system works. Stands in the Tolka Ilek draft. If approved, it also goes into "Government and politics" in `encyclopedia/realms/nuhmise.md`, which now says only that the Tymel names an heir.*
+*In the published articles on Nuhmise and Tolka Ilek.*
 
 1. **Whoever divides, chooses last.** The *Tymel*'s authority rests on the yearly Division of the mana (*Sa-Palak*).
 2. **The *Tymel* may not use magic,** and breaks their seal on taking the throne.

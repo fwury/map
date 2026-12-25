@@ -98,7 +98,24 @@ Nuhmise lies between about 33° and 55° north, and stretches 2,500 kilometres f
 
 ### Government and politics
 
-The head of state is the *Tymel*, who may be a woman or a man and is always of the house of *Qonsa*. The *Tymel* names an heir from among the family. Their right to rule has two foundations. In the green country it is *Sa-Paril*: the crown shares out the mana, and does so fairly. In the violet country it is the yearly visit of *Sa-Hona Fasar*, the sacred moving tent.
+The head of state is the *Tymel*, who may be a woman or a man and is always of the house of *Qonsa*. Their right to rule has two foundations. In the green country it is *Sa-Paril*: the crown shares out the mana, and does so fairly. In the violet country it is the yearly visit of *Sa-Hona Fasar*, the sacred moving tent.
+
+**The *Tymel* divides.** At the settlement the first *Tymel* split a log, let the thirty-one lords choose their pieces, and took what was left. The principle is that whoever divides, chooses last. It is repeated each year at *Sa-Palak*, "the Division", on the first day of winter, when the charged wood is shared among the ministries, the provinces and the families. The palace receives its share at the end.
+
+**The *Tymel* may not use magic,** since the lords would not have trusted a mage with the scales. A ruler who holds a seal breaks it on taking the throne, for life.
+
+**Four bodies** surround the throne, and each can stop the others.
+
+| Body | Who | Powers |
+|---|---|---|
+| *Sobal*, "the Table" | The eight ministers and the heads of the two administrations, with the *Tymel* as the eleventh | Governs from day to day, drafts edicts, appoints officials |
+| *Paril-lhi*, "those of the pledge" | One person from each of the thirty-one families | Witness the Division; the terms of the settlement cannot be changed without them |
+| *Segyrhona*, the readers | Inspectors, in pairs | May accuse anyone. A *Tymel* who is accused is tried by the thirty-one |
+| *Sa-Hona Fasar*, the tent | Its bearer, *Sa-Qomar* | If it did not come, the violet country would owe no obedience |
+
+**Edicts** are drafted at the Table, sealed by the *Tymel* and read aloud in every market by heralds. They have no force in a place until they have been heard there.
+
+**Succession.** The *Tymel* proposes an heir from the house of *Qonsa*, who must then be accepted three times: by the Table, by the families and by the tent. Until all three have agreed the Table rules, and nobody is crowned. This has taken as long as four years.
 
 **Two administrations.** Farmers live in one place and pay their taxes in grain. Herders move and pay in animals. Since the same officials could not manage both, there are two governments under one crown.
 
@@ -277,7 +294,7 @@ Polo is played by women and men in both halves of the country, and best at *Mila
 
 ## The present day
 
-The *Tymel* *Esel* is seventy-one, and has reigned for forty-one years. She has not named an heir. The likeliest are her daughter *Qirpav*, who holds the north-western command and is loved by the army; her nephew *Synyr*, who heads *Hilakhona* and speaks for the old families; and her granddaughter *Lhasu*, who is nineteen.
+The *Tymel* *Esel* is seventy-one, and has reigned for forty-one years. She came to the throne when her brother was found to have kept his seal and used it. She has not proposed an heir. Each of the likeliest could count on one of the three acceptances: her daughter *Qirpav*, who holds the north-western command, on the violet country and its tent; her nephew *Synyr*, who heads *Hilakhona*, on the old families; and her granddaughter *Lhasu*, who is nineteen and a gifted mage, on the Table.
 
 Licences have been cut in each of the last six years. The government gives thrift as the reason. In the same period it has taken over several thousand village springs, usually with their shrines, to charge wood in them. This has caused riots.
 
