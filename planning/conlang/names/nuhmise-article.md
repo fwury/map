@@ -68,3 +68,28 @@ The author's rule: the article uses the official standard, ***Hamuk Suma***, for
 ## People (given names are common words, taken from the family cord)
 
 *Esel* (hearth), the present *Tymel*; *Qirpav* (eagle), her daughter; *Synyr* (honour), her nephew; *Lhasu* (dawn), her granddaughter; *Lhira* (reed), the marsh king's pen-name; *Ilen* (spring of water), the surveyor.
+
+## Conlang check (2026-12-25)
+
+All of the table was checked against the 3.1.1 lexicon, the affix rules and the hidden front/back class of words in *i*. The articles, linkers,
+participles, plurals and demonym endings are all right (*Sa-Paril*, *Se-Lhine*, *U-Sosur Sa-Lhah*, *Nysyrsaim-lha*, *Pulaklhi*, *Tururlhu*, *Milali*, *fyrili*).
+
+**To change**
+
+| Now | Should be | Why |
+|---|---|---|
+| *Qirsahamuk* | ***Qirsa-hamuk*** | *ah* inside a word spells a long *a*; a part beginning with *h* after a vowel keeps its hyphen, as in *Qonsa-hona* |
+| *Nysyr Si* | ***Si Nysyr*** | numbers come before the noun, as in the motto's *nuh mise, si hilak* and in *Qolahnysyr* |
+| *Lhalu* (the school of song) | ***Lhaluk*** | *lhalu* is the verb "sing"; the noun takes the old result ending, as *mumu* "sleep", *mumuk* "dream" |
+| *hilak-hadul* | ***hilakhadul*** | no hyphen is needed after *k*, as in *Hilakhona* |
+
+**Better, but optional:** *Hosufasa* > *Hosufasak* "night-walk", with the same noun ending; *hosufasa* reads as "go by night".
+
+**Two gaps**
+
+- **Heron.** Keep *Lhyly-Emi*. *Lhyly* can simply cover all long-legged marsh birds, cranes and herons alike; many languages draw that line
+  elsewhere than English does. Where the kind matters, a heron is a *pulaklhyly*, "marsh crane". The dictionary will carry both.
+- **Tent.** Keep *Sa-Hona Fasar* as the holy name. It says "the house that goes" and does not need a word for tent. The everyday word
+  should be a loan from the steppe herders, and will be made when the 3.1.1 dictionary is enlarged.
+
+**A pun to know about:** *pey* is both "seven" and "earth", so *Peynysyr* "Seven Wells" can also be heard as "earth wells".
