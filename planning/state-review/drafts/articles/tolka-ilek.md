@@ -139,7 +139,7 @@ The higher one goes, the fewer people may enter. The arrangement explains the go
 **The open terraces (first to third)** belong to the public.
 
 - ***Sa-Olu Suma*, the middle water,** is the ring of water round the foot. Four bridges cross it, one for each avenue. People row, fish and skate on it.
-- **The gate of the split log** is on the southern bridge. Above it, under glass, hang the two halves of the timber that the first *Tymel* divided at the settlement. The smaller half is on the crown's side.
+- **The gate of the split log** is on the southern bridge. Above it, under glass, hangs what is left of the timber that the first *Tymel* divided at the settlement: the last piece, which nobody else had chosen.
 - **The petition floor** is an open hall of three hundred cedar columns. On every twelfth day anyone may stand on the round stone in the middle and speak to the crown until a small stick has burned out. The *Tymel* sits on the same level, at a table with bread and tea.
 - **The steps of the heralds,** where every edict is read out for the first time.
 
@@ -311,7 +311,7 @@ The descendants of the thirty-one lords who accepted the settlement have half of
 
 ### *Fyrili*, the year-mates' halls
 
-Everyone who passes in the same year belongs to one hall for life. Fifty-one of them exist at present, from a fine house with a cook to a rented room with four old men in it. A hall finds posts for its members, pays their debts, and brings up their orphans. At court the halls combine into two loose parties. *Hanuklhu*, "the patient", would guard what mana is left and tell the public nothing. *Lhubalha*, "the doors", would publish the figures, and share out the shortage openly.
+Everyone who passes in the same year belongs to one hall for life. Thirty-six of them exist at present, from a fine house with a cook to a rented room with four old men in it. A hall finds posts for its members, pays their debts, and brings up their orphans. At court the halls combine into two loose parties. *Hanuklhu*, "the patient", would guard what mana is left and tell the public nothing. *Lhubalha*, "the doors", would publish the figures, and share out the shortage openly.
 
 ### *Hamuk Hobu*, "the word for all"
 
