@@ -15,7 +15,7 @@ Because the wall has never been extended, the city has grown upward. Its houses 
 | **Area** | 26 km² inside the wall |
 | **Rivers** | *Sohrah* (north), *Ilinemise* (west) |
 | **Divisions** | Seven districts, forty gated quarters |
-| **Government** | A prefect, the *tolkahorar*, and forty gate-keepers |
+| **Government** | A prefect, the *tolka-horar*, and forty gate-keepers |
 | **Founded** | About 3,400 years ago, as *Ybydek* |
 | **Capital since** | 468 years ago |
 | **Language** | *Hamuk Suma* |
@@ -33,7 +33,7 @@ People from the city call it simply *Sa-Tolka*, "the Town". They name themselves
 
 The *Sohrah* passes the city from west to east, nine hundred metres wide, brown and slow. The *Ilinemise*, clear and quicker, comes up from the south along the edge of the violet country and joins it at the north-western corner of the wall. For some distance below the meeting the two waters run side by side without mixing. In autumn the *Ilinemise* carries down violet leaves in such numbers that half of the great river turns purple.
 
-The land is flat apart from *Sa-Ymyk*, "the Mound", a rise of twenty metres in the centre. It is made of the remains of older towns. Beyond the walls lie grain fields and orchards, and the first violet meadows are a day and a half's ride to the south-west.
+The land is flat apart from *Se-Ymyk*, "the Mound", a rise of twenty metres in the centre. It is made of the remains of older towns. Beyond the walls lie grain fields and orchards, and the first violet meadows are a day and a half's ride to the south-west.
 
 Spring floods are normal. In most years the river enters the lower streets for a week, and about once in thirty years it reaches the second step of the drum tower.
 
@@ -93,7 +93,7 @@ The forty quarters are grouped into seven districts, each named after its chief 
 
 ***Lhalukmorun*, the Song Gate,** in the south-east, sleeps all day and opens with the drum. It has nineteen theatres, with the wrestling-houses, cook-shops and inns that live from them. Whoever comes for the evening must stay until morning, when the gates are opened.
 
-***Edymorun*, the Grass Gate,** is the west. The road from the violet country comes in here over the bridge, and half of the inhabitants have family on the other side. The houses are roofed in violet, and horses are kept on the ground floors. Along the wall lies *Sa-Ylmi*, "the Meadow", forty hectares of rough grass that have never been built on. The sacred tent of *Sa-Hona Fasar* may not stand on stone, and this is where it rests when it visits the city. For the remainder of the year people fly kites here, exercise horses and lie on their backs. It is the only wide view of the sky in the city.
+***Edymorun*, the Grass Gate,** is the west. The road from the violet country comes in here over the bridge, and half of the inhabitants have family on the other side. The houses are roofed in violet, and horses are kept on the ground floors. Along the wall lies *Se-Ylmi*, "the Meadow", forty hectares of rough grass that have never been built on. The sacred tent of *Sa-Hona Fasar* may not stand on stone, and this is where it rests when it visits the city. For the remainder of the year people fly kites here, exercise horses and lie on their backs. It is the only wide view of the sky in the city.
 
 ***Sa-Pursa*, "the Below",** lies downstream, outside the eastern wall. A hundred and fifty thousand people live in it: boatmen, brick-makers, newcomers and those who have lost their family cord. The houses are of reed and painted board, on stilts or on hulls, and the walkways between them are lifted before each flood. It is poor and often burns. It also raises most of the city's vegetables, and it needs no gate to tell it when to go home.
 
@@ -170,7 +170,7 @@ They are used for eleven days. In the time between, the examiners let them, one 
 - **The tea-house rows** lie across the canal. About thirty thousand people who are waiting to sit again live in this quarter, and there are some four hundred tea-houses.
 - **The night market of paper** opens after the drum in the printers' lanes. New prints are sold here before the ink is dry.
 
-### *Qijal Penyr*, the Bread Temple
+### *Penyrqijal*, the Bread Temple
 
 The temple of *Halpu-Emi*, the Granary-Mother, stands behind the wharves. It is a round hall of brick built about an oven eight metres wide, which has been alight for four hundred and six years.
 
@@ -203,7 +203,7 @@ At dawn the sisters stand in the water in grey, up to the waist, until they are 
 - **The children's island** is a foundling home. Each child is tied into the sisters' own cord. Several ministers have grown up here.
 - **The water-house** at the inlet is run jointly by the sisters and the ministry of waters. Every drop that the city drinks is watched here first, and there are bowls of small fish that show at once if something is wrong.
 
-### *Sa-Ymyk*, the Mound
+### *Se-Ymyk*, the Mound
 
 The old town goes down as far as it goes up. When a house was burned or flooded a new one was built upon it, and the old rooms became cellars. Four and five storeys of them lie one below another under the houses of the Mound.
 
@@ -258,7 +258,7 @@ The hundred and forty printing houses of *Segynmorun* produce almanacs, school-b
 
 Every morning copyists run from the wall to the printers. By noon the sheet called *Lhasu*, "Morning", is on sale with the night's best lines. What it leaves out is discussed as much as what it prints.
 
-### *Pylehona*, the tea-houses of the unread
+### *Pyle-hona*, the tea-houses of the unread
 
 Failed candidates have organised themselves by tea-house. Members pay a small sum monthly. In return the house lodges them when they are ill, finds them pupils, and lends them a good robe on examination days. Each has its own way of reading the classics and its own table for quarrels. The largest, *Pyle Nevy*, "green leaf", has two thousand members and has been teaching a complete course of law for ninety years, free of charge, to anyone who comes in.
 
@@ -266,7 +266,7 @@ Most of the city's tutors, playwrights and tale-writers come from these houses, 
 
 ## Government and economy
 
-The *tolkahorar* is appointed by the *Tymel* for four years and may not be a native. The office commands the watch on the avenues, the markets and the canals. The present prefect, *Hanuk*, is in the third year of the term.
+The *tolka-horar* is appointed by the *Tymel* for four years and may not be a native. The office commands the watch on the avenues, the markets and the canals. The present prefect, *Hanuk*, is in the third year of the term.
 
 **Sun-seers.** Forty inspectors, the *ulakseler*, enforce the sun-law. They go about at noon with a white pole and a book of measurements. A new balcony or a tree grown too high may take away a neighbour's light. Light can be owned, let and left by will, and cases about it fill a court of their own.
 

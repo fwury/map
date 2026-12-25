@@ -4,8 +4,8 @@
 
 | Name | Built from | Meaning |
 |---|---|---|
-| *Sa-Tolka*; *tolkahorar* | town; town + rule + *-r* | the Town; the prefect |
-| *Sa-Ymyk*, *Sa-Ylmi*, *Sa-Pursa* | hill; meadow; downstream | the Mound, the Meadow, the settlement downstream |
+| *Sa-Tolka*; *tolka-horar* | town; town + rule + *-r* | the Town; the prefect |
+| *Se-Ymyk*, *Se-Ylmi*, *Sa-Pursa* | hill; meadow; downstream | the Mound, the Meadow, the settlement downstream |
 | *Penyrmorun, Teshimorun, Qirsamorun, Segynmorun, Lhalukmorun, Edymorun* | + *morun* gate | the gates of bread, dye, stone, reading, song, grass |
 | *Sebyr Ilek*; *Piselpirki* | wall white; dusk-tower | the wall; the drum tower |
 | *Lhasusegyk* | dawn + read + *-k* | the dawn reading |
@@ -13,14 +13,14 @@
 | *nira-hona*; *niralhine* | household + house; + cord | the common house; the house-cord |
 | *Fola-hona, Hasa-hona* | high house; eight houses | palace; ministries |
 | *Tulukhalpu, Pidykhalpu* | gift-store; letter-store | tower of charged wood; archive |
-| *Qijal Penyr* | temple bread | the Bread Temple |
+| *Penyrqijal* | temple bread | the Bread Temple |
 | *Lhesimigyl, Sanumigyl, Lhylynyr* | bridge-market; east-market; crane-lake | |
 | *Sebyrpymyr* | wall + *pymyr* scribe | ward-writers |
 | *Morunsoror* | gate + *soro-r* keeper | gate-keepers |
 | *Oluqomar* | water + *qom-ar* | water-lifters |
 | *Pisakqajur*; *Pisakqinav* | fire + *qaju-r* watcher; fire + smith | fire companies; fire-smiths |
 | *Pidyksamur* | letter + *samu-r* maker | printers |
-| *Pylehona*; *Pyle Nevy* | leaf-house; leaf green | tea-houses; the largest of them |
+| *Pyle-hona*; *Pyle Nevy* | leaf-house; leaf green | tea-houses; the largest of them |
 | *ulakseler* | sun + *sel-er* | sun-seers |
 | *salpulhaluk*; *hosutarun* | pool-song; night-tale | singing in the light-shaft; the all-night play |
 | *Nolkatuluk*; *Qajurlhaj* | silt-gift; watcher-day | two festivals |
