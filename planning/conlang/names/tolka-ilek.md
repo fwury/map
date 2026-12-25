@@ -59,3 +59,14 @@ Everything else is sound as it stands.
 | *Hamuk Hobu* | word + all | the reform circle |
 | *Sosuhona* | know + house | the academy |
 | *Semyk-lhe* | hand + *-lhe* | the midwives |
+
+### Conlang check of the added names (2026-12-25)
+
+| Now | Should be | Why |
+|---|---|---|
+| *Sa-Pala* | ***Sa-Palak*** | *pala* is the verb "split"; the noun takes *-k*, like *tuluk* "gift" and *pydek* "meeting" |
+| *Parillhi* | ***Paril-lhi*** | the right ending, but *l* + *lh* needs the hyphen, as in *Paril-lhaj* |
+| *Sosuhona* | ***Sosukhona*** | "knowledge-house"; *Sosu-hona* is also possible, but not *Sosuhona*, where *uh* reads as a long *u* |
+| *Lhubalha* | ***Lhubali*** | "people of the door", a party name to match *Hanuklhu* "people of patience". *Lhubalha* is correct only if it means "the Doors" |
+
+*Sa-Olu Suma*, *Sobal*, *Sobal-hona*, *Hanuklhu*, *Hamuk Hobu* and *Semyk-lhe* are right.
