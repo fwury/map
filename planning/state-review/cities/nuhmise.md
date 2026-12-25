@@ -45,3 +45,17 @@
 **Checked against the map:** the *Sohrah* passes the city from west to east. The second river comes from the south and joins it here. The violet country begins about 55 km to the south-west, so it cannot be seen from the wall; the first draft said that the far bank was violet, which was wrong.
 
 *Influences: Tang Chang'an (strong: closed quarters, drum, examinations); Edo (medium: fire companies, printers, theatre); Sana'a and Shibam (medium: tall houses, tended tops); old Istanbul and Suzhou (light: the water).*
+
+## Milamigyl (pitch, awaiting the author)
+
+**In one sentence:** a city in two halves on two banks, whose people all move house twice a year, and which governs by memory instead of paper.
+
+**On the map:** two great rivers join here to make the *Pereqah*, at the northern tip of the violet country. Green hills to the north, violet plain from the southern edge of the city to the horizon.
+
+**Causes**
+1. **Everyone keeps two houses.** Followers of the tent may not stay in one place, so there is a summer town and a winter town, facing each other over the water.
+2. **The court fills the empty half.** In summer the townspeople live by the meadows, and the *Tymel*, the officials and a hundred thousand visitors lodge in their winter houses.
+3. **Violet horses sicken on green grass.** They must stop here for a season and be turned slowly to green feed before they can be sold on. The horse market is therefore also a school, a hospital and a bank.
+4. **The violet law is spoken.** Contracts are made before a singer who remembers them. Nothing on paper is evidence.
+
+**Tensions:** the poor have only one house, and are neither believers in good standing nor secure; court guests who will not leave in autumn; the old singers are dying and the ministries want the *Panursanal* written down; the daughter *Qirpav* has her friends here.
